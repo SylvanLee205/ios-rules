@@ -1,0 +1,109 @@
+name: 每日规则更新
+
+# Daily 04:00 Asia/Shanghai (20:00 UTC): pull fresh data from the
+# still-active upstreams, regenerate rule/ + rewrite/ + filter/ +
+# scripts/, and commit only when something changed.
+#
+# Design (so the run never times out):
+# - The blackmatrix7 frozen base (8,844 files) is committed into the
+#   repo once. The daily job passes --skip-base and NEVER downloads
+#   it again.
+# - Live upstreams are fetched as shallow clones (git clone --depth 1,
+#   done by tools/generate.py itself) or single-file HTTPS fetches.
+#   No per-file GitHub API calls (v2fly alone has 1,500+ files).
+# - The generator only does text merge/dedupe (seconds to a few
+#   minutes). The whole job normally finishes in a few minutes.
+# - timeout-minutes: 30 is the hard stop; a clone failure is retried
+#   at most once, then the source is skipped with a warning and the
+#   previous output is kept. Upstream failure never wipes output and
+#   never fails the run.
+#
+# NOTE: the v2fly / ddranic freshness merge runs in this CI job.
+# It has not been live-run in the local sandbox (see README).
+
+on:
+  schedule:
+    - cron: '0 20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: 拉取上游并重建规则
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: 配置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 构建规则
+        run: |
+          # --skip-base: bm7 底子已提交进仓库，每天不再下载。
+          # 上游浅克隆 + 单文件 HTTPS 拉取由生成器自己完成，
+          # 失败只警告、不清空、不致命。
+          python3 tools/generate.py --root . \
+            --upstream-dir _fetch/upstream --skip-base 2>&1 | tee build.log
+          echo "=== 构建完成 ==="
+
+      - name: 统计产物规模
+        run: |
+          echo "### 本次构建产物规模" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "| 产物 | 数量 |" >> $GITHUB_STEP_SUMMARY
+          echo "|---|---:|" >> $GITHUB_STEP_SUMMARY
+          echo "| rule/ 文件 | $(find rule -type f \| wc -l) |" >> $GITHUB_STEP_SUMMARY
+          echo "| rewrite/ 文件 | $(find rewrite -type f \| wc -l) |" >> $GITHUB_STEP_SUMMARY
+          echo "| filter/ 文件 | $(find filter -type f \| wc -l) |" >> $GITHUB_STEP_SUMMARY
+          echo "| scripts/ 文件 | $(find scripts -type f \| wc -l) |" >> $GITHUB_STEP_SUMMARY
+          echo "| filter/adblock.list 规则 | $(grep -vcE '^\s*(#|$)' filter/adblock.list) |" >> $GITHUB_STEP_SUMMARY
+          echo "| rewrite/mitm.list 主机 | $(grep -vcE '^\s*(#|$)' rewrite/mitm.list) |" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "--- 构建日志 ---" >> $GITHUB_STEP_SUMMARY
+          echo '```' >> $GITHUB_STEP_SUMMARY
+          cat build.log >> $GITHUB_STEP_SUMMARY
+          echo '```' >> $GITHUB_STEP_SUMMARY
+
+      - name: 检查是否有实质变更
+        id: diff
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "changed=false" >> $GITHUB_OUTPUT
+            echo "本次构建与上一版无差异，跳过提交"
+          else
+            echo "changed=true" >> $GITHUB_OUTPUT
+            echo "changes<<EOF" >> $GITHUB_OUTPUT
+            git diff --cached --stat >> $GITHUB_OUTPUT
+            echo "EOF" >> $GITHUB_OUTPUT
+          fi
+
+      - name: 提交并推送
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          DATE=$(TZ='Asia/Shanghai' date '+%Y-%m-%d')
+          git commit -m "chore(rules): 每日规则自动更新 ${DATE}"
+          git push
+
+      - name: 变更概要
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          echo "### 规则已更新" >> $GITHUB_STEP_SUMMARY
+          echo '```' >> $GITHUB_STEP_SUMMARY
+          echo "${{ steps.diff.outputs.changes }}" >> $GITHUB_STEP_SUMMARY
+          echo '```' >> $GITHUB_STEP_SUMMARY

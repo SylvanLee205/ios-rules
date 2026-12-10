@@ -1,0 +1,1975 @@
+#!/usr/bin/env python3
+"""Generate the self-owned ios-rules repository.
+
+This is the living project's generator. It builds four areas from
+MULTIPLE upstreams, so no single source can strangle the repo:
+
+  rule/     per-service ROUTING rules, 6 platforms. Frozen base is
+            blackmatrix7/ios_rule_script (archived 2026-10-27, 8,844
+            files, QX 669 services) -- committed once, never re-fetched
+            by the daily job. Freshness comes from v2fly /
+            domain-list-community (+ ddranic/ios-proxy-rules, which is
+            v2fly-derived): new domains are ADDED to the matching
+            service file, hand-tuned content is never deleted.
+  rewrite/  QX REWRITE rules, split by app, from fmz200/wool_scripts
+            and ddgksf2013/Rewrite. Script URLs are rewritten to this
+            repo's own scripts/ raw addresses. Every snippet gets a
+            [mitm] section with the hostnames it needs.
+  filter/   AD-BLOCKING filter lists (QX format). Per-app lists come
+            from fmz200 (filter.list, split by its `# > AppName`
+            markers) and ddgksf2013/Filter (already one file per app).
+            The generic master list filter/adblock.list merges the
+            generic ad sources (anti-AD, ACL4SSR, AdRules) after
+            converting them to QX format.
+  scripts/  JS scripts referenced by the rewrite rules, mirrored from
+            fmz200, ddgksf2013 and the third-party repos the rewrite
+            rules point at, organised by source. Files containing
+            hardcoded secrets are EXCLUDED, never mirrored.
+
+Upstream acquisition (no per-file GitHub API calls -- that would hit
+rate limits and be slow): the daily workflow shallow-clones the big
+repos (`git clone --depth 1`) into an upstream directory and the
+generator reads the local clones. Single-file upstreams (anti-AD,
+ACL4SSR, AdRules) are fetched over plain HTTPS. A failed fetch or
+clone is a WARNING, never fatal: the previous output is kept.
+
+Failure policy (non-negotiable): an upstream failure must never wipe
+output. If a source cannot be read, it is skipped with a warning and
+the last good output stays in place.
+
+Determinism: all emitted rule lines are sorted; no wall-clock
+timestamps are written into rule files, so running twice against the
+same upstream snapshot produces byte-identical output (idempotent).
+
+Usage:
+  python3 tools/generate.py [--root DIR] [--upstream-dir DIR]
+      [--skip-base] [--skip-upstream] [--skip-freshness]
+  --root          repo root (default: .)
+  --upstream-dir  directory holding shallow clones of the upstreams
+                  (default: upstream). Missing clones are fetched with
+                  `git clone --depth 1` (1 retry); if that fails the
+                  source is skipped with a warning.
+  --skip-base     do not (re)fetch the blackmatrix7 frozen base
+                  (the base is committed; the daily job always passes
+                  this -- the base never changes)
+  --skip-upstream do not fetch live upstreams (offline test mode)
+  --skip-freshness
+                  do not run the v2fly/ddranic per-service freshness
+                  merge (used when those clones are unavailable)
+"""
+
+from __future__ import annotations
+
+import argparse
+import io
+import re
+import subprocess
+import sys
+import tarfile
+import urllib.request
+import urllib.error
+from pathlib import Path
+
+# ---------------------------------------------------------------------------
+# Identity / upstream locations
+# ---------------------------------------------------------------------------
+
+OUR_RAW_BASE = (
+    "https://raw.githubusercontent.com/mingforge/ios-rules/main"
+)
+
+ANTI_AD_QUANX = (
+    "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/"
+    "master/anti-ad-quanx.txt"
+)
+ACL4SSR_BASE = (
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/"
+)
+ACL4SSR_FILES = ["BanAD.list", "BanEasyList.list", "BanProgramAD.list"]
+ADRULES_URL = (
+    "https://raw.githubusercontent.com/Cats-Team/AdRules/main/"
+    "mod/rules/adblock-rules.txt"
+)
+# blackmatrix7 frozen base (archived 2026-10-27; the tarball never changes).
+BM7_TARBALL = (
+    "https://github.com/blackmatrix7/ios_rule_script/archive/"
+    "0b6897dc17e0c513d25449c935a9694818e32f0c.tar.gz"
+)
+BM7_TARBALL_PREFIX = (
+    "ios_rule_script-0b6897dc17e0c513d25449c935a9694818e32f0c/rule/"
+)
+BM7_BASE_MARKER = Path("rule/QuantumultX/Apple/Apple.list")
+
+# Shallow-clone sources (repo URL, local dir name under --upstream-dir).
+CLONE_SOURCES = {
+    "fmz200": "https://github.com/fmz200/wool_scripts.git",
+    "ddgksf2013-Filter": "https://github.com/ddgksf2013/Filter.git",
+    "ddgksf2013-Rewrite": "https://github.com/ddgksf2013/Rewrite.git",
+    "ddgksf2013-Scripts": "https://github.com/ddgksf2013/Scripts.git",
+    # ddgksf2013's own site (ddgksf2013.top) holds his QX config and
+    # some filter lists; the Profile repo on GitHub is mostly a
+    # pointer to it. Both are fetched (site failure never blocks).
+    "ddgksf2013-Profile": "https://github.com/ddgksf2013/Profile.git",
+    "v2fly": "https://github.com/v2fly/domain-list-community.git",
+    # ddranic is v2fly-derived and heavy (geoip ~188M); sparse checkout
+    # of geosite/surge + geosite/clash only (see ensure_upstream).
+    "ddranic": "https://github.com/ddranic/ios-proxy-rules.git",
+}
+
+# Platforms, in the order they are emitted.
+PLATFORMS = ["Surge", "QuantumultX", "Loon", "Clash", "Shadowrocket", "AdGuard"]
+
+# Canonical kinds we understand.
+KINDS = {
+    "DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD",
+    "IP-CIDR", "IP-CIDR6", "URL-REGEX", "USER-AGENT",
+}
+
+# v2fly categories that are NOT services (geo/meta lists) -- never
+# turned into per-app service files.
+V2FLY_META_PREFIXES = (
+    "category-", "geolocation-", "geoip-", "geo-", "tld-",
+    "adblock", "private", "custom", "test", "example",
+)
+V2FLY_META_EXACT = {"cn", "private", "adblock", "ads", "all"}
+
+# Auto-merged section markers inside service files. Everything the
+# generator adds lives between these markers; hand-tuned content
+# above them is never touched.
+AUTO_BEGIN = "# ===== AUTO-MERGED (generated by tools/generate.py) ====="
+AUTO_END = "# ===== END AUTO-MERGED ====="
+
+# ---------------------------------------------------------------------------
+# Canonical rule model
+# ---------------------------------------------------------------------------
+
+
+class Rule:
+    """One canonical rule: (kind, value, action)."""
+
+    __slots__ = ("kind", "value", "action")
+
+    def __init__(self, kind: str, value: str, action: str = "") -> None:
+        self.kind = kind
+        self.value = value
+        self.action = action
+
+    def key(self) -> tuple:
+        return (self.kind, self.value)
+
+    def __hash__(self) -> int:  # noqa: D105
+        return hash(self.key())
+
+    def __eq__(self, other: object) -> bool:  # noqa: D105
+        return isinstance(other, Rule) and self.key() == other.key()
+
+    def __lt__(self, other: "Rule") -> bool:  # noqa: D105
+        return self.key() < other.key()
+
+
+def parse_canonical_line(line: str) -> Rule | None:
+    """Parse one Surge-style canonical line. Returns None for comments,
+    blank lines, and lines we do not understand."""
+    line = line.strip()
+    if not line or line.startswith("#") or line.startswith("//"):
+        return None
+    parts = [p.strip() for p in line.split(",")]
+    if len(parts) < 2:
+        return None
+    kind = parts[0].upper()
+    if kind not in KINDS:
+        return None
+    value = parts[1]
+    if not value:
+        return None
+    action = parts[2] if len(parts) > 2 else ""
+    return Rule(kind, value, action)
+
+
+def parse_qx_line(line: str) -> Rule | None:
+    """Parse one Quantumult X rule line into canonical form."""
+    line = line.strip()
+    if not line or line.startswith("#") or line.startswith("//"):
+        return None
+    parts = [p.strip() for p in line.split(",")]
+    if len(parts) < 2:
+        return None
+    qx_kind = parts[0].upper()
+    mapping = {
+        "HOST": "DOMAIN",
+        "HOST-SUFFIX": "DOMAIN-SUFFIX",
+        "HOST-KEYWORD": "DOMAIN-KEYWORD",
+        "HOST-WILDCARD": "DOMAIN-WILDCARD",
+        "IP-CIDR": "IP-CIDR",
+        "IP6-CIDR": "IP-CIDR6",
+        "URL-REGEX": "URL-REGEX",
+        "USER-AGENT": "USER-AGENT",
+    }
+    kind = mapping.get(qx_kind)
+    if kind is None:
+        return None
+    value = parts[1]
+    if not value:
+        return None
+    action = parts[2] if len(parts) > 2 else ""
+    return Rule(kind, value, action)
+
+
+def parse_clash_line(line: str) -> Rule | None:
+    """Parse one Clash rule-provider line (TYPE,value, no action).
+    Also handles YAML payload lines of the form `  - TYPE,value`."""
+    line = line.strip()
+    if not line or line.startswith("#") or line.startswith("//"):
+        return None
+    if line.startswith("- "):
+        line = line[2:].strip()
+    # Clash _Domain yaml files quote plain domains:  - 'example.com'
+    if line.startswith("'") and line.endswith("'") and "," not in line:
+        value = line.strip("'")
+        if value and "." in value:
+            return Rule("DOMAIN-SUFFIX", value, "")
+        return None
+    parts = [p.strip() for p in line.split(",")]
+    if len(parts) < 2:
+        return None
+    kind = parts[0].upper()
+    if kind not in KINDS:
+        return None
+    value = parts[1]
+    if not value:
+        return None
+    return Rule(kind, value, "")
+
+
+_ABP_DOMAIN_RE = re.compile(r"^\|\|([A-Za-z0-9][A-Za-z0-9.\-]*[A-Za-z0-9])\^?$")
+
+
+def parse_abp_line(line: str) -> Rule | None:
+    """Parse one AdBlock Plus filter line. Only domain-only rules
+    (||domain or ||domain^, no path, no $ options) are convertible to
+    a host-suffix rule; everything else is skipped."""
+    line = line.strip()
+    if not line or line.startswith("!") or line.startswith("#"):
+        return None
+    if line.startswith("@@"):
+        return None  # exception rule, not a block
+    m = _ABP_DOMAIN_RE.match(line)
+    if not m:
+        return None
+    domain = m.group(1).lower()
+    if "." not in domain:
+        return None
+    return Rule("DOMAIN-SUFFIX", domain, "REJECT")
+
+
+# ---------------------------------------------------------------------------
+# Platform emission
+# ---------------------------------------------------------------------------
+
+_QX_KIND = {
+    "DOMAIN": "HOST",
+    "DOMAIN-SUFFIX": "HOST-SUFFIX",
+    "DOMAIN-KEYWORD": "HOST-KEYWORD",
+    "DOMAIN-WILDCARD": "HOST-WILDCARD",
+    "IP-CIDR": "IP-CIDR",
+    "IP-CIDR6": "IP6-CIDR",
+    "URL-REGEX": "URL-REGEX",
+    "USER-AGENT": "USER-AGENT",
+}
+
+
+def emit(rule: Rule, platform: str, default_action: str) -> str | None:
+    """Render one canonical rule in a platform's format. Returns None
+    when the platform cannot express this rule kind.
+
+    NOTE on actions: bm7's own files carry the policy only in
+    Quantumult X (action = service name, e.g. Apple). Surge, Clash,
+    Loon and Shadowrocket service files carry NO action in the rule
+    lines (the policy lives in the user's config that subscribes the
+    list), and AdGuard is domain-only. This function follows bm7's
+    actual files, not a guessed format."""
+    action = rule.action or default_action
+    if platform == "Surge":
+        if action:
+            return f"{rule.kind},{rule.value},{action}"
+        return f"{rule.kind},{rule.value}"
+    if platform == "QuantumultX":
+        qx_kind = _QX_KIND[rule.kind]
+        if action:
+            return f"{qx_kind},{rule.value},{action}"
+        return f"{qx_kind},{rule.value}"
+    if platform in ("Loon", "Shadowrocket"):
+        if action:
+            return f"{rule.kind},{rule.value},{action}"
+        return f"{rule.kind},{rule.value}"
+    if platform == "Clash":
+        # Clash rule-providers carry no action; URL-REGEX and
+        # USER-AGENT have no Clash equivalent here.
+        if rule.kind in ("URL-REGEX", "USER-AGENT"):
+            return None
+        return f"{rule.kind},{rule.value}"
+    if platform == "AdGuard":
+        # Domain-only adblock syntax.
+        if rule.kind in ("DOMAIN", "DOMAIN-SUFFIX"):
+            return f"||{rule.value}^"
+        return None
+    raise ValueError(f"unknown platform {platform!r}")
+
+
+def render_rules(rules: set, platform: str, default_action: str,
+                 header: list) -> str:
+    """Render a sorted, deterministic rule file for one platform."""
+    lines = list(header)
+    emitted = set()
+    for rule in sorted(rules):
+        text = emit(rule, platform, default_action)
+        if text is None or text in emitted:
+            continue
+        emitted.add(text)
+        lines.append(text)
+    return "\n".join(lines) + "\n"
+
+
+# ---------------------------------------------------------------------------
+# Fetching (all failures are warnings, never fatal)
+# ---------------------------------------------------------------------------
+
+def fetch_text(url: str, timeout: int = 60) -> str | None:
+    """Fetch a URL as text. Returns None (and logs a warning) on any
+    failure instead of raising."""
+    req = urllib.request.Request(url, headers={"User-Agent": "qx-rules-generator/1.0"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            raw = resp.read()
+    except (urllib.error.URLError, OSError, ValueError) as exc:
+        print(f"WARNING: fetch failed, skipping {url}: {exc}", file=sys.stderr)
+        return None
+    return raw.decode("utf-8", "replace")
+
+
+def fetch_bytes(url: str, timeout: int = 120) -> bytes | None:
+    """Fetch a URL as bytes. Returns None (and logs a warning) on any
+    failure instead of raising."""
+    req = urllib.request.Request(url, headers={"User-Agent": "qx-rules-generator/1.0"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return resp.read()
+    except (urllib.error.URLError, OSError, ValueError) as exc:
+        print(f"WARNING: fetch failed, skipping {url}: {exc}", file=sys.stderr)
+        return None
+
+
+def parse_text(text: str, parser) -> set:
+    """Parse all lines of a fetched text with the given parser."""
+    rules: set = set()
+    for line in text.splitlines():
+        rule = parser(line)
+        if rule is not None:
+            rules.add(rule)
+    return rules
+
+
+# ---------------------------------------------------------------------------
+# Filename sanitising (app names contain Chinese, spaces, brackets)
+# ---------------------------------------------------------------------------
+
+_UNSAFE_FILENAME_RE = re.compile(r"[\/\\:\*\?\"<>\|\x00-\x1f]")
+_WS_RE = re.compile(r"\s+")
+
+
+def safe_filename(name: str, suffix: str = ".list") -> str:
+    """Turn an app name into a safe filename. Chinese characters are
+    kept (valid in filenames); characters illegal in filenames and
+    whitespace become `_`. Collapsed runs of `_` are shortened."""
+    out = _UNSAFE_FILENAME_RE.sub("_", name.strip())
+    out = _WS_RE.sub("_", out)
+    out = re.sub(r"_+", "_", out).strip("_")
+    if not out:
+        out = "unknown"
+    if not out.endswith(suffix):
+        out += suffix
+    return out
+
+
+# ---------------------------------------------------------------------------
+# Secret scan (never mirror hardcoded credentials)
+# ---------------------------------------------------------------------------
+
+_SECRET_RE = re.compile(
+    r"(api[_-]?key|access[_-]?token|secret|password|passwd)"
+    r"[\"']?\s*[:=]\s*[\"'][A-Za-z0-9_\-]{16,}[\"']",
+    re.IGNORECASE,
+)
+
+
+def looks_like_secret(content: bytes) -> bool:
+    """True when a file appears to embed a hardcoded credential.
+    These files are excluded from scripts/ and the URL is left
+    pointing at the original upstream (never mirrored here)."""
+    try:
+        text = content.decode("utf-8", "replace")
+    except Exception:
+        return False
+    return bool(_SECRET_RE.search(text))
+
+
+# ---------------------------------------------------------------------------
+# Upstream acquisition: shallow clones (no per-file GitHub API calls)
+# ---------------------------------------------------------------------------
+
+def _run_git(args: list, cwd: Path | None = None) -> bool:
+    try:
+        proc = subprocess.run(
+            ["git"] + args, cwd=str(cwd) if cwd else None,
+            capture_output=True, text=True, timeout=600)
+        return proc.returncode == 0
+    except (OSError, subprocess.SubprocessError) as exc:
+        print(f"WARNING: git {' '.join(args)} failed: {exc}", file=sys.stderr)
+        return False
+
+
+def ensure_upstream(upstream_dir: Path, name: str) -> Path | None:
+    """Ensure the shallow clone for `name` exists under upstream_dir.
+    Returns the clone path, or None (with a warning) when it cannot be
+    obtained. Clone failure is retried at most once; after that the
+    source is skipped and previous output is kept."""
+    dest = upstream_dir / name
+    if dest.is_dir() and any(dest.iterdir()):
+        return dest
+    url = CLONE_SOURCES.get(name)
+    if url is None:
+        return None
+    upstream_dir.mkdir(parents=True, exist_ok=True)
+    for attempt in (1, 2):
+        if name == "ddranic":
+            # Heavy repo (geoip ~188M): sparse shallow clone of the
+            # two geosite dirs we actually read.
+            ok = _run_git(["clone", "--depth", "1", "--filter=blob:none",
+                           "--sparse", url, str(dest)])
+            if ok:
+                ok = _run_git(["sparse-checkout", "set",
+                               "geosite/surge", "geosite/clash"], cwd=dest)
+        else:
+            ok = _run_git(["clone", "--depth", "1", url, str(dest)])
+        if ok and dest.is_dir() and any(dest.iterdir()):
+            print(f"upstream {name}: shallow clone ok")
+            return dest
+        print(f"WARNING: clone of {name} failed (attempt {attempt}/2)",
+              file=sys.stderr)
+        # Remove a partial clone before retrying.
+        if dest.exists():
+            import shutil
+            shutil.rmtree(dest, ignore_errors=True)
+    print(f"WARNING: upstream {name} unavailable; keeping previous output",
+          file=sys.stderr)
+    return None
+
+
+
+# ---------------------------------------------------------------------------
+# blackmatrix7 frozen base (archived; the tarball never changes)
+# ---------------------------------------------------------------------------
+
+def sync_bm7_base(root: Path) -> dict:
+    """Ensure the blackmatrix7 frozen base is present under rule/.
+    The base is committed to the repo, so in the daily job this is a
+    no-op (the marker file exists). Only when the base is missing is
+    the pinned tarball fetched and the full rule/ tree extracted.
+    Returns stats (empty when nothing was fetched). Raises nothing."""
+    if (root / BM7_BASE_MARKER).is_file():
+        return {}
+    data = fetch_bytes(BM7_TARBALL)
+    if data is None:
+        print("WARNING: blackmatrix7 base fetch failed; base is missing",
+              file=sys.stderr)
+        return {}
+    stats: dict = {"files": 0}
+    try:
+        bio = io.BytesIO(data)
+        with tarfile.open(fileobj=bio, mode="r:gz") as tar:
+            for member in tar.getmembers():
+                if not member.isfile():
+                    continue
+                if not member.name.startswith(BM7_TARBALL_PREFIX):
+                    continue
+                rel = member.name[len(BM7_TARBALL_PREFIX):]
+                dest = root / "rule" / rel
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                fobj = tar.extractfile(member)
+                if fobj is None:
+                    continue
+                dest.write_bytes(fobj.read())
+                stats["files"] += 1
+    except (tarfile.TarError, OSError, ValueError) as exc:
+        print(f"WARNING: blackmatrix7 tarball unreadable, base missing: {exc}",
+              file=sys.stderr)
+        return {}
+    print(f"blackmatrix7 base: {stats['files']} rule files extracted")
+    return stats
+
+
+# ---------------------------------------------------------------------------
+# v2fly / ddranic freshness (per-service domains)
+# ---------------------------------------------------------------------------
+
+_V2FLY_LINE_RE = re.compile(r"^(full:|domain:|keyword:|regexp:)?(.+)$")
+
+
+def parse_v2fly_file(path: Path) -> tuple[set, set]:
+    """Parse one v2fly data file. Returns (domains, includes) where
+    domains are (kind, value) canonical pairs: plain lines are
+    DOMAIN-SUFFIX, `full:` is DOMAIN, `keyword:` is DOMAIN-KEYWORD.
+    `regexp:` lines are skipped (not safely convertible)."""
+    domains: set = set()
+    includes: set = set()
+    try:
+        text = path.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return domains, includes
+    for raw in text.splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        if line.startswith("include:"):
+            inc = line[len("include:"):].strip()
+            if inc:
+                includes.add(inc)
+            continue
+        m = _V2FLY_LINE_RE.match(line)
+        if not m:
+            continue
+        prefix, value = m.group(1) or "", m.group(2).strip()
+        if not value or " " in value or "/" in value:
+            continue
+        if prefix == "full:":
+            domains.add(("DOMAIN", value.lower()))
+        elif prefix == "keyword:":
+            domains.add(("DOMAIN-KEYWORD", value))
+        elif prefix == "regexp:":
+            continue
+        else:
+            domains.add(("DOMAIN-SUFFIX", value.lower()))
+    return domains, includes
+
+
+def resolve_v2fly_category(data_dir: Path, name: str,
+                           _seen: frozenset | None = None) -> set:
+    """Resolve a v2fly category to its full domain set, expanding
+    `include:` directives recursively (cycle-safe)."""
+    if _seen is None:
+        _seen = frozenset()
+    if name in _seen:
+        return set()
+    _seen = _seen | {name}
+    path = data_dir / name
+    if not path.is_file():
+        return set()
+    domains, includes = parse_v2fly_file(path)
+    for inc in sorted(includes):
+        domains |= resolve_v2fly_category(data_dir, inc, _seen)
+    return domains
+
+
+def is_v2fly_meta(name: str) -> bool:
+    """True for v2fly categories that are geo/meta lists, not apps."""
+    low = name.lower()
+    if low in V2FLY_META_EXACT:
+        return True
+    return low.startswith(V2FLY_META_PREFIXES)
+
+
+def parse_ddranic_surge_file(path: Path) -> set:
+    """Parse one ddranic geosite/surge/*.list file (Surge-style
+    canonical lines) into (kind, value) pairs."""
+    domains: set = set()
+    try:
+        text = path.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return domains
+    for line in text.splitlines():
+        rule = parse_canonical_line(line)
+        if rule is not None and rule.kind in (
+                "DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD"):
+            domains.add((rule.kind, rule.value.lower()
+                         if rule.kind != "DOMAIN-KEYWORD" else rule.value))
+    return domains
+
+
+def read_service_file(path: Path, platform: str) -> tuple[list, set, str]:
+    """Read one bm7 service file. Returns (raw_lines, existing
+    (kind, value) pairs, dominant_action). The dominant action is the
+    most common action among its rules (for QX this is the service
+    name, e.g. Apple); other platforms carry no action."""
+    try:
+        raw = path.read_text(encoding="utf-8", errors="replace").splitlines()
+    except OSError:
+        return [], set(), ""
+    existing: set = set()
+    actions: dict = {}
+    parser = parse_qx_line if platform == "QuantumultX" else parse_canonical_line
+    if platform == "Clash":
+        parser = parse_clash_line
+    for line in raw:
+        rule = parser(line)
+        if rule is None:
+            continue
+        existing.add((rule.kind, rule.value))
+        if rule.action:
+            actions[rule.action] = actions.get(rule.action, 0) + 1
+    action = ""
+    if actions:
+        action = sorted(actions.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
+    return raw, existing, action
+
+
+def strip_auto_section(raw: list) -> list:
+    """Remove a previous AUTO-MERGED section from a service file's
+    lines (the hand-tuned content above it is kept verbatim)."""
+    out: list = []
+    skipping = False
+    for line in raw:
+        if line.strip() == AUTO_BEGIN:
+            skipping = True
+            continue
+        if line.strip() == AUTO_END:
+            skipping = False
+            continue
+        if not skipping:
+            out.append(line)
+    return out
+
+
+def apply_auto_section(raw: list, new_rules: list) -> list:
+    """Return the file lines with the AUTO-MERGED section replaced by
+    new_rules (already rendered in the file's platform format)."""
+    base = strip_auto_section(raw)
+    # Drop trailing blank lines, then append the section.
+    while base and not base[-1].strip():
+        base.pop()
+    if not new_rules:
+        return base + [""] if base else base
+    out = base + ["", AUTO_BEGIN]
+    out.extend(new_rules)
+    out.append(AUTO_END)
+    out.append("")
+    return out
+
+
+def merge_freshness(root: Path, upstream_dir: Path,
+                    include_v2fly: bool = True) -> dict:
+    """Merge fresh per-service domains into the bm7 base.
+
+    Freshness sources (combined into ONE auto-merged section per
+    service file, so they never clobber each other):
+    - v2fly/domain-list-community (+ ddranic/ios-proxy-rules, which
+      is v2fly-derived): new domains are ADDED to the matching
+      service file. (Skipped when the v2fly clone is unavailable.)
+    - ddgksf2013.top filter lists (Apple/Github/Spotify, fetched over
+      HTTPS from the author's own site): same treatment.
+
+    For each v2fly category that matches a bm7 service (case-insen-
+    sitive), new domains are APPENDED to that service's files in every
+    platform (inside the AUTO-MERGED section; hand-tuned lines above
+    are never touched). New domains use the service file's own policy
+    (QX action = service name). v2fly categories with no bm7 service
+    become NEW QX service files with policy "Proxy" (default to
+    proxy), recorded in the manifest as v2fly-added apps. The
+    ddgksf2013.top Ai.yaml becomes a NEW Ai service (all platforms).
+
+    Returns stats. Raises nothing; a missing/unreadable upstream is a
+    warning and leaves every service file untouched."""
+    stats = {"matched_services": 0, "new_domains_total": 0,
+             "new_services": 0, "new_service_domains": 0,
+             "top_services": 0, "top_domains": 0}
+    qx_dir = root / "rule" / "QuantumultX"
+    if not qx_dir.is_dir():
+        print("WARNING: rule/QuantumultX missing; freshness merge skipped",
+              file=sys.stderr)
+        return stats
+    services = sorted(d.name for d in qx_dir.iterdir() if d.is_dir())
+    # Fresh domains per service: service -> set[(kind, value)].
+    fresh_by_service: dict = {}
+
+    def add_fresh(service: str, domains: set) -> None:
+        if not domains:
+            return
+        fresh_by_service.setdefault(service, set()).update(domains)
+
+    # -- v2fly (+ ddranic) --
+    v2fly_dir = upstream_dir / "v2fly"
+    data_dir = v2fly_dir / "data"
+    v2_names: dict = {}
+    if not include_v2fly:
+        print("freshness: v2fly skipped (--skip-freshness)",
+              file=sys.stderr)
+    elif data_dir.is_dir():
+        v2_names = {p.name: p.name for p in data_dir.iterdir()
+                    if p.is_file()}
+        v2_lower = {n.lower(): n for n in v2_names}
+        dd_surge = upstream_dir / "ddranic" / "geosite" / "surge"
+        for service in services:
+            v2name = v2_lower.get(service.lower())
+            if v2name is None:
+                continue
+            domains = resolve_v2fly_category(data_dir, v2name)
+            if dd_surge.is_dir():
+                dd_file = dd_surge / (v2name + ".list")
+                if dd_file.is_file():
+                    domains |= parse_ddranic_surge_file(dd_file)
+            add_fresh(service, domains)
+            if domains:
+                stats["matched_services"] += 1
+    else:
+        print("WARNING: v2fly data/ not available; v2fly freshness skipped",
+              file=sys.stderr)
+    # -- ddgksf2013.top filter lists (Apple/Github/Spotify) --
+    top_filter = upstream_dir / "ddgksf2013-top" / "filter"
+    top_map = {"Apple": "Apple", "Github": "GitHub", "Spotify": "Spotify"}
+    for fname, service in top_map.items():
+        p = top_filter / (fname + ".list")
+        if not p.is_file():
+            continue
+        domains: set = set()
+        for line in p.read_text(encoding="utf-8",
+                                errors="replace").splitlines():
+            rule = parse_qx_line(line)
+            if rule is not None and rule.kind in (
+                    "DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD"):
+                domains.add((rule.kind, rule.value))
+        add_fresh(service, domains)
+        if domains:
+            stats["top_services"] += 1
+            stats["top_domains"] += len(domains)
+    # -- write the combined AUTO-MERGED section per service file --
+    for service in sorted(fresh_by_service):
+        domains = fresh_by_service[service]
+        added_total = 0
+        for platform in PLATFORMS:
+            plat_dir = root / "rule" / platform
+            svc_dir = plat_dir / service
+            if not svc_dir.is_dir():
+                continue
+            candidates = [svc_dir / (service + ".list"),
+                          svc_dir / (service + ".txt")]
+            target = next((c for c in candidates if c.is_file()), None)
+            if target is None:
+                continue
+            raw, existing, action = read_service_file(target, platform)
+            fresh = sorted((k, v) for (k, v) in domains
+                           if (k, v) not in existing)
+            if not fresh:
+                continue
+            new_rules = []
+            for kind, value in fresh:
+                rule = Rule(kind, value, action)
+                text = emit(rule, platform, "")
+                if text is not None:
+                    new_rules.append(text)
+            if not new_rules:
+                continue
+            new_lines = apply_auto_section(raw, new_rules)
+            text_out = "\n".join(new_lines)
+            if not text_out.endswith("\n"):
+                text_out += "\n"
+            if target.read_text(encoding="utf-8", errors="replace") != text_out:
+                target.write_text(text_out, encoding="utf-8")
+            added_total += len(new_rules)
+        stats["new_domains_total"] += added_total
+    # -- v2fly categories with no bm7 service -> NEW QX service files.
+    if v2_names:
+        bm7_lower = {s.lower() for s in services}
+        for v2name in sorted(v2_names):
+            if v2name.lower() in bm7_lower or is_v2fly_meta(v2name):
+                continue
+            domains = resolve_v2fly_category(data_dir, v2name)
+            domains = {(k, v) for (k, v) in domains
+                       if k in ("DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD")}
+            if not domains:
+                continue
+            svc_dir = qx_dir / v2name
+            svc_dir.mkdir(parents=True, exist_ok=True)
+            target = svc_dir / (v2name + ".list")
+            header = [
+                f"# NAME: {v2name}",
+                "# AUTHOR: v2fly/domain-list-community (auto-added)",
+                "# REPO: https://github.com/v2fly/domain-list-community",
+                "# NOTE: no blackmatrix7 service existed for this app; "
+                "policy defaults to Proxy (see rule/MANIFEST.md).",
+            ]
+            rules = {Rule(k, v, "Proxy") for (k, v) in domains}
+            text = render_rules(rules, "QuantumultX", "Proxy", header)
+            if not target.exists() or target.read_text(encoding="utf-8") != text:
+                target.write_text(text, encoding="utf-8")
+            stats["new_services"] += 1
+            stats["new_service_domains"] += len(rules)
+    # -- ddgksf2013.top Ai.yaml -> NEW Ai service (all platforms) --
+    ai_path = top_filter / "Ai.yaml"
+    if ai_path.is_file():
+        ai_rules: set = set()
+        for line in ai_path.read_text(encoding="utf-8",
+                                      errors="replace").splitlines():
+            rule = parse_clash_line(line)
+            if rule is not None and rule.kind in (
+                    "DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD"):
+                ai_rules.add(rule)
+        if ai_rules:
+            header = [
+                "# NAME: Ai",
+                "# AUTHOR: ddgksf2013 (https://ddgksf2013.top/filter/Ai.yaml)",
+                "# REPO: https://ddgksf2013.top/filter/Ai.yaml",
+                "# NOTE: AI services (OpenAI/ChatGPT, Anthropic/Claude,",
+                "# Gemini, Cursor, Perplexity, xAI/Grok, ...). Policy Ai.",
+            ]
+            for platform in PLATFORMS:
+                if platform == "AdGuard":
+                    continue  # routing, not ad-blocking
+                plat_dir = root / "rule" / platform
+                svc_dir = plat_dir / "Ai"
+                svc_dir.mkdir(parents=True, exist_ok=True)
+                target = svc_dir / "Ai.list"
+                action = "Ai" if platform == "QuantumultX" else ""
+                text = render_rules(ai_rules, platform, action, header)
+                if not target.exists() or target.read_text(
+                        encoding="utf-8") != text:
+                    target.write_text(text, encoding="utf-8")
+            stats["new_services"] += 1
+            stats["new_service_domains"] += len(ai_rules)
+    print(f"freshness: {stats['matched_services']} matched services, "
+          f"{stats['new_domains_total']} new domains merged, "
+          f"{stats['new_services']} new services "
+          f"({stats['new_service_domains']} domains), "
+          f"ddgksf2013.top: {stats['top_services']} lists, "
+          f"{stats['top_domains']} domains")
+    return stats
+
+
+def fetch_ddgksf2013_top(upstream_dir: Path) -> dict:
+    """Fetch ddgksf2013's own-site files (ddgksf2013.top) over HTTPS
+    into upstream/ddgksf2013-top/. The site is a second home for his
+    content besides GitHub (his QX config lives there, not in the
+    Profile repo). A fetch failure is a warning; the GitHub side is
+    unaffected. Returns {filename: bytes} for the files obtained."""
+    base = "https://ddgksf2013.top/"
+    files = {
+        "Profile/QuantumultX.conf": "Profile/QuantumultX.conf",
+        "filter/Ai.yaml": "filter/Ai.yaml",
+        "filter/Apple.list": "filter/Apple.list",
+        "filter/Github.list": "filter/Github.list",
+        "filter/Spotify.list": "filter/Spotify.list",
+    }
+    dest_dir = upstream_dir / "ddgksf2013-top"
+    out: dict = {}
+    for remote, rel in files.items():
+        dest = dest_dir / rel
+        if dest.is_file() and dest.stat().st_size > 0:
+            # Already fetched (local run); reuse.
+            out[rel] = dest.read_bytes()
+            continue
+        data = fetch_bytes(base + remote)
+        if data is None:
+            print(f"WARNING: ddgksf2013.top {remote} unavailable; skipped",
+                  file=sys.stderr)
+            continue
+        # The site returns an HTML landing page for paths it does not
+        # serve; never store HTML as a rule file.
+        if data.lstrip().lower().startswith(b"<!doctype html"):
+            print(f"WARNING: ddgksf2013.top {remote} returned HTML, skipped",
+                  file=sys.stderr)
+            continue
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(data)
+        out[rel] = data
+    if out:
+        print(f"ddgksf2013.top: {len(out)} file(s) fetched")
+    return out
+
+
+
+
+# ---------------------------------------------------------------------------
+# Splitting QX files by app (`# > <AppName>` markers)
+# ---------------------------------------------------------------------------
+
+_APP_MARKER_RE = re.compile(r"^#\s*>\s*(.+?)\s*$")
+_BIG_MARKER_RE = re.compile(r"^#\s*>{3,}.*$")
+
+
+def split_qx_by_app(text: str) -> tuple[dict, list]:
+    """Split a QX file that is organised by `# > <AppName>` markers
+    (fmz200's filter.list and rewrite.snippet) into per-app sections.
+
+    Returns (sections, preamble) where sections maps app name -> list
+    of rule lines (comments and blanks removed, `;`-prefixed disabled
+    lines skipped) and preamble is the header comment lines before the
+    first marker. Big `# >>>` group separators are ignored."""
+    sections: dict = {}
+    order: list = []
+    current: str | None = None
+    preamble: list = []
+    for raw in text.splitlines():
+        line = raw.strip()
+        if not line:
+            continue
+        m = _APP_MARKER_RE.match(line)
+        if m and not line.startswith("# >>>"):
+            current = m.group(1).strip()
+            if current not in sections:
+                sections[current] = []
+                order.append(current)
+            continue
+        if _BIG_MARKER_RE.match(line):
+            continue
+        if line.startswith("#") or line.startswith("//"):
+            if current is None:
+                preamble.append(raw)
+            continue
+        if line.startswith(";"):
+            continue  # disabled by the author
+        if current is None:
+            continue  # stray rule before any app section
+        sections[current].append(line)
+    # Preserve insertion order.
+    ordered = {name: sections[name] for name in order}
+    return ordered, preamble
+
+
+# ---------------------------------------------------------------------------
+# Rewrite: merge, URL rewriting, MITM
+# ---------------------------------------------------------------------------
+
+_SCRIPT_ACTION_RE = re.compile(
+    r"(script-response-body|script-response-header|script-request-header"
+    r"|script-request-body|script-echo-response"
+    r"|script-analyze-echo-response)\s+(\S+)", re.IGNORECASE)
+_URL_RE = re.compile(r"https?://[^\s\"'<>]+")
+
+
+def normalize_script_url(url: str) -> str:
+    """Normalise a script URL: github.com/<o>/<r>/raw/<b>/<p> becomes
+    the equivalent raw.githubusercontent.com URL."""
+    m = re.match(r"https://github\.com/([^/]+/[^/]+)/raw/(.+)$", url)
+    if m:
+        return f"https://raw.githubusercontent.com/{m.group(1)}/{m.group(2)}"
+    return url
+
+
+def script_url_to_relpath(url: str) -> str | None:
+    """Map a script URL to its path under scripts/ in this repo.
+    Returns None when the URL cannot be mapped (kept as-is)."""
+    url = normalize_script_url(url)
+    m = re.match(
+        r"https://raw\.githubusercontent\.com/([^/]+)/([^/]+)/(.+)$", url)
+    if m:
+        owner, repo, rest = m.groups()
+        m2 = re.match(r"refs/heads/([^/]+)/(.+)$", rest)
+        path = m2.group(2) if m2 else (
+            rest.split("/", 1)[1] if "/" in rest else rest)
+        if owner == "fmz200" and repo == "wool_scripts":
+            if path.startswith("Scripts/") or path.startswith(
+                    "QuantumultX/scripts/"):
+                return f"fmz200/{path}"
+            return f"fmz200/{path}"
+        if owner == "ddgksf2013" and repo == "Scripts":
+            return f"ddgksf2013/Scripts/{path}"
+        return f"third-party/{owner}/{repo}/{path}"
+    m = re.match(
+        r"https://gist\.githubusercontent\.com/([^/]+)/([^/]+)/(.+)$", url)
+    if m:
+        user, gid, rest = m.groups()
+        return f"third-party/gist/{user}/{gid}/{rest}"
+    return None
+
+
+def collect_script_urls(text: str) -> set:
+    """Collect the script URLs referenced by script-* rewrite rules
+    in a text (only the URL after the script-* action, not URLs inside
+    URL-REGEX patterns or comments)."""
+    urls: set = set()
+    for line in text.splitlines():
+        s = line.strip()
+        if not s or s.startswith("#") or s.startswith("//"):
+            continue
+        m = _SCRIPT_ACTION_RE.search(s)
+        if m:
+            urls.add(normalize_script_url(m.group(2)))
+    return urls
+
+
+_HOSTNAME_FROM_URL_RE = re.compile(
+    r"https\??://(?:www\.)?([A-Za-z0-9-]+(?:\\?\.[A-Za-z0-9-]+)*)")
+
+
+def extract_mitm_hostnames(text: str) -> set:
+    """Extract the hostnames a rewrite text needs MITM for: from the
+    URL-REGEX patterns of its rules and from any existing
+    `hostname = ...` lines. Only the URL PATTERN part of a rule is
+    used (the text before the script-* action); the script URL itself
+    is never a MITM hostname. Returns bare hostnames (no wildcards
+    expanded, no ports)."""
+    hosts: set = set()
+    in_mitm = False
+    for raw in text.splitlines():
+        line = raw.strip()
+        if not line:
+            continue
+        if line.lower().startswith("[mitm]"):
+            in_mitm = True
+            continue
+        if line.startswith("[") and line.endswith("]"):
+            in_mitm = False
+            continue
+        if in_mitm:
+            m = re.match(r"hostname\s*=\s*(.+)$", line, re.IGNORECASE)
+            if m:
+                for h in m.group(1).split(","):
+                    h = h.strip().strip("\"'")
+                    if h:
+                        hosts.add(h)
+            continue
+        if line.startswith("#") or line.startswith("//"):
+            continue
+        m = re.match(r"hostname\s*=\s*(.+)$", line, re.IGNORECASE)
+        if m:
+            for h in m.group(1).split(","):
+                h = h.strip().strip("\"'")
+                if h:
+                    hosts.add(h)
+            continue
+        # Rewrite rule line: only the URL pattern (before the action)
+        # can contribute a MITM hostname. Normalise escaped slashes
+        # (patterns use `\/`) so the pattern URL matches.
+        clean = line.replace("\\/", "/")
+        m_act = _SCRIPT_ACTION_RE.search(clean)
+        pattern_part = clean[:m_act.start()] if m_act else clean
+        m = _HOSTNAME_FROM_URL_RE.search(pattern_part)
+        if m:
+            host = m.group(1)
+            host = host.replace("\\.", ".").replace("\\", "")
+            host = host.split("(")[0].split("[")[0].strip(".")
+            if "." in host and " " not in host and "*" not in host:
+                hosts.add(host.lower())
+    return hosts
+
+
+def rewrite_script_urls(text: str, url_map: dict) -> tuple[str, int]:
+    """Rewrite script URLs in a rewrite text using url_map
+    (original -> our raw URL). Only the URL after a script-* action
+    is replaced; URLs inside URL-REGEX patterns are untouched.
+    Returns (new_text, replaced_count)."""
+    count = 0
+    out: list = []
+    for line in text.splitlines():
+        m = _SCRIPT_ACTION_RE.search(line)
+        if m:
+            orig = normalize_script_url(m.group(2))
+            if orig in url_map:
+                line = line[:m.start(2)] + url_map[orig] + line[m.end(2):]
+                count += 1
+        out.append(line)
+    return "\n".join(out) + "\n", count
+
+
+def build_rewrite(root: Path, upstream_dir: Path,
+                  skip_upstream: bool) -> dict:
+    """Build rewrite/ from fmz200 + ddgksf2013.
+
+    fmz200's rewrite.snippet (730 apps, `# > AppName` markers) is
+    split per app; its cleanup/cookies/weibo/XWebAds snippets are kept
+    as single files. ddgksf2013's per-app .conf files are kept per
+    app. Script URLs are rewritten to this repo's scripts/ raw
+    addresses (see build_scripts); unresolvable URLs stay original
+    with a warning. Every output snippet gets a [mitm] section with
+    the hostnames it needs, merged with any upstream [mitm] it had.
+
+    Returns stats. Never deletes output on upstream failure."""
+    stats = {"fmz200_apps": 0, "ddgksf2013_files": 0,
+             "urls_rewritten": 0, "urls_unresolved": 0,
+             "mitm_hostnames": 0}
+    rw_dir = root / "rewrite"
+    rw_dir.mkdir(parents=True, exist_ok=True)
+    if skip_upstream:
+        return stats
+    fmz = upstream_dir / "fmz200" / "QuantumultX" / "rewrite"
+    ddg = upstream_dir / "ddgksf2013-Rewrite"
+    # -- collect script URLs first, so we know the rewrite mapping --
+    all_texts: dict = {}
+    if fmz.is_dir():
+        for name in ("rewrite.snippet", "cleanup.snippet",
+                     "cookies.snippet", "weibo.snippet", "XWebAds.snippet"):
+            p = fmz / name
+            if p.is_file():
+                all_texts[f"fmz200/{name}"] = p.read_text(
+                    encoding="utf-8", errors="replace")
+    if ddg.is_dir():
+        for sub in ("AdBlock", "Function", "Html"):
+            d = ddg / sub
+            if d.is_dir():
+                for p in sorted(d.glob("*.conf")):
+                    all_texts[f"ddgksf2013/{sub}/{p.name}"] = p.read_text(
+                        encoding="utf-8", errors="replace")
+    if not all_texts:
+        print("WARNING: no rewrite sources available; keeping previous "
+              "rewrite/ output", file=sys.stderr)
+        return stats
+    # URL map: original script URL -> our scripts/ raw URL. A URL is
+    # only mapped when the script file exists under scripts/ (or under
+    # the upstream trees, which build_scripts mirrors). Unmapped URLs
+    # stay original.
+    scripts_dir = root / "scripts"
+    url_map: dict = {}
+    unresolved: set = set()
+    for text in all_texts.values():
+        for url in collect_script_urls(text):
+            rel = script_url_to_relpath(url)
+            if rel is None:
+                unresolved.add(url)
+                continue
+            # The script must exist either in the already-built
+            # scripts/ or in an upstream tree we mirror.
+            if (scripts_dir / rel).is_file() or _script_in_upstream(
+                    upstream_dir, rel):
+                url_map[url] = f"{OUR_RAW_BASE}/scripts/{rel}"
+            else:
+                unresolved.add(url)
+    stats["urls_unresolved"] = len(unresolved)
+    for u in sorted(unresolved):
+        print(f"WARNING: script URL not mirrored, kept original: {u}",
+              file=sys.stderr)
+    # -- fmz200 rewrite.snippet split by app --
+    all_mitm: set = set()
+    if "fmz200/rewrite.snippet" in all_texts:
+        sections, _pre = split_qx_by_app(all_texts["fmz200/rewrite.snippet"])
+        for app, lines in sections.items():
+            body = "\n".join(lines)
+            body, n = rewrite_script_urls(body, url_map)
+            stats["urls_rewritten"] += n
+            hosts = extract_mitm_hostnames(body)
+            all_mitm |= hosts
+            fname = safe_filename(app, ".snippet")
+            header = [
+                f"# {app} (rewrite, split from fmz200/wool_scripts "
+                "QuantumultX/rewrite/rewrite.snippet)",
+                "# Source: https://github.com/fmz200/wool_scripts",
+                "# Generated by tools/generate.py; do not edit by hand.",
+            ]
+            text = "\n".join(header) + "\n" + body
+            text = _ensure_mitm_section(text, hosts)
+            dest = rw_dir / fname
+            _write_if_changed(dest, text)
+        stats["fmz200_apps"] = len(sections)
+    # -- fmz200 single snippets --
+    for name in ("cleanup.snippet", "cookies.snippet", "weibo.snippet",
+                 "XWebAds.snippet"):
+        key = f"fmz200/{name}"
+        if key not in all_texts:
+            continue
+        body, n = rewrite_script_urls(all_texts[key], url_map)
+        stats["urls_rewritten"] += n
+        hosts = extract_mitm_hostnames(body)
+        all_mitm |= hosts
+        header = [
+            f"# {name} (fmz200/wool_scripts QuantumultX/rewrite/{name})",
+            "# Source: https://github.com/fmz200/wool_scripts",
+            "# Generated by tools/generate.py; do not edit by hand.",
+        ]
+        text = "\n".join(header) + "\n" + body
+        text = _ensure_mitm_section(text, hosts)
+        _write_if_changed(rw_dir / name, text)
+    # -- ddgksf2013 per-app confs --
+    for key, text in sorted(all_texts.items()):
+        if not key.startswith("ddgksf2013/"):
+            continue
+        body, n = rewrite_script_urls(text, url_map)
+        stats["urls_rewritten"] += n
+        hosts = extract_mitm_hostnames(body)
+        all_mitm |= hosts
+        base = Path(key).name
+        app = base[:-5] if base.endswith(".conf") else base
+        # Keep both authors' files when names collide: ddgksf2013's
+        # file gets a -ddgksf2013 suffix if fmz200 already produced
+        # the same app filename.
+        fname = safe_filename(app, ".conf")
+        if (rw_dir / fname).exists() and fname not in (
+                "cleanup.conf",):
+            stem = fname[:-5]
+            fname = f"{stem}-ddgksf2013.conf"
+        header = [
+            f"# {app} (ddgksf2013/Rewrite {key[len('ddgksf2013/'):]} )",
+            "# Source: https://github.com/ddgksf2013/Rewrite",
+            "# Generated by tools/generate.py; do not edit by hand.",
+        ]
+        text_out = "\n".join(header) + "\n" + body
+        text_out = _ensure_mitm_section(text_out, hosts)
+        _write_if_changed(rw_dir / fname, text_out)
+        stats["ddgksf2013_files"] += 1
+    # -- master MITM list --
+    stats["mitm_hostnames"] = len(all_mitm)
+    if all_mitm:
+        lines = [
+            "# MITM hostnames for the whole repo (all rewrite snippets)",
+            "# Subscribe the [mitm] section of each snippet, or use this",
+            "# list to check what needs decrypting. Installing the QX",
+            "# certificate and turning on the MITM switch on the phone",
+            "# is a one-time manual step (see README).",
+            "# Generated by tools/generate.py; do not edit by hand.",
+            "",
+        ]
+        for h in sorted(all_mitm):
+            lines.append(h)
+        _write_if_changed(rw_dir / "mitm.list", "\n".join(lines) + "\n")
+    print(f"rewrite: {stats['fmz200_apps']} fmz200 apps, "
+          f"{stats['ddgksf2013_files']} ddgksf2013 files, "
+          f"{stats['urls_rewritten']} script URLs rewritten, "
+          f"{stats['mitm_hostnames']} MITM hostnames")
+    return stats
+
+
+def _script_in_upstream(upstream_dir: Path, rel: str) -> bool:
+    """True when a scripts/ relpath exists in an upstream tree (so
+    build_scripts will mirror it)."""
+    if rel.startswith("fmz200/"):
+        return (upstream_dir / "fmz200" / rel[len("fmz200/"):]).is_file()
+    if rel.startswith("ddgksf2013/Scripts/"):
+        return (upstream_dir / "ddgksf2013-Scripts"
+                / rel[len("ddgksf2013/Scripts/"):]).is_file()
+    if rel.startswith("third-party/"):
+        return (upstream_dir / rel).is_file()
+    return False
+
+
+def _ensure_mitm_section(text: str, hosts: set) -> str:
+    """Ensure the text ends with a [mitm] section listing `hosts`
+    (merged with any [mitm] section already present)."""
+    existing = extract_mitm_hostnames(text)
+    merged = sorted(set(existing) | set(hosts))
+    # Remove any existing [mitm] section, then append the merged one.
+    lines = text.splitlines()
+    out: list = []
+    skipping = False
+    for line in lines:
+        s = line.strip()
+        if s.lower().startswith("[mitm]"):
+            skipping = True
+            continue
+        if skipping and s.startswith("[") and s.endswith("]"):
+            skipping = False
+        if not skipping:
+            out.append(line)
+    while out and not out[-1].strip():
+        out.pop()
+    if merged:
+        out.append("")
+        out.append("[mitm]")
+        # QX accepts a comma-separated hostname list; wrap at ~8 per
+        # line for readability.
+        for i in range(0, len(merged), 8):
+            chunk = merged[i:i + 8]
+            out.append("hostname = " + ", ".join(chunk))
+    return "\n".join(out) + "\n"
+
+
+def _write_if_changed(dest: Path, text: str) -> bool:
+    """Write text to dest only when it differs. Returns True if the
+    file was written."""
+    if dest.exists() and dest.read_text(encoding="utf-8",
+                                        errors="replace") == text:
+        return False
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(text, encoding="utf-8")
+    return True
+
+
+# ---------------------------------------------------------------------------
+# Scripts: mirror JS scripts into scripts/
+# ---------------------------------------------------------------------------
+
+def build_scripts(root: Path, upstream_dir: Path,
+                  skip_upstream: bool) -> dict:
+    """Mirror the JS scripts the rewrite rules reference into
+    scripts/, organised by source:
+
+      scripts/fmz200/Scripts/...            fmz200/wool_scripts
+      scripts/fmz200/QuantumultX/scripts/...
+      scripts/ddgksf2013/Scripts/...        ddgksf2013/Scripts
+      scripts/third-party/<owner>/<repo>/...  every other repo the
+            rewrite rules point at (fetched over HTTPS)
+
+    Same-named scripts from different sources never overwrite each
+    other (they live in different source dirs). Files containing a
+    hardcoded secret are EXCLUDED (never mirrored) and the rewrite
+    URL is left pointing at the original. Returns stats."""
+    stats = {"fmz200": 0, "ddgksf2013": 0, "third_party": 0,
+             "excluded_secrets": 0, "failed": 0}
+    if skip_upstream:
+        return stats
+    sc_dir = root / "scripts"
+    sc_dir.mkdir(parents=True, exist_ok=True)
+
+    def mirror_tree(src: Path, dest: Path, label: str) -> None:
+        if not src.is_dir():
+            return
+        for p in sorted(src.rglob("*")):
+            if not p.is_file():
+                continue
+            if p.suffix.lower() not in (".js", ".json"):
+                continue
+            rel = p.relative_to(src)
+            target = dest / rel
+            data = p.read_bytes()
+            if looks_like_secret(data):
+                print(f"WARNING: excluded (hardcoded secret): {target}",
+                      file=sys.stderr)
+                stats["excluded_secrets"] += 1
+                continue
+            target.parent.mkdir(parents=True, exist_ok=True)
+            if not target.exists() or target.read_bytes() != data:
+                target.write_bytes(data)
+            stats[label] += 1
+
+    fmz = upstream_dir / "fmz200"
+    if fmz.is_dir():
+        mirror_tree(fmz / "Scripts", sc_dir / "fmz200" / "Scripts", "fmz200")
+        mirror_tree(fmz / "QuantumultX" / "scripts",
+                    sc_dir / "fmz200" / "QuantumultX" / "scripts", "fmz200")
+    ddg = upstream_dir / "ddgksf2013-Scripts"
+    if ddg.is_dir():
+        mirror_tree(ddg, sc_dir / "ddgksf2013" / "Scripts", "ddgksf2013")
+    # Third-party scripts referenced by the rewrite rules: collect the
+    # script URLs from the UPSTREAM rewrite sources (not from the
+    # already-built rewrite/ output, which is empty on a first run)
+    # and fetch each one into scripts/third-party/.
+    urls: set = set()
+    _rw_sources: list = []
+    _fmz_rw = upstream_dir / "fmz200" / "QuantumultX" / "rewrite"
+    if _fmz_rw.is_dir():
+        _rw_sources += sorted(_fmz_rw.glob("*.snippet"))
+    _ddg_rw = upstream_dir / "ddgksf2013-Rewrite"
+    if _ddg_rw.is_dir():
+        for _sub in ("AdBlock", "Function", "Html"):
+            _d = _ddg_rw / _sub
+            if _d.is_dir():
+                _rw_sources += sorted(_d.glob("*.conf"))
+    for _p in _rw_sources:
+        try:
+            urls |= collect_script_urls(
+                _p.read_text(encoding="utf-8", errors="replace"))
+        except OSError:
+            continue
+    for url in sorted(urls):
+        rel = script_url_to_relpath(url)
+        if rel is None or not rel.startswith("third-party/"):
+            continue
+        target = sc_dir / rel
+        if target.is_file():
+            stats["third_party"] += 1
+            continue
+        data = fetch_bytes(url)
+        if data is None:
+            stats["failed"] += 1
+            continue
+        if looks_like_secret(data):
+            print(f"WARNING: excluded (hardcoded secret): {target}",
+                  file=sys.stderr)
+            stats["excluded_secrets"] += 1
+            continue
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(data)
+        stats["third_party"] += 1
+    # README for scripts/
+    readme = [
+        "# scripts/",
+        "",
+        "JS scripts referenced by the rewrite rules, mirrored here so",
+        "the rewrite rules point at this repo (not at the authors').",
+        "",
+        "- `fmz200/` -- fmz200/wool_scripts (Scripts/ + "
+        "QuantumultX/scripts/)",
+        "- `ddgksf2013/` -- ddgksf2013/Scripts",
+        "- `third-party/<owner>/<repo>/...` -- every other repo the "
+        "rewrite rules point at",
+        "",
+        "Same-named scripts from different sources never overwrite",
+        "each other: they live in different source directories.",
+        "Files containing a hardcoded secret are excluded (see",
+        "tools/generate.py `looks_like_secret`); rewrite rules that",
+        "point at an excluded script keep their original URL.",
+        "",
+        "Subscribe a script with this repo's raw address, e.g.:",
+        "",
+        "    https://raw.githubusercontent.com/mingforge/ios-rules/main/"
+        "scripts/fmz200/Scripts/cnftp.js",
+        "",
+    ]
+    _write_if_changed(sc_dir / "README.md", "\n".join(readme))
+    print(f"scripts: fmz200={stats['fmz200']} "
+          f"ddgksf2013={stats['ddgksf2013']} "
+          f"third-party={stats['third_party']} "
+          f"excluded-secrets={stats['excluded_secrets']} "
+          f"failed={stats['failed']}")
+    return stats
+
+
+
+# ---------------------------------------------------------------------------
+# Filter: ad-blocking lists (QX format)
+# ---------------------------------------------------------------------------
+
+def parse_filter_line(line: str) -> Rule | None:
+    """Parse one QX filter-list line. Like parse_qx_line, but also
+    accepts Surge-style `DOMAIN,x` (mapped to HOST) since some
+    upstream lists mix the two."""
+    line = line.strip()
+    if not line or line.startswith("#") or line.startswith("//"):
+        return None
+    if line.startswith(";"):
+        return None  # disabled by the author
+    parts = [p.strip() for p in line.split(",")]
+    if len(parts) < 2:
+        return None
+    kind = parts[0].upper()
+    if kind == "DOMAIN":
+        kind = "HOST"
+    mapping = {
+        "HOST": "DOMAIN",
+        "HOST-SUFFIX": "DOMAIN-SUFFIX",
+        "HOST-KEYWORD": "DOMAIN-KEYWORD",
+        "HOST-WILDCARD": "DOMAIN-WILDCARD",
+        "IP-CIDR": "IP-CIDR",
+        "IP6-CIDR": "IP-CIDR6",
+        "URL-REGEX": "URL-REGEX",
+        "USER-AGENT": "USER-AGENT",
+    }
+    canon = mapping.get(kind)
+    if canon is None:
+        return None
+    value = parts[1]
+    if not value:
+        return None
+    action = parts[2] if len(parts) > 2 else ""
+    return Rule(canon, value, action)
+
+
+def qx_filter_line(rule: Rule) -> str | None:
+    """Render a canonical rule as a QX filter line (host/host-suffix/
+    host-keyword/host-wildcard + reject family). Returns None when the
+    kind has no QX filter form. URL-REGEX is a REWRITE type in QX,
+    not a filter type, so it is dropped here (never emitted into
+    filter lists)."""
+    if rule.kind == "URL-REGEX":
+        return None
+    text = emit(rule, "QuantumultX", "reject")
+    return text
+
+
+def render_filter_rules(rules: set, header: list) -> str:
+    """Render a sorted, deterministic QX filter list (filter lists
+    only: URL-REGEX is dropped, see qx_filter_line). Kinds are
+    lowercase (host-suffix, host, ...) to match the upstream QX
+    filter convention (fmz200 / ddgksf2013); the reject action is
+    lowercase too."""
+    lines = list(header)
+    emitted = set()
+    for rule in sorted(rules):
+        text = qx_filter_line(rule)
+        if text is None or text in emitted:
+            continue
+        # Lowercase the kind prefix (HOST-SUFFIX -> host-suffix).
+        kind, _, rest = text.partition(",")
+        text = kind.lower() + "," + rest
+        if text in emitted:
+            continue
+        emitted.add(text)
+        lines.append(text)
+    return "\n".join(lines) + "\n"
+
+
+def build_filter(root: Path, upstream_dir: Path,
+                 skip_upstream: bool, ad_rules: set,
+                 ad_counts: dict) -> dict:
+    """Build filter/ (QX ad-blocking).
+
+    Classification (automatic, no hand sorting):
+    - Per-app lists: fmz200's filter.list is already split by app
+      (`# > AppName`, 262 apps) -- the generator only keeps that
+      classification by splitting it into filter/<App>.list.
+      ddgksf2013/Filter is already one file per app -- taken as-is.
+    - Generic master list: anti-AD / ACL4SSR / AdRules are generic
+      ad-domain lists (not per-app, different formats). They are
+      converted to QX format and merged (deduped) into
+      filter/adblock.list, together with every per-app rule, so one
+      subscription covers everything.
+
+    Returns stats. Never deletes output on upstream failure."""
+    stats = {"fmz200_apps": 0, "fmz200_files": 0, "ddgksf2013_files": 0,
+             "per_app_rules": 0, "adblock_rules": 0,
+             "name_map": {}}
+    fdir = root / "filter"
+    fdir.mkdir(parents=True, exist_ok=True)
+    # The master ad-block list contains ONLY reject-action rules
+    # (true ad-blocking). Per-app lists that carry a routing policy
+    # action (e.g. ByteDance, direct, PROXY) are routing lists, not
+    # ad-blocking: they are written to their per-app file with the
+    # author's original action preserved, but they are NOT merged
+    # into adblock.list (merging them there would reject service
+    # domains and break the apps).
+    master: set = set(ad_rules)  # generic ad rules (already canonical)
+    reject_actions = {"reject", "reject-200", "reject-img",
+                      "reject-dict", "reject-array"}
+    if skip_upstream:
+        return stats
+    fmz_filter = upstream_dir / "fmz200" / "QuantumultX" / "filter"
+    ddg_filter = upstream_dir / "ddgksf2013-Filter"
+    # -- fmz200 filter.list split by app --
+    per_app: dict = {}  # filename -> (display_name, set[Rule], sources)
+    if fmz_filter.is_dir():
+        p = fmz_filter / "filter.list"
+        if p.is_file():
+            text = p.read_text(encoding="utf-8", errors="replace")
+            sections, _pre = split_qx_by_app(text)
+            for app, lines in sections.items():
+                rules = set()
+                for line in lines:
+                    r = parse_filter_line(line)
+                    if r is not None:
+                        rules.add(r)
+                if not rules:
+                    continue
+                fname = safe_filename(app, ".list")
+                # Collision: two app names sanitising to one file.
+                base = fname
+                n = 2
+                while fname in per_app and per_app[fname][0] != app:
+                    fname = base[:-5] + f"-{n}.list"
+                    n += 1
+                if fname in per_app:
+                    per_app[fname][1] |= rules
+                else:
+                    per_app[fname] = (app, rules,
+                                      ["fmz200/wool_scripts filter.list"])
+                stats["name_map"][app] = fname
+                master |= {r for r in rules
+                           if r.action.lower() in reject_actions}
+            stats["fmz200_apps"] = len(sections)
+        # fmz200 per-app filter lists (already one file per app).
+        for p in sorted(fmz_filter.glob("*.list")):
+            if p.name == "filter.list":
+                continue
+            text = p.read_text(encoding="utf-8", errors="replace")
+            rules = parse_text(text, parse_filter_line)
+            if not rules:
+                continue
+            fname = p.name
+            if fname in per_app:
+                per_app[fname][1] |= rules
+                per_app[fname][2].append(
+                    f"fmz200/wool_scripts filter/{p.name}")
+            else:
+                per_app[fname] = (p.stem, rules,
+                                  [f"fmz200/wool_scripts filter/{p.name}"])
+            stats["name_map"].setdefault(p.stem, fname)
+            master |= {r for r in rules
+                       if r.action.lower() in reject_actions}
+            stats["fmz200_files"] += 1
+    # -- ddgksf2013 Filter (already one file per app) --
+    if ddg_filter.is_dir():
+        for p in sorted(ddg_filter.glob("*.list")):
+            text = p.read_text(encoding="utf-8", errors="replace")
+            rules = parse_text(text, parse_filter_line)
+            if not rules:
+                continue
+            fname = p.name
+            if fname in per_app:
+                per_app[fname][1] |= rules
+                per_app[fname][2].append(
+                    f"ddgksf2013/Filter/{p.name}")
+            else:
+                per_app[fname] = (p.stem, rules,
+                                  [f"ddgksf2013/Filter/{p.name}"])
+            stats["name_map"].setdefault(p.stem, fname)
+            master |= {r for r in rules
+                       if r.action.lower() in reject_actions}
+            stats["ddgksf2013_files"] += 1
+    if not per_app and not master:
+        print("WARNING: no filter sources available; keeping previous "
+              "filter/ output", file=sys.stderr)
+        return stats
+    # -- write per-app files --
+    for fname in sorted(per_app):
+        app, rules, sources = per_app[fname]
+        header = [
+            f"# {app} (ad-blocking, QX format)",
+            "# Sources: " + "; ".join(sorted(set(sources))),
+            "# Generated by tools/generate.py; do not edit by hand.",
+        ]
+        text = render_filter_rules(rules, header)
+        _write_if_changed(fdir / fname, text)
+        stats["per_app_rules"] += len(rules)
+    # -- write the merged master list --
+    header = [
+        "# adblock (merged ad-blocking rules, QX format)",
+        "# Sources: fmz200/wool_scripts filter.list (per-app) + "
+        "ddgksf2013/Filter + anti-AD + ACL4SSR + Cats-Team/AdRules",
+        "# (see filter/MANIFEST.md). Generated by tools/generate.py;",
+        "# do not edit by hand.",
+    ]
+    text = render_filter_rules(master, header)
+    _write_if_changed(fdir / "adblock.list", text)
+    stats["adblock_rules"] = len(master)
+    print(f"filter: {stats['fmz200_apps']} fmz200 apps, "
+          f"{stats['fmz200_files']} fmz200 files, "
+          f"{stats['ddgksf2013_files']} ddgksf2013 files, "
+          f"{len(per_app)} per-app lists, "
+          f"{stats['adblock_rules']} rules in adblock.list")
+    return stats
+
+
+# ---------------------------------------------------------------------------
+# Custom rules (never overwritten by upstream)
+# ---------------------------------------------------------------------------
+
+def load_custom(root: Path) -> dict:
+    """Read custom/*.list (and custom/*.txt) verbatim. Returns a dict of
+    filename -> list of raw lines (comments and blanks kept). These are
+    merged into the output as-is and are never overwritten by upstream."""
+    custom_dir = root / "custom"
+    out: dict = {}
+    if not custom_dir.is_dir():
+        return out
+    for path in sorted(custom_dir.iterdir()):
+        if path.is_file() and path.suffix.lower() in (".list", ".txt"):
+            out[path.name] = path.read_text(encoding="utf-8", errors="replace").splitlines()
+    return out
+
+
+# ---------------------------------------------------------------------------
+# Manifests
+# ---------------------------------------------------------------------------
+
+def write_manifest(root: Path, manifest: dict) -> None:
+    """Write rule/MANIFEST.md (deterministic: no wall-clock timestamp)."""
+    lines = [
+        "# Manifest",
+        "",
+        "Generated by `tools/generate.py`. Do not edit by hand; edit",
+        "`custom/` or the generator instead.",
+        "",
+        "## Sources",
+        "",
+    ]
+    for src in manifest.get("sources", []):
+        ver = f" (version {src['version']})" if src.get("version") else ""
+        rules = src.get("rules")
+        files = src.get("files")
+        detail = ""
+        if rules is not None:
+            detail = f" — {rules} rules"
+        elif files is not None:
+            detail = f" — {files} files"
+        lines.append(f"- {src['name']}{ver}: {src['url']}{detail}")
+    if manifest.get("freshness"):
+        fr = manifest["freshness"]
+        lines += [
+            "",
+            "## Freshness (v2fly / ddranic)",
+            "",
+            f"- matched bm7 services: {fr.get('matched_services', 0)}",
+            f"- new domains merged: {fr.get('new_domains_total', 0)}",
+            f"- new QX services added from v2fly: "
+            f"{fr.get('new_services', 0)} "
+            f"({fr.get('new_service_domains', 0)} domains, policy Proxy)",
+            "",
+            "New domains use the service file's own policy (QX action).",
+            "New services (v2fly has them, bm7 did not) default to",
+            "policy `Proxy`.",
+        ]
+    lines += ["", "## Files", ""]
+    for path in sorted(manifest.get("files", {})):
+        lines.append(f"- `{path}`: {manifest['files'][path]} rules")
+    lines.append("")
+    dest = root / "rule" / "MANIFEST.md"
+    text = "\n".join(lines)
+    if not dest.exists() or dest.read_text(encoding="utf-8") != text:
+        dest.write_text(text, encoding="utf-8")
+
+
+def write_filter_manifest(root: Path, stats: dict) -> None:
+    """Write filter/MANIFEST.md (deterministic)."""
+    lines = [
+        "# Filter manifest",
+        "",
+        "Generated by `tools/generate.py`. Do not edit by hand.",
+        "",
+        "## Classification",
+        "",
+        "- Per-app lists: fmz200's filter.list is already split by app",
+        "  (`# > AppName`, 262 apps) and ddgksf2013/Filter is already",
+        "  one file per app. The generator only keeps that",
+        "  classification (it splits / takes them as-is).",
+        "- Generic master list `adblock.list`: anti-AD, ACL4SSR and",
+        "  AdRules are generic ad-domain lists (not per-app, different",
+        "  formats). They are converted to QX format and merged",
+        "  (deduped) into `adblock.list`, together with every per-app",
+        "  rule, so one subscription covers everything.",
+        "",
+        "## Counts",
+        "",
+        f"- fmz200 apps split: {stats.get('fmz200_apps', 0)}",
+        f"- fmz200 per-app files: {stats.get('fmz200_files', 0)}",
+        f"- ddgksf2013 per-app files: {stats.get('ddgksf2013_files', 0)}",
+        f"- rules in per-app lists: {stats.get('per_app_rules', 0)}",
+        f"- rules in adblock.list: {stats.get('adblock_rules', 0)}",
+        "",
+        "## App name -> filename",
+        "",
+    ]
+    for app in sorted(stats.get("name_map", {})):
+        lines.append(f"- {app} -> `{stats['name_map'][app]}`")
+    lines.append("")
+    dest = root / "filter" / "MANIFEST.md"
+    text = "\n".join(lines)
+    if not dest.exists() or dest.read_text(encoding="utf-8") != text:
+        dest.write_text(text, encoding="utf-8")
+
+
+def write_rewrite_manifest(root: Path, stats: dict) -> None:
+    """Write rewrite/MANIFEST.md (deterministic)."""
+    lines = [
+        "# Rewrite manifest",
+        "",
+        "Generated by `tools/generate.py`. Do not edit by hand.",
+        "",
+        "## Sources",
+        "",
+        "- fmz200/wool_scripts QuantumultX/rewrite/ (rewrite.snippet,",
+        "  cleanup/cookies/weibo/XWebAds snippets)",
+        "- ddgksf2013/Rewrite (AdBlock / Function / Html .conf files)",
+        "",
+        "## Counts",
+        "",
+        f"- fmz200 apps split: {stats.get('fmz200_apps', 0)}",
+        f"- ddgksf2013 files: {stats.get('ddgksf2013_files', 0)}",
+        f"- script URLs rewritten to this repo: "
+        f"{stats.get('urls_rewritten', 0)}",
+        f"- script URLs left original (not mirrored): "
+        f"{stats.get('urls_unresolved', 0)}",
+        f"- MITM hostnames (see rewrite/mitm.list): "
+        f"{stats.get('mitm_hostnames', 0)}",
+        "",
+        "## MITM",
+        "",
+        "Every snippet carries a `[mitm]` section with the hostnames",
+        "it needs (collected from its URL patterns, merged with any",
+        "upstream `[mitm]` it had). `rewrite/mitm.list` aggregates",
+        "all of them. Installing the QX certificate and turning on",
+        "the MITM switch on the phone is a one-time manual step;",
+        "the rules only supply the hostnames.",
+        "",
+    ]
+    dest = root / "rewrite" / "MANIFEST.md"
+    text = "\n".join(lines)
+    if not dest.exists() or dest.read_text(encoding="utf-8") != text:
+        dest.write_text(text, encoding="utf-8")
+
+
+# ---------------------------------------------------------------------------
+# Main build
+# ---------------------------------------------------------------------------
+
+def build(root: Path, upstream_dir: Path, skip_base: bool,
+          skip_upstream: bool, skip_freshness: bool) -> dict:
+    """Run the whole build. Returns a manifest dict (sources, counts).
+    Never deletes output because a source failed."""
+    manifest: dict = {"sources": [], "files": {}}
+    rule_dir = root / "rule"
+    rule_dir.mkdir(parents=True, exist_ok=True)
+
+    # 0. Ensure the live upstreams are available (shallow clones).
+    #    Missing clones are fetched (1 retry); failure is a warning.
+    if not skip_upstream:
+        for name in ("fmz200", "ddgksf2013-Filter", "ddgksf2013-Rewrite",
+                     "ddgksf2013-Scripts", "ddgksf2013-Profile"):
+            ensure_upstream(upstream_dir, name)
+        if not skip_freshness:
+            ensure_upstream(upstream_dir, "v2fly")
+            ensure_upstream(upstream_dir, "ddranic")
+        # ddgksf2013's own site (a second home for his content).
+        fetch_ddgksf2013_top(upstream_dir)
+
+    # 1. Frozen base (blackmatrix7). The daily job passes --skip-base
+    #    (the base is committed and never changes).
+    if not skip_base:
+        base_stats = sync_bm7_base(root)
+        if base_stats:
+            manifest["sources"].append({
+                "name": "blackmatrix7/ios_rule_script (frozen base, archived 2026-10-27)",
+                "url": "https://github.com/blackmatrix7/ios_rule_script",
+                "files": base_stats.get("files", 0),
+            })
+    else:
+        manifest["sources"].append({
+            "name": "blackmatrix7/ios_rule_script (frozen base, archived 2026-10-27)",
+            "url": "https://github.com/blackmatrix7/ios_rule_script",
+            "files": 8844,
+        })
+
+    # 2. Freshness merge (v2fly + ddranic + ddgksf2013.top) into the
+    #    bm7 service files. --skip-freshness only skips the v2fly /
+    #    ddranic part (e.g. when those clones are unavailable); the
+    #    ddgksf2013.top part still runs because it is fetched over
+    #    plain HTTPS and is independent.
+    if not skip_upstream:
+        manifest["freshness"] = merge_freshness(
+            root, upstream_dir, include_v2fly=not skip_freshness)
+        manifest["sources"].append({
+            "name": "ddgksf2013.top (author's own site: Ai.yaml, "
+                    "Apple/Github/Spotify lists, QuantumultX.conf)",
+            "url": "https://ddgksf2013.top/",
+            "files": 5,
+        })
+        manifest["sources"].append({
+            "name": "fmz200/wool_scripts (rewrite + filter, QX)",
+            "url": "https://github.com/fmz200/wool_scripts",
+        })
+        manifest["sources"].append({
+            "name": "ddgksf2013 (GitHub: Filter, Rewrite, Scripts, Profile)",
+            "url": "https://github.com/ddgksf2013",
+        })
+
+    # 3. Live generic ad sources -> merged AdBlock rules (canonical).
+    ad_rules: set = set()
+    ad_counts: dict = {}
+    if not skip_upstream:
+        text = fetch_text(ANTI_AD_QUANX)
+        if text is not None:
+            rules = parse_text(text, parse_qx_line)
+            for r in rules:
+                r.action = "REJECT"
+            ad_rules |= rules
+            ad_counts["anti-AD"] = len(rules)
+            ver = ""
+            for line in text.splitlines()[:6]:
+                if line.startswith("#VER="):
+                    ver = line[5:].strip()
+                    break
+            manifest["sources"].append({
+                "name": "privacy-protection-tools/anti-AD",
+                "url": "https://github.com/privacy-protection-tools/anti-AD",
+                "version": ver,
+                "rules": len(rules),
+            })
+        for fname in ACL4SSR_FILES:
+            text = fetch_text(ACL4SSR_BASE + fname)
+            if text is None:
+                continue
+            rules = parse_text(text, parse_clash_line)
+            for r in rules:
+                r.action = "REJECT"
+            ad_rules |= rules
+            ad_counts[fname] = len(rules)
+        if ad_counts:
+            total_acl = sum(v for k, v in ad_counts.items()
+                            if k.startswith("Ban"))
+            manifest["sources"].append({
+                "name": "ACL4SSR/ACL4SSR (Clash BanAD/BanEasyList/BanProgramAD)",
+                "url": "https://github.com/ACL4SSR/ACL4SSR",
+                "rules": total_acl,
+            })
+        text = fetch_text(ADRULES_URL)
+        if text is not None:
+            rules = parse_text(text, parse_abp_line)
+            ad_rules |= rules
+            manifest["sources"].append({
+                "name": "Cats-Team/AdRules (ABP domain-only rules)",
+                "url": "https://github.com/Cats-Team/AdRules",
+                "rules": len(rules),
+            })
+
+    # 4. Emit the merged AdBlock list in every platform format.
+    #    Only overwrite when we actually built rules; if every
+    #    upstream failed, keep the previous file (never wipe output).
+    if ad_rules:
+        header = [
+            "# AdBlock (merged ad-blocking rules)",
+            "# Sources: anti-AD, ACL4SSR, Cats-Team/AdRules (see rule/MANIFEST.md)",
+            "# Generated by tools/generate.py; do not edit by hand.",
+        ]
+        for platform in PLATFORMS:
+            plat_dir = rule_dir / platform
+            plat_dir.mkdir(parents=True, exist_ok=True)
+            fname = "AdBlock.txt" if platform == "AdGuard" else "AdBlock.list"
+            text = render_rules(ad_rules, platform, "REJECT", header)
+            dest = plat_dir / fname
+            if not dest.exists() or dest.read_text(encoding="utf-8") != text:
+                dest.write_text(text, encoding="utf-8")
+            count = sum(1 for line in text.splitlines()
+                        if line and not line.startswith("#"))
+            manifest["files"][f"rule/{platform}/{fname}"] = count
+        print(f"AdBlock: {len(ad_rules)} unique rules -> {len(PLATFORMS)} platforms")
+    else:
+        print("WARNING: no ad rules built (all upstreams failed or skipped); "
+              "keeping previous AdBlock output", file=sys.stderr)
+
+    # 5. Custom rules: merged verbatim, never overwritten by upstream.
+    custom = load_custom(root)
+    for name, lines in custom.items():
+        for platform in PLATFORMS:
+            plat_dir = rule_dir / platform
+            plat_dir.mkdir(parents=True, exist_ok=True)
+            dest = plat_dir / name
+            text = "\n".join(lines).rstrip("\n") + "\n"
+            if not dest.exists() or dest.read_text(encoding="utf-8") != text:
+                dest.write_text(text, encoding="utf-8")
+        manifest["files"][f"custom/{name}"] = sum(
+            1 for line in lines if line.strip() and not line.strip().startswith("#"))
+    if custom:
+        print(f"custom: {len(custom)} file(s) merged verbatim: {sorted(custom)}")
+
+    # 6. Scripts first (rewrite URL rewriting needs to know which
+    #    scripts exist under scripts/).
+    script_stats = build_scripts(root, upstream_dir, skip_upstream)
+    manifest["scripts"] = script_stats
+
+    # 7. Rewrite (fmz200 + ddgksf2013, URL rewriting, MITM).
+    rw_stats = build_rewrite(root, upstream_dir, skip_upstream)
+    manifest["rewrite"] = rw_stats
+    write_rewrite_manifest(root, rw_stats)
+
+    # 8. Filter (per-app split + generic master list).
+    fl_stats = build_filter(root, upstream_dir, skip_upstream,
+                            ad_rules, ad_counts)
+    manifest["filter"] = fl_stats
+    write_filter_manifest(root, fl_stats)
+
+    return manifest
+
+
+def main(argv: list | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", default=".", help="repo root (default: .)")
+    parser.add_argument("--upstream-dir", default="upstream",
+                        help="directory holding shallow clones of the "
+                             "upstreams (default: upstream)")
+    parser.add_argument("--skip-base", action="store_true",
+                        help="do not (re)fetch the blackmatrix7 frozen base")
+    parser.add_argument("--skip-upstream", action="store_true",
+                        help="do not fetch live upstreams (offline test mode)")
+    parser.add_argument("--skip-freshness", action="store_true",
+                        help="do not run the v2fly/ddranic freshness merge")
+    args = parser.parse_args(argv)
+    root = Path(args.root)
+    upstream_dir = Path(args.upstream_dir)
+    manifest = build(root, upstream_dir, skip_base=args.skip_base,
+                     skip_upstream=args.skip_upstream,
+                     skip_freshness=args.skip_freshness)
+    write_manifest(root, manifest)
+    # Exit non-zero only when we produced nothing at all. A single
+    # failed upstream is a warning, not a failure.
+    if not manifest["files"] and not manifest["sources"]:
+        print("ERROR: nothing was built (all sources failed and no "
+              "previous output exists)", file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

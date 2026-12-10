@@ -1,0 +1,16 @@
+# Example custom rules (示例自定义规则)
+#
+# Copy this file, rename it, and uncomment/edit the lines you want.
+# Every .list file in custom/ is merged verbatim into rule/<Platform>/
+# by tools/generate.py and is NEVER overwritten by upstream.
+#
+# Format: one Surge-style rule per line. "#" is a comment.
+#   DOMAIN,example.com,REJECT
+#   DOMAIN-SUFFIX,example.com,REJECT
+#   DOMAIN-KEYWORD,keyword,REJECT
+#   IP-CIDR,1.2.3.0/24,REJECT
+#
+# --- examples (commented out, so this file changes nothing) ---
+# DOMAIN-SUFFIX,example-ad.com,REJECT
+# DOMAIN-SUFFIX,example-tracker.com,REJECT
+# DOMAIN,ads.example.com,REJECT

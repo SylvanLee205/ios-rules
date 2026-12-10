@@ -1,0 +1,393 @@
+#!/usr/bin/env python3
+"""Tests for tools/generate.py. Synthetic fixtures only (no upstream
+content). Run: python3 -m pytest tests/  OR  python3 tests/test_generate.py
+"""
+import sys
+import os
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "tools"))
+
+from pathlib import Path
+import tempfile
+
+import generate
+
+
+def test_parse_and_emit_all_platforms():
+    """One canonical rule set -> all 6 platform formats, spot-checked."""
+    text = """# comment
+DOMAIN,exact.example.com,REJECT
+DOMAIN-SUFFIX,ads.example.com,REJECT
+DOMAIN-KEYWORD,admarvel,REJECT
+DOMAIN-WILDCARD,*.track.example.com,REJECT
+IP-CIDR,1.2.3.0/24,REJECT
+IP-CIDR6,2001:db8::/32,REJECT
+URL-REGEX,^https?://ads\\.example\\.com/.*$,REJECT
+USER-AGENT,*Ads*,REJECT
+"""
+    rules = generate.parse_text(text, generate.parse_canonical_line)
+    assert len(rules) == 8, f"expected 8 rules, got {len(rules)}"
+
+    # Quantumult X
+    qx = generate.render_rules(rules, "QuantumultX", "REJECT", [])
+    assert "HOST,exact.example.com,REJECT" in qx
+    assert "HOST-SUFFIX,ads.example.com,REJECT" in qx
+    assert "HOST-KEYWORD,admarvel,REJECT" in qx
+    assert "HOST-WILDCARD,*.track.example.com,REJECT" in qx
+    assert "IP-CIDR,1.2.3.0/24,REJECT" in qx
+    assert "IP6-CIDR,2001:db8::/32,REJECT" in qx
+    assert "URL-REGEX,^https?://ads\\.example\\.com/.*$,REJECT" in qx
+    assert "USER-AGENT,*Ads*,REJECT" in qx
+
+    # Surge (canonical)
+    surge = generate.render_rules(rules, "Surge", "REJECT", [])
+    assert "DOMAIN,exact.example.com,REJECT" in surge
+    assert "DOMAIN-SUFFIX,ads.example.com,REJECT" in surge
+
+    # Clash (no action; URL-REGEX and USER-AGENT dropped)
+    clash = generate.render_rules(rules, "Clash", "REJECT", [])
+    assert "DOMAIN,exact.example.com" in clash
+    assert "DOMAIN-SUFFIX,ads.example.com" in clash
+    assert "URL-REGEX" not in clash
+    assert "USER-AGENT" not in clash
+
+    # Loon / Shadowrocket (Surge-style)
+    loon = generate.render_rules(rules, "Loon", "REJECT", [])
+    assert "DOMAIN,exact.example.com,REJECT" in loon
+    shadow = generate.render_rules(rules, "Shadowrocket", "REJECT", [])
+    assert "DOMAIN-SUFFIX,ads.example.com,REJECT" in shadow
+
+    # AdGuard (domain-only)
+    adg = generate.render_rules(rules, "AdGuard", "REJECT", [])
+    assert "||exact.example.com^" in adg
+    assert "||ads.example.com^" in adg
+    assert "URL-REGEX" not in adg
+    assert "IP-CIDR" not in adg
+    print("test_parse_and_emit_all_platforms: PASS")
+
+
+def test_qx_and_clash_parsers():
+    """QX and Clash input lines parse to the same canonical rules."""
+    qx_text = "host-suffix, ads.example.com , reject\nHOST,exact.example.com,REJECT\n"
+    clash_text = "DOMAIN-SUFFIX,ads.example.com\nDOMAIN,exact.example.com\n"
+    qx_rules = generate.parse_text(qx_text, generate.parse_qx_line)
+    clash_rules = generate.parse_text(clash_text, generate.parse_clash_line)
+    assert len(qx_rules) == 2
+    assert len(clash_rules) == 2
+    # Same (kind, value) keys
+    assert {r.key() for r in qx_rules} == {r.key() for r in clash_rules}
+    print("test_qx_and_clash_parsers: PASS")
+
+
+def test_abp_parser_domain_only():
+    """ABP: only domain-only ||domain rules convert; URL patterns skip."""
+    text = """! comment
+||ads.example.com^
+||tracker.example.org
+||coolapk.com/v6/page/dataList?$replace=/x//
+||example.com/path/to/ad.js
+@@||allow.example.com^
+"""
+    rules = generate.parse_text(text, generate.parse_abp_line)
+    values = {r.value for r in rules}
+    assert values == {"ads.example.com", "tracker.example.org"}, values
+    print("test_abp_parser_domain_only: PASS")
+
+
+def test_dedupe_and_sort():
+    """Duplicate rules collapse; output is sorted and deterministic."""
+    text = """DOMAIN-SUFFIX,b.example.com,REJECT
+DOMAIN-SUFFIX,a.example.com,REJECT
+DOMAIN-SUFFIX,b.example.com,REJECT
+DOMAIN-SUFFIX,a.example.com,REJECT
+"""
+    rules = generate.parse_text(text, generate.parse_canonical_line)
+    assert len(rules) == 2
+    out1 = generate.render_rules(rules, "QuantumultX", "REJECT", [])
+    out2 = generate.render_rules(rules, "QuantumultX", "REJECT", [])
+    assert out1 == out2
+    lines = [l for l in out1.splitlines() if l and not l.startswith("#")]
+    assert lines == sorted(lines), lines
+    assert lines[0].endswith("a.example.com,REJECT")
+    print("test_dedupe_and_sort: PASS")
+
+
+def test_build_offline_custom_only():
+    """Full build in offline mode with only custom/ rules: emits all
+    platforms, and a second run is byte-identical (idempotent)."""
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        (root / "custom").mkdir()
+        (root / "custom" / "MyBlock.list").write_text(
+            "# my rules\nDOMAIN-SUFFIX,my-ad.example.com,REJECT\n"
+            "DOMAIN,ads.example.com,REJECT\n", encoding="utf-8")
+        (root / "rule").mkdir()
+        manifest = generate.build(root, Path(tmp) / "upstream",
+                                  skip_base=True, skip_upstream=True,
+                                  skip_freshness=True)
+        generate.write_manifest(root, manifest)
+        # Custom files appear in every platform dir, verbatim.
+        for platform in generate.PLATFORMS:
+            dest = root / "rule" / platform / "MyBlock.list"
+            assert dest.exists(), f"missing {dest}"
+            content = dest.read_text(encoding="utf-8")
+            assert "DOMAIN-SUFFIX,my-ad.example.com,REJECT" in content
+        # Snapshot, run again, compare.
+        snapshot = {}
+        for p in sorted((root / "rule").rglob("*")):
+            if p.is_file():
+                snapshot[str(p.relative_to(root))] = p.read_bytes()
+        manifest2 = generate.build(root, Path(tmp) / "upstream",
+                                   skip_base=True, skip_upstream=True,
+                                   skip_freshness=True)
+        generate.write_manifest(root, manifest2)
+        for rel, data in snapshot.items():
+            assert (root / rel).read_bytes() == data, f"not idempotent: {rel}"
+        print("test_build_offline_custom_only: PASS")
+
+
+def test_fmz200_split_by_app():
+    """fmz200 filter.list split: `# > 360` / `# > 百度` markers give
+    two per-app sections and the rules do not leak across apps."""
+    text = """#!name=广告拦截合集
+# >>>>>>>>>>>>>>> ✅ 0 ✅ <<<<<<<<<<<<<<
+# > 360
+host-suffix, ad.360in.com, reject
+host-suffix, dl.360safe.com, reject
+# > 百度
+host-suffix, ad.baidu.com, reject
+host-keyword, baidu-ad, reject
+;host-suffix, disabled.example.com, reject
+# > 360
+host-suffix, extra.360.cn, reject
+"""
+    sections, _pre = generate.split_qx_by_app(text)
+    assert set(sections) == {"360", "百度"}, sections.keys()
+    assert sections["360"] == [
+        "host-suffix, ad.360in.com, reject",
+        "host-suffix, dl.360safe.com, reject",
+        "host-suffix, extra.360.cn, reject",
+    ], sections["360"]
+    assert sections["百度"] == [
+        "host-suffix, ad.baidu.com, reject",
+        "host-keyword, baidu-ad, reject",
+    ], sections["百度"]
+    # The disabled `;`-prefixed line is dropped, not leaked anywhere.
+    all_lines = [l for v in sections.values() for l in v]
+    assert not any("disabled.example.com" in l for l in all_lines)
+    # Filename sanitising keeps Chinese, replaces spaces.
+    assert generate.safe_filename("百度") == "百度.list"
+    assert generate.safe_filename("Adobe Flash China") == \
+        "Adobe_Flash_China.list"
+    print("test_fmz200_split_by_app: PASS")
+
+
+def test_qx_filter_syntax():
+    """QX filter output uses only host/host-suffix/host-keyword/
+    host-wildcard (+ ip-cidr/ip6-cidr/user-agent) with a reject
+    action; URL-REGEX never appears as a filter rule type."""
+    rules = {
+        generate.Rule("DOMAIN-SUFFIX", "ads.example.com", "reject"),
+        generate.Rule("DOMAIN", "exact.example.com", "reject-200"),
+        generate.Rule("DOMAIN-KEYWORD", "admarvel", "reject-img"),
+        generate.Rule("DOMAIN-WILDCARD", "*.t.example.com", "reject-dict"),
+        generate.Rule("IP-CIDR", "1.2.3.0/24", "reject"),
+        generate.Rule("URL-REGEX", r"^https?://ads\.example\.com/", "reject"),
+    }
+    out = generate.render_filter_rules(rules, [])
+    lines = [l for l in out.splitlines() if l and not l.startswith("#")]
+    assert "host-suffix,ads.example.com,reject" in lines
+    assert "host,exact.example.com,reject-200" in lines
+    assert "host-keyword,admarvel,reject-img" in lines
+    assert "host-wildcard,*.t.example.com,reject-dict" in lines
+    assert "ip-cidr,1.2.3.0/24,reject" in lines
+    assert not any(l.startswith("url-regex") for l in lines), lines
+    # Filter parser: Surge-style DOMAIN maps to HOST; `;` lines skip.
+    r = generate.parse_filter_line("DOMAIN,exact.example.com,reject")
+    assert r is not None and r.kind == "DOMAIN"
+    assert generate.parse_filter_line(
+        ";host-suffix, off.example.com, reject") is None
+    print("test_qx_filter_syntax: PASS")
+
+
+def test_rewrite_dedupe_and_url_rewrite():
+    """Rewrite merge: duplicate rules collapse; only the script URL
+    after a script-* action is rewritten (URLs inside URL-REGEX
+    patterns are untouched)."""
+    text = (
+        "^https?://ad\\.example\\.com/.* url script-response-body "
+        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/"
+        "Scripts/cnftp.js\n"
+        "^https?://ad\\.example\\.com/.* url script-response-body "
+        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/"
+        "Scripts/cnftp.js\n"
+        "^https?://api\\.example\\.com/v1/ads url reject\n"
+    )
+    url_map = {
+        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/"
+        "Scripts/cnftp.js":
+        "https://raw.githubusercontent.com/mingforge/ios-rules/main/"
+        "scripts/fmz200/Scripts/cnftp.js",
+    }
+    new_text, n = generate.rewrite_script_urls(text, url_map)
+    assert n == 2, n
+    assert "raw.githubusercontent.com/mingforge/ios-rules/main/scripts/" \
+        "fmz200/Scripts/cnftp.js" in new_text
+    assert "raw.githubusercontent.com/fmz200/wool_scripts" not in new_text
+    # The URL-REGEX pattern itself is untouched.
+    assert "^https?://api\\.example\\.com/v1/ads url reject" in new_text
+    # Dedupe: the same canonical rule collapses.
+    rules = generate.parse_text(
+        "DOMAIN-SUFFIX,ads.example.com,REJECT\n"
+        "DOMAIN-SUFFIX,ads.example.com,REJECT\n",
+        generate.parse_canonical_line)
+    assert len(rules) == 1
+    # script-analyze-echo-response and script-response-header are
+    # also script actions whose URLs must be collected/rewritten.
+    urls2 = generate.collect_script_urls(
+        "^https?://x\\.example\\.com/a url script-analyze-echo-response "
+        "https://raw.githubusercontent.com/o/r/main/s.js\n"
+        "^https?://y\\.example\\.com/b url script-response-header "
+        "https://raw.githubusercontent.com/o/r/main/t.js\n")
+    assert urls2 == {
+        "https://raw.githubusercontent.com/o/r/main/s.js",
+        "https://raw.githubusercontent.com/o/r/main/t.js",
+    }, urls2
+    print("test_rewrite_dedupe_and_url_rewrite: PASS")
+
+
+def test_bad_upstream_graceful():
+    """A bad upstream URL is a warning, not a crash: fetch_text
+    returns None and the build keeps previous output."""
+    bad = generate.fetch_text(
+        "https://raw.githubusercontent.com/does-not-exist-xyz/nope/main/x.txt",
+        timeout=10)
+    assert bad is None
+    # parse of an empty/failed fetch yields no rules; build in offline
+    # mode still succeeds and is idempotent.
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        (root / "custom").mkdir()
+        (root / "custom" / "X.list").write_text(
+            "DOMAIN-SUFFIX,keep.example.com,REJECT\n", encoding="utf-8")
+        m = generate.build(root, Path(tmp) / "upstream", skip_base=True,
+                           skip_upstream=True, skip_freshness=True)
+        assert (root / "rule" / "QuantumultX" / "X.list").exists()
+        print("test_bad_upstream_graceful: PASS")
+
+
+def test_mitm_section():
+    """A rewrite rule with a URL pattern produces a snippet whose
+    [mitm] section contains the pattern's hostname. Escaped slashes
+    (`\\/`) in the pattern are handled, and the script URL's host is
+    never listed as a MITM hostname."""
+    text = (
+        "^https?://ad\\.example\\.com/api/ad url script-response-body "
+        "https://raw.githubusercontent.com/fmz200/wool_scripts/main/"
+        "Scripts/x.js\n"
+        "^https?://track\\.other\\.org/v1/pixel url reject\n"
+        "^https?:\\/\\/esc\\.example\\.cn\\/ad\\/get url script-response-body "
+        "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/y.js\n"
+        "hostname = static.example.net\n"
+    )
+    hosts = generate.extract_mitm_hostnames(text)
+    assert "ad.example.com" in hosts, hosts
+    assert "track.other.org" in hosts, hosts
+    assert "esc.example.cn" in hosts, hosts
+    assert "static.example.net" in hosts, hosts
+    assert "raw.githubusercontent.com" not in hosts, hosts
+    out = generate._ensure_mitm_section(text, hosts)
+    assert "[mitm]" in out
+    mitm = out.split("[mitm]", 1)[1]
+    for h in ("ad.example.com", "track.other.org", "static.example.net",
+              "esc.example.cn"):
+        assert h in mitm, mitm
+    assert "raw.githubusercontent.com" not in mitm
+    # Existing [mitm] is merged, not duplicated.
+    out2 = generate._ensure_mitm_section(out, {"extra.example.com"})
+    assert out2.count("[mitm]") == 1
+    assert "extra.example.com" in out2.split("[mitm]", 1)[1]
+    assert "ad.example.com" in out2.split("[mitm]", 1)[1]
+    print("test_mitm_section: PASS")
+
+
+def test_v2fly_include_expansion():
+    """v2fly `include:` directives expand recursively (cycle-safe)
+    into the full domain set."""
+    with tempfile.TemporaryDirectory() as tmp:
+        data = Path(tmp)
+        (data / "apple").write_text(
+            "include:apple-music\ninclude:icloud\napple.com\n",
+            encoding="utf-8")
+        (data / "apple-music").write_text(
+            "music.apple.com\n", encoding="utf-8")
+        (data / "icloud").write_text(
+            "include:apple\nicloud.com\n", encoding="utf-8")
+        domains = generate.resolve_v2fly_category(data, "apple")
+        values = {v for (_k, v) in domains}
+        assert "apple.com" in values
+        assert "music.apple.com" in values
+        assert "icloud.com" in values
+        # full: and keyword: kinds are honoured.
+        (data / "x").write_text("full:exact.example.com\nkeyword:adword\n",
+                                encoding="utf-8")
+        d2 = generate.resolve_v2fly_category(data, "x")
+        assert ("DOMAIN", "exact.example.com") in d2
+        assert ("DOMAIN-KEYWORD", "adword") in d2
+        print("test_v2fly_include_expansion: PASS")
+
+
+def test_service_policy_detection():
+    """The dominant action of a QX service file is its policy
+    (service name); Surge/Clash files carry no action."""
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        qx = root / "rule" / "QuantumultX" / "Apple"
+        qx.mkdir(parents=True)
+        (qx / "Apple.list").write_text(
+            "# NAME: Apple\nHOST,a.example.com,Apple\n"
+            "HOST-SUFFIX,apple.com,Apple\n", encoding="utf-8")
+        _raw, existing, action = generate.read_service_file(
+            qx / "Apple.list", "QuantumultX")
+        assert action == "Apple", action
+        assert ("DOMAIN-SUFFIX", "apple.com") in existing
+        surge = root / "rule" / "Surge" / "Apple"
+        surge.mkdir(parents=True)
+        (surge / "Apple.list").write_text(
+            "DOMAIN-SUFFIX,apple.com\n", encoding="utf-8")
+        _r2, _e2, action2 = generate.read_service_file(
+            surge / "Apple.list", "Surge")
+        assert action2 == "", action2
+        # Auto-section strip/replace keeps hand-tuned lines.
+        raw = ["HOST,a.example.com,Apple", "", generate.AUTO_BEGIN,
+               "HOST-SUFFIX,old.example.com,Apple", generate.AUTO_END, ""]
+        stripped = generate.strip_auto_section(raw)
+        assert "HOST,a.example.com,Apple" in stripped
+        assert not any("old.example.com" in l for l in stripped)
+        print("test_service_policy_detection: PASS")
+
+
+def test_secret_exclusion():
+    """A file embedding a hardcoded credential is flagged and must
+    never be mirrored into scripts/."""
+    good = b"const x = $.getdata('mykey');\n"
+    bad = b"const SECRET = 'AbCdEfGh12345678';\n"
+    assert not generate.looks_like_secret(good)
+    assert generate.looks_like_secret(bad)
+    print("test_secret_exclusion: PASS")
+
+
+if __name__ == "__main__":
+    test_parse_and_emit_all_platforms()
+    test_qx_and_clash_parsers()
+    test_abp_parser_domain_only()
+    test_dedupe_and_sort()
+    test_build_offline_custom_only()
+    test_fmz200_split_by_app()
+    test_qx_filter_syntax()
+    test_rewrite_dedupe_and_url_rewrite()
+    test_bad_upstream_graceful()
+    test_mitm_section()
+    test_v2fly_include_expansion()
+    test_service_policy_detection()
+    test_secret_exclusion()
+    print("ALL TESTS PASSED")
