@@ -1,0 +1,12 @@
+# NAME: hooligapps
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,cuntempire.com,Proxy
+HOST-SUFFIX,cuntwars.com,Proxy
+HOST-SUFFIX,dirtyleague.com,Proxy
+HOST-SUFFIX,faptitans.com,Proxy
+HOST-SUFFIX,hooligapps.com,Proxy
+HOST-SUFFIX,slotbitches.com,Proxy
+HOST-SUFFIX,smutstone.com,Proxy
+HOST-SUFFIX,townofsins.com,Proxy

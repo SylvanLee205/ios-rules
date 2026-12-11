@@ -1,0 +1,7 @@
+# NAME: straitsx
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,d3r7nsslvs6aaf.cloudfront.net,Proxy
+HOST,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com,Proxy
+HOST-SUFFIX,straitsx.com,Proxy

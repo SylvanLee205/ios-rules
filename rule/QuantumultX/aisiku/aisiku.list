@@ -1,0 +1,18 @@
+# NAME: aisiku
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,1tyy.cn,Proxy
+HOST-SUFFIX,bbdc.cn,Proxy
+HOST-SUFFIX,beingfine.cn,Proxy
+HOST-SUFFIX,beingfine.com.cn,Proxy
+HOST-SUFFIX,bubei.com.cn,Proxy
+HOST-SUFFIX,coolab.top,Proxy
+HOST-SUFFIX,is-cool.cn,Proxy
+HOST-SUFFIX,is-cool.com.cn,Proxy
+HOST-SUFFIX,langeasy.cn,Proxy
+HOST-SUFFIX,langeasy.com.cn,Proxy
+HOST-SUFFIX,learnywhere.cn,Proxy
+HOST-SUFFIX,learnywhere.com.cn,Proxy
+HOST-SUFFIX,qlisten.cn,Proxy
+HOST-SUFFIX,qtyy.cn,Proxy

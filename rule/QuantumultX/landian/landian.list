@@ -1,0 +1,11 @@
+# NAME: landian
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,lancdn.com,Proxy
+HOST-SUFFIX,landian.news,Proxy
+HOST-SUFFIX,landian.vip,Proxy
+HOST-SUFFIX,landian.xyz,Proxy
+HOST-SUFFIX,landiannews.com,Proxy
+HOST-SUFFIX,ourl.co,Proxy
+HOST-SUFFIX,wsoso.com,Proxy

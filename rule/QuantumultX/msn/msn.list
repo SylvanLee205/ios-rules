@@ -1,0 +1,21 @@
+# NAME: msn
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,microsoftnews.cc,Proxy
+HOST-SUFFIX,microsoftnews.com,Proxy
+HOST-SUFFIX,microsoftnews.net,Proxy
+HOST-SUFFIX,microsoftnews.org,Proxy
+HOST-SUFFIX,microsoftnewsforkids.com,Proxy
+HOST-SUFFIX,microsoftnewsforkids.net,Proxy
+HOST-SUFFIX,microsoftnewsforkids.org,Proxy
+HOST-SUFFIX,microsoftnewskids.com,Proxy
+HOST-SUFFIX,microsoftnewskids.net,Proxy
+HOST-SUFFIX,microsoftnewskids.org,Proxy
+HOST-SUFFIX,microsoftstart.com,Proxy
+HOST-SUFFIX,msn.com,Proxy
+HOST-SUFFIX,msnewskids.com,Proxy
+HOST-SUFFIX,msnewskids.net,Proxy
+HOST-SUFFIX,msnewskids.org,Proxy
+HOST-SUFFIX,msnkids.com,Proxy
+HOST-SUFFIX,start.com,Proxy

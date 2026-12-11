@@ -1,0 +1,16 @@
+# NAME: otpbank
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,ckb.me,Proxy
+HOST-SUFFIX,dskbank.bg,Proxy
+HOST-SUFFIX,ipotekabank.uz,Proxy
+HOST-SUFFIX,mobiasbanca.md,Proxy
+HOST-SUFFIX,otpbank.al,Proxy
+HOST-SUFFIX,otpbank.com.ua,Proxy
+HOST-SUFFIX,otpbank.hu,Proxy
+HOST-SUFFIX,otpbank.ru,Proxy
+HOST-SUFFIX,otpbanka.hr,Proxy
+HOST-SUFFIX,otpbanka.rs,Proxy
+HOST-SUFFIX,otpbanka.si,Proxy
+HOST-SUFFIX,otpgroup.info,Proxy

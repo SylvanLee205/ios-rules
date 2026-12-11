@@ -1,0 +1,10 @@
+# NAME: growingio
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,datayi.cn,Proxy
+HOST-SUFFIX,gio.ren,Proxy
+HOST-SUFFIX,giocdn.com,Proxy
+HOST-SUFFIX,growin.cn,Proxy
+HOST-SUFFIX,growingio.cn,Proxy
+HOST-SUFFIX,growingio.com,Proxy

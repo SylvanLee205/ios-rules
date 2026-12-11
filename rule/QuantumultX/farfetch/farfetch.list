@@ -1,0 +1,9 @@
+# NAME: farfetch
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,farfetch-apps.com,Proxy
+HOST-SUFFIX,farfetch-contents.com,Proxy
+HOST-SUFFIX,farfetch.com,Proxy
+HOST-SUFFIX,farfetch.net,Proxy
+HOST-SUFFIX,fflnk.net,Proxy

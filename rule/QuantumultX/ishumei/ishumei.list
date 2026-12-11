@@ -1,0 +1,14 @@
+# NAME: ishumei
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,fengkongbao.com,Proxy
+HOST-SUFFIX,fengkongcloud.cn,Proxy
+HOST-SUFFIX,fengkongcloud.com,Proxy
+HOST-SUFFIX,ishumei.com,Proxy
+HOST-SUFFIX,portal101.cn,Proxy
+HOST-SUFFIX,portal102.cn,Proxy
+HOST-SUFFIX,portal201.cn,Proxy
+HOST-SUFFIX,portal301.cn,Proxy
+HOST-SUFFIX,tebiefuza.cloud,Proxy
+HOST-SUFFIX,tebiefuza.cn,Proxy

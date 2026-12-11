@@ -1,0 +1,21 @@
+# NAME: zscaler
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,securecloudtransformation.com,Proxy
+HOST-SUFFIX,securitypreview.com,Proxy
+HOST-SUFFIX,threatlabz.com,Proxy
+HOST-SUFFIX,zdxbeta.net,Proxy
+HOST-SUFFIX,zdxcloud.net,Proxy
+HOST-SUFFIX,zpagov.net,Proxy
+HOST-SUFFIX,zpath.com,Proxy
+HOST-SUFFIX,zscaler.com,Proxy
+HOST-SUFFIX,zscaler.jp,Proxy
+HOST-SUFFIX,zscaler.net,Proxy
+HOST-SUFFIX,zscalerbeta.net,Proxy
+HOST-SUFFIX,zscalergov.net,Proxy
+HOST-SUFFIX,zscalerone.net,Proxy
+HOST-SUFFIX,zscalershift.com,Proxy
+HOST-SUFFIX,zscalerthree.net,Proxy
+HOST-SUFFIX,zscalertwo.net,Proxy
+HOST-SUFFIX,zscloud.net,Proxy

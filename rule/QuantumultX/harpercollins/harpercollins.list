@@ -1,0 +1,24 @@
+# NAME: harpercollins
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,bookclubgirl.com,Proxy
+HOST-SUFFIX,collins.co.uk,Proxy
+HOST-SUFFIX,collins.in,Proxy
+HOST-SUFFIX,egmontbooks.co.uk,Proxy
+HOST-SUFFIX,epicreads.com,Proxy
+HOST-SUFFIX,harperacademic.com,Proxy
+HOST-SUFFIX,harperapps.com,Proxy
+HOST-SUFFIX,harpercollins.ca,Proxy
+HOST-SUFFIX,harpercollins.co.in,Proxy
+HOST-SUFFIX,harpercollins.co.uk,Proxy
+HOST-SUFFIX,harpercollins.com,Proxy
+HOST-SUFFIX,harpercollins.com.au,Proxy
+HOST-SUFFIX,harpercollinsadvantage.com,Proxy
+HOST-SUFFIX,harpercollinschildrensbooks.co.uk,Proxy
+HOST-SUFFIX,harpercollinschristian.com,Proxy
+HOST-SUFFIX,harpercollinsspeakersbureau.com,Proxy
+HOST-SUFFIX,hcpdts.com,Proxy
+HOST-SUFFIX,librarylovefest.com,Proxy
+HOST-SUFFIX,natgeokidsbooks.co.uk,Proxy
+HOST-SUFFIX,shelfstuff.com,Proxy

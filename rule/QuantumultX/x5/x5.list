@@ -1,0 +1,36 @@
+# NAME: x5
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,5ka.ru,Proxy
+HOST-SUFFIX,5post.market,Proxy
+HOST-SUFFIX,abonementx5.ru,Proxy
+HOST-SUFFIX,chizhik.club,Proxy
+HOST-SUFFIX,clubx5.ru,Proxy
+HOST-SUFFIX,dialogx5.ru,Proxy
+HOST-SUFFIX,e5.ru,Proxy
+HOST-SUFFIX,fivepost.ru,Proxy
+HOST-SUFFIX,idx5.ru,Proxy
+HOST-SUFFIX,jx5.ru,Proxy
+HOST-SUFFIX,keyx5.ru,Proxy
+HOST-SUFFIX,mnogolososya.ru,Proxy
+HOST-SUFFIX,myapelsin.ru,Proxy
+HOST-SUFFIX,okolo.app,Proxy
+HOST-SUFFIX,perekrestok.com,Proxy
+HOST-SUFFIX,perekrestok.ru,Proxy
+HOST-SUFFIX,x5.ai,Proxy
+HOST-SUFFIX,x5.com,Proxy
+HOST-SUFFIX,x5.digital,Proxy
+HOST-SUFFIX,x5.group,Proxy
+HOST-SUFFIX,x5.media,Proxy
+HOST-SUFFIX,x5.ru,Proxy
+HOST-SUFFIX,x5.team,Proxy
+HOST-SUFFIX,x5.tech,Proxy
+HOST-SUFFIX,x5club.ru,Proxy
+HOST-SUFFIX,x5id.ru,Proxy
+HOST-SUFFIX,x5l.ru,Proxy
+HOST-SUFFIX,x5media.ru,Proxy
+HOST-SUFFIX,x5paket.ru,Proxy
+HOST-SUFFIX,x5q.ru,Proxy
+HOST-SUFFIX,x5static.net,Proxy
+HOST-SUFFIX,x5w.ru,Proxy

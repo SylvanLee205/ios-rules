@@ -1,0 +1,10 @@
+# NAME: taihe
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,91q.com,Proxy
+HOST-SUFFIX,dmhmusic.com,Proxy
+HOST-SUFFIX,showstart.com,Proxy
+HOST-SUFFIX,taihe.com,Proxy
+HOST-SUFFIX,taihemusic.cn,Proxy
+HOST-SUFFIX,th-music.com,Proxy

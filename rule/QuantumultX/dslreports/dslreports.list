@@ -1,0 +1,7 @@
+# NAME: dslreports
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,broadbandreports.com,Proxy
+HOST-SUFFIX,dslr.net,Proxy
+HOST-SUFFIX,dslreports.com,Proxy

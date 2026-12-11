@@ -1,0 +1,27 @@
+# NAME: mihoyo
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,benghuai.com,Proxy
+HOST-SUFFIX,bh3.com,Proxy
+HOST-SUFFIX,bhsr.com,Proxy
+HOST-SUFFIX,genshinimpact.com,Proxy
+HOST-SUFFIX,honkaiimpact3.com,Proxy
+HOST-SUFFIX,honkaistarrail.com,Proxy
+HOST-SUFFIX,hoyo.link,Proxy
+HOST-SUFFIX,hoyolab.com,Proxy
+HOST-SUFFIX,hoyoverse.com,Proxy
+HOST-SUFFIX,juequling.com,Proxy
+HOST-SUFFIX,mhystatic.com,Proxy
+HOST-SUFFIX,mhyurl.cn,Proxy
+HOST-SUFFIX,mihayo.com,Proxy
+HOST-SUFFIX,mihayou.com,Proxy
+HOST-SUFFIX,mihoyo.com,Proxy
+HOST-SUFFIX,mihoyocg.com,Proxy
+HOST-SUFFIX,mihoyogift.com,Proxy
+HOST-SUFFIX,mihoyomall.com,Proxy
+HOST-SUFFIX,miyoushe.com,Proxy
+HOST-SUFFIX,n0vadesktop.com,Proxy
+HOST-SUFFIX,themisweeps.com,Proxy
+HOST-SUFFIX,yuanshen.com,Proxy
+HOST-SUFFIX,zenlesszonezero.com,Proxy

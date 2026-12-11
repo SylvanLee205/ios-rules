@@ -1,0 +1,39 @@
+# NAME: kaspersky
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,kaspersky-labs.com,Proxy
+HOST-SUFFIX,kaspersky.be,Proxy
+HOST-SUFFIX,kaspersky.ca,Proxy
+HOST-SUFFIX,kaspersky.co.in,Proxy
+HOST-SUFFIX,kaspersky.co.jp,Proxy
+HOST-SUFFIX,kaspersky.co.kr,Proxy
+HOST-SUFFIX,kaspersky.co.th,Proxy
+HOST-SUFFIX,kaspersky.co.uk,Proxy
+HOST-SUFFIX,kaspersky.co.za,Proxy
+HOST-SUFFIX,kaspersky.com,Proxy
+HOST-SUFFIX,kaspersky.com.au,Proxy
+HOST-SUFFIX,kaspersky.com.br,Proxy
+HOST-SUFFIX,kaspersky.com.hk,Proxy
+HOST-SUFFIX,kaspersky.com.pl,Proxy
+HOST-SUFFIX,kaspersky.com.tr,Proxy
+HOST-SUFFIX,kaspersky.com.tw,Proxy
+HOST-SUFFIX,kaspersky.com.vn,Proxy
+HOST-SUFFIX,kaspersky.cz,Proxy
+HOST-SUFFIX,kaspersky.de,Proxy
+HOST-SUFFIX,kaspersky.dk,Proxy
+HOST-SUFFIX,kaspersky.dz,Proxy
+HOST-SUFFIX,kaspersky.es,Proxy
+HOST-SUFFIX,kaspersky.fi,Proxy
+HOST-SUFFIX,kaspersky.fr,Proxy
+HOST-SUFFIX,kaspersky.gr,Proxy
+HOST-SUFFIX,kaspersky.it,Proxy
+HOST-SUFFIX,kaspersky.kz,Proxy
+HOST-SUFFIX,kaspersky.ma,Proxy
+HOST-SUFFIX,kaspersky.my,Proxy
+HOST-SUFFIX,kaspersky.nl,Proxy
+HOST-SUFFIX,kaspersky.pt,Proxy
+HOST-SUFFIX,kaspersky.ro,Proxy
+HOST-SUFFIX,kaspersky.rs,Proxy
+HOST-SUFFIX,kaspersky.ru,Proxy
+HOST-SUFFIX,kaspersky.se,Proxy

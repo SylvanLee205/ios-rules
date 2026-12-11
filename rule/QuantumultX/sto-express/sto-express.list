@@ -1,0 +1,10 @@
+# NAME: sto-express
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,sto-express.cn,Proxy
+HOST-SUFFIX,sto-express.com,Proxy
+HOST-SUFFIX,sto-express.com.cn,Proxy
+HOST-SUFFIX,sto.cn,Proxy
+HOST-SUFFIX,stointl.com,Proxy
+HOST-SUFFIX,stosolution.com,Proxy

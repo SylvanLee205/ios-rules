@@ -1,0 +1,28 @@
+# NAME: auxgroup
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,aux-home.com,Proxy
+HOST-SUFFIX,auxauto.com.cn,Proxy
+HOST-SUFFIX,auxcss.com,Proxy
+HOST-SUFFIX,auxgroup.com,Proxy
+HOST-SUFFIX,auxshop.cn,Proxy
+HOST-SUFFIX,auxshop.com,Proxy
+HOST-SUFFIX,auxsmart.com.cn,Proxy
+HOST-SUFFIX,auxsol.com,Proxy
+HOST-SUFFIX,auxsolar.com.cn,Proxy
+HOST-SUFFIX,auxsolcloud.com,Proxy
+HOST-SUFFIX,auxtelecom.com,Proxy
+HOST-SUFFIX,auxwy.com,Proxy
+HOST-SUFFIX,auxyl.com,Proxy
+HOST-SUFFIX,mzgjbj.com,Proxy
+HOST-SUFFIX,mzyyfck.com,Proxy
+HOST-SUFFIX,mzyygb.com,Proxy
+HOST-SUFFIX,mzyygk.com,Proxy
+HOST-SUFFIX,mzyyzl.com,Proxy
+HOST-SUFFIX,nbmzyl.com,Proxy
+HOST-SUFFIX,nbmzyy.com,Proxy
+HOST-SUFFIX,nbyzfeyy.com,Proxy
+HOST-SUFFIX,sanxing.com,Proxy
+HOST-SUFFIX,shuyifuwu.com.cn,Proxy
+HOST-SUFFIX,solarcloud.top,Proxy

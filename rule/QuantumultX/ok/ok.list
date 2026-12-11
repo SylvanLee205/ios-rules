@@ -1,0 +1,23 @@
+# NAME: ok
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,st-ok-pts.cdn-vk.ru,Proxy
+HOST,st-ok.cdn-vk.ru,Proxy
+HOST-SUFFIX,apiok.ru,Proxy
+HOST-SUFFIX,insideok.ru,Proxy
+HOST-SUFFIX,odkl.ru,Proxy
+HOST-SUFFIX,odnoklasniki.by,Proxy
+HOST-SUFFIX,odnoklasniki.ua,Proxy
+HOST-SUFFIX,odnoklassniki.am,Proxy
+HOST-SUFFIX,odnoklassniki.by,Proxy
+HOST-SUFFIX,odnoklassniki.co.ee,Proxy
+HOST-SUFFIX,odnoklassniki.eu,Proxy
+HOST-SUFFIX,odnoklassniki.lv,Proxy
+HOST-SUFFIX,odnoklassniki.ru,Proxy
+HOST-SUFFIX,odnoklassniki.tj,Proxy
+HOST-SUFFIX,ok.me,Proxy
+HOST-SUFFIX,ok.ru,Proxy
+HOST-SUFFIX,okcdn.ru,Proxy
+HOST-SUFFIX,okl.lt,Proxy
+HOST-SUFFIX,oktech.ru,Proxy

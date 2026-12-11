@@ -1,0 +1,11 @@
+# NAME: haier
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,casarte.com,Proxy
+HOST-SUFFIX,ehaier.com,Proxy
+HOST-SUFFIX,haier.com,Proxy
+HOST-SUFFIX,haier.net,Proxy
+HOST-SUFFIX,haiercash.com,Proxy
+HOST-SUFFIX,haiersmarthomes.com,Proxy
+HOST-SUFFIX,leader.com.cn,Proxy

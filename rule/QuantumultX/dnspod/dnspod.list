@@ -1,0 +1,18 @@
+# NAME: dnspod
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,dns.pub,Proxy
+HOST-SUFFIX,dnsapi.cn,Proxy
+HOST-SUFFIX,dnspod.cn,Proxy
+HOST-SUFFIX,dnspod.com,Proxy
+HOST-SUFFIX,dnspod.com.cn,Proxy
+HOST-SUFFIX,dnspod.mobi,Proxy
+HOST-SUFFIX,dnspod.net,Proxy
+HOST-SUFFIX,dnspod.org,Proxy
+HOST-SUFFIX,dnsv2.com,Proxy
+HOST-SUFFIX,dnsv3.com,Proxy
+HOST-SUFFIX,dnsv4.com,Proxy
+HOST-SUFFIX,dnsv5.com,Proxy
+HOST-SUFFIX,doh.pub,Proxy
+HOST-SUFFIX,dot.pub,Proxy

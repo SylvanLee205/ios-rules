@@ -1,0 +1,13 @@
+# NAME: fastly
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,fastly-edge.com,Proxy
+HOST-SUFFIX,fastly-insights.com,Proxy
+HOST-SUFFIX,fastly-terrarium.com,Proxy
+HOST-SUFFIX,fastly.com,Proxy
+HOST-SUFFIX,fastly.io,Proxy
+HOST-SUFFIX,fastly.net,Proxy
+HOST-SUFFIX,fastlydns.net,Proxy
+HOST-SUFFIX,fastlylabs.com,Proxy
+HOST-SUFFIX,fastlylb.net,Proxy

@@ -1,0 +1,8 @@
+# NAME: projectpoi
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,poi.icu,Proxy
+HOST-SUFFIX,poi6.net,Proxy
+HOST-SUFFIX,poihub.com,Proxy
+HOST-SUFFIX,project-poi.com,Proxy

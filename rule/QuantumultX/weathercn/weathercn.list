@@ -1,0 +1,9 @@
+# NAME: weathercn
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,hf-aw.cn,Proxy
+HOST-SUFFIX,hf-aw.com,Proxy
+HOST-SUFFIX,huafeng-accuweather.cn,Proxy
+HOST-SUFFIX,huafengaw.com,Proxy
+HOST-SUFFIX,weathercn.com,Proxy

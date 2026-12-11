@@ -1,0 +1,16 @@
+# NAME: wargaming
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,masteroforion.com,Proxy
+HOST-SUFFIX,wargaming.com,Proxy
+HOST-SUFFIX,wargaming.net,Proxy
+HOST-SUFFIX,wgcdn.co,Proxy
+HOST-SUFFIX,wgcrowd.io,Proxy
+HOST-SUFFIX,worldoftanks.com,Proxy
+HOST-SUFFIX,worldoftanks.eu,Proxy
+HOST-SUFFIX,worldofwarplanes.com,Proxy
+HOST-SUFFIX,worldofwarships.asia,Proxy
+HOST-SUFFIX,worldofwarships.com,Proxy
+HOST-SUFFIX,wotblitz.com,Proxy
+HOST-SUFFIX,wowsblitz.com,Proxy

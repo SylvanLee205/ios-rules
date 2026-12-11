@@ -1,0 +1,14 @@
+# NAME: dlsite
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,chobit.cc,Proxy
+HOST-SUFFIX,ci-en.jp,Proxy
+HOST-SUFFIX,ci-en.net,Proxy
+HOST-SUFFIX,dlaf.jp,Proxy
+HOST-SUFFIX,dlsite.com,Proxy
+HOST-SUFFIX,dlsite.com.tw,Proxy
+HOST-SUFFIX,dlsite.jp,Proxy
+HOST-SUFFIX,dlsitestudio.com,Proxy
+HOST-SUFFIX,nijiyome.jp,Proxy
+HOST-SUFFIX,triokini.com,Proxy

@@ -1,0 +1,43 @@
+# NAME: finish
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,finish.at,Proxy
+HOST-SUFFIX,finish.bg,Proxy
+HOST-SUFFIX,finish.co.kr,Proxy
+HOST-SUFFIX,finish.co.nz,Proxy
+HOST-SUFFIX,finish.co.uk,Proxy
+HOST-SUFFIX,finish.co.za,Proxy
+HOST-SUFFIX,finish.com.hr,Proxy
+HOST-SUFFIX,finish.com.tr,Proxy
+HOST-SUFFIX,finish.de,Proxy
+HOST-SUFFIX,finish.es,Proxy
+HOST-SUFFIX,finish.fr,Proxy
+HOST-SUFFIX,finish.gr,Proxy
+HOST-SUFFIX,finish.hu,Proxy
+HOST-SUFFIX,finish.lv,Proxy
+HOST-SUFFIX,finish.pl,Proxy
+HOST-SUFFIX,finish.pt,Proxy
+HOST-SUFFIX,finish.ro,Proxy
+HOST-SUFFIX,finish.si,Proxy
+HOST-SUFFIX,finish.sk,Proxy
+HOST-SUFFIX,finisharabia.com,Proxy
+HOST-SUFFIX,finishbrasil.com.br,Proxy
+HOST-SUFFIX,finishdishwashing.ca,Proxy
+HOST-SUFFIX,finishdishwashing.com,Proxy
+HOST-SUFFIX,finishinfo.be,Proxy
+HOST-SUFFIX,finishinfo.cl,Proxy
+HOST-SUFFIX,finishinfo.com,Proxy
+HOST-SUFFIX,finishinfo.com.ar,Proxy
+HOST-SUFFIX,finishinfo.com.au,Proxy
+HOST-SUFFIX,finishinfo.cz,Proxy
+HOST-SUFFIX,finishinfo.fi,Proxy
+HOST-SUFFIX,finishinfo.it,Proxy
+HOST-SUFFIX,finishinfo.jp,Proxy
+HOST-SUFFIX,finishinfo.nl,Proxy
+HOST-SUFFIX,finishinfo.no,Proxy
+HOST-SUFFIX,finishinfo.ru,Proxy
+HOST-SUFFIX,finishinfo.se,Proxy
+HOST-SUFFIX,finishkilpailu.fi,Proxy
+HOST-SUFFIX,finishwin.be,Proxy
+HOST-SUFFIX,yarininsuyu.com,Proxy

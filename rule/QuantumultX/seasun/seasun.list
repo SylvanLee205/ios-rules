@@ -1,0 +1,12 @@
+# NAME: seasun
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,cbjq.com,Proxy
+HOST-SUFFIX,seasungames.cn,Proxy
+HOST-SUFFIX,seasungames.com,Proxy
+HOST-SUFFIX,seasunwbl.com,Proxy
+HOST-SUFFIX,testplus.cn,Proxy
+HOST-SUFFIX,xishanju.com,Proxy
+HOST-SUFFIX,xoyo.com,Proxy
+HOST-SUFFIX,xoyocdn.com,Proxy

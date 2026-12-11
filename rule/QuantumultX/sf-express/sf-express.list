@@ -1,0 +1,19 @@
+# NAME: sf-express
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,feng1.com,Proxy
+HOST-SUFFIX,ibobscs.com,Proxy
+HOST-SUFFIX,rongechain.com,Proxy
+HOST-SUFFIX,sf-airlines.com,Proxy
+HOST-SUFFIX,sf-cityrush.com,Proxy
+HOST-SUFFIX,sf-express.com,Proxy
+HOST-SUFFIX,sf-financial.com,Proxy
+HOST-SUFFIX,sf-international.com,Proxy
+HOST-SUFFIX,sf-saas.com,Proxy
+HOST-SUFFIX,sf-tech.com.cn,Proxy
+HOST-SUFFIX,sf.cn,Proxy
+HOST-SUFFIX,sfbuy.com,Proxy
+HOST-SUFFIX,sfcar.hk,Proxy
+HOST-SUFFIX,sffix.cn,Proxy
+HOST-SUFFIX,sfgy.org,Proxy

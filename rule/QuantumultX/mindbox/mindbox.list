@@ -1,0 +1,16 @@
+# NAME: mindbox
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,botmechanic.io,Proxy
+HOST-SUFFIX,ceosummit.ru,Proxy
+HOST-SUFFIX,mind-box.ru,Proxy
+HOST-SUFFIX,mindbox-notifications.ru,Proxy
+HOST-SUFFIX,mindbox.cloud,Proxy
+HOST-SUFFIX,mindbox.group,Proxy
+HOST-SUFFIX,mindbox.ru,Proxy
+HOST-SUFFIX,mindbox.site,Proxy
+HOST-SUFFIX,mindbox.so,Proxy
+HOST-SUFFIX,popmechanic.io,Proxy
+HOST-SUFFIX,popmechanic.ru,Proxy
+HOST-SUFFIX,summitceo.ru,Proxy

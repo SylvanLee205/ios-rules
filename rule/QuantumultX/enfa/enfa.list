@@ -1,0 +1,35 @@
+# NAME: enfa
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,bebepremium3.com.bo,Proxy
+HOST-SUFFIX,enfa.co.id,Proxy
+HOST-SUFFIX,enfa.com.vn,Proxy
+HOST-SUFFIX,enfaaplus.com,Proxy
+HOST-SUFFIX,enfababy.com,Proxy
+HOST-SUFFIX,enfabebe.com,Proxy
+HOST-SUFFIX,enfabebe.com.br,Proxy
+HOST-SUFFIX,enfabebe.com.co,Proxy
+HOST-SUFFIX,enfabebe.com.do,Proxy
+HOST-SUFFIX,enfabebe.com.ec,Proxy
+HOST-SUFFIX,enfabebe.com.mx,Proxy
+HOST-SUFFIX,enfabebe.com.pe,Proxy
+HOST-SUFFIX,enfabebe.com.ve,Proxy
+HOST-SUFFIX,enfabebe3.com.ar,Proxy
+HOST-SUFFIX,enfagrow.co.in,Proxy
+HOST-SUFFIX,enfagrow.com.bn,Proxy
+HOST-SUFFIX,enfagrow.com.my,Proxy
+HOST-SUFFIX,enfagrow.com.ph,Proxy
+HOST-SUFFIX,enfagrow.com.sg,Proxy
+HOST-SUFFIX,enfagrow4.com,Proxy
+HOST-SUFFIX,enfamama.com.ar,Proxy
+HOST-SUFFIX,enfamama.com.ph,Proxy
+HOST-SUFFIX,enfamil.ca,Proxy
+HOST-SUFFIX,enfamil.com,Proxy
+HOST-SUFFIX,enfamil.es,Proxy
+HOST-SUFFIX,enfamil.pl,Proxy
+HOST-SUFFIX,enfamil.pt,Proxy
+HOST-SUFFIX,enfasmart.com,Proxy
+HOST-SUFFIX,enspireformula.com,Proxy
+HOST-SUFFIX,nutramigen.net,Proxy
+HOST-SUFFIX,nutramigen.pl,Proxy

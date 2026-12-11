@@ -1,0 +1,10 @@
+# NAME: familymart
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,famifun.com.tw,Proxy
+HOST-SUFFIX,family.co.jp,Proxy
+HOST-SUFFIX,family.com.tw,Proxy
+HOST-SUFFIX,familymart.com.my,Proxy
+HOST-SUFFIX,familymart.com.ph,Proxy
+HOST-SUFFIX,famima.vn,Proxy

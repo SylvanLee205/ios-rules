@@ -1,0 +1,8 @@
+# NAME: plex
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,plex.com,Proxy
+HOST-SUFFIX,plex.services,Proxy
+HOST-SUFFIX,plex.tv,Proxy
+HOST-SUFFIX,plexapp.com,Proxy

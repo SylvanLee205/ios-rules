@@ -1,0 +1,12 @@
+# NAME: golang
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,go-lang.com,Proxy
+HOST-SUFFIX,go-lang.net,Proxy
+HOST-SUFFIX,go-lang.org,Proxy
+HOST-SUFFIX,go.dev,Proxy
+HOST-SUFFIX,godoc.org,Proxy
+HOST-SUFFIX,golang.com,Proxy
+HOST-SUFFIX,golang.net,Proxy
+HOST-SUFFIX,golang.org,Proxy

@@ -1,0 +1,16 @@
+# NAME: overclockers-ru
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,ovcl.ru,Proxy
+HOST-SUFFIX,overclock.ru,Proxy
+HOST-SUFFIX,overclocker.ru,Proxy
+HOST-SUFFIX,overclockers.ru,Proxy
+HOST-SUFFIX,overclocking.ru,Proxy
+HOST-SUFFIX,overi.ru,Proxy
+HOST-SUFFIX,xn--80aglfyfk.xn--p1ai,Proxy
+HOST-SUFFIX,xn--80aglzei.xn--p1ai,Proxy
+HOST-SUFFIX,xn--b1agatafrepfl.xn--p1ai,Proxy
+HOST-SUFFIX,xn--b1agpaeoen.xn--p1ai,Proxy
+HOST-SUFFIX,xn--b1agzk.xn--p1ai,Proxy
+HOST-SUFFIX,xn--b1agzk9c.xn--p1ai,Proxy

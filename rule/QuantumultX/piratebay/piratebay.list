@@ -1,0 +1,8 @@
+# NAME: piratebay
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,apibay.org,Proxy
+HOST-SUFFIX,pirates-forum.org,Proxy
+HOST-SUFFIX,thepiratebay.org,Proxy
+HOST-SUFFIX,torrindex.net,Proxy

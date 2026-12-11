@@ -1,0 +1,21 @@
+# NAME: rossiyasegodnya
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,1prime.ru,Proxy
+HOST-SUFFIX,arctic.ru,Proxy
+HOST-SUFFIX,baltnews.com,Proxy
+HOST-SUFFIX,baltnews.lt,Proxy
+HOST-SUFFIX,inosmi.ru,Proxy
+HOST-SUFFIX,jinrieluosi.cn,Proxy
+HOST-SUFFIX,pressria.ru,Proxy
+HOST-SUFFIX,radiosputnik.ria.ru,Proxy
+HOST-SUFFIX,radiosputnik.ru,Proxy
+HOST-SUFFIX,ria.ru,Proxy
+HOST-SUFFIX,rossiyasegodnya.com,Proxy
+HOST-SUFFIX,sputnikglobe.com,Proxy
+HOST-SUFFIX,sputnikimages.com,Proxy
+HOST-SUFFIX,sputnikmediabank.com,Proxy
+HOST-SUFFIX,sputniknews.com,Proxy
+HOST-SUFFIX,tok.media,Proxy
+HOST-SUFFIX,ukraina.ru,Proxy

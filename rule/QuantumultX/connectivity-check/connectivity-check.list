@@ -1,0 +1,21 @@
+# NAME: connectivity-check
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,connectivity-check.ubuntu.com,Proxy
+HOST,connectivitycheck.gstatic.com,Proxy
+HOST,edge-http.microsoft.com,Proxy
+HOST,networkcheck.kde.org,Proxy
+HOST,nmcheck.gnome.org,Proxy
+HOST,ping.archlinux.org,Proxy
+HOST,www.qualcomm.com,Proxy
+HOST-SUFFIX,cp.cloudflare.com,Proxy
+HOST-SUFFIX,detectportal.firefox.com,Proxy
+HOST-SUFFIX,firefox-portal-detection.com,Proxy
+HOST-SUFFIX,ipv6check-http.steamserver.net,Proxy
+HOST-SUFFIX,ipv6check-udp.steamserver.net,Proxy
+HOST-SUFFIX,kuketz.de,Proxy
+HOST-SUFFIX,msftconnecttest.com,Proxy
+HOST-SUFFIX,msftncsi.com,Proxy
+HOST-SUFFIX,network-test.debian.org,Proxy
+HOST-SUFFIX,test.steampowered.com,Proxy

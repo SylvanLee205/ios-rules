@@ -1,0 +1,16 @@
+# NAME: trae
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,doudou.com,Proxy
+HOST-SUFFIX,marscode.cn,Proxy
+HOST-SUFFIX,marscode.com.cn,Proxy
+HOST-SUFFIX,mcbaas.work,Proxy
+HOST-SUFFIX,mcdemo.show,Proxy
+HOST-SUFFIX,mchost.guru,Proxy
+HOST-SUFFIX,mcprev.cn,Proxy
+HOST-SUFFIX,tcwqqdy.guru,Proxy
+HOST-SUFFIX,trae.cn,Proxy
+HOST-SUFFIX,trae.com.cn,Proxy
+HOST-SUFFIX,trae.guru,Proxy
+HOST-SUFFIX,yoma.cn,Proxy

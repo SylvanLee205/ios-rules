@@ -1,0 +1,12 @@
+# NAME: honor
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,hihonor.cn,Proxy
+HOST-SUFFIX,hihonor.com,Proxy
+HOST-SUFFIX,hihonorcdn.com,Proxy
+HOST-SUFFIX,hihonorcloud.com,Proxy
+HOST-SUFFIX,honor.cn,Proxy
+HOST-SUFFIX,honor.com,Proxy
+HOST-SUFFIX,honor.com.cn,Proxy
+HOST-SUFFIX,honorfile.com,Proxy

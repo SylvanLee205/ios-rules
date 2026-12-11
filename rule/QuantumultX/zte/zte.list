@@ -1,0 +1,11 @@
+# NAME: zte
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,nubia.cn,Proxy
+HOST-SUFFIX,nubia.com,Proxy
+HOST-SUFFIX,redmagic.com,Proxy
+HOST-SUFFIX,zte.com.cn,Proxy
+HOST-SUFFIX,ztedevices.com,Proxy
+HOST-SUFFIX,ztemall.com,Proxy
+HOST-SUFFIX,ztems.com,Proxy

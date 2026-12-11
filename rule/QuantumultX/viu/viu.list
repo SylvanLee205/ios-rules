@@ -1,0 +1,10 @@
+# NAME: viu
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,api.viu.now.com,Proxy
+HOST,d1k2us671qcoau.cloudfront.net,Proxy
+HOST,d2anahhhmp1ffz.cloudfront.net,Proxy
+HOST,dfp6rglgjqszk.cloudfront.net,Proxy
+HOST-SUFFIX,viu.com,Proxy
+HOST-SUFFIX,viu.tv,Proxy

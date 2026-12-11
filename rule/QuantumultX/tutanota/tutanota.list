@@ -1,0 +1,10 @@
+# NAME: tutanota
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,keemail.me,Proxy
+HOST-SUFFIX,tuta.com,Proxy
+HOST-SUFFIX,tuta.io,Proxy
+HOST-SUFFIX,tutamail.com,Proxy
+HOST-SUFFIX,tutanota.com,Proxy
+HOST-SUFFIX,tutanota.de,Proxy

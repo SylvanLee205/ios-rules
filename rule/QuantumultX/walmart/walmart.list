@@ -1,0 +1,13 @@
+# NAME: walmart
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,w-mt.co,Proxy
+HOST-SUFFIX,wal-mart.com,Proxy
+HOST-SUFFIX,wal.co,Proxy
+HOST-SUFFIX,walmart,Proxy
+HOST-SUFFIX,walmart-content.com,Proxy
+HOST-SUFFIX,walmart.com,Proxy
+HOST-SUFFIX,walmart.pharmacy,Proxy
+HOST-SUFFIX,walmartimages.com,Proxy
+HOST-SUFFIX,wmt.co,Proxy

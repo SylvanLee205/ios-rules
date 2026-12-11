@@ -1,0 +1,23 @@
+# NAME: adguard
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,adguard-dns.com,Proxy
+HOST-SUFFIX,adguard-dns.io,Proxy
+HOST-SUFFIX,adguard-mail.com,Proxy
+HOST-SUFFIX,adguard-vpn.com,Proxy
+HOST-SUFFIX,adguard-vpn.online,Proxy
+HOST-SUFFIX,adguard.app,Proxy
+HOST-SUFFIX,adguard.com,Proxy
+HOST-SUFFIX,adguard.info,Proxy
+HOST-SUFFIX,adguard.io,Proxy
+HOST-SUFFIX,adguard.org,Proxy
+HOST-SUFFIX,adguardaccount.com,Proxy
+HOST-SUFFIX,adguardaccount.net,Proxy
+HOST-SUFFIX,adguardcdn.com,Proxy
+HOST-SUFFIX,adguardvpn.com,Proxy
+HOST-SUFFIX,adtidy.net,Proxy
+HOST-SUFFIX,adtidy.org,Proxy
+HOST-SUFFIX,agrd.eu,Proxy
+HOST-SUFFIX,agrd.io,Proxy
+HOST-SUFFIX,mask.me,Proxy

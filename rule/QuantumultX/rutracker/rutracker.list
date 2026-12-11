@@ -1,0 +1,13 @@
+# NAME: rutracker
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,maintracker.org,Proxy
+HOST-SUFFIX,rutracker.cc,Proxy
+HOST-SUFFIX,rutracker.cr,Proxy
+HOST-SUFFIX,rutracker.me,Proxy
+HOST-SUFFIX,rutracker.net,Proxy
+HOST-SUFFIX,rutracker.nl,Proxy
+HOST-SUFFIX,rutracker.org,Proxy
+HOST-SUFFIX,rutracker.wiki,Proxy
+HOST-SUFFIX,rutrk.org,Proxy

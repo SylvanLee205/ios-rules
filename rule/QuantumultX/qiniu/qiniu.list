@@ -1,0 +1,14 @@
+# NAME: qiniu
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,qbox.me,Proxy
+HOST-SUFFIX,qiniu.com,Proxy
+HOST-SUFFIX,qiniucdn.com,Proxy
+HOST-SUFFIX,qiniudn.com,Proxy
+HOST-SUFFIX,qiniudns.com,Proxy
+HOST-SUFFIX,qiniup.com,Proxy
+HOST-SUFFIX,qnsdk.com,Proxy
+HOST-SUFFIX,qnssl.com,Proxy
+HOST-SUFFIX,staticfile.net,Proxy
+HOST-SUFFIX,staticfile.org,Proxy

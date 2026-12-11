@@ -1,0 +1,13 @@
+# NAME: theguardian
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,dev-guardianapis.com,Proxy
+HOST-SUFFIX,dev-theguardian.com,Proxy
+HOST-SUFFIX,gu-web.net,Proxy
+HOST-SUFFIX,guardianapis.com,Proxy
+HOST-SUFFIX,guardianapps.co.uk,Proxy
+HOST-SUFFIX,guim.co.uk,Proxy
+HOST-SUFFIX,guimcode.co.uk,Proxy
+HOST-SUFFIX,theguardian.com,Proxy
+HOST-SUFFIX,theguardiandns.com,Proxy

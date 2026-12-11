@@ -1,0 +1,8 @@
+# NAME: justmysocks
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,justmysocks.net,Proxy
+HOST-SUFFIX,justmysocks1.net,Proxy
+HOST-SUFFIX,justmysocks2.net,Proxy
+HOST-SUFFIX,justmysocks4.net,Proxy

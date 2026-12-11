@@ -1,0 +1,9 @@
+# NAME: clarivate
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,clarivate.com,Proxy
+HOST-SUFFIX,isiknowledge.com,Proxy
+HOST-SUFFIX,newisiknowledge.com,Proxy
+HOST-SUFFIX,webofknowledge.com,Proxy
+HOST-SUFFIX,webofscience.com,Proxy

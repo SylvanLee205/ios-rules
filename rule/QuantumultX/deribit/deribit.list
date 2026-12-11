@@ -1,0 +1,6 @@
+# NAME: deribit
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,deribit.cdn.prismic.io,Proxy
+HOST-SUFFIX,deribit.com,Proxy

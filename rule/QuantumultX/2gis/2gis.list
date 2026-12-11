@@ -1,0 +1,18 @@
+# NAME: 2gis
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,2gis.ae,Proxy
+HOST-SUFFIX,2gis.am,Proxy
+HOST-SUFFIX,2gis.az,Proxy
+HOST-SUFFIX,2gis.by,Proxy
+HOST-SUFFIX,2gis.com,Proxy
+HOST-SUFFIX,2gis.com.cy,Proxy
+HOST-SUFFIX,2gis.cz,Proxy
+HOST-SUFFIX,2gis.ge,Proxy
+HOST-SUFFIX,2gis.kg,Proxy
+HOST-SUFFIX,2gis.kz,Proxy
+HOST-SUFFIX,2gis.ru,Proxy
+HOST-SUFFIX,2gis.tech,Proxy
+HOST-SUFFIX,2gis.tj,Proxy
+HOST-SUFFIX,2gis.uz,Proxy

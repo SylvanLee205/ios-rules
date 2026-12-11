@@ -1,0 +1,34 @@
+# NAME: group-ib
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,antiphishing.nl,Proxy
+HOST-SUFFIX,antiphishing.ru,Proxy
+HOST-SUFFIX,cert-gib.com,Proxy
+HOST-SUFFIX,cert-gib.ru,Proxy
+HOST-SUFFIX,cybercrimecon.com,Proxy
+HOST-SUFFIX,f6.dev,Proxy
+HOST-SUFFIX,f6.ru,Proxy
+HOST-SUFFIX,f6.security,Proxy
+HOST-SUFFIX,facct.email,Proxy
+HOST-SUFFIX,facct.ru,Proxy
+HOST-SUFFIX,future-cs.ru,Proxy
+HOST-SUFFIX,g-ib.ae,Proxy
+HOST-SUFFIX,g-ib.ru,Proxy
+HOST-SUFFIX,g-ib.sg,Proxy
+HOST-SUFFIX,g-ib.us,Proxy
+HOST-SUFFIX,gib-global.com,Proxy
+HOST-SUFFIX,gib.sg,Proxy
+HOST-SUFFIX,gibdev.net,Proxy
+HOST-SUFFIX,gibtds.ru,Proxy
+HOST-SUFFIX,group-ib.ae,Proxy
+HOST-SUFFIX,group-ib.co.uk,Proxy
+HOST-SUFFIX,group-ib.com,Proxy
+HOST-SUFFIX,group-ib.de,Proxy
+HOST-SUFFIX,group-ib.eu,Proxy
+HOST-SUFFIX,group-ib.ru,Proxy
+HOST-SUFFIX,group-ib.sg,Proxy
+HOST-SUFFIX,group-ib.us,Proxy
+HOST-SUFFIX,groupib.ae,Proxy
+HOST-SUFFIX,groupib.sg,Proxy
+HOST-SUFFIX,groupib.us,Proxy

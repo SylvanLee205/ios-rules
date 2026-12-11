@@ -1,0 +1,18 @@
+# NAME: hetzner
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,first-ns.de,Proxy
+HOST-SUFFIX,hetzner-cloud.de,Proxy
+HOST-SUFFIX,hetzner.cloud,Proxy
+HOST-SUFFIX,hetzner.com,Proxy
+HOST-SUFFIX,hetzner.company,Proxy
+HOST-SUFFIX,hetzner.de,Proxy
+HOST-SUFFIX,hetzner.social,Proxy
+HOST-SUFFIX,htznr.li,Proxy
+HOST-SUFFIX,second-ns.com,Proxy
+HOST-SUFFIX,second-ns.de,Proxy
+HOST-SUFFIX,your-objectstorage.com,Proxy
+HOST-SUFFIX,your-server.de,Proxy
+HOST-SUFFIX,your-storagebox.de,Proxy
+HOST-SUFFIX,your-storageshare.de,Proxy

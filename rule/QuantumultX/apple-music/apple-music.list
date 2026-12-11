@@ -1,0 +1,15 @@
+# NAME: apple-music
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,applemusic.berlin,Proxy
+HOST-SUFFIX,applemusic.co,Proxy
+HOST-SUFFIX,applemusic.com,Proxy
+HOST-SUFFIX,applemusic.com.au,Proxy
+HOST-SUFFIX,applemusic.hamburg,Proxy
+HOST-SUFFIX,applemusic.wang,Proxy
+HOST-SUFFIX,applemusicconnect.com,Proxy
+HOST-SUFFIX,applemusicfestival.com,Proxy
+HOST-SUFFIX,music.apple.com,Proxy
+HOST-SUFFIX,musickit.net,Proxy
+HOST-SUFFIX,wwwapplemusic.com,Proxy

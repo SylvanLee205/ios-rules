@@ -1,0 +1,25 @@
+# NAME: apple-update
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,appldnld.apple.com,Proxy
+HOST-SUFFIX,configuration.apple.com,Proxy
+HOST-SUFFIX,fcs-keys-pub-prod.cdn-apple.com,Proxy
+HOST-SUFFIX,gdmf-ados.apple.com,Proxy
+HOST-SUFFIX,gdmf.apple.com,Proxy
+HOST-SUFFIX,gg.apple.com,Proxy
+HOST-SUFFIX,gs.apple.com,Proxy
+HOST-SUFFIX,gsra.apple.com,Proxy
+HOST-SUFFIX,ig.apple.com,Proxy
+HOST-SUFFIX,mesu.apple.com,Proxy
+HOST-SUFFIX,oscdn.apple.com,Proxy
+HOST-SUFFIX,osrecovery.apple.com,Proxy
+HOST-SUFFIX,skl.apple.com,Proxy
+HOST-SUFFIX,swcdn.apple.com,Proxy
+HOST-SUFFIX,swdist.apple.com,Proxy
+HOST-SUFFIX,swdownload.apple.com,Proxy
+HOST-SUFFIX,swscan.apple.com,Proxy
+HOST-SUFFIX,updates-http.cdn-apple.com,Proxy
+HOST-SUFFIX,updates.cdn-apple.com,Proxy
+HOST-SUFFIX,wkms-public.apple.com,Proxy
+HOST-SUFFIX,xp.apple.com,Proxy

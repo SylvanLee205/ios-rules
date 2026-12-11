@@ -1,0 +1,36 @@
+# NAME: bushiroad
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,argo-bdp.com,Proxy
+HOST-SUFFIX,bang-dream.com,Proxy
+HOST-SUFFIX,bushi-navi.com,Proxy
+HOST-SUFFIX,bushimo.jp,Proxy
+HOST-SUFFIX,bushiroad-creative.com,Proxy
+HOST-SUFFIX,bushiroad-global-online-store.com,Proxy
+HOST-SUFFIX,bushiroad-move.com,Proxy
+HOST-SUFFIX,bushiroad-music.com,Proxy
+HOST-SUFFIX,bushiroad-store.com,Proxy
+HOST-SUFFIX,bushiroad-works.com,Proxy
+HOST-SUFFIX,bushiroad.co.jp,Proxy
+HOST-SUFFIX,bushiroad.com,Proxy
+HOST-SUFFIX,bushiroadgames.com,Proxy
+HOST-SUFFIX,cf-vanguard.com,Proxy
+HOST-SUFFIX,comic-growl.com,Proxy
+HOST-SUFFIX,comicbushi-web.com,Proxy
+HOST-SUFFIX,d4dj-pj.com,Proxy
+HOST-SUFFIX,dreamorder.com,Proxy
+HOST-SUFFIX,fc-buddyfight.com,Proxy
+HOST-SUFFIX,gamebiz.jp,Proxy
+HOST-SUFFIX,gekkan-bushi.com,Proxy
+HOST-SUFFIX,hibiki-cast.jp,Proxy
+HOST-SUFFIX,hikosen.co.jp,Proxy
+HOST-SUFFIX,njpw.co.jp,Proxy
+HOST-SUFFIX,njpw1972.com,Proxy
+HOST-SUFFIX,our-notes.jp,Proxy
+HOST-SUFFIX,rebirth-fy.com,Proxy
+HOST-SUFFIX,revuestarlight.com,Proxy
+HOST-SUFFIX,shadowverse-evolve.com,Proxy
+HOST-SUFFIX,ws-blau.com,Proxy
+HOST-SUFFIX,ws-tcg.com,Proxy
+HOST-SUFFIX,wwr-stardom.com,Proxy

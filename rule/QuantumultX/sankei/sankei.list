@@ -1,0 +1,34 @@
+# NAME: sankei
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,business-i.jp,Proxy
+HOST-SUFFIX,ign.jp,Proxy
+HOST-SUFFIX,innovations-i.com,Proxy
+HOST-SUFFIX,ironna.jp,Proxy
+HOST-SUFFIX,iza.ne.jp,Proxy
+HOST-SUFFIX,japan-forward.com,Proxy
+HOST-SUFFIX,keiba.net,Proxy
+HOST-SUFFIX,knowswho.co.jp,Proxy
+HOST-SUFFIX,metropolitana.tokyo,Proxy
+HOST-SUFFIX,mostly.jp,Proxy
+HOST-SUFFIX,sankei-ad-info.com,Proxy
+HOST-SUFFIX,sankei-ad.net,Proxy
+HOST-SUFFIX,sankei-books.co.jp,Proxy
+HOST-SUFFIX,sankei-call.jp,Proxy
+HOST-SUFFIX,sankei-digital.co.jp,Proxy
+HOST-SUFFIX,sankei-eiga.co.jp,Proxy
+HOST-SUFFIX,sankei-kaihatsu.co.jp,Proxy
+HOST-SUFFIX,sankei-kurashi.com,Proxy
+HOST-SUFFIX,sankei-shougakukai.jp,Proxy
+HOST-SUFFIX,sankei-tours.com,Proxy
+HOST-SUFFIX,sankei.co.jp,Proxy
+HOST-SUFFIX,sankei.com,Proxy
+HOST-SUFFIX,sankei.jp,Proxy
+HOST-SUFFIX,sankeibiz.jp,Proxy
+HOST-SUFFIX,sankeishop.jp,Proxy
+HOST-SUFFIX,sanspo.com,Proxy
+HOST-SUFFIX,seasidestory.tokyo,Proxy
+HOST-SUFFIX,seiron-sankei.com,Proxy
+HOST-SUFFIX,tvnaviweb.jp,Proxy
+HOST-SUFFIX,zakzak.co.jp,Proxy

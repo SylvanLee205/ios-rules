@@ -1,0 +1,39 @@
+# NAME: intuit
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,creditkarma.com,Proxy
+HOST-SUFFIX,gopayment.com,Proxy
+HOST-SUFFIX,gopayments.com,Proxy
+HOST-SUFFIX,intuit,Proxy
+HOST-SUFFIX,intuit-gopayment.com,Proxy
+HOST-SUFFIX,intuit.ca,Proxy
+HOST-SUFFIX,intuit.co.uk,Proxy
+HOST-SUFFIX,intuit.com,Proxy
+HOST-SUFFIX,intuit.com.au,Proxy
+HOST-SUFFIX,intuit.fr,Proxy
+HOST-SUFFIX,intuitaffiliate.com,Proxy
+HOST-SUFFIX,intuitbenefits.com,Proxy
+HOST-SUFFIX,intuitcdn.net,Proxy
+HOST-SUFFIX,intuitfullservicepayroll.com,Proxy
+HOST-SUFFIX,intuitinnovationday.com,Proxy
+HOST-SUFFIX,intuitlabs.com,Proxy
+HOST-SUFFIX,intuitpayments.com,Proxy
+HOST-SUFFIX,mailchimp.com,Proxy
+HOST-SUFFIX,myproseries.com,Proxy
+HOST-SUFFIX,payroll.com,Proxy
+HOST-SUFFIX,proseries.com,Proxy
+HOST-SUFFIX,quickbook.com.br,Proxy
+HOST-SUFFIX,quickbooks.co.uk,Proxy
+HOST-SUFFIX,quickbooks.co.za,Proxy
+HOST-SUFFIX,quickbooks.com,Proxy
+HOST-SUFFIX,quickbooks.com.au,Proxy
+HOST-SUFFIX,quickbooks.com.br,Proxy
+HOST-SUFFIX,quickbooks.fr,Proxy
+HOST-SUFFIX,quickbooks.in,Proxy
+HOST-SUFFIX,quickbooks2000.com,Proxy
+HOST-SUFFIX,quickbooksenligne.ca,Proxy
+HOST-SUFFIX,quickbooksgetconnected.co.za,Proxy
+HOST-SUFFIX,quickbooksonline.com,Proxy
+HOST-SUFFIX,turbo.com,Proxy
+HOST-SUFFIX,turbotax.com,Proxy

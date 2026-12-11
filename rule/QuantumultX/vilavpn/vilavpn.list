@@ -1,0 +1,13 @@
+# NAME: vilavpn
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,vilavpn.com,Proxy
+HOST-SUFFIX,vilavpn.xyz,Proxy
+HOST-SUFFIX,vilavpn1.xyz,Proxy
+HOST-SUFFIX,vilavpn2.xyz,Proxy
+HOST-SUFFIX,vilavpn3.xyz,Proxy
+HOST-SUFFIX,vilavpn4.xyz,Proxy
+HOST-SUFFIX,vilavpn5.xyz,Proxy
+HOST-SUFFIX,vilavpn6.xyz,Proxy
+HOST-SUFFIX,vilavpn7.xyz,Proxy

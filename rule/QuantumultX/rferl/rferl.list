@@ -1,0 +1,34 @@
+# NAME: rferl
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,azadiradio.com,Proxy
+HOST-SUFFIX,azadliq.org,Proxy
+HOST-SUFFIX,azathabar.com,Proxy
+HOST-SUFFIX,azatliq.org,Proxy
+HOST-SUFFIX,azattyk.org,Proxy
+HOST-SUFFIX,azattyq.org,Proxy
+HOST-SUFFIX,azatutyun.am,Proxy
+HOST-SUFFIX,currenttime.tv,Proxy
+HOST-SUFFIX,ekhokavkaza.com,Proxy
+HOST-SUFFIX,europalibera.org,Proxy
+HOST-SUFFIX,evropaelire.org,Proxy
+HOST-SUFFIX,factograph.info,Proxy
+HOST-SUFFIX,idelreal.org,Proxy
+HOST-SUFFIX,kavkazr.com,Proxy
+HOST-SUFFIX,krymr.com,Proxy
+HOST-SUFFIX,mashaalradio.com,Proxy
+HOST-SUFFIX,ozodi.org,Proxy
+HOST-SUFFIX,ozodlik.org,Proxy
+HOST-SUFFIX,radiofarda.com,Proxy
+HOST-SUFFIX,radiomarsho.com,Proxy
+HOST-SUFFIX,radiosvoboda.org,Proxy
+HOST-SUFFIX,radiotavisupleba.ge,Proxy
+HOST-SUFFIX,rferl.org,Proxy
+HOST-SUFFIX,severreal.org,Proxy
+HOST-SUFFIX,sibreal.org,Proxy
+HOST-SUFFIX,slobodnaevropa.mk,Proxy
+HOST-SUFFIX,svaboda.org,Proxy
+HOST-SUFFIX,svoboda.org,Proxy
+HOST-SUFFIX,svobodnaevropa.bg,Proxy
+HOST-SUFFIX,szabadeuropa.hu,Proxy

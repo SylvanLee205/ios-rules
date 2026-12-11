@@ -1,0 +1,56 @@
+# NAME: 18comic
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,18comic-god.cc,Proxy
+HOST-SUFFIX,18comic-god.club,Proxy
+HOST-SUFFIX,18comic-god.xyz,Proxy
+HOST-SUFFIX,18comic.cc,Proxy
+HOST-SUFFIX,18comic.company,Proxy
+HOST-SUFFIX,18comic.ink,Proxy
+HOST-SUFFIX,18comic.org,Proxy
+HOST-SUFFIX,18comic.vip,Proxy
+HOST-SUFFIX,asjmapihost.cc,Proxy
+HOST-SUFFIX,cdnblackmyth.club,Proxy
+HOST-SUFFIX,cdnmhws.cc,Proxy
+HOST-SUFFIX,cdnmhwscc.vip,Proxy
+HOST-SUFFIX,cdnuc.vip,Proxy
+HOST-SUFFIX,cdnxxx-proxy.co,Proxy
+HOST-SUFFIX,cdnxxx-proxy.xyz,Proxy
+HOST-SUFFIX,jm-comic2.cc,Proxy
+HOST-SUFFIX,jm18c-bbm.cc,Proxy
+HOST-SUFFIX,jm18c-bbm.net,Proxy
+HOST-SUFFIX,jm18c-uoi.net,Proxy
+HOST-SUFFIX,jm365.work,Proxy
+HOST-SUFFIX,jm365.xyz,Proxy
+HOST-SUFFIX,jmapibranch1.cc,Proxy
+HOST-SUFFIX,jmapibranch2.cc,Proxy
+HOST-SUFFIX,jmapibranch3.cc,Proxy
+HOST-SUFFIX,jmapinode.biz,Proxy
+HOST-SUFFIX,jmapinode.vip,Proxy
+HOST-SUFFIX,jmapinode.xyz,Proxy
+HOST-SUFFIX,jmapinode1.top,Proxy
+HOST-SUFFIX,jmapinode2.top,Proxy
+HOST-SUFFIX,jmapinode3.top,Proxy
+HOST-SUFFIX,jmapinodeudzn.net,Proxy
+HOST-SUFFIX,jmapinodeudzn.xyz,Proxy
+HOST-SUFFIX,jmapiproxy1.cc,Proxy
+HOST-SUFFIX,jmapiproxy1.monster,Proxy
+HOST-SUFFIX,jmapiproxy2.cc,Proxy
+HOST-SUFFIX,jmapiproxy3.cc,Proxy
+HOST-SUFFIX,jmapiproxy4.cc,Proxy
+HOST-SUFFIX,jmapiproxyxxx.vip,Proxy
+HOST-SUFFIX,jmcomic-fb.vip,Proxy
+HOST-SUFFIX,jmcomic-zzz.one,Proxy
+HOST-SUFFIX,jmcomic-zzz.org,Proxy
+HOST-SUFFIX,jmcomic.group,Proxy
+HOST-SUFFIX,jmcomic.ltd,Proxy
+HOST-SUFFIX,jmcomic.me,Proxy
+HOST-SUFFIX,jmcomic.mobi,Proxy
+HOST-SUFFIX,jmcomic.moe,Proxy
+HOST-SUFFIX,jmcomic.rocks,Proxy
+HOST-SUFFIX,jmcomic1.city,Proxy
+HOST-SUFFIX,jmcomic1.me,Proxy
+HOST-SUFFIX,jmcomic1.mobi,Proxy
+HOST-SUFFIX,jmcomic1.rocks,Proxy
+HOST-SUFFIX,jmcomic2.moe,Proxy

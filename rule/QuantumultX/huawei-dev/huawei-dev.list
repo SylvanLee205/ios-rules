@@ -1,0 +1,27 @@
+# NAME: huawei-dev
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,bisheng.cn,Proxy
+HOST-SUFFIX,bishengcompiler.cn,Proxy
+HOST-SUFFIX,devui.design,Proxy
+HOST-SUFFIX,gneec.com,Proxy
+HOST-SUFFIX,gneec.com.cn,Proxy
+HOST-SUFFIX,gneec3.com,Proxy
+HOST-SUFFIX,gneec4.com,Proxy
+HOST-SUFFIX,gneec7.com,Proxy
+HOST-SUFFIX,harmonyos.com,Proxy
+HOST-SUFFIX,hiascend.cn,Proxy
+HOST-SUFFIX,hiascend.com,Proxy
+HOST-SUFFIX,hiclc.com,Proxy
+HOST-SUFFIX,hikunpeng.cn,Proxy
+HOST-SUFFIX,hikunpeng.com,Proxy
+HOST-SUFFIX,hikunpeng.com.cn,Proxy
+HOST-SUFFIX,hikunpeng.net,Proxy
+HOST-SUFFIX,hisilicon.com,Proxy
+HOST-SUFFIX,hisilicon.com.cn,Proxy
+HOST-SUFFIX,huaweiapaas.com,Proxy
+HOST-SUFFIX,mindspore.cn,Proxy
+HOST-SUFFIX,owsgo.com,Proxy
+HOST-SUFFIX,saasops.tech,Proxy
+HOST-SUFFIX,teleows.com,Proxy

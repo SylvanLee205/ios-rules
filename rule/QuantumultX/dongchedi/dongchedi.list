@@ -1,0 +1,12 @@
+# NAME: dongchedi
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,dcarapi.com,Proxy
+HOST-SUFFIX,dcarimg.com,Proxy
+HOST-SUFFIX,dcarlive.com,Proxy
+HOST-SUFFIX,dcarstatic.com,Proxy
+HOST-SUFFIX,dcarvod.com,Proxy
+HOST-SUFFIX,dcdapp.com,Proxy
+HOST-SUFFIX,dongchedi.com,Proxy
+HOST-SUFFIX,dongchediapp.com,Proxy

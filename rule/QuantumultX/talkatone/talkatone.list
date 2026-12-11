@@ -1,0 +1,13 @@
+# NAME: talkatone
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,agkn.com,Proxy
+HOST-SUFFIX,cohere.com,Proxy
+HOST-SUFFIX,inmobi.com,Proxy
+HOST-SUFFIX,ip-api.com,Proxy
+HOST-SUFFIX,kochava.com,Proxy
+HOST-SUFFIX,mobilefuse.com,Proxy
+HOST-SUFFIX,talkatone.com,Proxy
+HOST-SUFFIX,tktn.at,Proxy
+HOST-SUFFIX,tktn.be,Proxy

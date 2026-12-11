@@ -1,0 +1,8 @@
+# NAME: f-droid
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,f-dro1d.org,Proxy
+HOST-SUFFIX,f-droid.com,Proxy
+HOST-SUFFIX,f-droid.org,Proxy
+HOST-SUFFIX,fdroid.org,Proxy

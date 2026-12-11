@@ -1,0 +1,17 @@
+# NAME: mts-ru
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,dbo-dengi.online,Proxy
+HOST-SUFFIX,kion.ru,Proxy
+HOST-SUFFIX,mgts.ru,Proxy
+HOST-SUFFIX,mts-link.ru,Proxy
+HOST-SUFFIX,mts-ws.net,Proxy
+HOST-SUFFIX,mts.ru,Proxy
+HOST-SUFFIX,mtsbank.ru,Proxy
+HOST-SUFFIX,mtsdengi.ru,Proxy
+HOST-SUFFIX,mtsmedia.ru,Proxy
+HOST-SUFFIX,mymts.ru,Proxy
+HOST-SUFFIX,on-media.ru,Proxy
+HOST-SUFFIX,spd-mgts.ru,Proxy
+HOST-SUFFIX,tvoyodbo.online,Proxy

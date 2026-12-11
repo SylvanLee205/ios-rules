@@ -1,0 +1,21 @@
+# NAME: kindle
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,kindle,Proxy
+HOST-SUFFIX,kindle.co.jp,Proxy
+HOST-SUFFIX,kindle.co.uk,Proxy
+HOST-SUFFIX,kindle.com,Proxy
+HOST-SUFFIX,kindle.de,Proxy
+HOST-SUFFIX,kindle.es,Proxy
+HOST-SUFFIX,kindle.fr,Proxy
+HOST-SUFFIX,kindle.in,Proxy
+HOST-SUFFIX,kindle.it,Proxy
+HOST-SUFFIX,kindle.jp,Proxy
+HOST-SUFFIX,kindleoasis.com,Proxy
+HOST-SUFFIX,kindleoasis.info,Proxy
+HOST-SUFFIX,kindleoasis.jp,Proxy
+HOST-SUFFIX,kindleoasis.org,Proxy
+HOST-SUFFIX,kindleoasis.us,Proxy
+HOST-SUFFIX,kindleoasisnews.com,Proxy
+HOST-SUFFIX,kindleproject.com,Proxy

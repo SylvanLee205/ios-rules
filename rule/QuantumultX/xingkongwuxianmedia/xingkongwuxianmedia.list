@@ -1,0 +1,23 @@
+# NAME: xingkongwuxianmedia
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,avstar01.me,Proxy
+HOST-SUFFIX,avstar02.me,Proxy
+HOST-SUFFIX,avstar03.me,Proxy
+HOST-SUFFIX,avstar04.com,Proxy
+HOST-SUFFIX,avstar04.me,Proxy
+HOST-SUFFIX,avstar05.me,Proxy
+HOST-SUFFIX,avstar06.me,Proxy
+HOST-SUFFIX,avstar07.com,Proxy
+HOST-SUFFIX,avstar07.me,Proxy
+HOST-SUFFIX,avstar09.com,Proxy
+HOST-SUFFIX,avstar09.me,Proxy
+HOST-SUFFIX,avstar1.com,Proxy
+HOST-SUFFIX,avstar2.com,Proxy
+HOST-SUFFIX,avstar3.com,Proxy
+HOST-SUFFIX,avstar4.com,Proxy
+HOST-SUFFIX,avstar5.com,Proxy
+HOST-SUFFIX,avstar6.com,Proxy
+HOST-SUFFIX,avstar8.com,Proxy
+HOST-SUFFIX,avstar9.com,Proxy

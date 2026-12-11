@@ -1,0 +1,9 @@
+# NAME: framer
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,framer.com,Proxy
+HOST-SUFFIX,framer.website,Proxy
+HOST-SUFFIX,framercanvas.com,Proxy
+HOST-SUFFIX,framerstatic.com,Proxy
+HOST-SUFFIX,framerusercontent.com,Proxy

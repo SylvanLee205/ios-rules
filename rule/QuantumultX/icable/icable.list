@@ -1,0 +1,10 @@
+# NAME: icable
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,cabletv.com.hk,Proxy
+HOST-SUFFIX,fantv.hk,Proxy
+HOST-SUFFIX,hkopentv.com,Proxy
+HOST-SUFFIX,hoy.tv,Proxy
+HOST-SUFFIX,i-cable.com,Proxy
+HOST-SUFFIX,i-cablecomm.com,Proxy

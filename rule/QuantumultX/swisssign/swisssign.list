@@ -1,0 +1,35 @@
+# NAME: swisssign
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,digital-id.ch,Proxy
+HOST-SUFFIX,digitalid.ch,Proxy
+HOST-SUFFIX,managed-pki.ch,Proxy
+HOST-SUFFIX,managed-pki.de,Proxy
+HOST-SUFFIX,pki-post.ch,Proxy
+HOST-SUFFIX,pki-posta.ch,Proxy
+HOST-SUFFIX,pki-poste.ch,Proxy
+HOST-SUFFIX,root-signing.ch,Proxy
+HOST-SUFFIX,rootsigning.com,Proxy
+HOST-SUFFIX,ssl-certificate.ch,Proxy
+HOST-SUFFIX,swissid.ch,Proxy
+HOST-SUFFIX,swissign.com,Proxy
+HOST-SUFFIX,swissign.li,Proxy
+HOST-SUFFIX,swisssign-group.ch,Proxy
+HOST-SUFFIX,swisssign-group.com,Proxy
+HOST-SUFFIX,swisssign-group.li,Proxy
+HOST-SUFFIX,swisssign.ch,Proxy
+HOST-SUFFIX,swisssign.com,Proxy
+HOST-SUFFIX,swisssign.li,Proxy
+HOST-SUFFIX,swisssign.net,Proxy
+HOST-SUFFIX,swisssign.org,Proxy
+HOST-SUFFIX,swisssigner.ch,Proxy
+HOST-SUFFIX,swisssigner.com,Proxy
+HOST-SUFFIX,swisssigngroup.ch,Proxy
+HOST-SUFFIX,swisssigngroup.com,Proxy
+HOST-SUFFIX,swissstick.com,Proxy
+HOST-SUFFIX,swisstsa.ch,Proxy
+HOST-SUFFIX,swisstsa.li,Proxy
+HOST-SUFFIX,trustdoc.ch,Proxy
+HOST-SUFFIX,trustsign.ch,Proxy
+HOST-SUFFIX,zert.ch,Proxy

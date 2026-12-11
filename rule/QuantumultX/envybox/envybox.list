@@ -1,0 +1,24 @@
+# NAME: envybox
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,bananacall.ru,Proxy
+HOST-SUFFIX,beesbfl.ru,Proxy
+HOST-SUFFIX,beescrm.ru,Proxy
+HOST-SUFFIX,bimsaas.ru,Proxy
+HOST-SUFFIX,callbackkiller.com,Proxy
+HOST-SUFFIX,cbkiller.com,Proxy
+HOST-SUFFIX,envybox.company,Proxy
+HOST-SUFFIX,envybox.family,Proxy
+HOST-SUFFIX,envybox.io,Proxy
+HOST-SUFFIX,envybox.kg,Proxy
+HOST-SUFFIX,envybox.su,Proxy
+HOST-SUFFIX,envycdp.com,Proxy
+HOST-SUFFIX,envycdp.ru,Proxy
+HOST-SUFFIX,envycrm.com,Proxy
+HOST-SUFFIX,envyday.ru,Proxy
+HOST-SUFFIX,killercb.ru,Proxy
+HOST-SUFFIX,myenvy.ru,Proxy
+HOST-SUFFIX,quizlink.ru,Proxy
+HOST-SUFFIX,saas-support.com,Proxy
+HOST-SUFFIX,whitesaas.com,Proxy

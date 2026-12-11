@@ -1,0 +1,11 @@
+# NAME: getui
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,gepush.com,Proxy
+HOST-SUFFIX,getui.cn,Proxy
+HOST-SUFFIX,getui.com,Proxy
+HOST-SUFFIX,getui.net,Proxy
+HOST-SUFFIX,igehuo.com,Proxy
+HOST-SUFFIX,igetui.com,Proxy
+HOST-SUFFIX,igexin.com,Proxy

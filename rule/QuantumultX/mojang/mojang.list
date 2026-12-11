@@ -1,0 +1,10 @@
+# NAME: mojang
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,callersbane.com,Proxy
+HOST-SUFFIX,minecraft-services.net,Proxy
+HOST-SUFFIX,minecraft.net,Proxy
+HOST-SUFFIX,minecraftservices.com,Proxy
+HOST-SUFFIX,minecraftshop.com,Proxy
+HOST-SUFFIX,mojang.com,Proxy

@@ -1,0 +1,15 @@
+# NAME: bitrix
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,1c-bitrix.ru,Proxy
+HOST-SUFFIX,bitrix.info,Proxy
+HOST-SUFFIX,bitrix24.com,Proxy
+HOST-SUFFIX,bitrix24.net,Proxy
+HOST-SUFFIX,bitrix24.ru,Proxy
+HOST-SUFFIX,bitrix24.tech,Proxy
+HOST-SUFFIX,bitrix24public.com,Proxy
+HOST-SUFFIX,bitrix24shop.ru,Proxy
+HOST-SUFFIX,bitrix24site.ru,Proxy
+HOST-SUFFIX,bitrixphone.com,Proxy
+HOST-SUFFIX,bitrixsoft.com,Proxy

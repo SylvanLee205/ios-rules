@@ -1,0 +1,13 @@
+# NAME: itiger
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,itiger.com,Proxy
+HOST-SUFFIX,itigergrowth.com,Proxy
+HOST-SUFFIX,itigergrowtha.com,Proxy
+HOST-SUFFIX,itigerup.com,Proxy
+HOST-SUFFIX,laohu8.com,Proxy
+HOST-SUFFIX,skytigris.cn,Proxy
+HOST-SUFFIX,tigerbbs.cn,Proxy
+HOST-SUFFIX,tigerbbs.com,Proxy
+HOST-SUFFIX,xiaohu8.com,Proxy

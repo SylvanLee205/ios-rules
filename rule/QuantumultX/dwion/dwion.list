@@ -1,0 +1,18 @@
+# NAME: dwion
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,acadn.cn,Proxy
+HOST-SUFFIX,acadn.com,Proxy
+HOST-SUFFIX,bbbcdns.com,Proxy
+HOST-SUFFIX,dlgslb.cn,Proxy
+HOST-SUFFIX,dlgslb.net,Proxy
+HOST-SUFFIX,dwion.com,Proxy
+HOST-SUFFIX,fastcdn.com,Proxy
+HOST-SUFFIX,fastcdn.com.cn,Proxy
+HOST-SUFFIX,flxdns.cn,Proxy
+HOST-SUFFIX,flxdns.com,Proxy
+HOST-SUFFIX,globalcdn.cn,Proxy
+HOST-SUFFIX,mcadn.cn,Proxy
+HOST-SUFFIX,tlgslb.cn,Proxy
+HOST-SUFFIX,tlgslb.com,Proxy

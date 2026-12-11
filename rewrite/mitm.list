@@ -10,6 +10,7 @@
 *.58cdn.com.cn
 *.acfun.cn
 *.api.moji.com
+*.api.weibo.*
 *.beacon.qq.com
 *.bilibili.com
 *.cainiao.com
@@ -22,6 +23,7 @@
 *.feng.com
 *.fuliapps.com
 *.gamersky.com
+*.googlevideo.com
 *.hitv.com
 *.i18n-pglstatp.com
 *.iqiyi.com
@@ -51,6 +53,7 @@
 *.townmalls.cn
 *.tslt.xyz
 *.ubixioe.com
+*.uve.weibo.com
 *.v2ex.com
 *.video.qq.com
 *.weibo.cn
@@ -58,7 +61,9 @@
 *.weilai555.com
 *.xiangjiaoapps.com
 *.xiangxiangapps.com
+*.xima*.*
 *.ximalaya.com
+*.xmcdn.*
 *.xmcimg.com
 *.you.163.com
 *.youth.cn
@@ -69,6 +74,7 @@
 *mangaapi.manhuaren.*
 *spclient.spotify.com
 -i.vip.iqiyi.com
+-redirector*.googlevideo.com
 101.201.175.228
 101.201.62.20
 101.201.62.26
@@ -76,8 +82,11 @@
 103.37.155.60
 103.91.210.141
 110.43.90.61
+112.124.203.116
 113.96.156.178
 118.178.214.118
+118.31.123.175
+118.31.125.171
 119.29.29
 119.29.29.98
 124.250.48.3
@@ -94,6 +103,8 @@
 42.187.199.248
 47.100.65.202
 47.110.187.87
+47.57.181.112
+47.57.182.96
 47.95.49.75
 4gimg.map.qq.com
 4thdimension.top
@@ -280,6 +291,7 @@ api.ulife.group
 api.vistopia.com.cn
 api.wallstreetcn.com
 api.weather.com
+api.weibo.*
 api.weibo.c
 api.weibo.cn
 api.wfdata.club
@@ -402,6 +414,7 @@ bodianimgcdn.kuwo.cn
 bohe.sfo-tx-shanghai-01.saas.sensorsdata.cn
 book.img.ireader.com
 booking.bestwehotel.com
+boot.biz.weibo.com
 bootpreload.uve.weibo.com
 bootrealtime.uve.weibo.com
 bp-api.bestv.cn
@@ -844,6 +857,7 @@ mapi.mafengwo.cn
 mapi.sfbest.com
 mapi.sichuanair.com
 mapi.txcmapp.com
+mapi.weibo.*
 mapi.xiaotucc.com
 mapiweb.babytree.com
 marketappapi.biyao.com
@@ -934,6 +948,7 @@ nebula.kuaishou.com
 nelo2-col.linecorp.com
 new-app-api.ylyk.com
 new.vip.weibo.c
+new.vip.weibo.cn
 newclient.map.baidu.com
 news.ssp.qq.com
 newsapi.sina.cn
@@ -1074,6 +1089,7 @@ rtm.fcbox.com
 s-api.smzdm.com
 s.go.sohu.com
 s.jiediankeji.com
+s.youtube.com
 s1.api.tv.itc.cn
 s3plus.meituan.net
 sa*.tuisong.baidu.com
@@ -1236,6 +1252,7 @@ webchatapp.fcbox.com
 wechat-api.i-xiaoma.com.cn
 wechat.tf.cn
 weibo.com
+weibointl.api.weibo.c
 weibointl.api.weibo.cn
 weixin110.qq.com
 wemallh5.usmile.com
@@ -1293,6 +1310,7 @@ www.xiaohongshu.com
 www.xiaoxiongmeishu.com
 www.yingwangtech.net
 www.ymm56.com
+www.youtube.com
 www.zhihu.com
 www.zybang.com
 www1.elecfans.com

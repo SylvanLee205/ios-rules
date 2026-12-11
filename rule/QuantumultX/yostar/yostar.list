@@ -1,0 +1,12 @@
+# NAME: yostar
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,stargazer-games.com,Proxy
+HOST-SUFFIX,stellasora.global,Proxy
+HOST-SUFFIX,stellasora.jp,Proxy
+HOST-SUFFIX,yo-star.com,Proxy
+HOST-SUFFIX,yostar-pictures.co.jp,Proxy
+HOST-SUFFIX,yostar.co.jp,Proxy
+HOST-SUFFIX,yostar.net,Proxy
+HOST-SUFFIX,yostarplat.com,Proxy

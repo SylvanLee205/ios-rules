@@ -1,0 +1,18 @@
+# NAME: citic
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,cfc108.com,Proxy
+HOST-SUFFIX,chinaamc.com,Proxy
+HOST-SUFFIX,citic,Proxy
+HOST-SUFFIX,citic-prudential.com.cn,Proxy
+HOST-SUFFIX,citicbank.com,Proxy
+HOST-SUFFIX,citiccapital.com,Proxy
+HOST-SUFFIX,citiciam.com,Proxy
+HOST-SUFFIX,citicifh.com,Proxy
+HOST-SUFFIX,citicprufunds.com.cn,Proxy
+HOST-SUFFIX,citicsf.com,Proxy
+HOST-SUFFIX,clsa.com,Proxy
+HOST-SUFFIX,csc108.com,Proxy
+HOST-SUFFIX,ecitic.com,Proxy
+HOST-SUFFIX,xn--fiq64b,Proxy

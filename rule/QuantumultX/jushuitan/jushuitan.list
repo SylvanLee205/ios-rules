@@ -1,0 +1,28 @@
+# NAME: jushuitan
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,315dian.com,Proxy
+HOST-SUFFIX,doucang.cn,Proxy
+HOST-SUFFIX,doucang.com,Proxy
+HOST-SUFFIX,drp321.com,Proxy
+HOST-SUFFIX,erp.cn,Proxy
+HOST-SUFFIX,erp321.cn,Proxy
+HOST-SUFFIX,erp321.com,Proxy
+HOST-SUFFIX,erp321.net,Proxy
+HOST-SUFFIX,jsterp.cn,Proxy
+HOST-SUFFIX,jugongdan.com,Proxy
+HOST-SUFFIX,jushuitan-inc.com,Proxy
+HOST-SUFFIX,jushuitan.cn,Proxy
+HOST-SUFFIX,jushuitan.com,Proxy
+HOST-SUFFIX,jushuitan.net,Proxy
+HOST-SUFFIX,juxieyun.com,Proxy
+HOST-SUFFIX,scm121.cn,Proxy
+HOST-SUFFIX,scm121.com,Proxy
+HOST-SUFFIX,shopss.com,Proxy
+HOST-SUFFIX,shuiyaohuo.cn,Proxy
+HOST-SUFFIX,shuiyaohuo.com,Proxy
+HOST-SUFFIX,surerp.cn,Proxy
+HOST-SUFFIX,surerp.com,Proxy
+HOST-SUFFIX,sursung.cn,Proxy
+HOST-SUFFIX,sursung.com,Proxy

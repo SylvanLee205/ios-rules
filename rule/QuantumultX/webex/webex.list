@@ -1,0 +1,19 @@
+# NAME: webex
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,webex.ca,Proxy
+HOST-SUFFIX,webex.co.in,Proxy
+HOST-SUFFIX,webex.co.it,Proxy
+HOST-SUFFIX,webex.co.jp,Proxy
+HOST-SUFFIX,webex.co.kr,Proxy
+HOST-SUFFIX,webex.co.nz,Proxy
+HOST-SUFFIX,webex.co.uk,Proxy
+HOST-SUFFIX,webex.com,Proxy
+HOST-SUFFIX,webex.com.au,Proxy
+HOST-SUFFIX,webex.com.br,Proxy
+HOST-SUFFIX,webex.com.hk,Proxy
+HOST-SUFFIX,webex.com.mx,Proxy
+HOST-SUFFIX,webex.de,Proxy
+HOST-SUFFIX,webex.es,Proxy
+HOST-SUFFIX,webex.fr,Proxy

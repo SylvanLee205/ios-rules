@@ -1,0 +1,9 @@
+# NAME: redotpay
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,pod-15-sunco-ws.zendesk.com,Proxy
+HOST-SUFFIX,redotpay.com,Proxy
+HOST-SUFFIX,redotpay.zendesk.com,Proxy
+HOST-SUFFIX,rp-static-apne1.s3.ap-northeast-1.amazonaws.com,Proxy
+HOST-SUFFIX,xhpjc6-cdn-settings.appsflyersdk.com,Proxy

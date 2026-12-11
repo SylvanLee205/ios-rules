@@ -1,0 +1,9 @@
+# NAME: dyna
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,dynacw.co.jp,Proxy
+HOST-SUFFIX,dynacw.com,Proxy
+HOST-SUFFIX,dynacw.com.cn,Proxy
+HOST-SUFFIX,dynacw.com.hk,Proxy
+HOST-SUFFIX,dynacw.com.tw,Proxy

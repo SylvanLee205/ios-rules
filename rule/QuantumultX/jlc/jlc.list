@@ -1,0 +1,47 @@
+# NAME: jlc
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,fa-part.com,Proxy
+HOST-SUFFIX,forface3d.com,Proxy
+HOST-SUFFIX,jlc-3dp.cn,Proxy
+HOST-SUFFIX,jlc-3dp.com,Proxy
+HOST-SUFFIX,jlc-bbs.com,Proxy
+HOST-SUFFIX,jlc-cad.com,Proxy
+HOST-SUFFIX,jlc-cam.com,Proxy
+HOST-SUFFIX,jlc-cnc.com,Proxy
+HOST-SUFFIX,jlc-dfm.com,Proxy
+HOST-SUFFIX,jlc-drm.com,Proxy
+HOST-SUFFIX,jlc-ecad.com,Proxy
+HOST-SUFFIX,jlc-erp.com,Proxy
+HOST-SUFFIX,jlc-fpc.com,Proxy
+HOST-SUFFIX,jlc-gw.com,Proxy
+HOST-SUFFIX,jlc-jh.com,Proxy
+HOST-SUFFIX,jlc-layout.com,Proxy
+HOST-SUFFIX,jlc-pcb.com,Proxy
+HOST-SUFFIX,jlc-smt.com,Proxy
+HOST-SUFFIX,jlc-zh.com,Proxy
+HOST-SUFFIX,jlc.com,Proxy
+HOST-SUFFIX,jlc3dp.cn,Proxy
+HOST-SUFFIX,jlccad.com,Proxy
+HOST-SUFFIX,jlccam.com,Proxy
+HOST-SUFFIX,jlccnc.com,Proxy
+HOST-SUFFIX,jlcdfm.com,Proxy
+HOST-SUFFIX,jlcecad.com,Proxy
+HOST-SUFFIX,jlceda.cn,Proxy
+HOST-SUFFIX,jlceda.com,Proxy
+HOST-SUFFIX,jlcerp.com,Proxy
+HOST-SUFFIX,jlcfa.com,Proxy
+HOST-SUFFIX,jlcgroup.cn,Proxy
+HOST-SUFFIX,jlcops.com,Proxy
+HOST-SUFFIX,jlcsj.com,Proxy
+HOST-SUFFIX,jlcsmt.com,Proxy
+HOST-SUFFIX,lceda.cn,Proxy
+HOST-SUFFIX,lckfb.com,Proxy
+HOST-SUFFIX,oshwhub.com,Proxy
+HOST-SUFFIX,sanweihou.com,Proxy
+HOST-SUFFIX,sz-jlc.com,Proxy
+HOST-SUFFIX,szjlc.cn,Proxy
+HOST-SUFFIX,szlcsc.com,Proxy
+HOST-SUFFIX,zs-jlc.com,Proxy
+HOST-SUFFIX,zxhgroup.com,Proxy
