@@ -220,13 +220,12 @@ h1 .amber{color:var(--amber)}
 .card:hover{border-color:#e8cf9c;background:var(--panel2);
  transform:translateY(-1px);box-shadow:0 8px 22px rgba(180,130,50,.13)}
 .card .top{display:flex;align-items:center;gap:8px;min-height:24px}
-.avatar{position:relative}
-.avatar-letter{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
-.avatar img{position:relative;z-index:1;width:100%;height:100%;object-fit:contain;border-radius:11px;background:#fff}
-.avatar{flex:none;overflow:hidden;width:38px;height:38px;border-radius:11px;
+.avatar{position:relative;overflow:hidden;flex:none;width:38px;height:38px;border-radius:11px;
  display:flex;align-items:center;justify-content:center;
  font-size:17px;font-weight:750;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.18)}
 .card .top .name{flex:1;min-width:0}
+.avatar-letter{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.avatar img{position:relative;z-index:1;width:100%;height:100%;object-fit:contain;border-radius:11px;background:#fff}
 .name{font-size:16.5px;font-weight:650;word-break:break-all}
 .badge{flex:none;font-size:11px;padding:2px 8px;border-radius:999px;
  background:var(--soft);color:#a07c3f}
@@ -332,6 +331,58 @@ function avatar(s){
   esc(s.domain)+'" src="https://icons.duckduckgo.com/ip3/'+
   esc(s.domain)+'.ico">'+
   '<span class="avatar-letter">'+letter+"</span></span>"}
+function btns(f){
+ return '<div class="btns">'+
+  '<button data-url="'+esc(RAW+f.path)+'">复制 raw 直链</button>'+
+  '<button data-url="'+esc(CDN+f.path)+'">复制 jsDelivr 直链</button>'+
+  "</div>"}
+function render(){
+ const rows=filtered();
+ $("meta").textContent=platform+" 共 "+rows.length+" 个服务"+
+  (query?" · 搜索「"+query+"」":"");
+ const html=rows.slice(0,shown).map(s=>{
+  const total=s.files.reduce((a,f)=>a+f.rules,0);
+  const first=s.files[0];
+  const rest=s.files.slice(1).map(f=>
+   '<div class="file"><div class="fname">'+esc(f.path)+" · "+f.rules+
+   " 条</div>"+btns(f)+"</div>").join("");
+  return '<div class="card"><div class="top">'+avatar(s)+'<span class="name">'+
+   esc(s.name)+"</span>"+
+   (s.extra?'<span class="badge extra">Extra</span>':
+    '<span class="badge">常用</span>')+
+   '</div><div class="info">'+total+" 条规则"+
+   (s.files.length>1?" · "+s.files.length+" 个文件":"")+"</div>"+
+   btns(first)+
+   (rest?'<button class="toggle">展开其余 '+(s.files.length-1)+
+    ' 个文件 ▾</button><div class="morefiles">'+rest+"</div>":"")+
+   "</div>"}).join("");
+ $("list").innerHTML=html||
+  '<div class="empty">没找到「'+esc(query)+'」，换个名字试试。</div>';
+ $("more").hidden=rows.length<=shown;
+ document.querySelectorAll(".toggle").forEach(t=>{
+  t.addEventListener("click",()=>{
+   const card=t.closest(".card");
+   card.classList.toggle("open");
+   t.textContent=card.classList.contains("open")?"收起 ▴":
+    t.textContent.replace("收起 ▴","展开其余文件 ▾")})});
+ document.querySelectorAll(".btns button").forEach(b=>{
+  b.addEventListener("click",async()=>{
+   const label=b.textContent;
+   try{await navigator.clipboard.writeText(b.dataset.url);
+    b.textContent="已复制 ✓";b.classList.add("done")}
+   catch(e){prompt("复制这个链接：",b.dataset.url)}
+   setTimeout(()=>{b.textContent=label;b.classList.remove("done")},
+    1500)})});
+}
+function buildTabs(platforms){
+ $("tabs").innerHTML=platforms.map(p=>{
+  const n=all.filter(s=>s.platform===p).length;
+  return '<button data-p="'+esc(p)+'"'+(p===platform?' class="on"':"")+
+   ">"+esc(p)+'<span class="n">'+n+"</span></button>"}).join("");
+ document.querySelectorAll("#tabs button").forEach(b=>{
+  b.addEventListener("click",()=>{
+   platform=b.dataset.p;shown=PAGE;buildTabs(platforms);render()})});
+}
 $("q").addEventListener("input",e=>{query=e.target.value;shown=PAGE;render()});
 $("more").addEventListener("click",()=>{shown+=PAGE;render()});
 document.querySelectorAll(".hot button").forEach(b=>{
