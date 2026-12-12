@@ -714,7 +714,11 @@ DOMAIN,2mdn.net,no-resolve
 DOMAIN,admob-cn.com,no-resolve
 DOMAIN,adservice.google.com,no-resolve
 DOMAIN,ai.google.dev,no-resolve
+DOMAIN,aicode.clients.google.com,no-resolve
+DOMAIN,aicode.clients6.google.com,no-resolve
+DOMAIN,alkalicore-pa.clients.google.com,no-resolve
 DOMAIN,alkalicore-pa.clients6.google.com,no-resolve
+DOMAIN,alkalimakersuite-pa.clients.google.com,no-resolve
 DOMAIN,alkalimakersuite-pa.clients6.google.com,no-resolve
 DOMAIN,alt1-mtalk.google.com,no-resolve
 DOMAIN,alt2-mtalk.google.com,no-resolve
@@ -728,6 +732,7 @@ DOMAIN,analytics.google.com,no-resolve
 DOMAIN,android.googlesource.com,no-resolve
 DOMAIN,antigravity-pa.googleapis.com,no-resolve
 DOMAIN,antigravity.googleapis.com,no-resolve
+DOMAIN,antigravity.static.usercontent.goog,no-resolve
 DOMAIN,app-analytics-services.com,no-resolve
 DOMAIN,app-measurement-cn.com,no-resolve
 DOMAIN,app-measurement.com,no-resolve
@@ -939,6 +944,7 @@ DOMAIN,tools.google.com,no-resolve
 DOMAIN,update.crashlytics.com,no-resolve
 DOMAIN,update.googleapis.com,no-resolve
 DOMAIN,wear.googleapis.com,no-resolve
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com,no-resolve
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com,no-resolve
 DOMAIN,www-google-analytics.l.google.com,no-resolve
 DOMAIN,www-googletagmanager.l.google.com,no-resolve
@@ -961,6 +967,7 @@ DOMAIN-SUFFIX,analytics-alv.google.com,no-resolve
 DOMAIN-SUFFIX,android,no-resolve
 DOMAIN-SUFFIX,antigravity-unleash.goog,no-resolve
 DOMAIN-SUFFIX,antigravity.google,no-resolve
+DOMAIN-SUFFIX,antigravity.google.com,no-resolve
 DOMAIN-SUFFIX,app-ads-services.com,no-resolve
 DOMAIN-SUFFIX,app-analytics-services-att.com,no-resolve
 DOMAIN-SUFFIX,bard.google.com,no-resolve

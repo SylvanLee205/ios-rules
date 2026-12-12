@@ -24,7 +24,7 @@ upstream ddgksf2013-Profile: shallow clone ok
 upstream v2fly: shallow clone ok
 upstream ddranic: shallow clone ok
 ddgksf2013.top: 5 file(s) fetched
-freshness: 364 matched services, 32114 new domains merged, 1050 new services (14129 domains), ddgksf2013.top: 3 lists, 2041 domains
+freshness: 370 matched services, 39667 new domains merged, 1045 new services (13955 domains), ddgksf2013.top: 3 lists, 2041 domains
 AdBlock: 109911 unique rules -> 6 platforms
 custom: 1 file(s) merged verbatim: ['Example.list']
 scripts: fmz200=146 ddgksf2013=111 third-party=108 excluded-secrets=1 failed=8

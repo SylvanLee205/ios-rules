@@ -3,10 +3,15 @@
 # REPO: https://github.com/v2fly/domain-list-community
 # NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
 HOST,ai.google.dev,Proxy
+HOST,aicode.clients.google.com,Proxy
+HOST,aicode.clients6.google.com,Proxy
+HOST,alkalicore-pa.clients.google.com,Proxy
 HOST,alkalicore-pa.clients6.google.com,Proxy
+HOST,alkalimakersuite-pa.clients.google.com,Proxy
 HOST,alkalimakersuite-pa.clients6.google.com,Proxy
 HOST,antigravity-pa.googleapis.com,Proxy
 HOST,antigravity.googleapis.com,Proxy
+HOST,antigravity.static.usercontent.goog,Proxy
 HOST,appsgenaiserver-pa.clients.google.com,Proxy
 HOST,appsgenaiserver-pa.clients6.google.com,Proxy
 HOST,appsgenaiserver-pa.googleapis.com,Proxy
@@ -17,6 +22,7 @@ HOST,geminiweb-pa.clients.google.com,Proxy
 HOST,geminiweb-pa.clients6.google.com,Proxy
 HOST,notebooklm-pa.googleapis.com,Proxy
 HOST,notebooklm.googleapis.com,Proxy
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,Proxy
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,Proxy
 HOST-SUFFIX,ai.studio,Proxy
 HOST-SUFFIX,aicode.googleapis.com,Proxy
@@ -25,6 +31,7 @@ HOST-SUFFIX,aisandbox-pa.googleapis.com,Proxy
 HOST-SUFFIX,aistudio.google.com,Proxy
 HOST-SUFFIX,antigravity-unleash.goog,Proxy
 HOST-SUFFIX,antigravity.google,Proxy
+HOST-SUFFIX,antigravity.google.com,Proxy
 HOST-SUFFIX,bard.google.com,Proxy
 HOST-SUFFIX,deepmind.com,Proxy
 HOST-SUFFIX,deepmind.google,Proxy

@@ -3,13 +3,18 @@
 # REPO: https://github.com/v2fly/domain-list-community
 # NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
 HOST,ai.google.dev,Proxy
+HOST,aicode.clients.google.com,Proxy
+HOST,aicode.clients6.google.com,Proxy
+HOST,alkalicore-pa.clients.google.com,Proxy
 HOST,alkalicore-pa.clients6.google.com,Proxy
+HOST,alkalimakersuite-pa.clients.google.com,Proxy
 HOST,alkalimakersuite-pa.clients6.google.com,Proxy
 HOST,alt7-mtalk.google.com,Proxy
 HOST,alt8-mtalk.google.com,Proxy
 HOST,android.googlesource.com,Proxy
 HOST,antigravity-pa.googleapis.com,Proxy
 HOST,antigravity.googleapis.com,Proxy
+HOST,antigravity.static.usercontent.goog,Proxy
 HOST,appsgenaiserver-pa.clients.google.com,Proxy
 HOST,appsgenaiserver-pa.clients6.google.com,Proxy
 HOST,appsgenaiserver-pa.googleapis.com,Proxy
@@ -115,6 +120,7 @@ HOST,scholar.google.si,Proxy
 HOST,scholar.google.sk,Proxy
 HOST,scholar.googleusercontent.com,Proxy
 HOST,scholar.l.google.com,Proxy
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,Proxy
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,Proxy
 HOST,yt3.googleusercontent.com,Proxy
 HOST-SUFFIX,0emm.com,Proxy
@@ -136,6 +142,7 @@ HOST-SUFFIX,androidify.com,Proxy
 HOST-SUFFIX,angulardart.org,Proxy
 HOST-SUFFIX,antigravity-unleash.goog,Proxy
 HOST-SUFFIX,antigravity.google,Proxy
+HOST-SUFFIX,antigravity.google.com,Proxy
 HOST-SUFFIX,api.ai,Proxy
 HOST-SUFFIX,apigee.com,Proxy
 HOST-SUFFIX,appbridge.ca,Proxy
