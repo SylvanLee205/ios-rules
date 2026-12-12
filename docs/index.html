@@ -4,65 +4,144 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ios-rules 分流规则搜索</title>
+<meta name="description" content="自有 iOS 分流规则库：QuantumultX / Surge / Clash / Loon / Shadowrocket / AdGuard，每日多源合并更新，搜索服务名复制订阅直链。">
 <style>
-:root{color-scheme:dark}
+:root{color-scheme:dark;--bg:#0d1014;--panel:#161b21;--panel2:#1c222b;
+ --line:#262e39;--text:#eef1f5;--muted:#98a3b2;--amber:#f2a93b;
+ --amber2:#ffc25e}
 *{box-sizing:border-box}
-body{margin:0;background:#111418;color:#e6e9ee;
- font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
-header{padding:20px 16px 8px;max-width:960px;margin:0 auto}
-h1{font-size:22px;margin:0 0 4px}
-.sub{color:#9aa4b2;font-size:13px;margin:0 0 14px}
-.sub a{color:#f2a93b;text-decoration:none}
-#q{width:100%;padding:12px 14px;font-size:16px;border-radius:10px;
- border:1px solid #2c333d;background:#1a1f26;color:#e6e9ee;outline:none}
-#q:focus{border-color:#f2a93b}
-.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
-.tabs button{padding:6px 14px;border-radius:999px;border:1px solid #2c333d;
- background:#1a1f26;color:#c8d0da;font-size:14px;cursor:pointer}
-.tabs button.on{background:#f2a93b;border-color:#f2a93b;color:#191204;
- font-weight:600}
-#meta{color:#9aa4b2;font-size:13px;margin:8px 0}
-main{max-width:960px;margin:0 auto;padding:0 16px 40px}
-.card{background:#1a1f26;border:1px solid #262d37;border-radius:12px;
- padding:12px 14px;margin:10px 0;cursor:pointer}
-.card:hover{border-color:#3a434f}
-.name{font-size:16px;font-weight:600;word-break:break-all}
-.badge{display:inline-block;font-size:11px;padding:1px 7px;border-radius:999px;
- background:#2c333d;color:#c8d0da;margin-left:8px;vertical-align:2px}
-.badge.extra{background:#3d2f14;color:#f2c14e}
-.info{color:#9aa4b2;font-size:13px;margin-top:3px}
-.files{display:none;margin-top:10px;border-top:1px solid #262d37;
- padding-top:10px;cursor:default}
-.card.open .files{display:block}
-.file{margin:8px 0}
-.fname{font-size:13px;color:#c8d0da;word-break:break-all}
-.btns{display:flex;gap:8px;margin-top:5px;flex-wrap:wrap}
-.btns button{padding:5px 12px;border-radius:8px;border:1px solid #2c333d;
- background:#232a33;color:#e6e9ee;font-size:13px;cursor:pointer}
-.btns button:active{background:#f2a93b;color:#191204}
-#more{display:block;margin:18px auto;padding:10px 28px;border-radius:10px;
- border:1px solid #2c333d;background:#1a1f26;color:#e6e9ee;font-size:15px;
- cursor:pointer}
-footer{max-width:960px;margin:0 auto;padding:0 16px 30px;color:#9aa4b2;
- font-size:13px}
-footer a{color:#f2a93b;text-decoration:none}
+body{margin:0;background:var(--bg);color:var(--text);
+ font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",
+ "Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--amber);text-decoration:none}
+a:hover{text-decoration:underline}
+.hero{position:relative;overflow:hidden;padding:56px 20px 34px;
+ text-align:center;
+ background:radial-gradient(720px 300px at 50% -90px,
+ rgba(242,169,59,.22),transparent 65%),
+ linear-gradient(180deg,#131820,#0d1014)}
+.logo{width:54px;height:54px;margin:0 auto 16px;border-radius:15px;
+ background:linear-gradient(140deg,var(--amber2),#e07b1f);
+ display:flex;align-items:center;justify-content:center;
+ font-size:27px;font-weight:800;color:#241300;
+ box-shadow:0 10px 30px rgba(242,169,59,.35)}
+h1{font-size:36px;margin:0;letter-spacing:.5px}
+h1 .amber{color:var(--amber)}
+.tagline{color:var(--muted);font-size:15px;margin:10px auto 0;
+ max-width:560px;line-height:1.65}
+.stats{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;
+ margin:22px 0 4px}
+.stat{background:rgba(255,255,255,.04);border:1px solid var(--line);
+ border-radius:12px;padding:9px 18px;min-width:104px}
+.stat b{display:block;font-size:19px;color:var(--amber2)}
+.stat span{font-size:12px;color:var(--muted)}
+.searchwrap{max-width:680px;margin:26px auto 0;position:relative}
+.searchwrap svg{position:absolute;left:18px;top:50%;
+ transform:translateY(-50%);opacity:.55}
+#q{width:100%;padding:17px 20px 17px 50px;font-size:17px;
+ border-radius:999px;border:1px solid #333d4a;background:#171d25;
+ color:var(--text);outline:none;box-shadow:0 12px 34px rgba(0,0,0,.4)}
+#q:focus{border-color:var(--amber);
+ box-shadow:0 0 0 3px rgba(242,169,59,.22),0 12px 34px rgba(0,0,0,.4)}
+.hot{margin:15px auto 0;color:var(--muted);font-size:13px}
+.hot button{margin:0 3px;padding:4px 12px;border-radius:999px;
+ border:1px solid var(--line);background:transparent;color:#c9d2dd;
+ font-size:13px;cursor:pointer}
+.hot button:hover{border-color:var(--amber);color:var(--amber2)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;
+ margin:30px 0 6px}
+.tabs button{padding:8px 18px;border-radius:999px;
+ border:1px solid var(--line);background:var(--panel);
+ color:#c9d2dd;font-size:14.5px;cursor:pointer;transition:.15s}
+.tabs button:hover{border-color:#3d4856}
+.tabs button.on{background:var(--amber);border-color:var(--amber);
+ color:#241300;font-weight:700}
+.tabs button .n{opacity:.65;font-size:12px;margin-left:5px}
+#meta{color:var(--muted);font-size:13.5px;text-align:center;
+ margin:14px 0 4px}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));
+ gap:13px;padding:14px 0 8px}
+.card{background:var(--panel);border:1px solid var(--line);
+ border-radius:15px;padding:16px 17px 14px;transition:.15s}
+.card:hover{border-color:#3a4554;background:var(--panel2);
+ transform:translateY(-1px)}
+.card .top{display:flex;align-items:center;gap:8px;min-height:24px}
+.name{font-size:16.5px;font-weight:650;word-break:break-all}
+.badge{flex:none;font-size:11px;padding:2px 8px;border-radius:999px;
+ background:#27303c;color:#aeb9c6}
+.badge.extra{background:rgba(242,169,59,.16);color:var(--amber2)}
+.info{color:var(--muted);font-size:13px;margin-top:6px}
+.btns{display:flex;gap:8px;margin-top:13px;flex-wrap:wrap}
+.btns button{flex:1;padding:8px 6px;border-radius:9px;
+ border:1px solid #303a47;background:#202833;color:var(--text);
+ font-size:13px;cursor:pointer;white-space:nowrap;transition:.15s}
+.btns button:hover{border-color:var(--amber);color:var(--amber2)}
+.btns button.done{background:var(--amber);border-color:var(--amber);
+ color:#241300;font-weight:700}
+.morefiles{margin-top:11px;border-top:1px dashed var(--line);
+ padding-top:11px;display:none}
+.card.open .morefiles{display:block}
+.file{margin:9px 0}
+.fname{font-size:12.5px;color:#c9d2dd;word-break:break-all}
+.toggle{margin-top:11px;background:none;border:none;color:var(--muted);
+ font-size:13px;cursor:pointer;padding:0}
+.toggle:hover{color:var(--amber2)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);
+ padding:52px 0;font-size:15px}
+#more{display:block;margin:20px auto 6px;padding:11px 34px;
+ border-radius:999px;border:1px solid var(--line);
+ background:var(--panel);color:var(--text);font-size:15px;cursor:pointer}
+#more:hover{border-color:var(--amber);color:var(--amber2)}
+footer{max-width:1040px;margin:34px auto 0;padding:22px 18px 40px;
+ border-top:1px solid var(--line);color:var(--muted);
+ font-size:13.5px;line-height:1.8}
+@media(max-width:560px){h1{font-size:29px}.hero{padding-top:40px}
+ #list{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header>
-<h1>ios-rules 分流规则</h1>
-<p class="sub">自有规则库：bm7 底子 + v2fly 等多源每日合并。
-仓库：<a href="https://github.com/mingforge/ios-rules">mingforge/ios-rules</a></p>
-<input id="q" type="search" placeholder="搜服务名，如 Netflix、OpenAI、Telegram…"
- autocomplete="off">
-<div class="tabs" id="tabs"></div>
-<div id="meta">加载中…</div>
-</header>
-<main id="list"></main>
-<button id="more" hidden>显示更多</button>
-<footer>主目录为常用服务（与 blackmatrix7 相同的平铺找法）；
-标「Extra」的是 v2fly 长尾服务，放在 rule/Extra/ 分层里，
-订阅直链一样可用。点卡片展开文件，复制 raw 或 jsDelivr 直链订阅。</footer>
+<div class="hero">
+ <div class="logo">iR</div>
+ <h1>ios<span class="amber">-</span>rules</h1>
+ <p class="tagline">自有 iOS 分流规则库 · bm7 底子 + v2fly 等多源每日合并<br>
+ 搜服务名，复制订阅直链，粘进客户端就能用</p>
+ <div class="stats">
+  <div class="stat"><b id="st-services">…</b><span>服务总数</span></div>
+  <div class="stat"><b>6</b><span>客户端</span></div>
+  <div class="stat"><b>每日</b><span>自动更新</span></div>
+ </div>
+ <div class="searchwrap">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+   stroke="#eef1f5" stroke-width="2.4" stroke-linecap="round">
+   <circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+  <input id="q" type="search" placeholder="搜索服务，如 Netflix、OpenAI、Telegram…"
+   autocomplete="off" autofocus>
+ </div>
+ <div class="hot">热门：
+  <button data-k="Netflix">Netflix</button>
+  <button data-k="YouTube">YouTube</button>
+  <button data-k="Telegram">Telegram</button>
+  <button data-k="OpenAI">OpenAI</button>
+  <button data-k="Spotify">Spotify</button>
+  <button data-k="Disney">Disney+</button>
+  <button data-k="Apple">Apple</button>
+  <button data-k="Google">Google</button>
+ </div>
+</div>
+<div class="wrap">
+ <div class="tabs" id="tabs"></div>
+ <div id="meta">加载中…</div>
+ <main id="list"></main>
+ <button id="more" hidden>显示更多</button>
+</div>
+<footer>
+ 主目录为常用服务，与 blackmatrix7 相同的平铺找法；
+ 标「Extra」的是 v2fly 长尾服务，放在 rule/Extra/ 分层里，
+ 订阅直链一样可用。raw 直链为 GitHub 原始地址，
+ jsDelivr 直链为 CDN 镜像，国内打开更稳，任选其一。
+ 仓库：<a href="https://github.com/mingforge/ios-rules">github.com/mingforge/ios-rules</a>
+</footer>
 <script>
 "use strict";
 const RAW="https://raw.githubusercontent.com/mingforge/ios-rules/main/", CDN="https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main/";
@@ -73,53 +152,78 @@ function esc(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",
  ">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function filtered(){
  const q=query.trim().toLowerCase();
- return all.filter(s=>s.platform===platform &&
+ const rows=all.filter(s=>s.platform===platform &&
   (!q||s.name.toLowerCase().includes(q)));
+ if(q)rows.sort((a,b)=>{
+  const an=a.name.toLowerCase(),bn=b.name.toLowerCase();
+  const as=an.startsWith(q)?0:1,bs=bn.startsWith(q)?0:1;
+  return as-bs||an.length-bn.length||an.localeCompare(bn)});
+ return rows;
 }
+function btns(f){
+ return '<div class="btns">'+
+  '<button data-url="'+esc(RAW+f.path)+'">复制 raw 直链</button>'+
+  '<button data-url="'+esc(CDN+f.path)+'">复制 jsDelivr 直链</button>'+
+  "</div>"}
 function render(){
  const rows=filtered();
  $("meta").textContent=platform+" 共 "+rows.length+" 个服务"+
-  (query?"（搜索「"+query+"」）":"");
+  (query?" · 搜索「"+query+"」":"");
  const html=rows.slice(0,shown).map(s=>{
   const total=s.files.reduce((a,f)=>a+f.rules,0);
-  const files=s.files.map(f=>{
-   const fname=f.path.split("/").pop();
-   return '<div class="file"><div class="fname">'+esc(f.path)+
-    " · "+f.rules+' 条</div><div class="btns">'+
-    '<button data-url="'+esc(RAW+f.path)+'">复制 raw 直链</button>'+
-    '<button data-url="'+esc(CDN+f.path)+'">复制 jsDelivr 直链</button>'+
-    "</div></div>"}).join("");
-  return '<div class="card"><div class="name">'+esc(s.name)+
-   (s.extra?'<span class="badge extra">Extra</span>':"")+
-   '</div><div class="info">'+s.files.length+" 个文件 · 共 "+total+
-   ' 条规则</div><div class="files">'+files+"</div></div>"}).join("");
- $("list").innerHTML=html||'<p class="info">没找到，换个名字试试。</p>';
+  const first=s.files[0];
+  const rest=s.files.slice(1).map(f=>
+   '<div class="file"><div class="fname">'+esc(f.path)+" · "+f.rules+
+   " 条</div>"+btns(f)+"</div>").join("");
+  return '<div class="card"><div class="top"><span class="name">'+
+   esc(s.name)+"</span>"+
+   (s.extra?'<span class="badge extra">Extra</span>':
+    '<span class="badge">常用</span>')+
+   '</div><div class="info">'+total+" 条规则"+
+   (s.files.length>1?" · "+s.files.length+" 个文件":"")+"</div>"+
+   btns(first)+
+   (rest?'<button class="toggle">展开其余 '+(s.files.length-1)+
+    ' 个文件 ▾</button><div class="morefiles">'+rest+"</div>":"")+
+   "</div>"}).join("");
+ $("list").innerHTML=html||
+  '<div class="empty">没找到「'+esc(query)+'」，换个名字试试。</div>';
  $("more").hidden=rows.length<=shown;
- document.querySelectorAll(".card").forEach(c=>{
-  c.addEventListener("click",e=>{
-   if(e.target.tagName==="BUTTON")return;
-   c.classList.toggle("open")})});
+ document.querySelectorAll(".toggle").forEach(t=>{
+  t.addEventListener("click",()=>{
+   const card=t.closest(".card");
+   card.classList.toggle("open");
+   t.textContent=card.classList.contains("open")?"收起 ▴":
+    t.textContent.replace("收起 ▴","展开其余文件 ▾")})});
  document.querySelectorAll(".btns button").forEach(b=>{
   b.addEventListener("click",async()=>{
+   const label=b.textContent;
    try{await navigator.clipboard.writeText(b.dataset.url);
-    b.textContent="已复制 ✓"}
+    b.textContent="已复制 ✓";b.classList.add("done")}
    catch(e){prompt("复制这个链接：",b.dataset.url)}
-   setTimeout(()=>{b.textContent=b.textContent.replace("已复制 ✓",
-    b.dataset.url.startsWith(CDN)?"复制 jsDelivr 直链":"复制 raw 直链")},
+   setTimeout(()=>{b.textContent=label;b.classList.remove("done")},
     1500)})});
 }
 function buildTabs(platforms){
- $("tabs").innerHTML=platforms.map(p=>
-  '<button data-p="'+esc(p)+'"'+(p===platform?' class="on"':"")+">"+
-  esc(p)+"</button>").join("");
+ $("tabs").innerHTML=platforms.map(p=>{
+  const n=all.filter(s=>s.platform===p).length;
+  return '<button data-p="'+esc(p)+'"'+(p===platform?' class="on"':"")+
+   ">"+esc(p)+'<span class="n">'+n+"</span></button>"}).join("");
  document.querySelectorAll("#tabs button").forEach(b=>{
   b.addEventListener("click",()=>{
    platform=b.dataset.p;shown=PAGE;buildTabs(platforms);render()})});
 }
 $("q").addEventListener("input",e=>{query=e.target.value;shown=PAGE;render()});
 $("more").addEventListener("click",()=>{shown+=PAGE;render()});
+document.querySelectorAll(".hot button").forEach(b=>{
+ b.addEventListener("click",()=>{
+  $("q").value=b.dataset.k;query=b.dataset.k;shown=PAGE;render();
+  window.scrollTo({top:document.querySelector(".tabs").offsetTop-20,
+   behavior:"smooth"})})});
 fetch("index.json").then(r=>r.json()).then(d=>{
- all=d.services;buildTabs(d.platforms);render();
+ all=d.services;
+ const names=new Set(all.map(s=>s.name.toLowerCase()));
+ $("st-services").textContent=names.size.toLocaleString();
+ buildTabs(d.platforms);render();
 }).catch(()=>{$("meta").textContent="索引加载失败，请刷新重试。"});
 </script>
 </body>
