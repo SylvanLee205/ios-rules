@@ -257,10 +257,57 @@ footer{max-width:1040px;margin:34px auto 0;padding:22px 18px 40px;
  font-size:13.5px;line-height:1.8}
 @media(max-width:560px){h1{font-size:29px}.hero{padding-top:40px}
  #list{grid-template-columns:1fr}}
+
+@media(prefers-color-scheme:dark){
+:root:not([data-theme="light"]){color-scheme:dark;--bg:#14110d;
+ --panel:#201b15;--panel2:#27211a;--line:#38301f;--text:#f0e8da;
+ --muted:#a89a82;--amber:#f2a93b;--amber2:#ffc25e;--soft:#332a1a}
+:root:not([data-theme="light"]) .hero{
+ background:radial-gradient(760px 320px at 50% -100px,
+ rgba(242,169,59,.24),transparent 65%),
+ linear-gradient(180deg,#211a11,#14110d)}
+:root:not([data-theme="light"]) h1{color:#f5ecdc}
+:root:not([data-theme="light"]) .stat{background:rgba(255,255,255,.05)}
+:root:not([data-theme="light"]) #q{background:#211c15;
+ border-color:#453a26;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+:root:not([data-theme="light"]) #q::placeholder{color:#7d7059}
+:root:not([data-theme="light"]) .hot button{background:rgba(255,255,255,.05);
+ color:#cbbfa5}
+:root:not([data-theme="light"]) .tabs button{color:#cbbfa5;
+ box-shadow:none}
+:root:not([data-theme="light"]) .card{box-shadow:0 3px 14px rgba(0,0,0,.3)}
+:root:not([data-theme="light"]) .btns button{background:#2a2318;
+ border-color:#453a26;color:#e5d9c2}
+:root:not([data-theme="light"]) .fname{color:#cbbfa5}
+}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#14110d;
+ --panel:#201b15;--panel2:#27211a;--line:#38301f;--text:#f0e8da;
+ --muted:#a89a82;--amber:#f2a93b;--amber2:#ffc25e;--soft:#332a1a}
+:root[data-theme="dark"] .hero{
+ background:radial-gradient(760px 320px at 50% -100px,
+ rgba(242,169,59,.24),transparent 65%),
+ linear-gradient(180deg,#211a11,#14110d)}
+:root[data-theme="dark"] h1{color:#f5ecdc}
+:root[data-theme="dark"] .stat{background:rgba(255,255,255,.05)}
+:root[data-theme="dark"] #q{background:#211c15;border-color:#453a26;
+ box-shadow:0 12px 30px rgba(0,0,0,.45)}
+:root[data-theme="dark"] #q::placeholder{color:#7d7059}
+:root[data-theme="dark"] .hot button{background:rgba(255,255,255,.05);
+ color:#cbbfa5}
+:root[data-theme="dark"] .tabs button{color:#cbbfa5;box-shadow:none}
+:root[data-theme="dark"] .card{box-shadow:0 3px 14px rgba(0,0,0,.3)}
+:root[data-theme="dark"] .btns button{background:#2a2318;
+ border-color:#453a26;color:#e5d9c2}
+:root[data-theme="dark"] .fname{color:#cbbfa5}
+#theme{position:absolute;top:18px;right:18px;width:42px;height:42px;
+ border-radius:50%;border:1px solid var(--line);background:var(--panel);
+ color:var(--text);font-size:18px;cursor:pointer;line-height:1}
+#theme:hover{border-color:var(--amber)}
 </style>
 </head>
 <body>
 <div class="hero">
+ <button id="theme" title="切换白天/夜间">◐</button>
  <div class="logo">iR</div>
  <h1>ios<span class="amber">-</span>rules</h1>
  <p class="tagline">自有 iOS 分流规则库 · bm7 底子 + v2fly 等多源每日合并<br>
@@ -383,6 +430,20 @@ function buildTabs(platforms){
   b.addEventListener("click",()=>{
    platform=b.dataset.p;shown=PAGE;buildTabs(platforms);render()})});
 }
+const themeBtn=$("theme");
+function applyTheme(mode){
+ if(mode==="auto")document.documentElement.removeAttribute("data-theme");
+ else document.documentElement.dataset.theme=mode;
+ themeBtn.textContent=mode==="auto"?"◐":mode==="dark"?"☾":"☀";
+ themeBtn.title="主题："+(mode==="auto"?"跟随系统":
+  mode==="dark"?"夜间":"白天")+"（点击切换）";
+ try{localStorage.setItem("ios-rules-theme",mode)}catch(e){}}
+let themeMode="auto";
+try{themeMode=localStorage.getItem("ios-rules-theme")||"auto"}catch(e){}
+applyTheme(themeMode);
+themeBtn.addEventListener("click",()=>{
+ themeMode=themeMode==="auto"?"dark":themeMode==="dark"?"light":"auto";
+ applyTheme(themeMode)});
 $("q").addEventListener("input",e=>{query=e.target.value;shown=PAGE;render()});
 $("more").addEventListener("click",()=>{shown+=PAGE;render()});
 document.querySelectorAll(".hot button").forEach(b=>{
