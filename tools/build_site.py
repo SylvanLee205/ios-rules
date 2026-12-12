@@ -467,8 +467,7 @@ document.addEventListener("load",e=>{
  if(img.naturalWidth<=16&&img.src.includes("duckduckgo")){
   iconNext(img);return}
  const letter=img.parentElement.querySelector(".avatar-letter");
- if(letter)letter.style.display="none";
- img.parentElement.style.background="#fff"},true);
+ if(letter)letter.style.display="none";},true);
 fetch("index.json").then(r=>r.json()).then(d=>{
  all=d.services;
  const names=new Set(all.map(s=>s.name.toLowerCase()));
