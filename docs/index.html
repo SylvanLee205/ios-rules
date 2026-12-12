@@ -6,84 +6,89 @@
 <title>ios-rules 分流规则搜索</title>
 <meta name="description" content="自有 iOS 分流规则库：QuantumultX / Surge / Clash / Loon / Shadowrocket / AdGuard，每日多源合并更新，搜索服务名复制订阅直链。">
 <style>
-:root{color-scheme:dark;--bg:#0d1014;--panel:#161b21;--panel2:#1c222b;
- --line:#262e39;--text:#eef1f5;--muted:#98a3b2;--amber:#f2a93b;
- --amber2:#ffc25e}
+:root{color-scheme:light;--bg:#fdf6ea;--panel:#fffdf8;--panel2:#ffffff;
+ --line:#f0e2c8;--text:#3d3225;--muted:#9a8a72;--amber:#e8930c;
+ --amber2:#c77400;--soft:#fbeed3}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);
  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",
  "Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
-a{color:var(--amber);text-decoration:none}
+a{color:var(--amber2);text-decoration:none}
 a:hover{text-decoration:underline}
 .hero{position:relative;overflow:hidden;padding:56px 20px 34px;
  text-align:center;
- background:radial-gradient(720px 300px at 50% -90px,
- rgba(242,169,59,.22),transparent 65%),
- linear-gradient(180deg,#131820,#0d1014)}
+ background:radial-gradient(760px 320px at 50% -100px,
+ rgba(242,169,59,.35),transparent 65%),
+ linear-gradient(180deg,#fff3da,#fdf6ea)}
 .logo{width:54px;height:54px;margin:0 auto 16px;border-radius:15px;
- background:linear-gradient(140deg,var(--amber2),#e07b1f);
+ background:linear-gradient(140deg,#ffb340,#e07b1f);
  display:flex;align-items:center;justify-content:center;
- font-size:27px;font-weight:800;color:#241300;
- box-shadow:0 10px 30px rgba(242,169,59,.35)}
-h1{font-size:36px;margin:0;letter-spacing:.5px}
+ font-size:27px;font-weight:800;color:#fff8ec;
+ box-shadow:0 10px 26px rgba(224,123,31,.35)}
+h1{font-size:36px;margin:0;letter-spacing:.5px;color:#43331c}
 h1 .amber{color:var(--amber)}
 .tagline{color:var(--muted);font-size:15px;margin:10px auto 0;
  max-width:560px;line-height:1.65}
 .stats{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;
  margin:22px 0 4px}
-.stat{background:rgba(255,255,255,.04);border:1px solid var(--line);
- border-radius:12px;padding:9px 18px;min-width:104px}
+.stat{background:rgba(255,255,255,.75);border:1px solid var(--line);
+ border-radius:12px;padding:9px 18px;min-width:104px;
+ box-shadow:0 3px 12px rgba(180,130,50,.08)}
 .stat b{display:block;font-size:19px;color:var(--amber2)}
 .stat span{font-size:12px;color:var(--muted)}
 .searchwrap{max-width:680px;margin:26px auto 0;position:relative}
 .searchwrap svg{position:absolute;left:18px;top:50%;
- transform:translateY(-50%);opacity:.55}
+ transform:translateY(-50%);opacity:.45}
 #q{width:100%;padding:17px 20px 17px 50px;font-size:17px;
- border-radius:999px;border:1px solid #333d4a;background:#171d25;
- color:var(--text);outline:none;box-shadow:0 12px 34px rgba(0,0,0,.4)}
+ border-radius:999px;border:1px solid #ecd9b4;background:#fffdf8;
+ color:var(--text);outline:none;
+ box-shadow:0 12px 30px rgba(180,130,50,.16)}
+#q::placeholder{color:#bfae93}
 #q:focus{border-color:var(--amber);
- box-shadow:0 0 0 3px rgba(242,169,59,.22),0 12px 34px rgba(0,0,0,.4)}
+ box-shadow:0 0 0 3px rgba(242,169,59,.25),0 12px 30px rgba(180,130,50,.16)}
 .hot{margin:15px auto 0;color:var(--muted);font-size:13px}
 .hot button{margin:0 3px;padding:4px 12px;border-radius:999px;
- border:1px solid var(--line);background:transparent;color:#c9d2dd;
- font-size:13px;cursor:pointer}
+ border:1px solid var(--line);background:rgba(255,255,255,.7);
+ color:#7a6a50;font-size:13px;cursor:pointer}
 .hot button:hover{border-color:var(--amber);color:var(--amber2)}
 .wrap{max-width:1040px;margin:0 auto;padding:0 18px}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;
  margin:30px 0 6px}
 .tabs button{padding:8px 18px;border-radius:999px;
  border:1px solid var(--line);background:var(--panel);
- color:#c9d2dd;font-size:14.5px;cursor:pointer;transition:.15s}
-.tabs button:hover{border-color:#3d4856}
+ color:#7a6a50;font-size:14.5px;cursor:pointer;transition:.15s;
+ box-shadow:0 2px 8px rgba(180,130,50,.06)}
+.tabs button:hover{border-color:#e3c88f}
 .tabs button.on{background:var(--amber);border-color:var(--amber);
- color:#241300;font-weight:700}
+ color:#fff8ec;font-weight:700}
 .tabs button .n{opacity:.65;font-size:12px;margin-left:5px}
 #meta{color:var(--muted);font-size:13.5px;text-align:center;
  margin:14px 0 4px}
 #list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));
  gap:13px;padding:14px 0 8px}
 .card{background:var(--panel);border:1px solid var(--line);
- border-radius:15px;padding:16px 17px 14px;transition:.15s}
-.card:hover{border-color:#3a4554;background:var(--panel2);
- transform:translateY(-1px)}
+ border-radius:15px;padding:16px 17px 14px;transition:.15s;
+ box-shadow:0 3px 14px rgba(180,130,50,.07)}
+.card:hover{border-color:#e8cf9c;background:var(--panel2);
+ transform:translateY(-1px);box-shadow:0 8px 22px rgba(180,130,50,.13)}
 .card .top{display:flex;align-items:center;gap:8px;min-height:24px}
 .name{font-size:16.5px;font-weight:650;word-break:break-all}
 .badge{flex:none;font-size:11px;padding:2px 8px;border-radius:999px;
- background:#27303c;color:#aeb9c6}
-.badge.extra{background:rgba(242,169,59,.16);color:var(--amber2)}
+ background:var(--soft);color:#a07c3f}
+.badge.extra{background:#fde8c4;color:var(--amber2)}
 .info{color:var(--muted);font-size:13px;margin-top:6px}
 .btns{display:flex;gap:8px;margin-top:13px;flex-wrap:wrap}
 .btns button{flex:1;padding:8px 6px;border-radius:9px;
- border:1px solid #303a47;background:#202833;color:var(--text);
+ border:1px solid #ecd9b4;background:#fffaf0;color:#6b5a3e;
  font-size:13px;cursor:pointer;white-space:nowrap;transition:.15s}
 .btns button:hover{border-color:var(--amber);color:var(--amber2)}
 .btns button.done{background:var(--amber);border-color:var(--amber);
- color:#241300;font-weight:700}
+ color:#fff8ec;font-weight:700}
 .morefiles{margin-top:11px;border-top:1px dashed var(--line);
  padding-top:11px;display:none}
 .card.open .morefiles{display:block}
 .file{margin:9px 0}
-.fname{font-size:12.5px;color:#c9d2dd;word-break:break-all}
+.fname{font-size:12.5px;color:#7a6a50;word-break:break-all}
 .toggle{margin-top:11px;background:none;border:none;color:var(--muted);
  font-size:13px;cursor:pointer;padding:0}
 .toggle:hover{color:var(--amber2)}
@@ -113,7 +118,7 @@ footer{max-width:1040px;margin:34px auto 0;padding:22px 18px 40px;
  </div>
  <div class="searchwrap">
   <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
-   stroke="#eef1f5" stroke-width="2.4" stroke-linecap="round">
+   stroke="#3d3225" stroke-width="2.4" stroke-linecap="round">
    <circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
   <input id="q" type="search" placeholder="搜索服务，如 Netflix、OpenAI、Telegram…"
    autocomplete="off" autofocus>
