@@ -225,7 +225,7 @@ h1 .amber{color:var(--amber)}
  font-size:17px;font-weight:750;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.18)}
 .card .top .name{flex:1;min-width:0}
 .avatar-letter{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
-.avatar img{position:relative;z-index:1;width:100%;height:100%;object-fit:contain;border-radius:11px;background:transparent}
+.avatar img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;border-radius:11px;background:transparent}
 .name{font-size:16.5px;font-weight:650;word-break:break-all}
 .badge{flex:none;font-size:11px;padding:2px 8px;border-radius:999px;
  background:var(--soft);color:#a07c3f}
@@ -304,6 +304,8 @@ footer{max-width:1040px;margin:34px auto 0;padding:22px 18px 40px;
  border-radius:50%;border:1px solid var(--line);background:var(--panel);
  color:var(--text);font-size:18px;cursor:pointer;line-height:1}
 #theme:hover{border-color:var(--amber)}
+:root[data-theme="dark"] .tabs button.on{color:#2a1a00}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .tabs button.on{color:#2a1a00}}
 </style>
 </head>
 <body>
@@ -462,7 +464,11 @@ document.addEventListener("error",e=>{
 document.addEventListener("load",e=>{
  const img=e.target;
  if(!img.classList||!img.classList.contains("svc-icon"))return;
- if(img.naturalWidth<=16&&img.src.includes("duckduckgo"))iconNext(img)},true);
+ if(img.naturalWidth<=16&&img.src.includes("duckduckgo")){
+  iconNext(img);return}
+ const letter=img.parentElement.querySelector(".avatar-letter");
+ if(letter)letter.style.display="none";
+ img.parentElement.style.background="#fff"},true);
 fetch("index.json").then(r=>r.json()).then(d=>{
  all=d.services;
  const names=new Set(all.map(s=>s.name.toLowerCase()));
