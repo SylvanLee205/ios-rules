@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23e8930c%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2730%27 font-weight=%27800%27 fill=%27%23fff8ec%27 text-anchor=%27middle%27 font-family=%27sans-serif%27%3EiR%3C/text%3E%3C/svg%3E">
 <title>ios-rules 分流规则搜索</title>
 <meta name="description" content="自有 iOS 分流规则库：QuantumultX / Surge / Clash / Loon / Shadowrocket / AdGuard，每日多源合并更新，搜索服务名复制订阅直链。">
 <style>
@@ -72,6 +73,10 @@ h1 .amber{color:var(--amber)}
 .card:hover{border-color:#e8cf9c;background:var(--panel2);
  transform:translateY(-1px);box-shadow:0 8px 22px rgba(180,130,50,.13)}
 .card .top{display:flex;align-items:center;gap:8px;min-height:24px}
+.avatar{flex:none;width:38px;height:38px;border-radius:11px;
+ display:flex;align-items:center;justify-content:center;
+ font-size:17px;font-weight:750;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.18)}
+.card .top .name{flex:1;min-width:0}
 .name{font-size:16.5px;font-weight:650;word-break:break-all}
 .badge{flex:none;font-size:11px;padding:2px 8px;border-radius:999px;
  background:var(--soft);color:#a07c3f}
@@ -165,6 +170,11 @@ function filtered(){
   return as-bs||an.length-bn.length||an.localeCompare(bn)});
  return rows;
 }
+function avatar(name){
+ let h=0;for(const c of name)h=(h*31+c.charCodeAt(0))%360;
+ const letter=(name.match(/[A-Za-z0-9]/)||["?"])[0].toUpperCase();
+ return '<span class="avatar" style="background:linear-gradient(140deg,hsl('+
+  h+',62%,58%),hsl('+((h+36)%360)+',62%,44%))">'+letter+"</span>"}
 function btns(f){
  return '<div class="btns">'+
   '<button data-url="'+esc(RAW+f.path)+'">复制 raw 直链</button>'+
@@ -180,7 +190,7 @@ function render(){
   const rest=s.files.slice(1).map(f=>
    '<div class="file"><div class="fname">'+esc(f.path)+" · "+f.rules+
    " 条</div>"+btns(f)+"</div>").join("");
-  return '<div class="card"><div class="top"><span class="name">'+
+  return '<div class="card"><div class="top">'+avatar(s.name)+'<span class="name">'+
    esc(s.name)+"</span>"+
    (s.extra?'<span class="badge extra">Extra</span>':
     '<span class="badge">常用</span>')+
