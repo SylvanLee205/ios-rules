@@ -61,7 +61,7 @@ h1 .amber{color:var(--amber)}
  box-shadow:0 2px 8px rgba(180,130,50,.06)}
 .tabs button:hover{border-color:#e3c88f}
 .tabs button.on{background:var(--amber);border-color:var(--amber);
- color:#fff8ec;font-weight:700}
+ color:#2a1a00;font-weight:700}
 .tabs button .n{opacity:.65;font-size:12px;margin-left:5px}
 #meta{color:var(--muted);font-size:13.5px;text-align:center;
  margin:14px 0 4px}
@@ -78,7 +78,7 @@ h1 .amber{color:var(--amber)}
  font-size:17px;font-weight:750;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.18)}
 .card .top .name{flex:1;min-width:0}
 .avatar-letter{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
-.avatar img{position:relative;z-index:1;width:100%;height:100%;object-fit:contain;border-radius:11px;background:#fff}
+.avatar img{position:relative;z-index:1;width:100%;height:100%;object-fit:contain;border-radius:11px;background:transparent}
 .name{font-size:16.5px;font-weight:650;word-break:break-all}
 .badge{flex:none;font-size:11px;padding:2px 8px;border-radius:999px;
  background:var(--soft);color:#a07c3f}
@@ -101,6 +101,7 @@ h1 .amber{color:var(--amber)}
 .toggle:hover{color:var(--amber2)}
 .empty{grid-column:1/-1;text-align:center;color:var(--muted);
  padding:52px 0;font-size:15px}
+#more[hidden]{display:none}
 #more{display:block;margin:20px auto 6px;padding:11px 34px;
  border-radius:999px;border:1px solid var(--line);
  background:var(--panel);color:var(--text);font-size:15px;cursor:pointer}
@@ -163,8 +164,7 @@ footer{max-width:1040px;margin:34px auto 0;padding:22px 18px 40px;
  <button id="theme" title="切换白天/夜间">◐</button>
  <div class="logo">iR</div>
  <h1>ios<span class="amber">-</span>rules</h1>
- <p class="tagline">自有 iOS 分流规则库 · bm7 底子 + v2fly 等多源每日合并<br>
- 搜服务名，复制订阅直链，粘进客户端就能用</p>
+ <p class="tagline">规则资源来自于网络 · 搜服务名，复制订阅直链</p>
  <div class="stats">
   <div class="stat"><b id="st-services">…</b><span>服务总数</span></div>
   <div class="stat"><b>6</b><span>客户端</span></div>
@@ -194,13 +194,7 @@ footer{max-width:1040px;margin:34px auto 0;padding:22px 18px 40px;
  <main id="list"></main>
  <button id="more" hidden>显示更多</button>
 </div>
-<footer>
- 主目录为常用服务，与 blackmatrix7 相同的平铺找法；
- 标「Extra」的是 v2fly 长尾服务，放在 rule/Extra/ 分层里，
- 订阅直链一样可用。raw 直链为 GitHub 原始地址，
- jsDelivr 直链为 CDN 镜像，国内打开更稳，任选其一。
- 仓库：<a href="https://github.com/mingforge/ios-rules">github.com/mingforge/ios-rules</a>
-</footer>
+<footer>规则资源来自于网络，每日自动合并更新。仓库：<a href="https://github.com/mingforge/ios-rules">github.com/mingforge/ios-rules</a></footer>
 <script>
 "use strict";
 const RAW="https://raw.githubusercontent.com/mingforge/ios-rules/main/", CDN="https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main/";
@@ -224,12 +218,18 @@ function avatar(s){
  const letter=(s.name.match(/[A-Za-z0-9]/)||["?"])[0].toUpperCase();
  const bg="linear-gradient(140deg,hsl("+h+",62%,58%),hsl("+
   ((h+36)%360)+",62%,44%))";
- if(!s.domain)
-  return '<span class="avatar" style="background:'+bg+'">'+letter+"</span>";
+ const slug=s.name.toLowerCase().replace(/[^a-z0-9]+/g,"-")
+  .replace(/^-|-$/g,"");
+ const urls=["https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/"+
+  slug+".svg",
+  "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/"+
+  slug+".png"];
+ if(s.domain){
+  urls.push("https://icons.duckduckgo.com/ip3/"+s.domain+".ico");
+  urls.push("https://www.google.com/s2/favicons?domain="+s.domain+"&sz=64")}
  return '<span class="avatar" style="background:'+bg+'">'+
-  '<img class="svc-icon" loading="lazy" alt="" data-domain="'+
-  esc(s.domain)+'" src="https://icons.duckduckgo.com/ip3/'+
-  esc(s.domain)+'.ico">'+
+  '<img class="svc-icon" loading="lazy" alt="" data-urls="'+
+  esc(urls.join(" "))+'" src="'+esc(urls[0])+'">'+
   '<span class="avatar-letter">'+letter+"</span></span>"}
 function btns(f){
  return '<div class="btns">'+
@@ -304,20 +304,18 @@ document.querySelectorAll(".hot button").forEach(b=>{
   $("q").value=b.dataset.k;query=b.dataset.k;shown=PAGE;render();
   window.scrollTo({top:document.querySelector(".tabs").offsetTop-20,
    behavior:"smooth"})})});
+function iconNext(img){
+ const urls=img.dataset.urls.split(" ");
+ const i=urls.indexOf(img.src);
+ if(i>=0&&i<urls.length-1)img.src=urls[i+1];
+ else img.remove()}
 document.addEventListener("error",e=>{
  const img=e.target;
- if(!img.classList||!img.classList.contains("svc-icon"))return;
- if(!img.dataset.r){img.dataset.r="1";
-  img.src="https://www.google.com/s2/favicons?domain="+
-   img.dataset.domain+"&sz=64"}
- else img.remove()},true);
+ if(img.classList&&img.classList.contains("svc-icon"))iconNext(img)},true);
 document.addEventListener("load",e=>{
  const img=e.target;
  if(!img.classList||!img.classList.contains("svc-icon"))return;
- if(img.naturalWidth<=16&&img.src.includes("duckduckgo")&&
-    !img.dataset.r){img.dataset.r="1";
-  img.src="https://www.google.com/s2/favicons?domain="+
-   img.dataset.domain+"&sz=64"}},true);
+ if(img.naturalWidth<=16&&img.src.includes("duckduckgo"))iconNext(img)},true);
 fetch("index.json").then(r=>r.json()).then(d=>{
  all=d.services;
  const names=new Set(all.map(s=>s.name.toLowerCase()));
