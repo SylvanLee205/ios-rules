@@ -57,6 +57,8 @@ jobs:
           # 失败只警告、不清空、不致命。
           python3 tools/generate.py --root . \
             --upstream-dir _fetch/upstream --skip-base 2>&1 | tee build.log
+          # 搜索站索引：扫描 rule/ 主目录 + rule/Extra/ 生成 docs/。
+          python3 tools/build_site.py --root .
           echo "=== 构建完成 ==="
 
       - name: 统计产物规模

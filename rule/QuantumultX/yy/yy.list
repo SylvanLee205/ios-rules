@@ -1,9 +1,0 @@
-# NAME: yy
-# AUTHOR: v2fly/domain-list-community (auto-added)
-# REPO: https://github.com/v2fly/domain-list-community
-# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
-HOST-SUFFIX,duowan.com,Proxy
-HOST-SUFFIX,dwstatic.com,Proxy
-HOST-SUFFIX,yy.com,Proxy
-HOST-SUFFIX,yyeshop.cn,Proxy
-HOST-SUFFIX,yystatic.com,Proxy

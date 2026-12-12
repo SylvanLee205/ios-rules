@@ -1,0 +1,18 @@
+# NAME: elsevier
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+DOMAIN-SUFFIX,cell.com
+DOMAIN-SUFFIX,clinicalkey.com
+DOMAIN-SUFFIX,els-cdn.com
+DOMAIN-SUFFIX,elsevier-ae.com
+DOMAIN-SUFFIX,elsevier.com
+DOMAIN-SUFFIX,elsevier.io
+DOMAIN-SUFFIX,engineeringvillage.com
+DOMAIN-SUFFIX,evise.com
+DOMAIN-SUFFIX,fundinginstitutional.com
+DOMAIN-SUFFIX,knovel.com
+DOMAIN-SUFFIX,mendeley.com
+DOMAIN-SUFFIX,reaxys.com
+DOMAIN-SUFFIX,scival.com
+DOMAIN-SUFFIX,scopus.com

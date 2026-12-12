@@ -1,0 +1,36 @@
+# NAME: sogou
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,binglianhuajianzhan.com,Proxy
+HOST-SUFFIX,ggoplay.com,Proxy
+HOST-SUFFIX,ggowan.com,Proxy
+HOST-SUFFIX,go2map.com,Proxy
+HOST-SUFFIX,pinyin.cn,Proxy
+HOST-SUFFIX,qd.ink,Proxy
+HOST-SUFFIX,sg.cn,Proxy
+HOST-SUFFIX,sgtmos.com,Proxy
+HOST-SUFFIX,sgyeyou.com,Proxy
+HOST-SUFFIX,sgyouxi.com,Proxy
+HOST-SUFFIX,sogo.com,Proxy
+HOST-SUFFIX,sogou-inc.com,Proxy
+HOST-SUFFIX,sogou-op.org,Proxy
+HOST-SUFFIX,sogou.cn,Proxy
+HOST-SUFFIX,sogou.com,Proxy
+HOST-SUFFIX,sogou.com.cn,Proxy
+HOST-SUFFIX,sogou.net,Proxy
+HOST-SUFFIX,sogoucdn.com,Proxy
+HOST-SUFFIX,sogoucdndl.com,Proxy
+HOST-SUFFIX,sogouimecdn.com,Proxy
+HOST-SUFFIX,soso.com,Proxy
+HOST-SUFFIX,soso.com.cn,Proxy
+HOST-SUFFIX,sososnap.com,Proxy
+HOST-SUFFIX,teemo.cn,Proxy
+HOST-SUFFIX,wannianqingjianzhan.com,Proxy
+HOST-SUFFIX,xiangrikuijianzhan.com,Proxy
+HOST-SUFFIX,xiangrikuisite.com,Proxy
+HOST-SUFFIX,xinyan.cn,Proxy
+HOST-SUFFIX,yeyousg.com,Proxy
+HOST-SUFFIX,yidianliulan.cn,Proxy
+HOST-SUFFIX,yidianliulan.com,Proxy
+HOST-SUFFIX,yuweikuijianzhan.com,Proxy

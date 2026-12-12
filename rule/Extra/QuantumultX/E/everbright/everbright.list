@@ -1,0 +1,19 @@
+# NAME: everbright
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,cebbank.com,Proxy
+HOST-SUFFIX,ceblease.com,Proxy
+HOST-SUFFIX,eb-ind.com,Proxy
+HOST-SUFFIX,ebasset.com,Proxy
+HOST-SUFFIX,ebchina.com,Proxy
+HOST-SUFFIX,ebchinaintl.com,Proxy
+HOST-SUFFIX,ebf.com.cn,Proxy
+HOST-SUFFIX,ebfcn.com,Proxy
+HOST-SUFFIX,ebfortune.com,Proxy
+HOST-SUFFIX,ebscn-am.com,Proxy
+HOST-SUFFIX,ebscn.com,Proxy
+HOST-SUFFIX,ebtrust.com,Proxy
+HOST-SUFFIX,everbright.com,Proxy
+HOST-SUFFIX,secec.com,Proxy
+HOST-SUFFIX,sunlife-everbright.com,Proxy

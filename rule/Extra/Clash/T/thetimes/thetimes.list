@@ -1,0 +1,13 @@
+# NAME: thetimes
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+DOMAIN-SUFFIX,driving.co.uk
+DOMAIN-SUFFIX,mytimesplus.co.uk
+DOMAIN-SUFFIX,sportswomanoftheyear.co.uk
+DOMAIN-SUFFIX,sportswomenoftheyear.co.uk
+DOMAIN-SUFFIX,the-tls.co.uk
+DOMAIN-SUFFIX,thesundaytimes.co.uk
+DOMAIN-SUFFIX,thetimes.co.uk
+DOMAIN-SUFFIX,thetimes.ie
+DOMAIN-SUFFIX,timesmembership.com

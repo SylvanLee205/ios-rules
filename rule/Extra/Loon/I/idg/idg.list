@@ -1,0 +1,12 @@
+# NAME: idg
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+DOMAIN-SUFFIX,idg.com
+DOMAIN-SUFFIX,idgcommunications.net
+DOMAIN-SUFFIX,idgconnect-direct.com
+DOMAIN-SUFFIX,idgconnect-resources.com
+DOMAIN-SUFFIX,idgconnect.com
+DOMAIN-SUFFIX,idgesg.net
+DOMAIN-SUFFIX,idginc.com
+DOMAIN-SUFFIX,idginsiderpro.com

@@ -1,0 +1,38 @@
+# NAME: dettol
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,dettol-prize.com,Proxy
+HOST-SUFFIX,dettol.at,Proxy
+HOST-SUFFIX,dettol.be,Proxy
+HOST-SUFFIX,dettol.ch,Proxy
+HOST-SUFFIX,dettol.cl,Proxy
+HOST-SUFFIX,dettol.co.id,Proxy
+HOST-SUFFIX,dettol.co.in,Proxy
+HOST-SUFFIX,dettol.co.ke,Proxy
+HOST-SUFFIX,dettol.co.nz,Proxy
+HOST-SUFFIX,dettol.co.uk,Proxy
+HOST-SUFFIX,dettol.com,Proxy
+HOST-SUFFIX,dettol.com.au,Proxy
+HOST-SUFFIX,dettol.com.bd,Proxy
+HOST-SUFFIX,dettol.com.br,Proxy
+HOST-SUFFIX,dettol.com.eg,Proxy
+HOST-SUFFIX,dettol.com.hk,Proxy
+HOST-SUFFIX,dettol.com.my,Proxy
+HOST-SUFFIX,dettol.com.ng,Proxy
+HOST-SUFFIX,dettol.com.sg,Proxy
+HOST-SUFFIX,dettol.cz,Proxy
+HOST-SUFFIX,dettol.fr,Proxy
+HOST-SUFFIX,dettol.hu,Proxy
+HOST-SUFFIX,dettol.ie,Proxy
+HOST-SUFFIX,dettol.net,Proxy
+HOST-SUFFIX,dettol.nl,Proxy
+HOST-SUFFIX,dettol.pk,Proxy
+HOST-SUFFIX,dettol.pl,Proxy
+HOST-SUFFIX,dettol.pt,Proxy
+HOST-SUFFIX,dettol.ru,Proxy
+HOST-SUFFIX,dettolarabia.com,Proxy
+HOST-SUFFIX,dettolcleannaija.com,Proxy
+HOST-SUFFIX,dettolsitishield.co.in,Proxy
+HOST-SUFFIX,dettolthailand.com,Proxy
+HOST-SUFFIX,espadoldettol.com.ar,Proxy

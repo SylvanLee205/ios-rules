@@ -1,0 +1,17 @@
+# NAME: bilibili-cdn
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,bilicdn1.com,Proxy
+HOST-SUFFIX,bilicdn2.com,Proxy
+HOST-SUFFIX,bilicdn3.com,Proxy
+HOST-SUFFIX,bilicdn4.com,Proxy
+HOST-SUFFIX,bilicdn5.com,Proxy
+HOST-SUFFIX,biliimg.com,Proxy
+HOST-SUFFIX,bilivideo.cn,Proxy
+HOST-SUFFIX,bilivideo.com,Proxy
+HOST-SUFFIX,bilivideo.net,Proxy
+HOST-SUFFIX,hdslb.com,Proxy
+HOST-SUFFIX,hdslb.org,Proxy
+HOST-SUFFIX,maoercdn.com,Proxy
+HOST-SUFFIX,mincdn.com,Proxy

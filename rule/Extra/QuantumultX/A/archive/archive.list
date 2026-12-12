@@ -1,0 +1,22 @@
+# NAME: archive
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,4pcdn.org,Proxy
+HOST-SUFFIX,4plebs.org,Proxy
+HOST-SUFFIX,archive-it.org,Proxy
+HOST-SUFFIX,archive.fo,Proxy
+HOST-SUFFIX,archive.is,Proxy
+HOST-SUFFIX,archive.li,Proxy
+HOST-SUFFIX,archive.md,Proxy
+HOST-SUFFIX,archive.org,Proxy
+HOST-SUFFIX,archive.ph,Proxy
+HOST-SUFFIX,archive.today,Proxy
+HOST-SUFFIX,archive.vn,Proxy
+HOST-SUFFIX,eotarchive.org,Proxy
+HOST-SUFFIX,ghostarchive.org,Proxy
+HOST-SUFFIX,megalodon.jp,Proxy
+HOST-SUFFIX,mementoweb.org,Proxy
+HOST-SUFFIX,openlibrary.org,Proxy
+HOST-SUFFIX,perma.cc,Proxy
+HOST-SUFFIX,webcitation.org,Proxy

@@ -1,0 +1,14 @@
+# NAME: sumkoo
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+DOMAIN-SUFFIX,gongqingyun.cn
+DOMAIN-SUFFIX,jzfz.net
+DOMAIN-SUFFIX,sumkoo.cn
+DOMAIN-SUFFIX,sumkoo.com
+DOMAIN-SUFFIX,sumkoo.net
+DOMAIN-SUFFIX,veeqi.net
+DOMAIN-SUFFIX,wenmingban.com
+DOMAIN-SUFFIX,zhiyuanhe.cn
+DOMAIN-SUFFIX,zhiyuanyun.com.cn
+DOMAIN-SUFFIX,zyhe.com.cn

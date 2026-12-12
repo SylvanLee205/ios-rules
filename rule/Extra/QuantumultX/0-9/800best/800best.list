@@ -1,0 +1,33 @@
+# NAME: 800best
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,56laile.com,Proxy
+HOST-SUFFIX,800best.cn,Proxy
+HOST-SUFFIX,800best.com,Proxy
+HOST-SUFFIX,800best.com.cn,Proxy
+HOST-SUFFIX,800best.net,Proxy
+HOST-SUFFIX,800bestapi.cn,Proxy
+HOST-SUFFIX,800bestapi.com,Proxy
+HOST-SUFFIX,800bestapp.cn,Proxy
+HOST-SUFFIX,800bestapp.com,Proxy
+HOST-SUFFIX,baishinetwork.com,Proxy
+HOST-SUFFIX,best-inc.com,Proxy
+HOST-SUFFIX,bestcrossborder.com,Proxy
+HOST-SUFFIX,bestdataclub.com,Proxy
+HOST-SUFFIX,bestincapi.cn,Proxy
+HOST-SUFFIX,bestincapi.com,Proxy
+HOST-SUFFIX,bestincapp.cn,Proxy
+HOST-SUFFIX,bestincapp.com,Proxy
+HOST-SUFFIX,linliyz.com,Proxy
+HOST-SUFFIX,qiancangwms.com,Proxy
+HOST-SUFFIX,qianyierp.com,Proxy
+HOST-SUFFIX,t1tms.com,Proxy
+HOST-SUFFIX,t8tms.com,Proxy
+HOST-SUFFIX,t9tms.com,Proxy
+HOST-SUFFIX,tnettms.com,Proxy
+HOST-SUFFIX,wangniuwms.com,Proxy
+HOST-SUFFIX,xinyuanfin.com,Proxy
+HOST-SUFFIX,youyierp.com,Proxy
+HOST-SUFFIX,youyitms.com,Proxy
+HOST-SUFFIX,youyiwms.com,Proxy

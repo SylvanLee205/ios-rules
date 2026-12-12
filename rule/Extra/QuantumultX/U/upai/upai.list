@@ -1,0 +1,10 @@
+# NAME: upai
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,aicdn.com,Proxy
+HOST-SUFFIX,oncdp.com,Proxy
+HOST-SUFFIX,upai.com,Proxy
+HOST-SUFFIX,upaiyun.com,Proxy
+HOST-SUFFIX,upcdn.net,Proxy
+HOST-SUFFIX,upyun.com,Proxy

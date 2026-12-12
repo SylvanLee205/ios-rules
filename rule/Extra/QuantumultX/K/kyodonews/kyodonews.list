@@ -1,0 +1,13 @@
+# NAME: kyodonews
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,47gyosei.jp,Proxy
+HOST-SUFFIX,47news.jp,Proxy
+HOST-SUFFIX,kyodo-d.info,Proxy
+HOST-SUFFIX,kyodo-d.jp,Proxy
+HOST-SUFFIX,kyodoimages.jp,Proxy
+HOST-SUFFIX,kyodonews.jp,Proxy
+HOST-SUFFIX,kyodonews.net,Proxy
+HOST-SUFFIX,newsmart.jp,Proxy
+HOST-SUFFIX,nna.jp,Proxy

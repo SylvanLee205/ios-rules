@@ -1,8 +1,0 @@
-# NAME: webflow
-# AUTHOR: v2fly/domain-list-community (auto-added)
-# REPO: https://github.com/v2fly/domain-list-community
-# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
-HOST-SUFFIX,webflow-ext.com,Proxy
-HOST-SUFFIX,webflow.com,Proxy
-HOST-SUFFIX,webflow.io,Proxy
-HOST-SUFFIX,website-files.com,Proxy

@@ -1,0 +1,47 @@
+# NAME: yto-express
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,gpall.cn,Proxy
+HOST-SUFFIX,gpall.net,Proxy
+HOST-SUFFIX,kjwugx.com,Proxy
+HOST-SUFFIX,mamayz.cn,Proxy
+HOST-SUFFIX,mamayz.com,Proxy
+HOST-SUFFIX,mumbuy365.com,Proxy
+HOST-SUFFIX,nellit.cn,Proxy
+HOST-SUFFIX,nellit.com.cn,Proxy
+HOST-SUFFIX,nellit.info,Proxy
+HOST-SUFFIX,nellit.net,Proxy
+HOST-SUFFIX,nellit.net.cn,Proxy
+HOST-SUFFIX,nellit.org.cn,Proxy
+HOST-SUFFIX,nellit.xyz,Proxy
+HOST-SUFFIX,sxgou.cn,Proxy
+HOST-SUFFIX,tianxiajiameng.cn,Proxy
+HOST-SUFFIX,tianxiajiameng.com,Proxy
+HOST-SUFFIX,yt0.cc,Proxy
+HOST-SUFFIX,yto-jsd.com,Proxy
+HOST-SUFFIX,yto-lgs.com,Proxy
+HOST-SUFFIX,yto-lgs.net,Proxy
+HOST-SUFFIX,yto.net.cn,Proxy
+HOST-SUFFIX,yto.top,Proxy
+HOST-SUFFIX,yto.vip,Proxy
+HOST-SUFFIX,yto.xin,Proxy
+HOST-SUFFIX,yto56.com.cn,Proxy
+HOST-SUFFIX,yto56.net.cn,Proxy
+HOST-SUFFIX,yto56test.com,Proxy
+HOST-SUFFIX,ytocargo.com,Proxy
+HOST-SUFFIX,ytocargo.com.cn,Proxy
+HOST-SUFFIX,ytoexpress.com,Proxy
+HOST-SUFFIX,ytoholding.com,Proxy
+HOST-SUFFIX,ytojg.com.cn,Proxy
+HOST-SUFFIX,ytokj.cn,Proxy
+HOST-SUFFIX,ytokj.com,Proxy
+HOST-SUFFIX,ytokj.com.cn,Proxy
+HOST-SUFFIX,ytokj.net,Proxy
+HOST-SUFFIX,ytokj.net.cn,Proxy
+HOST-SUFFIX,ytoluohan.cn,Proxy
+HOST-SUFFIX,ytoluohan.com,Proxy
+HOST-SUFFIX,ytoluohan.net,Proxy
+HOST-SUFFIX,ytoluohan.xin,Proxy
+HOST-SUFFIX,yuantongyizhan.cn,Proxy
+HOST-SUFFIX,yuantongyizhan.com,Proxy

@@ -10,7 +10,8 @@
 
 | 目录 | 内容 | 订阅方式 |
 |---|---|---|
-| `rule/` | **分流规则**：按 App/服务分，每个服务一个文件，六平台（QuantumultX / Surge / Clash / Loon / Shadowrocket / AdGuard） | 按服务订阅单个文件 |
+| `rule/` | **分流规则**：按 App/服务分，每个服务一个文件，六平台（QuantumultX / Surge / Clash / Loon / Shadowrocket / AdGuard）。常用服务在主目录平铺（与 bm7 相同找法），v2fly 长尾服务在 `rule/Extra/` 分层 | 按服务订阅单个文件，或用搜索站找 |
+| `docs/` | **搜索站**：静态页面 + 索引，搜服务名复制订阅直链 | 见下「搜索站」 |
 | `rewrite/` | **重写规则**：按 App 分的 QX 重写片段（去广告、解锁、净化），每个片段自带 `[mitm]` 段 | 订阅单个 `.snippet` / `.conf` |
 | `filter/` | **去广告规则**：QX 格式，按 App 分 + 一个总表 `adblock.list` | 订阅 `adblock.list` 或单个 App 文件 |
 | `scripts/` | **JS 脚本**：重写规则引用的脚本本体，全部镜像到本仓库 | 由重写规则自动引用 |
@@ -29,7 +30,23 @@ https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/QuantumultX/WeCh
 https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/QuantumultX/Ai/Ai.list
 ```
 
-其它平台把 `QuantumultX` 换成 `Surge` / `Clash` / `Loon` / `Shadowrocket` / `AdGuard`，服务名不变。QX 现有 670 个服务（bm7 的 669 个 + 新增的 Ai）。
+其它平台把 `QuantumultX` 换成 `Surge` / `Clash` / `Loon` / `Shadowrocket` / `AdGuard`，服务名不变。主目录每个平台约 670 个常用服务（bm7 的 669 个 + 新增的 Ai），与 bm7 仓库相同的平铺找法，GitHub 网页能完整列出。
+
+### Extra 分层（长尾服务）
+
+v2fly 有、bm7 没有的一千多个长尾服务放在 `rule/Extra/<平台>/<首字母>/<服务名>/`，五个路由平台齐全（QX 策略默认 `Proxy`，其它平台无动作，与 Ai 服务一致）。这样主目录保持 bm7 量级、没有 GitHub 目录截断警告，服务一个不少：
+
+```
+https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Extra/QuantumultX/M/mongodb/mongodb.list
+https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main/rule/Extra/QuantumultX/M/mongodb/mongodb.list
+```
+
+### 搜索站
+
+不用翻目录：搜索站搜服务名，点卡片复制 raw / jsDelivr 直链。
+
+- 地址：https://mingforge.github.io/ios-rules （需仓库开启 GitHub Pages，Source 选 `main` 分支 `/docs` 目录；开启前可用仓库里的 `docs/index.html` 本地预览）
+- 索引 `docs/index.json` 由 `tools/build_site.py` 每日自动生成，主目录和 Extra 服务全收录。
 
 ### 重写（QX）
 
@@ -78,7 +95,7 @@ https://raw.githubusercontent.com/mingforge/ios-rules/main/filter/爱奇艺.list
 
 - **底子是 bm7 的 669 个 App**：已经按 App 分好文件夹，而且六个平台的格式都已经有了。直接用，不用转换、不用重新分类。
 - **新域名从 v2fly / MetaCubeX / ddranic 补**：这三家也是按服务分好的域名清单。生成器做两件事：(1) 把 v2fly 的 `include:` 指令展开成完整域名清单；(2) 把域名转成各平台的规则格式（QX 是 `host-suffix, 域名, 策略`，Clash 是 `- DOMAIN-SUFFIX,域名`，Surge 是 `DOMAIN-SUFFIX,域名,策略`，以此类推）。
-- **新域名用什么策略**：跟 bm7 里那个 App 原有文件的策略一致（比如 Apple 原来走代理，新补的 Apple 域名也走代理），不给新域名乱定策略。如果 bm7 里没有这个 App（v2fly 有但 bm7 没有），新建一个该 App 的文件夹/文件，策略默认走代理，并在 `rule/MANIFEST.md` 里标注这是 v2fly 新增的 App（例如 `Ai`，101 个域名）。
+- **新域名用什么策略**：跟 bm7 里那个 App 原有文件的策略一致（比如 Apple 原来走代理，新补的 Apple 域名也走代理），不给新域名乱定策略。v2fly 分类与 bm7 服务按归一化名字匹配（忽略大小写和 `-`/`_`，如 `apple-music` 并入 `AppleMusic`），不建重复服务。如果 bm7 里没有这个 App（v2fly 有但 bm7 没有），在 `rule/Extra/<平台>/<首字母>/` 下新建该 App 的文件，QX 策略默认走代理，并在 `rule/MANIFEST.md` 里标注这是 v2fly 新增的 App。
 - **bm7 的手调内容只加不删**：新域名写进每个服务文件里的 `AUTO-MERGED` 段，原有规则一行不动。
 
 ### 去广告（filter/）
@@ -153,6 +170,9 @@ python3 tools/generate.py --root . --upstream-dir _fetch/upstream --skip-base --
 
 # 跑单元测试
 python3 tests/test_generate.py
+
+# 生成搜索站（docs/index.html + docs/index.json）
+python3 tools/build_site.py --root .
 ```
 
 生成器是确定性的：排序后输出，不带墙钟时间戳，同一份上游跑两次字节完全一致。
@@ -175,7 +195,7 @@ GPL-3.0（见 `LICENSE`）。bm7 的底子是 GPL-2.0，fmz200 是 GPL-3.0，合
 
 ## 已知事项
 
-- **v2fly / ddranic 的新鲜度合并尚未在本地实跑**：生成器里这部分逻辑已实现、单元测试已过，但本地沙盒因执行风险检查未直接处理 v2fly/ddranic 的克隆内容。日常 CI 运行时会第一次实跑。ddgksf2013.top 的新鲜数据（Apple / Github / Spotify / Ai）已实跑合并。
+- **GitHub Pages 需手动开启一次**：仓库 Settings → Pages → Source 选 `main` 分支 `/docs` 目录，搜索站才会上线到 https://mingforge.github.io/ios-rules 。
 - **14 个重写脚本 URL 原作者那边 404**：改写不到本仓库，保留原地址并警告（主要是 Keywos、Yu9191、ZenmoFeiShi、bm7 的饿了么/美团、chavyleung 等几个作者的脚本）。
 - **ddgksf2013.top 的 rewrite/scripts 拉不到**：返回站点首页 HTML，已跳过，GitHub 仓库里有等价内容。
 - **MetaCubeX 的 `.txt` 文本源是空的**：目前对分流无实际贡献，保留在来源表里備查。

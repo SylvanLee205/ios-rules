@@ -1,0 +1,16 @@
+# NAME: kinopub
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+DOMAIN-SUFFIX,api.alador.space
+DOMAIN-SUFFIX,cdn-service.space
+DOMAIN-SUFFIX,cdn2cdn.com
+DOMAIN-SUFFIX,cdn2site.com
+DOMAIN-SUFFIX,kino.pub
+DOMAIN-SUFFIX,kino.watch
+DOMAIN-SUFFIX,kinopub.online
+DOMAIN-SUFFIX,kpdl.link
+DOMAIN-SUFFIX,m.alador.space
+DOMAIN-SUFFIX,smarttvcdn.online
+DOMAIN-SUFFIX,support-kp.com
+DOMAIN-SUFFIX,teleos.club

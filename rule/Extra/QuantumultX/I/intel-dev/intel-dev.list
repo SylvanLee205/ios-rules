@@ -1,0 +1,21 @@
+# NAME: intel-dev
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,01.org,Proxy
+HOST-SUFFIX,acpica.com,Proxy
+HOST-SUFFIX,clearlinux.org,Proxy
+HOST-SUFFIX,hyperscan.io,Proxy
+HOST-SUFFIX,intellinuxgraphics.com,Proxy
+HOST-SUFFIX,intellinuxgraphics.net,Proxy
+HOST-SUFFIX,oneapi.com,Proxy
+HOST-SUFFIX,oneapi.io,Proxy
+HOST-SUFFIX,opencas.io,Proxy
+HOST-SUFFIX,opendroneid.org,Proxy
+HOST-SUFFIX,openvino.ai,Proxy
+HOST-SUFFIX,openvinotoolkit.org,Proxy
+HOST-SUFFIX,ospray.net,Proxy
+HOST-SUFFIX,ospray.org,Proxy
+HOST-SUFFIX,renderingtoolkit.org,Proxy
+HOST-SUFFIX,snap-telemetry.io,Proxy
+HOST-SUFFIX,universalscalablefirmware.org,Proxy

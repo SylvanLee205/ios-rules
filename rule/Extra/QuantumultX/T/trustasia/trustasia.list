@@ -1,0 +1,15 @@
+# NAME: trustasia
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,51ssl.cn,Proxy
+HOST-SUFFIX,51ssl.com,Proxy
+HOST-SUFFIX,geossl.cn,Proxy
+HOST-SUFFIX,litessl.cn,Proxy
+HOST-SUFFIX,litessl.com,Proxy
+HOST-SUFFIX,myssl-uri.com,Proxy
+HOST-SUFFIX,myssl.com,Proxy
+HOST-SUFFIX,trustasia.cn,Proxy
+HOST-SUFFIX,trustasia.com,Proxy
+HOST-SUFFIX,trustasia.com.cn,Proxy
+HOST-SUFFIX,trustasia.net,Proxy

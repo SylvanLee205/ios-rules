@@ -1,0 +1,25 @@
+# NAME: yuewen
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,aireads.cn,Proxy
+HOST-SUFFIX,chatdrama.cn,Proxy
+HOST-SUFFIX,chatdrama.net,Proxy
+HOST-SUFFIX,chatqidian.cn,Proxy
+HOST-SUFFIX,chatqidian.net,Proxy
+HOST-SUFFIX,chattext.cn,Proxy
+HOST-SUFFIX,chatwrite.net,Proxy
+HOST-SUFFIX,chatxiaoxiang.com,Proxy
+HOST-SUFFIX,chatyuewen.cn,Proxy
+HOST-SUFFIX,dishu3.com,Proxy
+HOST-SUFFIX,hongxiu.com,Proxy
+HOST-SUFFIX,qdmm.com,Proxy
+HOST-SUFFIX,qidian.com,Proxy
+HOST-SUFFIX,readnovel.com,Proxy
+HOST-SUFFIX,rongshuxia.com,Proxy
+HOST-SUFFIX,tingbook.com,Proxy
+HOST-SUFFIX,xs.cn,Proxy
+HOST-SUFFIX,xs8.cn,Proxy
+HOST-SUFFIX,xxsy.net,Proxy
+HOST-SUFFIX,xxsypro.com,Proxy
+HOST-SUFFIX,yuewen.com,Proxy

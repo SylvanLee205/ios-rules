@@ -1,0 +1,11 @@
+# NAME: bandwagonhost
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,bandwagonhost.com,Proxy
+HOST-SUFFIX,bwh1.net,Proxy
+HOST-SUFFIX,bwh8.net,Proxy
+HOST-SUFFIX,bwh81.net,Proxy
+HOST-SUFFIX,bwh88.net,Proxy
+HOST-SUFFIX,bwh89.net,Proxy
+HOST-SUFFIX,bwhstatus.com,Proxy

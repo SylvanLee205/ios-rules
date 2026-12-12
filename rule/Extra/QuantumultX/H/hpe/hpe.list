@@ -1,0 +1,20 @@
+# NAME: hpe
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,hpefonts.s3.amazonaws.com,Proxy
+HOST-SUFFIX,greenlakeaas.com,Proxy
+HOST-SUFFIX,greenlakehybridcloud.com,Proxy
+HOST-SUFFIX,hewlett-packard.asia,Proxy
+HOST-SUFFIX,hewlett-packard.ch,Proxy
+HOST-SUFFIX,hewlett-packard.co,Proxy
+HOST-SUFFIX,hewlett-packard.co.il,Proxy
+HOST-SUFFIX,hewlett-packard.co.uk,Proxy
+HOST-SUFFIX,hewlett-packard.com.cn,Proxy
+HOST-SUFFIX,hewlett-packard.com.mx,Proxy
+HOST-SUFFIX,hewlett-packard.com.sg,Proxy
+HOST-SUFFIX,hewlett-packard.jp,Proxy
+HOST-SUFFIX,hewlett-packard.mobi,Proxy
+HOST-SUFFIX,hewlettpackard.enterprises,Proxy
+HOST-SUFFIX,hpe.com,Proxy
+HOST-SUFFIX,hpecyber.com,Proxy

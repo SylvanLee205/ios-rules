@@ -1,0 +1,10 @@
+# NAME: phoenix
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,fengcx.com,Proxy
+HOST-SUFFIX,fengedu.com,Proxy
+HOST-SUFFIX,ifeng.com,Proxy
+HOST-SUFFIX,ifengimg.com,Proxy
+HOST-SUFFIX,ifengweekly.com,Proxy
+HOST-SUFFIX,phoenixcenter.cn,Proxy

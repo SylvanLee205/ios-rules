@@ -1,0 +1,13 @@
+# NAME: ddmaicai
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,100.me,Proxy
+HOST-SUFFIX,ddcorp.net,Proxy
+HOST-SUFFIX,ddfresh.net,Proxy
+HOST-SUFFIX,ddimg.mobi,Proxy
+HOST-SUFFIX,ddmaicai.net,Proxy
+HOST-SUFFIX,ddmc.mobi,Proxy
+HOST-SUFFIX,dduser.mobi,Proxy
+HOST-SUFFIX,ddxq.mobi,Proxy
+HOST-SUFFIX,imaicai.mobi,Proxy

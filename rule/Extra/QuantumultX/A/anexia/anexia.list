@@ -1,0 +1,37 @@
+# NAME: anexia
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,anexia-engine.com,Proxy
+HOST-SUFFIX,anexia-it.com,Proxy
+HOST-SUFFIX,anexia.at,Proxy
+HOST-SUFFIX,anexia.com,Proxy
+HOST-SUFFIX,bestsrv.de,Proxy
+HOST-SUFFIX,customercontrolpanel.de,Proxy
+HOST-SUFFIX,dnsserver1.de,Proxy
+HOST-SUFFIX,dnsserver2.de,Proxy
+HOST-SUFFIX,fifthns.com,Proxy
+HOST-SUFFIX,firstns.cc,Proxy
+HOST-SUFFIX,fourthns.systems,Proxy
+HOST-SUFFIX,goodsrv.de,Proxy
+HOST-SUFFIX,happysrv.de,Proxy
+HOST-SUFFIX,hotsrv.de,Proxy
+HOST-SUFFIX,luckysrv.de,Proxy
+HOST-SUFFIX,megasrv.de,Proxy
+HOST-SUFFIX,netcup-news.de,Proxy
+HOST-SUFFIX,netcup-sonderangebote.de,Proxy
+HOST-SUFFIX,netcup-wiki.de,Proxy
+HOST-SUFFIX,netcup.cafe,Proxy
+HOST-SUFFIX,netcup.com,Proxy
+HOST-SUFFIX,netcup.de,Proxy
+HOST-SUFFIX,netcup.eu,Proxy
+HOST-SUFFIX,netcup.net,Proxy
+HOST-SUFFIX,nicesrv.de,Proxy
+HOST-SUFFIX,powersrv.de,Proxy
+HOST-SUFFIX,quicksrv.de,Proxy
+HOST-SUFFIX,secondns.at,Proxy
+HOST-SUFFIX,servercontrolpanel.de,Proxy
+HOST-SUFFIX,supersrv.de,Proxy
+HOST-SUFFIX,thirdns.de,Proxy
+HOST-SUFFIX,ultrasrv.de,Proxy
+HOST-SUFFIX,yourvserver.net,Proxy

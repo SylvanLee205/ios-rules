@@ -1,0 +1,16 @@
+# NAME: longbridge
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,lbctrl.com,Proxy
+HOST-SUFFIX,lbkrs.com,Proxy
+HOST-SUFFIX,longbridge.cloud,Proxy
+HOST-SUFFIX,longbridge.cn,Proxy
+HOST-SUFFIX,longbridge.com,Proxy
+HOST-SUFFIX,longbridge.global,Proxy
+HOST-SUFFIX,longbridge.hk,Proxy
+HOST-SUFFIX,longbridge.sg,Proxy
+HOST-SUFFIX,longbridgeapp.com,Proxy
+HOST-SUFFIX,longbridgehk.com,Proxy
+HOST-SUFFIX,longportapp.com,Proxy
+HOST-SUFFIX,wbrks.com,Proxy

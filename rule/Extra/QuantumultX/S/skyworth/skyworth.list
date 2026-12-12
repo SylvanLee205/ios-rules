@@ -1,0 +1,11 @@
+# NAME: skyworth
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,coocaa.com,Proxy
+HOST-SUFFIX,coocaatv.com,Proxy
+HOST-SUFFIX,skyworth.com,Proxy
+HOST-SUFFIX,skyworthbox.com,Proxy
+HOST-SUFFIX,skyworthdigital.com,Proxy
+HOST-SUFFIX,skyworthiot.com,Proxy
+HOST-SUFFIX,xiaopaitech.com,Proxy

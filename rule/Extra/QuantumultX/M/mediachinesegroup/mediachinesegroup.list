@@ -1,0 +1,25 @@
+# NAME: mediachinesegroup
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,chinapress.com.my,Proxy
+HOST-SUFFIX,enanyang.my,Proxy
+HOST-SUFFIX,guangming.com.my,Proxy
+HOST-SUFFIX,mediachinese.com,Proxy
+HOST-SUFFIX,mingpao.com,Proxy
+HOST-SUFFIX,mingpaocanada.com,Proxy
+HOST-SUFFIX,mingpaomonthly.com,Proxy
+HOST-SUFFIX,mingpaotor.com,Proxy
+HOST-SUFFIX,mingpaovan.com,Proxy
+HOST-SUFFIX,mings-fashion.com,Proxy
+HOST-SUFFIX,mings.hk,Proxy
+HOST-SUFFIX,mingshengbao.com,Proxy
+HOST-SUFFIX,mingwatch.com,Proxy
+HOST-SUFFIX,mpfinance.com,Proxy
+HOST-SUFFIX,mpweekly.com,Proxy
+HOST-SUFFIX,mysinchew.com,Proxy
+HOST-SUFFIX,omghk.com,Proxy
+HOST-SUFFIX,sinchew.com.my,Proxy
+HOST-SUFFIX,sinchew.my,Proxy
+HOST-SUFFIX,soccerfanz.com.my,Proxy
+HOST-SUFFIX,yzzk.com,Proxy

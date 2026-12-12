@@ -1,0 +1,19 @@
+# NAME: agilebits
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,1password.drift.click,Proxy
+HOST-SUFFIX,1infra.net,Proxy
+HOST-SUFFIX,1password.ca,Proxy
+HOST-SUFFIX,1password.co,Proxy
+HOST-SUFFIX,1password.com,Proxy
+HOST-SUFFIX,1password.community,Proxy
+HOST-SUFFIX,1password.dev,Proxy
+HOST-SUFFIX,1password.eu,Proxy
+HOST-SUFFIX,1password.io,Proxy
+HOST-SUFFIX,1passwordservices.com,Proxy
+HOST-SUFFIX,1passwordusercontent.ca,Proxy
+HOST-SUFFIX,1passwordusercontent.com,Proxy
+HOST-SUFFIX,1passwordusercontent.eu,Proxy
+HOST-SUFFIX,agilebits.com,Proxy
+HOST-SUFFIX,passage.id,Proxy

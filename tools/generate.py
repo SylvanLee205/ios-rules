@@ -11,6 +11,10 @@ MULTIPLE upstreams, so no single source can strangle the repo:
             domain-list-community (+ ddranic/ios-proxy-rules, which is
             v2fly-derived): new domains are ADDED to the matching
             service file, hand-tuned content is never deleted.
+            Categories with no bm7 service go to the Extra layer
+            (rule/Extra/<Platform>/<Bucket>/<name>/), keeping the
+            flat main directories below GitHub's 1000-entry listing
+            limit while retaining every long-tail service.
   rewrite/  QX REWRITE rules, split by app, from fmz200/wool_scripts
             and ddgksf2013/Rewrite. Script URLs are rewritten to this
             repo's own scripts/ raw addresses. Every snippet gets a
@@ -63,6 +67,7 @@ from __future__ import annotations
 import argparse
 import io
 import re
+import shutil
 import subprocess
 import sys
 import tarfile
@@ -118,6 +123,15 @@ CLONE_SOURCES = {
 
 # Platforms, in the order they are emitted.
 PLATFORMS = ["Surge", "QuantumultX", "Loon", "Clash", "Shadowrocket", "AdGuard"]
+
+# v2fly categories with no bm7 service live in the Extra layer
+# (rule/Extra/<Platform>/<Bucket>/<name>/), NOT in the flat main
+# directories: the main directories stay at bm7 scale (<1000 entries,
+# so GitHub's web UI lists them fully with no truncation warning),
+# while every long-tail service is still kept and subscribable.
+# AdGuard is ad-blocking, not routing, so it gets no Extra layer.
+EXTRA_PLATFORMS = [p for p in PLATFORMS if p != "AdGuard"]
+AUTO_ADDED_MARKER = "v2fly/domain-list-community (auto-added)"
 
 # Canonical kinds we understand.
 KINDS = {
@@ -599,7 +613,13 @@ def read_service_file(path: Path, platform: str) -> tuple[list, set, str]:
     """Read one bm7 service file. Returns (raw_lines, existing
     (kind, value) pairs, dominant_action). The dominant action is the
     most common action among its rules (for QX this is the service
-    name, e.g. Apple); other platforms carry no action."""
+    name, e.g. Apple); other platforms carry no action.
+
+    `existing` covers only the hand-tuned lines OUTSIDE the
+    AUTO-MERGED section: the freshness merge rewrites that section
+    wholesale, so counting its lines as existing would drop them
+    on the next run and re-add them on the run after (oscillation).
+    """
     try:
         raw = path.read_text(encoding="utf-8", errors="replace").splitlines()
     except OSError:
@@ -609,7 +629,7 @@ def read_service_file(path: Path, platform: str) -> tuple[list, set, str]:
     parser = parse_qx_line if platform == "QuantumultX" else parse_canonical_line
     if platform == "Clash":
         parser = parse_clash_line
-    for line in raw:
+    for line in strip_auto_section(raw):
         rule = parser(line)
         if rule is None:
             continue
@@ -655,6 +675,44 @@ def apply_auto_section(raw: list, new_rules: list) -> list:
     return out
 
 
+def normalize_service_name(name: str) -> str:
+    """Name key for matching v2fly categories to bm7 services:
+    case-insensitive and ignoring -, _ and spaces, so the v2fly
+    category `apple-music` matches the bm7 service `AppleMusic`
+    instead of becoming a duplicate long-tail service."""
+    return re.sub(r"[-_ ]", "", name.lower())
+
+
+def extra_bucket(name: str) -> str:
+    """Bucket directory for an Extra service: its first letter,
+    upper-cased; digit/symbol-led names go to "0-9". Keeps every
+    Extra directory far below GitHub's 1000-entry listing limit."""
+    if name and name[0].isalpha():
+        return name[0].upper()
+    return "0-9"
+
+
+def is_auto_added_service_dir(svc_dir: Path) -> bool:
+    """True when a service directory was created by the v2fly
+    auto-add path (its <name>.list header carries the marker).
+    Only such directories are ever removed by the Extra cleanup;
+    hand-tuned bm7 services are never touched."""
+    target = svc_dir / (svc_dir.name + ".list")
+    try:
+        with target.open(encoding="utf-8", errors="replace") as fh:
+            head = [next(fh, "") for _ in range(10)]
+    except OSError:
+        return False
+    return any(AUTO_ADDED_MARKER in line for line in head)
+
+
+def main_service_names(qx_dir: Path) -> list:
+    """Main-layer services: directories under rule/QuantumultX that
+    are not v2fly auto-added long-tail services."""
+    return sorted(d.name for d in qx_dir.iterdir()
+                  if d.is_dir() and not is_auto_added_service_dir(d))
+
+
 def merge_freshness(root: Path, upstream_dir: Path,
                     include_v2fly: bool = True) -> dict:
     """Merge fresh per-service domains into the bm7 base.
@@ -667,13 +725,23 @@ def merge_freshness(root: Path, upstream_dir: Path,
     - ddgksf2013.top filter lists (Apple/Github/Spotify, fetched over
       HTTPS from the author's own site): same treatment.
 
-    For each v2fly category that matches a bm7 service (case-insen-
-    sitive), new domains are APPENDED to that service's files in every
-    platform (inside the AUTO-MERGED section; hand-tuned lines above
-    are never touched). New domains use the service file's own policy
-    (QX action = service name). v2fly categories with no bm7 service
-    become NEW QX service files with policy "Proxy" (default to
-    proxy), recorded in the manifest as v2fly-added apps. The
+    For each v2fly category that matches a main-layer service
+    (normalized name: case-insensitive, ignoring -, _ and spaces,
+    so `apple-music` feeds `AppleMusic`), new domains are APPENDED
+    to that service's files in every platform (inside the
+    AUTO-MERGED section; hand-tuned lines above are never touched).
+    New domains use the service file's own policy (QX action =
+    service name). v2fly categories with no main-layer service
+    become Extra-layer services under
+    rule/Extra/<Platform>/<Bucket>/<name>/ for every routing
+    platform (QX policy "Proxy", other platforms no action, like
+    the Ai service), recorded in the manifest as v2fly-added apps.
+    The flat main directories therefore stay at bm7 scale and never
+    hit GitHub's 1000-entry directory-listing truncation. Auto-added
+    directories left in rule/QuantumultX by the pre-Extra layout are
+    removed (migrated), as are Extra directories whose category has
+    become a main service or vanished upstream; only directories
+    carrying the auto-added header marker are ever removed. The
     ddgksf2013.top Ai.yaml becomes a NEW Ai service (all platforms).
 
     Returns stats. Raises nothing; a missing/unreadable upstream is a
@@ -686,7 +754,7 @@ def merge_freshness(root: Path, upstream_dir: Path,
         print("WARNING: rule/QuantumultX missing; freshness merge skipped",
               file=sys.stderr)
         return stats
-    services = sorted(d.name for d in qx_dir.iterdir() if d.is_dir())
+    services = main_service_names(qx_dir)
     # Fresh domains per service: service -> set[(kind, value)].
     fresh_by_service: dict = {}
 
@@ -699,23 +767,29 @@ def merge_freshness(root: Path, upstream_dir: Path,
     v2fly_dir = upstream_dir / "v2fly"
     data_dir = v2fly_dir / "data"
     v2_names: dict = {}
+    matched_v2: set = set()
     if not include_v2fly:
         print("freshness: v2fly skipped (--skip-freshness)",
               file=sys.stderr)
     elif data_dir.is_dir():
         v2_names = {p.name: p.name for p in data_dir.iterdir()
                     if p.is_file()}
-        v2_lower = {n.lower(): n for n in v2_names}
+        v2_by_norm: dict = {}
+        for n in v2_names:
+            v2_by_norm.setdefault(normalize_service_name(n), []).append(n)
         dd_surge = upstream_dir / "ddranic" / "geosite" / "surge"
         for service in services:
-            v2name = v2_lower.get(service.lower())
-            if v2name is None:
+            candidates = v2_by_norm.get(normalize_service_name(service), [])
+            if not candidates:
                 continue
-            domains = resolve_v2fly_category(data_dir, v2name)
-            if dd_surge.is_dir():
-                dd_file = dd_surge / (v2name + ".list")
-                if dd_file.is_file():
-                    domains |= parse_ddranic_surge_file(dd_file)
+            matched_v2.update(candidates)
+            domains: set = set()
+            for v2name in sorted(candidates):
+                domains |= resolve_v2fly_category(data_dir, v2name)
+                if dd_surge.is_dir():
+                    dd_file = dd_surge / (v2name + ".list")
+                    if dd_file.is_file():
+                        domains |= parse_ddranic_surge_file(dd_file)
             add_fresh(service, domains)
             if domains:
                 stats["matched_services"] += 1
@@ -775,33 +849,67 @@ def merge_freshness(root: Path, upstream_dir: Path,
                 target.write_text(text_out, encoding="utf-8")
             added_total += len(new_rules)
         stats["new_domains_total"] += added_total
-    # -- v2fly categories with no bm7 service -> NEW QX service files.
+    # -- v2fly categories with no main-layer service -> Extra layer.
     if v2_names:
-        bm7_lower = {s.lower() for s in services}
+        expected_extra: set = set()
         for v2name in sorted(v2_names):
-            if v2name.lower() in bm7_lower or is_v2fly_meta(v2name):
+            if v2name in matched_v2 or is_v2fly_meta(v2name):
                 continue
             domains = resolve_v2fly_category(data_dir, v2name)
             domains = {(k, v) for (k, v) in domains
                        if k in ("DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD")}
             if not domains:
                 continue
-            svc_dir = qx_dir / v2name
-            svc_dir.mkdir(parents=True, exist_ok=True)
-            target = svc_dir / (v2name + ".list")
+            expected_extra.add(v2name)
             header = [
                 f"# NAME: {v2name}",
                 "# AUTHOR: v2fly/domain-list-community (auto-added)",
                 "# REPO: https://github.com/v2fly/domain-list-community",
                 "# NOTE: no blackmatrix7 service existed for this app; "
-                "policy defaults to Proxy (see rule/MANIFEST.md).",
+                "kept in the Extra layer (rule/Extra/) so the main "
+                "directories stay browsable. QX policy defaults to "
+                "Proxy (see rule/MANIFEST.md).",
             ]
-            rules = {Rule(k, v, "Proxy") for (k, v) in domains}
-            text = render_rules(rules, "QuantumultX", "Proxy", header)
-            if not target.exists() or target.read_text(encoding="utf-8") != text:
-                target.write_text(text, encoding="utf-8")
+            rules = {Rule(k, v, "") for (k, v) in domains}
+            for platform in EXTRA_PLATFORMS:
+                svc_dir = (root / "rule" / "Extra" / platform
+                           / extra_bucket(v2name) / v2name)
+                svc_dir.mkdir(parents=True, exist_ok=True)
+                target = svc_dir / (v2name + ".list")
+                action = "Proxy" if platform == "QuantumultX" else ""
+                text = render_rules(rules, platform, action, header)
+                if not target.exists() or target.read_text(
+                        encoding="utf-8") != text:
+                    target.write_text(text, encoding="utf-8")
             stats["new_services"] += 1
             stats["new_service_domains"] += len(rules)
+        # -- cleanup migration: remove auto-added directories from
+        # the flat QX directory (pre-Extra layout) and stale Extra
+        # directories (category became a main service, turned meta,
+        # or vanished upstream). Only marker-carrying dirs are cut.
+        removed = 0
+        for d in sorted(qx_dir.iterdir()):
+            if d.is_dir() and is_auto_added_service_dir(d):
+                shutil.rmtree(d)
+                removed += 1
+        extra_root = root / "rule" / "Extra"
+        if extra_root.is_dir():
+            for plat_dir in sorted(extra_root.iterdir()):
+                if not plat_dir.is_dir():
+                    continue
+                for bucket_dir in sorted(plat_dir.iterdir()):
+                    if not bucket_dir.is_dir():
+                        continue
+                    for d in sorted(bucket_dir.iterdir()):
+                        if (d.is_dir() and d.name not in expected_extra
+                                and is_auto_added_service_dir(d)):
+                            shutil.rmtree(d)
+                            removed += 1
+                    if not any(bucket_dir.iterdir()):
+                        bucket_dir.rmdir()
+                if not any(plat_dir.iterdir()):
+                    plat_dir.rmdir()
+        stats["extra_removed"] = removed
     # -- ddgksf2013.top Ai.yaml -> NEW Ai service (all platforms) --
     ai_path = top_filter / "Ai.yaml"
     if ai_path.is_file():
@@ -1674,13 +1782,16 @@ def write_manifest(root: Path, manifest: dict) -> None:
             "",
             f"- matched bm7 services: {fr.get('matched_services', 0)}",
             f"- new domains merged: {fr.get('new_domains_total', 0)}",
-            f"- new QX services added from v2fly: "
+            f"- Extra-layer services from v2fly: "
             f"{fr.get('new_services', 0)} "
-            f"({fr.get('new_service_domains', 0)} domains, policy Proxy)",
+            f"({fr.get('new_service_domains', 0)} domains, QX policy "
+            f"Proxy, under rule/Extra/<Platform>/<Bucket>/)",
             "",
             "New domains use the service file's own policy (QX action).",
-            "New services (v2fly has them, bm7 did not) default to",
-            "policy `Proxy`.",
+            "Services v2fly has but bm7 did not live in the Extra",
+            "layer (rule/Extra/), so the flat main directories stay",
+            "at bm7 scale and GitHub lists them without truncation.",
+            "QX policy there defaults to `Proxy`.",
         ]
     lines += ["", "## Files", ""]
     for path in sorted(manifest.get("files", {})):

@@ -1,8 +1,0 @@
-# NAME: hkust
-# AUTHOR: v2fly/domain-list-community (auto-added)
-# REPO: https://github.com/v2fly/domain-list-community
-# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
-HOST-SUFFIX,hkust.edu.hk,Proxy
-HOST-SUFFIX,hkust.hk,Proxy
-HOST-SUFFIX,xn--pssu7ci2j23mp9ny48b.hk,Proxy
-HOST-SUFFIX,xn--pssu7ci2j23mp9ny48b.xn--j6w193g,Proxy

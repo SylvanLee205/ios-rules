@@ -1,0 +1,22 @@
+# NAME: singtaonewscorp
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,bastillepost.com,Proxy
+HOST-SUFFIX,easttouch.com.hk,Proxy
+HOST-SUFFIX,eastweek.com.hk,Proxy
+HOST-SUFFIX,eduplus.hk,Proxy
+HOST-SUFFIX,headlinejobs.hk,Proxy
+HOST-SUFFIX,hkheadline.com,Proxy
+HOST-SUFFIX,jobmarket.com.hk,Proxy
+HOST-SUFFIX,my-magazine.me,Proxy
+HOST-SUFFIX,pcmarket.com.hk,Proxy
+HOST-SUFFIX,sing68.com,Proxy
+HOST-SUFFIX,singtao.com,Proxy
+HOST-SUFFIX,singtaobooks.com,Proxy
+HOST-SUFFIX,singtaola.com,Proxy
+HOST-SUFFIX,singtaonewscorp.com,Proxy
+HOST-SUFFIX,singtaoopo.com,Proxy
+HOST-SUFFIX,singtaousa.com,Proxy
+HOST-SUFFIX,stheadline.com,Proxy
+HOST-SUFFIX,thestandard.com.hk,Proxy

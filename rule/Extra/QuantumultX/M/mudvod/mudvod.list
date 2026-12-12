@@ -1,0 +1,14 @@
+# NAME: mudvod
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,biggggg.com,Proxy
+HOST-SUFFIX,mudvod.tv,Proxy
+HOST-SUFFIX,nbys.tv,Proxy
+HOST-SUFFIX,nbys1.tv,Proxy
+HOST-SUFFIX,nbyy.tv,Proxy
+HOST-SUFFIX,newpppp.com,Proxy
+HOST-SUFFIX,nivod.tv,Proxy
+HOST-SUFFIX,nivodi.tv,Proxy
+HOST-SUFFIX,nivodz.com,Proxy
+HOST-SUFFIX,vod360.net,Proxy

@@ -1,0 +1,26 @@
+# NAME: ft
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,agendaweek.com,Proxy
+HOST-SUFFIX,excedo.com,Proxy
+HOST-SUFFIX,exec-appointments.com,Proxy
+HOST-SUFFIX,fdiintelligence.com,Proxy
+HOST-SUFFIX,financialadvisoriq.com,Proxy
+HOST-SUFFIX,ft.com,Proxy
+HOST-SUFFIX,ftadviser.com,Proxy
+HOST-SUFFIX,ftchinese.com,Proxy
+HOST-SUFFIX,ftiecla.com,Proxy
+HOST-SUFFIX,fundfire.com,Proxy
+HOST-SUFFIX,gisplanning.com,Proxy
+HOST-SUFFIX,globalriskregulator.com,Proxy
+HOST-SUFFIX,ignites.com,Proxy
+HOST-SUFFIX,ignitesasia.com,Proxy
+HOST-SUFFIX,igniteseurope.com,Proxy
+HOST-SUFFIX,investorschronicle.co.uk,Proxy
+HOST-SUFFIX,mandatewire.com,Proxy
+HOST-SUFFIX,pensions-expert.com,Proxy
+HOST-SUFFIX,pwmnet.com,Proxy
+HOST-SUFFIX,thebanker.com,Proxy
+HOST-SUFFIX,thebankerdatabase.com,Proxy
+HOST-SUFFIX,thenextweb.com,Proxy

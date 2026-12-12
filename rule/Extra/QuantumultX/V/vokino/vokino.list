@@ -1,0 +1,31 @@
+# NAME: vokino
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,85b6b2.ws,Proxy
+HOST-SUFFIX,ashdi.vip,Proxy
+HOST-SUFFIX,bottod.pro,Proxy
+HOST-SUFFIX,cdn2cdn.com,Proxy
+HOST-SUFFIX,cdn2site.com,Proxy
+HOST-SUFFIX,cdnsqu.com,Proxy
+HOST-SUFFIX,cdntogo.net,Proxy
+HOST-SUFFIX,digital-cdn.net,Proxy
+HOST-SUFFIX,fotpro135alto.com,Proxy
+HOST-SUFFIX,interkh.com,Proxy
+HOST-SUFFIX,loadbox.ws,Proxy
+HOST-SUFFIX,rstprgapipt.com,Proxy
+HOST-SUFFIX,rtbcdn.cloud,Proxy
+HOST-SUFFIX,showvid.ws,Proxy
+HOST-SUFFIX,srvkp.com,Proxy
+HOST-SUFFIX,stream-balancer-allo-1.live,Proxy
+HOST-SUFFIX,stream-balancer-allo-1.site,Proxy
+HOST-SUFFIX,ukrtelcdn.net,Proxy
+HOST-SUFFIX,userplay.live,Proxy
+HOST-SUFFIX,videobase.biz,Proxy
+HOST-SUFFIX,vkvideo.cloud,Proxy
+HOST-SUFFIX,voidboost.one,Proxy
+HOST-SUFFIX,vokino.co,Proxy
+HOST-SUFFIX,vokino.org,Proxy
+HOST-SUFFIX,vokino.pro,Proxy
+HOST-SUFFIX,vokino.tv,Proxy
+HOST-SUFFIX,werkecdn.me,Proxy

@@ -1,0 +1,52 @@
+# NAME: z-library
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,1lib.cloud,Proxy
+HOST-SUFFIX,1lib.cz,Proxy
+HOST-SUFFIX,1lib.domains,Proxy
+HOST-SUFFIX,1lib.education,Proxy
+HOST-SUFFIX,1lib.eu,Proxy
+HOST-SUFFIX,1lib.limited,Proxy
+HOST-SUFFIX,1lib.pl,Proxy
+HOST-SUFFIX,1lib.sk,Proxy
+HOST-SUFFIX,1lib.to,Proxy
+HOST-SUFFIX,1lib.tw,Proxy
+HOST-SUFFIX,2lib.org,Proxy
+HOST-SUFFIX,3lib.net,Proxy
+HOST-SUFFIX,art1lib.com,Proxy
+HOST-SUFFIX,b-ok.africa,Proxy
+HOST-SUFFIX,b-ok.asia,Proxy
+HOST-SUFFIX,b-ok.cc,Proxy
+HOST-SUFFIX,b-ok.global,Proxy
+HOST-SUFFIX,b-ok.org,Proxy
+HOST-SUFFIX,book4you.org,Proxy
+HOST-SUFFIX,bookfi.net,Proxy
+HOST-SUFFIX,booksc.eu,Proxy
+HOST-SUFFIX,booksc.me,Proxy
+HOST-SUFFIX,booksc.org,Proxy
+HOST-SUFFIX,booksc.xyz,Proxy
+HOST-SUFFIX,bookshome.info,Proxy
+HOST-SUFFIX,bookshome.net,Proxy
+HOST-SUFFIX,bookshome.world,Proxy
+HOST-SUFFIX,de1lib.org,Proxy
+HOST-SUFFIX,dln1.ncdn.ec,Proxy
+HOST-SUFFIX,hk1lib.org,Proxy
+HOST-SUFFIX,libsolutions.app,Proxy
+HOST-SUFFIX,libsolutions.domains,Proxy
+HOST-SUFFIX,libsolutions.net,Proxy
+HOST-SUFFIX,ma1lib.org,Proxy
+HOST-SUFFIX,sg1lib.org,Proxy
+HOST-SUFFIX,singlelogin.app,Proxy
+HOST-SUFFIX,singlelogin.me,Proxy
+HOST-SUFFIX,singlelogin.re,Proxy
+HOST-SUFFIX,singlelogin.site,Proxy
+HOST-SUFFIX,z-lib.fm,Proxy
+HOST-SUFFIX,z-lib.gd,Proxy
+HOST-SUFFIX,z-lib.gl,Proxy
+HOST-SUFFIX,z-lib.org,Proxy
+HOST-SUFFIX,z-library.se,Proxy
+HOST-SUFFIX,z-library.sk,Proxy
+HOST-SUFFIX,zlib.life,Proxy
+HOST-SUFFIX,zlibcdn.com,Proxy
+HOST-SUFFIX,zlibcdn2.com,Proxy

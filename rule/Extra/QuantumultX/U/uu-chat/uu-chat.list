@@ -1,0 +1,26 @@
+# NAME: uu-chat
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,uug22.com,Proxy
+HOST-SUFFIX,uug23.com,Proxy
+HOST-SUFFIX,uug25.com,Proxy
+HOST-SUFFIX,uug26.com,Proxy
+HOST-SUFFIX,uug27.com,Proxy
+HOST-SUFFIX,uuk28.com,Proxy
+HOST-SUFFIX,uun78.com,Proxy
+HOST-SUFFIX,uun79.com,Proxy
+HOST-SUFFIX,uun82.com,Proxy
+HOST-SUFFIX,uun83.com,Proxy
+HOST-SUFFIX,uun85.com,Proxy
+HOST-SUFFIX,uun86.com,Proxy
+HOST-SUFFIX,uun87.com,Proxy
+HOST-SUFFIX,uun89.com,Proxy
+HOST-SUFFIX,uun92.com,Proxy
+HOST-SUFFIX,uun93.com,Proxy
+HOST-SUFFIX,uun95.com,Proxy
+HOST-SUFFIX,uun96.com,Proxy
+HOST-SUFFIX,uun97.com,Proxy
+HOST-SUFFIX,uun98.com,Proxy
+HOST-SUFFIX,uun99.com,Proxy
+HOST-SUFFIX,uux68.com,Proxy

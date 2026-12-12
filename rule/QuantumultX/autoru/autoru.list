@@ -1,9 +1,0 @@
-# NAME: autoru
-# AUTHOR: v2fly/domain-list-community (auto-added)
-# REPO: https://github.com/v2fly/domain-list-community
-# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
-HOST-SUFFIX,apiauto.ru,Proxy
-HOST-SUFFIX,auto.ru,Proxy
-HOST-SUFFIX,autoru.me,Proxy
-HOST-SUFFIX,avto.ru,Proxy
-HOST-SUFFIX,cm.expert,Proxy

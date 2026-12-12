@@ -1,9 +1,0 @@
-# NAME: hujiang
-# AUTHOR: v2fly/domain-list-community (auto-added)
-# REPO: https://github.com/v2fly/domain-list-community
-# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
-HOST-SUFFIX,cctalk.com,Proxy
-HOST-SUFFIX,hjapi.com,Proxy
-HOST-SUFFIX,hjfile.cn,Proxy
-HOST-SUFFIX,hujiang.com,Proxy
-HOST-SUFFIX,yeshj.com,Proxy

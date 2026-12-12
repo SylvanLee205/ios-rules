@@ -1,9 +1,0 @@
-# NAME: github-copilot
-# AUTHOR: v2fly/domain-list-community (auto-added)
-# REPO: https://github.com/v2fly/domain-list-community
-# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
-HOST,copilot-proxy.githubusercontent.com,Proxy
-HOST,copilot-workspace.githubnext.com,Proxy
-HOST,copilotprodattachments.blob.core.windows.net,Proxy
-HOST,production-copilot-host-westus.webpubsub.azure.com,Proxy
-HOST-SUFFIX,githubcopilot.com,Proxy

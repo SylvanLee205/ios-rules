@@ -1,0 +1,9 @@
+# NAME: zhimeishe
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,168sex.top,Proxy
+HOST-SUFFIX,a7sex.com,Proxy
+HOST-SUFFIX,ctotires.com,Proxy
+HOST-SUFFIX,ferryclean.com,Proxy
+HOST-SUFFIX,zhimeishe888.com,Proxy

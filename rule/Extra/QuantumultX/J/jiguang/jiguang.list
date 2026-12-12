@@ -1,0 +1,22 @@
+# NAME: jiguang
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,42r.cn,Proxy
+HOST-SUFFIX,5566ua.com,Proxy
+HOST-SUFFIX,aurorapush.cn,Proxy
+HOST-SUFFIX,e0n.cn,Proxy
+HOST-SUFFIX,easytomessage.com,Proxy
+HOST-SUFFIX,japps.cn,Proxy
+HOST-SUFFIX,jchat.io,Proxy
+HOST-SUFFIX,jiguang.cn,Proxy
+HOST-SUFFIX,jmlk.co,Proxy
+HOST-SUFFIX,jpush.cn,Proxy
+HOST-SUFFIX,jpush.io,Proxy
+HOST-SUFFIX,jpushoa.com,Proxy
+HOST-SUFFIX,jsurvey.cn,Proxy
+HOST-SUFFIX,jvoice.cn,Proxy
+HOST-SUFFIX,kc9.cn,Proxy
+HOST-SUFFIX,n0q.cn,Proxy
+HOST-SUFFIX,pushcfg.com,Proxy
+HOST-SUFFIX,s0n.cn,Proxy

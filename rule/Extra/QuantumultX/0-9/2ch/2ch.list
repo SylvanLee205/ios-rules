@@ -1,0 +1,8 @@
+# NAME: 2ch
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,2ch.hk,Proxy
+HOST-SUFFIX,2ch.life,Proxy
+HOST-SUFFIX,2ch.org,Proxy
+HOST-SUFFIX,2ch.su,Proxy

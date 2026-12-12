@@ -1,0 +1,16 @@
+# NAME: xtom
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,v.ps,Proxy
+HOST-SUFFIX,vps.hosting,Proxy
+HOST-SUFFIX,xtom.au,Proxy
+HOST-SUFFIX,xtom.com,Proxy
+HOST-SUFFIX,xtom.de,Proxy
+HOST-SUFFIX,xtom.ee,Proxy
+HOST-SUFFIX,xtom.hk,Proxy
+HOST-SUFFIX,xtom.jp,Proxy
+HOST-SUFFIX,xtom.nl,Proxy
+HOST-SUFFIX,xtom.sg,Proxy
+HOST-SUFFIX,xtom.social,Proxy
+HOST-SUFFIX,xtom.us,Proxy

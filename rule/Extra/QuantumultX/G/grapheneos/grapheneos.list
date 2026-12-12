@@ -1,0 +1,20 @@
+# NAME: grapheneos
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,attestation.app,Proxy
+HOST-SUFFIX,grapheneos.app,Proxy
+HOST-SUFFIX,grapheneos.ca,Proxy
+HOST-SUFFIX,grapheneos.com,Proxy
+HOST-SUFFIX,grapheneos.dev,Proxy
+HOST-SUFFIX,grapheneos.foundation,Proxy
+HOST-SUFFIX,grapheneos.info,Proxy
+HOST-SUFFIX,grapheneos.net,Proxy
+HOST-SUFFIX,grapheneos.network,Proxy
+HOST-SUFFIX,grapheneos.online,Proxy
+HOST-SUFFIX,grapheneos.org,Proxy
+HOST-SUFFIX,grapheneos.ovh,Proxy
+HOST-SUFFIX,grapheneos.page,Proxy
+HOST-SUFFIX,grapheneos.social,Proxy
+HOST-SUFFIX,seamlessupdate.app,Proxy
+HOST-SUFFIX,vanadium.app,Proxy

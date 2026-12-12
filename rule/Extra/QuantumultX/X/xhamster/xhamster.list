@@ -1,0 +1,22 @@
+# NAME: xhamster
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,widgets.stripst.com,Proxy
+HOST-SUFFIX,freexh.blog,Proxy
+HOST-SUFFIX,freexh.live,Proxy
+HOST-SUFFIX,netxh.blog,Proxy
+HOST-SUFFIX,xhamster.com,Proxy
+HOST-SUFFIX,xhamster.desi,Proxy
+HOST-SUFFIX,xhamster.xxx,Proxy
+HOST-SUFFIX,xhamster18.com,Proxy
+HOST-SUFFIX,xhamster18.desi,Proxy
+HOST-SUFFIX,xhamster19.com,Proxy
+HOST-SUFFIX,xhamster2.com,Proxy
+HOST-SUFFIX,xhamster3.com,Proxy
+HOST-SUFFIX,xhamsterlive.com,Proxy
+HOST-SUFFIX,xhapp.live,Proxy
+HOST-SUFFIX,xhcdn.com,Proxy
+HOST-SUFFIX,xhnews.live,Proxy
+HOST-SUFFIX,xhpingcdn.com,Proxy
+HOST-SUFFIX,xhreal5.com,Proxy

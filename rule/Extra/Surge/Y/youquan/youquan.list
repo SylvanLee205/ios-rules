@@ -1,0 +1,14 @@
+# NAME: youquan
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+DOMAIN-SUFFIX,aitcfw.com
+DOMAIN-SUFFIX,aizgtc.com
+DOMAIN-SUFFIX,hangzhouyq.cn
+DOMAIN-SUFFIX,hangzhouyq.com
+DOMAIN-SUFFIX,zgxytc.com
+DOMAIN-SUFFIX,zgzsa.com
+DOMAIN-SUFFIX,zhonshian.cn
+DOMAIN-SUFFIX,zhonshian.com
+DOMAIN-SUFFIX,zhonshian.com.cn
+DOMAIN-SUFFIX,zjzsa.com

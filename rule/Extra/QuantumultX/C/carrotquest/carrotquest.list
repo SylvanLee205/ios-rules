@@ -1,0 +1,16 @@
+# NAME: carrotquest
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,carrot-mail.io,Proxy
+HOST-SUFFIX,carrotquest-mail.io,Proxy
+HOST-SUFFIX,carrotquest.app,Proxy
+HOST-SUFFIX,carrotquest.io,Proxy
+HOST-SUFFIX,carrottrack.app,Proxy
+HOST-SUFFIX,dashly.app,Proxy
+HOST-SUFFIX,dashly.help,Proxy
+HOST-SUFFIX,dashly.io,Proxy
+HOST-SUFFIX,dashly.me,Proxy
+HOST-SUFFIX,dashlytrack.app,Proxy
+HOST-SUFFIX,mail-carrotquest.io,Proxy
+HOST-SUFFIX,pushgrow.io,Proxy

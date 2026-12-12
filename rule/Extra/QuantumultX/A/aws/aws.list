@@ -1,0 +1,55 @@
+# NAME: aws
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,acmvalidations.com,Proxy
+HOST-SUFFIX,acmvalidationsaws.com,Proxy
+HOST-SUFFIX,aesworkshops.com,Proxy
+HOST-SUFFIX,amazonaws-china.com,Proxy
+HOST-SUFFIX,amazonaws.biz,Proxy
+HOST-SUFFIX,amazonaws.co.uk,Proxy
+HOST-SUFFIX,amazonaws.com,Proxy
+HOST-SUFFIX,amazonaws.info,Proxy
+HOST-SUFFIX,amazonaws.net,Proxy
+HOST-SUFFIX,amazonaws.org,Proxy
+HOST-SUFFIX,amazonaws.tv,Proxy
+HOST-SUFFIX,amazoncognito.com,Proxy
+HOST-SUFFIX,amazonses.com,Proxy
+HOST-SUFFIX,amazonwebservices.com,Proxy
+HOST-SUFFIX,amazonworkdocs.com,Proxy
+HOST-SUFFIX,amplifyapp.com,Proxy
+HOST-SUFFIX,amplifyframework.com,Proxy
+HOST-SUFFIX,amzndns.co.uk,Proxy
+HOST-SUFFIX,amzndns.com,Proxy
+HOST-SUFFIX,amzndns.net,Proxy
+HOST-SUFFIX,amzndns.org,Proxy
+HOST-SUFFIX,aws,Proxy
+HOST-SUFFIX,aws-iot-hackathon.com,Proxy
+HOST-SUFFIX,aws.a2z.com,Proxy
+HOST-SUFFIX,aws.amazon.com,Proxy
+HOST-SUFFIX,aws.com,Proxy
+HOST-SUFFIX,aws.dev,Proxy
+HOST-SUFFIX,awsapprunner.com,Proxy
+HOST-SUFFIX,awsapps.com,Proxy
+HOST-SUFFIX,awsautopilot.com,Proxy
+HOST-SUFFIX,awsautoscaling.com,Proxy
+HOST-SUFFIX,awsbraket.com,Proxy
+HOST-SUFFIX,awscommandlineinterface.com,Proxy
+HOST-SUFFIX,awsedstart.com,Proxy
+HOST-SUFFIX,awseducate.com,Proxy
+HOST-SUFFIX,awseducate.net,Proxy
+HOST-SUFFIX,awseducate.org,Proxy
+HOST-SUFFIX,awsglobalaccelerator.com,Proxy
+HOST-SUFFIX,awsloft-johannesburg.com,Proxy
+HOST-SUFFIX,awsloft-stockholm.com,Proxy
+HOST-SUFFIX,awssecworkshops.com,Proxy
+HOST-SUFFIX,awsstatic.com,Proxy
+HOST-SUFFIX,awsthinkbox.com,Proxy
+HOST-SUFFIX,awstrack.me,Proxy
+HOST-SUFFIX,awswaf.com,Proxy
+HOST-SUFFIX,cdkworkshop.com,Proxy
+HOST-SUFFIX,cloudfront.com,Proxy
+HOST-SUFFIX,cloudfront.net,Proxy
+HOST-SUFFIX,containersonaws.com,Proxy
+HOST-SUFFIX,elasticbeanstalk.com,Proxy
+HOST-SUFFIX,thinkboxsoftware.com,Proxy

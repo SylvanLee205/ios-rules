@@ -1,9 +1,0 @@
-# NAME: bongacams
-# AUTHOR: v2fly/domain-list-community (auto-added)
-# REPO: https://github.com/v2fly/domain-list-community
-# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
-HOST-SUFFIX,bcicdn.com,Proxy
-HOST-SUFFIX,bcrncdn.com,Proxy
-HOST-SUFFIX,bcvcdn.com,Proxy
-HOST-SUFFIX,bgicdn.com,Proxy
-HOST-SUFFIX,bongacams.com,Proxy

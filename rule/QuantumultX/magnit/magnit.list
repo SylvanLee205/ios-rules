@@ -1,8 +1,0 @@
-# NAME: magnit
-# AUTHOR: v2fly/domain-list-community (auto-added)
-# REPO: https://github.com/v2fly/domain-list-community
-# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
-HOST-SUFFIX,kazanexpress.ru,Proxy
-HOST-SUFFIX,magnit.com,Proxy
-HOST-SUFFIX,magnit.ru,Proxy
-HOST-SUFFIX,mm.ru,Proxy

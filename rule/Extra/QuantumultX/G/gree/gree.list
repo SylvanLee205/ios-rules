@@ -1,0 +1,11 @@
+# NAME: gree
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,gree.cn,Proxy
+HOST-SUFFIX,gree.com,Proxy
+HOST-SUFFIX,gree.com.cn,Proxy
+HOST-SUFFIX,greeyun.com,Proxy
+HOST-SUFFIX,kinghomechina.com,Proxy
+HOST-SUFFIX,tosot.com.cn,Proxy
+HOST-SUFFIX,zhlyen.com,Proxy

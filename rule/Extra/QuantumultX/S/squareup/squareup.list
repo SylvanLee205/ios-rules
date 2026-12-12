@@ -1,0 +1,16 @@
+# NAME: squareup
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,cash.app,Proxy
+HOST-SUFFIX,cashbycashapp.com,Proxy
+HOST-SUFFIX,gosq.co,Proxy
+HOST-SUFFIX,gosq.com,Proxy
+HOST-SUFFIX,issquaredown.com,Proxy
+HOST-SUFFIX,issquareup.com,Proxy
+HOST-SUFFIX,mkt.com,Proxy
+HOST-SUFFIX,sellercommunity.com,Proxy
+HOST-SUFFIX,squarecapital.com,Proxy
+HOST-SUFFIX,squarecdn.com,Proxy
+HOST-SUFFIX,squarecloudservices.com,Proxy
+HOST-SUFFIX,squareup.com,Proxy

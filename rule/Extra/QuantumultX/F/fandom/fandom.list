@@ -1,0 +1,16 @@
+# NAME: fandom
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,fandom.zendesk.com,Proxy
+HOST-SUFFIX,cortexrpg.com,Proxy
+HOST-SUFFIX,cursecdn.com,Proxy
+HOST-SUFFIX,dndbeyond.com,Proxy
+HOST-SUFFIX,fanatical.com,Proxy
+HOST-SUFFIX,fandom.com,Proxy
+HOST-SUFFIX,futhead.com,Proxy
+HOST-SUFFIX,gamepedia.com,Proxy
+HOST-SUFFIX,muthead.com,Proxy
+HOST-SUFFIX,wikia.com,Proxy
+HOST-SUFFIX,wikia.nocookie.net,Proxy
+HOST-SUFFIX,wikia.org,Proxy

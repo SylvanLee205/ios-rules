@@ -1,0 +1,16 @@
+# NAME: hypergryph
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,arknights.com,Proxy
+HOST-SUFFIX,arknights.com.cn,Proxy
+HOST-SUFFIX,hgto.cc,Proxy
+HOST-SUFFIX,hycdn.cn,Proxy
+HOST-SUFFIX,hycdn.com,Proxy
+HOST-SUFFIX,hypergryph.cn,Proxy
+HOST-SUFFIX,hypergryph.com,Proxy
+HOST-SUFFIX,hypergryph.com.cn,Proxy
+HOST-SUFFIX,hypergryph.net,Proxy
+HOST-SUFFIX,octavedge.com,Proxy
+HOST-SUFFIX,skland.com,Proxy
+HOST-SUFFIX,skland.net,Proxy

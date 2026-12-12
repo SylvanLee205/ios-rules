@@ -1,0 +1,10 @@
+# NAME: gemfury
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+DOMAIN-SUFFIX,fury.blog
+DOMAIN-SUFFIX,fury.co
+DOMAIN-SUFFIX,fury.dev
+DOMAIN-SUFFIX,fury.help
+DOMAIN-SUFFIX,fury.io
+DOMAIN-SUFFIX,gemfury.com

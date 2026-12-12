@@ -1,0 +1,12 @@
+# NAME: beisen
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,beisen.cn,Proxy
+HOST-SUFFIX,beisen.com,Proxy
+HOST-SUFFIX,beisenapp.com,Proxy
+HOST-SUFFIX,beisencloud.com,Proxy
+HOST-SUFFIX,beisenpaas.com,Proxy
+HOST-SUFFIX,bsurl.cc,Proxy
+HOST-SUFFIX,bsurl.cn,Proxy
+HOST-SUFFIX,zhiye.com,Proxy

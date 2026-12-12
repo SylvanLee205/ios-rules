@@ -1,0 +1,25 @@
+# NAME: guo
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,himalaya-exchange.zendesk.com,Proxy
+HOST-SUFFIX,g-tvapp.com,Proxy
+HOST-SUFFIX,gclubs.com,Proxy
+HOST-SUFFIX,gettr.com,Proxy
+HOST-SUFFIX,gfashion.com,Proxy
+HOST-SUFFIX,gnews.org,Proxy
+HOST-SUFFIX,gtv.org,Proxy
+HOST-SUFFIX,gtv1.org,Proxy
+HOST-SUFFIX,gtvmediagroupfairfund.com,Proxy
+HOST-SUFFIX,guo.media,Proxy
+HOST-SUFFIX,gwiki.net,Proxy
+HOST-SUFFIX,gwins.org,Proxy
+HOST-SUFFIX,himalaya.exchange,Proxy
+HOST-SUFFIX,hpayshop.com,Proxy
+HOST-SUFFIX,nfsc.global,Proxy
+HOST-SUFFIX,nfscdict.com,Proxy
+HOST-SUFFIX,nfscofficial.com,Proxy
+HOST-SUFFIX,rexcha.com,Proxy
+HOST-SUFFIX,rolfoundation.org,Proxy
+HOST-SUFFIX,rolsociety.org,Proxy
+HOST-SUFFIX,yiqiedoushiganggangkaishi.org,Proxy

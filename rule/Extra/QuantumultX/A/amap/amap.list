@@ -1,0 +1,15 @@
+# NAME: amap
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,a-map.cn,Proxy
+HOST-SUFFIX,a-map.co,Proxy
+HOST-SUFFIX,a-map.link,Proxy
+HOST-SUFFIX,a-map.vip,Proxy
+HOST-SUFFIX,acloudrender.com,Proxy
+HOST-SUFFIX,amap.com,Proxy
+HOST-SUFFIX,amap.net,Proxy
+HOST-SUFFIX,amapauto.com,Proxy
+HOST-SUFFIX,anav.com,Proxy
+HOST-SUFFIX,autonavi.com,Proxy
+HOST-SUFFIX,gaode.com,Proxy

@@ -1,0 +1,7 @@
+# NAME: pgyer
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,frontjs.com,Proxy
+HOST-SUFFIX,pgyer.com,Proxy
+HOST-SUFFIX,tracup.com,Proxy

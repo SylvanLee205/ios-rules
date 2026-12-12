@@ -1,0 +1,10 @@
+# NAME: starplus
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,star.api.edge.bamgrid.com,Proxy
+HOST-SUFFIX,star.connections.edge.bamgrid.com,Proxy
+HOST-SUFFIX,star.content.edge.bamgrid.com,Proxy
+HOST-SUFFIX,star.playback.edge.bamgrid.com,Proxy
+HOST-SUFFIX,starott.com,Proxy
+HOST-SUFFIX,starplus.com,Proxy

@@ -1,0 +1,13 @@
+# NAME: chinabroadnet
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+DOMAIN-SUFFIX,10099.com.cn
+DOMAIN-SUFFIX,ahitv.com
+DOMAIN-SUFFIX,cbn.cn
+DOMAIN-SUFFIX,cqccn.com
+DOMAIN-SUFFIX,gcable.com.cn
+DOMAIN-SUFFIX,isxtv.com
+DOMAIN-SUFFIX,mnc015.mcc460.pub.3gppnetwork.org
+DOMAIN-SUFFIX,sc96655.com
+DOMAIN-SUFFIX,sdgdwljt.com

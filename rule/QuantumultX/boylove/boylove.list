@@ -1,9 +1,0 @@
-# NAME: boylove
-# AUTHOR: v2fly/domain-list-community (auto-added)
-# REPO: https://github.com/v2fly/domain-list-community
-# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
-HOST-SUFFIX,boylove.cc,Proxy
-HOST-SUFFIX,boylove.live,Proxy
-HOST-SUFFIX,boylove1.cc,Proxy
-HOST-SUFFIX,boyloves.cc,Proxy
-HOST-SUFFIX,fuhouse.club,Proxy

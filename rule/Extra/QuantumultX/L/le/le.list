@@ -1,0 +1,13 @@
+# NAME: le
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,le.com,Proxy
+HOST-SUFFIX,leautolink.com,Proxy
+HOST-SUFFIX,lecloud.com,Proxy
+HOST-SUFFIX,lecloudapi.com,Proxy
+HOST-SUFFIX,lemall.com,Proxy
+HOST-SUFFIX,leso.cn,Proxy
+HOST-SUFFIX,letv.com,Proxy
+HOST-SUFFIX,letvcdn.com,Proxy
+HOST-SUFFIX,letvimg.com,Proxy

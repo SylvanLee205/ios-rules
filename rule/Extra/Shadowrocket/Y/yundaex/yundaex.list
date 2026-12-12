@@ -1,0 +1,13 @@
+# NAME: yundaex
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+DOMAIN-SUFFIX,udalogistic.cn
+DOMAIN-SUFFIX,udalogistic.com
+DOMAIN-SUFFIX,ydsys.cn
+DOMAIN-SUFFIX,yunda56.com
+DOMAIN-SUFFIX,yundaex.cn
+DOMAIN-SUFFIX,yundaex.com
+DOMAIN-SUFFIX,yundalog.com
+DOMAIN-SUFFIX,yundaltl.com
+DOMAIN-SUFFIX,yundasys.com

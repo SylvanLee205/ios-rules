@@ -1,0 +1,21 @@
+# NAME: kindle
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+DOMAIN-SUFFIX,kindle
+DOMAIN-SUFFIX,kindle.co.jp
+DOMAIN-SUFFIX,kindle.co.uk
+DOMAIN-SUFFIX,kindle.com
+DOMAIN-SUFFIX,kindle.de
+DOMAIN-SUFFIX,kindle.es
+DOMAIN-SUFFIX,kindle.fr
+DOMAIN-SUFFIX,kindle.in
+DOMAIN-SUFFIX,kindle.it
+DOMAIN-SUFFIX,kindle.jp
+DOMAIN-SUFFIX,kindleoasis.com
+DOMAIN-SUFFIX,kindleoasis.info
+DOMAIN-SUFFIX,kindleoasis.jp
+DOMAIN-SUFFIX,kindleoasis.org
+DOMAIN-SUFFIX,kindleoasis.us
+DOMAIN-SUFFIX,kindleoasisnews.com
+DOMAIN-SUFFIX,kindleproject.com

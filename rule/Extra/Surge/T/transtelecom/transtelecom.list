@@ -1,0 +1,12 @@
+# NAME: transtelecom
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+DOMAIN-SUFFIX,baikal-ttk.ru
+DOMAIN-SUFFIX,kttk.ru
+DOMAIN-SUFFIX,myttk.ru
+DOMAIN-SUFFIX,sakhttk.ru
+DOMAIN-SUFFIX,ttc-net.ru
+DOMAIN-SUFFIX,ttk.ru
+DOMAIN-SUFFIX,ttkdv.ru
+DOMAIN-SUFFIX,zsttk.net

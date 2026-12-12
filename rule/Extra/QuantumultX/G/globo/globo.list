@@ -1,0 +1,44 @@
+# NAME: globo
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,autoesporte.com,Proxy
+HOST-SUFFIX,autoesporte.com.br,Proxy
+HOST-SUFFIX,bhfm.com.br,Proxy
+HOST-SUFFIX,cartola.com.br,Proxy
+HOST-SUFFIX,cbn.com.br,Proxy
+HOST-SUFFIX,epoca.com.br,Proxy
+HOST-SUFFIX,epocanegocios.com.br,Proxy
+HOST-SUFFIX,g1.com.br,Proxy
+HOST-SUFFIX,globo.com,Proxy
+HOST-SUFFIX,globo.com.br,Proxy
+HOST-SUFFIX,globoplay.com,Proxy
+HOST-SUFFIX,globoplay.com.br,Proxy
+HOST-SUFFIX,globoradio.com.br,Proxy
+HOST-SUFFIX,globoreporter.com.br,Proxy
+HOST-SUFFIX,globorural.com.br,Proxy
+HOST-SUFFIX,gshow.com,Proxy
+HOST-SUFFIX,gshow.com.br,Proxy
+HOST-SUFFIX,infoglobo.com.br,Proxy
+HOST-SUFFIX,oghost.com.br,Proxy
+HOST-SUFFIX,oglobo.com.br,Proxy
+HOST-SUFFIX,pegn.com,Proxy
+HOST-SUFFIX,pegn.com.br,Proxy
+HOST-SUFFIX,radioglobo.com.br,Proxy
+HOST-SUFFIX,revistaepoca.com,Proxy
+HOST-SUFFIX,revistaepoca.com.br,Proxy
+HOST-SUFFIX,revistagalileu.com.br,Proxy
+HOST-SUFFIX,revistapegn.com,Proxy
+HOST-SUFFIX,revistapegn.com.br,Proxy
+HOST-SUFFIX,revistaquem.com.br,Proxy
+HOST-SUFFIX,revistavalor.com.br,Proxy
+HOST-SUFFIX,sgr.com.br,Proxy
+HOST-SUFFIX,techtudo.com,Proxy
+HOST-SUFFIX,techtudo.com.br,Proxy
+HOST-SUFFIX,umsoplaneta.com,Proxy
+HOST-SUFFIX,umsoplaneta.com.br,Proxy
+HOST-SUFFIX,valor.com.br,Proxy
+HOST-SUFFIX,valoreconomico.com.br,Proxy
+HOST-SUFFIX,valorinveste.com,Proxy
+HOST-SUFFIX,valorinveste.com.br,Proxy
+HOST-SUFFIX,xuxaverso.com.br,Proxy

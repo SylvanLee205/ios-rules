@@ -1,0 +1,11 @@
+# NAME: nodeseek
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,22112211.xyz,Proxy
+HOST-SUFFIX,deepflood.com,Proxy
+HOST-SUFFIX,nodeget.com,Proxy
+HOST-SUFFIX,nodeimage.com,Proxy
+HOST-SUFFIX,nodequality.com,Proxy
+HOST-SUFFIX,nodeseek.com,Proxy
+HOST-SUFFIX,nodeseek.org,Proxy

@@ -1,0 +1,14 @@
+# NAME: marvel
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+DOMAIN-SUFFIX,marvel.com
+DOMAIN-SUFFIX,marvel10thanniversary.com
+DOMAIN-SUFFIX,marveldimensionofheroes.com
+DOMAIN-SUFFIX,marvelparty.net
+DOMAIN-SUFFIX,marvelpinball.com
+DOMAIN-SUFFIX,marvelsdoubleagent.com
+DOMAIN-SUFFIX,marvelspotlightplays.com
+DOMAIN-SUFFIX,marvelsuperheroseptember.com
+DOMAIN-SUFFIX,marvelsuperwar.com
+DOMAIN-SUFFIX,themarvelexperiencetour.com

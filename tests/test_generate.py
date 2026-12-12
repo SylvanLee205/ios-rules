@@ -366,6 +366,80 @@ def test_service_policy_detection():
         print("test_service_policy_detection: PASS")
 
 
+def test_extra_layer():
+    """v2fly long-tail services go to rule/Extra/<Platform>/<Bucket>/,
+    normalized duplicates merge into the main service, and stale
+    auto-added directories are cleaned up safely."""
+    assert generate.normalize_service_name("apple-music") == "applemusic"
+    assert generate.normalize_service_name("AppleMusic") == "applemusic"
+    assert generate.normalize_service_name("sf-express") == \
+        generate.normalize_service_name("SFExpress")
+    assert generate.extra_bucket("mongodb") == "M"
+    assert generate.extra_bucket("115") == "0-9"
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp) / "repo"
+        upstream = Path(tmp) / "upstream"
+        qx = root / "rule" / "QuantumultX"
+        for name in ("AppleMusic", "Netflix"):
+            d = qx / name
+            d.mkdir(parents=True)
+            (d / (name + ".list")).write_text(
+                f"# NAME: {name}\nHOST-SUFFIX,example.com,{name}\n",
+                encoding="utf-8")
+        # Pre-Extra layout leftover: auto-added dir in flat QX.
+        old = qx / "mongodb"
+        old.mkdir(parents=True)
+        (old / "mongodb.list").write_text(
+            "# NAME: mongodb\n"
+            "# AUTHOR: v2fly/domain-list-community (auto-added)\n"
+            "HOST-SUFFIX,mongodb.com,Proxy\n", encoding="utf-8")
+        data = upstream / "v2fly" / "data"
+        data.mkdir(parents=True)
+        (data / "apple-music").write_text("music.apple.com\n",
+                                          encoding="utf-8")
+        (data / "mongodb").write_text("mongodb.com\nmongodb.org\n",
+                                      encoding="utf-8")
+        (data / "115").write_text("115.com\n", encoding="utf-8")
+        (data / "category-ads").write_text("ads.example.com\n",
+                                           encoding="utf-8")
+        stats = generate.merge_freshness(root, upstream)
+        # Main layer untouched in shape; long-tail migrated out.
+        assert sorted(d.name for d in qx.iterdir() if d.is_dir()) == \
+            ["AppleMusic", "Netflix"]
+        # Normalized duplicate merged into the main service.
+        apple = (qx / "AppleMusic" / "AppleMusic.list").read_text(
+            encoding="utf-8")
+        assert "music.apple.com" in apple
+        assert not (root / "rule" / "Extra" / "QuantumultX" / "A"
+                    / "apple-music").exists()
+        # Extra services exist on every routing platform, bucketed.
+        for platform in generate.EXTRA_PLATFORMS:
+            mongo = (root / "rule" / "Extra" / platform / "M"
+                     / "mongodb" / "mongodb.list")
+            assert mongo.is_file(), mongo
+            text = mongo.read_text(encoding="utf-8")
+            assert "mongodb.com" in text
+            assert "Extra" in text
+            if platform == "QuantumultX":
+                assert "HOST-SUFFIX,mongodb.com,Proxy" in text
+            elif platform == "Clash":
+                assert "DOMAIN-SUFFIX,mongodb.com" in text
+                assert ",Proxy" not in text
+            digit = (root / "rule" / "Extra" / platform / "0-9"
+                     / "115" / "115.list")
+            assert digit.is_file(), digit
+        assert not (root / "rule" / "Extra" / "AdGuard").exists()
+        assert stats["new_services"] == 2, stats
+        # Stale cleanup: category vanishes upstream -> Extra removed,
+        # main services never touched.
+        (data / "mongodb").unlink()
+        generate.merge_freshness(root, upstream)
+        assert not (root / "rule" / "Extra" / "QuantumultX" / "M"
+                    / "mongodb").exists()
+        assert (qx / "Netflix" / "Netflix.list").is_file()
+        print("test_extra_layer: PASS")
+
+
 def test_secret_exclusion():
     """A file embedding a hardcoded credential is flagged and must
     never be mirrored into scripts/."""
@@ -389,5 +463,6 @@ if __name__ == "__main__":
     test_mitm_section()
     test_v2fly_include_expansion()
     test_service_policy_detection()
+    test_extra_layer()
     test_secret_exclusion()
     print("ALL TESTS PASSED")

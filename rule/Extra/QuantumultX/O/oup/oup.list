@@ -1,0 +1,33 @@
+# NAME: oup
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,amamanualofstyle.com,Proxy
+HOST-SUFFIX,anb.org,Proxy
+HOST-SUFFIX,blackstonespoliceservice.com,Proxy
+HOST-SUFFIX,epigeum.com,Proxy
+HOST-SUFFIX,oed.com,Proxy
+HOST-SUFFIX,omscr.com,Proxy
+HOST-SUFFIX,oup.com,Proxy
+HOST-SUFFIX,ouplaw.com,Proxy
+HOST-SUFFIX,ox.ac.uk,Proxy
+HOST-SUFFIX,oxfordaasc.com,Proxy
+HOST-SUFFIX,oxfordartonline.com,Proxy
+HOST-SUFFIX,oxfordbibliographies.com,Proxy
+HOST-SUFFIX,oxfordclinicalpsych.com,Proxy
+HOST-SUFFIX,oxforddnb.com,Proxy
+HOST-SUFFIX,oxfordfirstsource.com,Proxy
+HOST-SUFFIX,oxfordhandbooks.com,Proxy
+HOST-SUFFIX,oxfordlawtrove.com,Proxy
+HOST-SUFFIX,oxfordmedicine.com,Proxy
+HOST-SUFFIX,oxfordmusiconline.com,Proxy
+HOST-SUFFIX,oxfordpoliticstrove.com,Proxy
+HOST-SUFFIX,oxfordre.com,Proxy
+HOST-SUFFIX,oxfordreference.com,Proxy
+HOST-SUFFIX,oxfordscholarlyeditions.com,Proxy
+HOST-SUFFIX,oxfordscholarship.com,Proxy
+HOST-SUFFIX,oxfordwesternmusic.com,Proxy
+HOST-SUFFIX,sipriyearbook.org,Proxy
+HOST-SUFFIX,ukwhoswho.com,Proxy
+HOST-SUFFIX,universitypressscholarship.com,Proxy
+HOST-SUFFIX,veryshortintroductions.com,Proxy

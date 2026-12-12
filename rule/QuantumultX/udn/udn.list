@@ -1,8 +1,0 @@
-# NAME: udn
-# AUTHOR: v2fly/domain-list-community (auto-added)
-# REPO: https://github.com/v2fly/domain-list-community
-# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
-HOST-SUFFIX,udn.com,Proxy
-HOST-SUFFIX,udn.com.tw,Proxy
-HOST-SUFFIX,udndata.com,Proxy
-HOST-SUFFIX,udnfunlife.com,Proxy

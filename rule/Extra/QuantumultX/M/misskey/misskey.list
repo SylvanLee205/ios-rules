@@ -1,0 +1,38 @@
+# NAME: misskey
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,9ineverse.com,Proxy
+HOST-SUFFIX,buicha.social,Proxy
+HOST-SUFFIX,gyutte.site,Proxy
+HOST-SUFFIX,labo.wovs.tk,Proxy
+HOST-SUFFIX,maniakey.homes,Proxy
+HOST-SUFFIX,mfmf.club,Proxy
+HOST-SUFFIX,mi.kochudaho.me,Proxy
+HOST-SUFFIX,mi.mashiro.site,Proxy
+HOST-SUFFIX,mi.nakn.jp,Proxy
+HOST-SUFFIX,misskey-square.net,Proxy
+HOST-SUFFIX,misskey.04.si,Proxy
+HOST-SUFFIX,misskey.always-we-need.games,Proxy
+HOST-SUFFIX,misskey.art,Proxy
+HOST-SUFFIX,misskey.cloud,Proxy
+HOST-SUFFIX,misskey.design,Proxy
+HOST-SUFFIX,misskey.flowers,Proxy
+HOST-SUFFIX,misskey.gamelore.fun,Proxy
+HOST-SUFFIX,misskey.gg,Proxy
+HOST-SUFFIX,misskey.io,Proxy
+HOST-SUFFIX,misskey.noellabo.jp,Proxy
+HOST-SUFFIX,misskey.ranranhome.info,Proxy
+HOST-SUFFIX,misskey.stream,Proxy
+HOST-SUFFIX,misskey.yukineko.me,Proxy
+HOST-SUFFIX,misskeyusercontent.jp,Proxy
+HOST-SUFFIX,mk.shrimpia.network,Proxy
+HOST-SUFFIX,mk.yopo.work,Proxy
+HOST-SUFFIX,mof.kemomi.me,Proxy
+HOST-SUFFIX,msk.ilnk.info,Proxy
+HOST-SUFFIX,msk.kitazawa.me,Proxy
+HOST-SUFFIX,nijimiss.moe,Proxy
+HOST-SUFFIX,oekakiskey.com,Proxy
+HOST-SUFFIX,submarin.online,Proxy
+HOST-SUFFIX,sushi.ski,Proxy
+HOST-SUFFIX,trpger.us,Proxy

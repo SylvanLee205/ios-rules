@@ -1,8 +1,0 @@
-# NAME: qnap
-# AUTHOR: v2fly/domain-list-community (auto-added)
-# REPO: https://github.com/v2fly/domain-list-community
-# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
-HOST-SUFFIX,myqnapcloud.com,Proxy
-HOST-SUFFIX,qlink.to,Proxy
-HOST-SUFFIX,qnap.com,Proxy
-HOST-SUFFIX,qnapsupport.net,Proxy

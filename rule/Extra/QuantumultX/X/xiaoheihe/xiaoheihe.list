@@ -1,0 +1,12 @@
+# NAME: xiaoheihe
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,1xhh.cn,Proxy
+HOST-SUFFIX,accxiaoheihe.com,Proxy
+HOST-SUFFIX,chat.top,Proxy
+HOST-SUFFIX,debugmode.cn,Proxy
+HOST-SUFFIX,max-c.com,Proxy
+HOST-SUFFIX,maxadmin.cn,Proxy
+HOST-SUFFIX,maxjia.com,Proxy
+HOST-SUFFIX,xiaoheihe.cn,Proxy

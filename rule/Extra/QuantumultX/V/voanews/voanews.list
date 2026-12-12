@@ -1,0 +1,52 @@
+# NAME: voanews
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,amerikaninsesi.com,Proxy
+HOST-SUFFIX,amerikaninsesi.org,Proxy
+HOST-SUFFIX,amerikaovozi.com,Proxy
+HOST-SUFFIX,amerikayidzayn.com,Proxy
+HOST-SUFFIX,amerikiskhma.com,Proxy
+HOST-SUFFIX,bbg.gov,Proxy
+HOST-SUFFIX,dandalinvoa.com,Proxy
+HOST-SUFFIX,darivoa.com,Proxy
+HOST-SUFFIX,dengeamerika.com,Proxy
+HOST-SUFFIX,dengiamerika.com,Proxy
+HOST-SUFFIX,glasamerike.net,Proxy
+HOST-SUFFIX,golos-ameriki.ru,Proxy
+HOST-SUFFIX,golosameriki.com,Proxy
+HOST-SUFFIX,insidevoa.com,Proxy
+HOST-SUFFIX,pashtovoa.com,Proxy
+HOST-SUFFIX,persagg.com,Proxy
+HOST-SUFFIX,radiyoyacuvoa.com,Proxy
+HOST-SUFFIX,urduvoa.com,Proxy
+HOST-SUFFIX,voa.gov,Proxy
+HOST-SUFFIX,voaafaanoromoo.com,Proxy
+HOST-SUFFIX,voaafrique.com,Proxy
+HOST-SUFFIX,voabambara.com,Proxy
+HOST-SUFFIX,voabangla.com,Proxy
+HOST-SUFFIX,voacambodia.com,Proxy
+HOST-SUFFIX,voacantonese.com,Proxy
+HOST-SUFFIX,voachinese.com,Proxy
+HOST-SUFFIX,voadeewanews.com,Proxy
+HOST-SUFFIX,voadeewaradio.com,Proxy
+HOST-SUFFIX,voahausa.com,Proxy
+HOST-SUFFIX,voaindonesia.com,Proxy
+HOST-SUFFIX,voakorea.com,Proxy
+HOST-SUFFIX,voalingala.com,Proxy
+HOST-SUFFIX,voandebele.com,Proxy
+HOST-SUFFIX,voanews.com,Proxy
+HOST-SUFFIX,voanews.eu,Proxy
+HOST-SUFFIX,voanoticias.com,Proxy
+HOST-SUFFIX,voanouvel.com,Proxy
+HOST-SUFFIX,voaportugues.com,Proxy
+HOST-SUFFIX,voashona.com,Proxy
+HOST-SUFFIX,voasomali.com,Proxy
+HOST-SUFFIX,voaswahili.com,Proxy
+HOST-SUFFIX,voathai.com,Proxy
+HOST-SUFFIX,voatibetan.com,Proxy
+HOST-SUFFIX,voatibetanenglish.com,Proxy
+HOST-SUFFIX,voatiengviet.com,Proxy
+HOST-SUFFIX,voatour.com,Proxy
+HOST-SUFFIX,voazimbabwe.com,Proxy
+HOST-SUFFIX,zeriamerikes.com,Proxy

@@ -1,0 +1,20 @@
+# NAME: insider
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,businessinsider.co.za,Proxy
+HOST-SUFFIX,businessinsider.com,Proxy
+HOST-SUFFIX,businessinsider.com.au,Proxy
+HOST-SUFFIX,businessinsider.com.pl,Proxy
+HOST-SUFFIX,businessinsider.de,Proxy
+HOST-SUFFIX,businessinsider.es,Proxy
+HOST-SUFFIX,businessinsider.fr,Proxy
+HOST-SUFFIX,businessinsider.in,Proxy
+HOST-SUFFIX,businessinsider.jp,Proxy
+HOST-SUFFIX,businessinsider.mx,Proxy
+HOST-SUFFIX,businessinsider.my,Proxy
+HOST-SUFFIX,businessinsider.nl,Proxy
+HOST-SUFFIX,businessinsider.sg,Proxy
+HOST-SUFFIX,insider-intelligence.com,Proxy
+HOST-SUFFIX,insider.com,Proxy
+HOST-SUFFIX,insiderintelligence.com,Proxy

@@ -1,0 +1,18 @@
+# NAME: beget
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,beget.app,Proxy
+HOST-SUFFIX,beget.cloud,Proxy
+HOST-SUFFIX,beget.com,Proxy
+HOST-SUFFIX,beget.de,Proxy
+HOST-SUFFIX,beget.email,Proxy
+HOST-SUFFIX,beget.hosting,Proxy
+HOST-SUFFIX,beget.pro,Proxy
+HOST-SUFFIX,beget.ru,Proxy
+HOST-SUFFIX,beget.tech,Proxy
+HOST-SUFFIX,begetcdn.cloud,Proxy
+HOST-SUFFIX,beserver.ru,Proxy
+HOST-SUFFIX,bget.ru,Proxy
+HOST-SUFFIX,sprut.io,Proxy
+HOST-SUFFIX,xn--90aefb9d.xn--p1ai,Proxy

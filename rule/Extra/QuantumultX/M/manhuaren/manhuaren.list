@@ -1,0 +1,14 @@
+# NAME: manhuaren
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,1kkk.com,Proxy
+HOST-SUFFIX,cdndm5.com,Proxy
+HOST-SUFFIX,dm5.cn,Proxy
+HOST-SUFFIX,dm5.com,Proxy
+HOST-SUFFIX,dm9.com,Proxy
+HOST-SUFFIX,gmanhua.com,Proxy
+HOST-SUFFIX,hkmanga.com,Proxy
+HOST-SUFFIX,manben.com,Proxy
+HOST-SUFFIX,manbenapi.com,Proxy
+HOST-SUFFIX,manhuaren.com,Proxy

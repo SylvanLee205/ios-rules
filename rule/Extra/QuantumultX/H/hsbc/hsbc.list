@@ -1,0 +1,52 @@
+# NAME: hsbc
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,hsbc,Proxy
+HOST-SUFFIX,hsbc-alternatives.de,Proxy
+HOST-SUFFIX,hsbc-transactionservices.de,Proxy
+HOST-SUFFIX,hsbc-zertifikate.de,Proxy
+HOST-SUFFIX,hsbc.ae,Proxy
+HOST-SUFFIX,hsbc.am,Proxy
+HOST-SUFFIX,hsbc.bm,Proxy
+HOST-SUFFIX,hsbc.ca,Proxy
+HOST-SUFFIX,hsbc.co.id,Proxy
+HOST-SUFFIX,hsbc.co.in,Proxy
+HOST-SUFFIX,hsbc.co.jp,Proxy
+HOST-SUFFIX,hsbc.co.kr,Proxy
+HOST-SUFFIX,hsbc.co.mu,Proxy
+HOST-SUFFIX,hsbc.co.nz,Proxy
+HOST-SUFFIX,hsbc.co.th,Proxy
+HOST-SUFFIX,hsbc.co.uk,Proxy
+HOST-SUFFIX,hsbc.com,Proxy
+HOST-SUFFIX,hsbc.com.ar,Proxy
+HOST-SUFFIX,hsbc.com.au,Proxy
+HOST-SUFFIX,hsbc.com.bd,Proxy
+HOST-SUFFIX,hsbc.com.bh,Proxy
+HOST-SUFFIX,hsbc.com.br,Proxy
+HOST-SUFFIX,hsbc.com.cn,Proxy
+HOST-SUFFIX,hsbc.com.eg,Proxy
+HOST-SUFFIX,hsbc.com.hk,Proxy
+HOST-SUFFIX,hsbc.com.mo,Proxy
+HOST-SUFFIX,hsbc.com.mt,Proxy
+HOST-SUFFIX,hsbc.com.mx,Proxy
+HOST-SUFFIX,hsbc.com.my,Proxy
+HOST-SUFFIX,hsbc.com.ph,Proxy
+HOST-SUFFIX,hsbc.com.sg,Proxy
+HOST-SUFFIX,hsbc.com.tr,Proxy
+HOST-SUFFIX,hsbc.com.tw,Proxy
+HOST-SUFFIX,hsbc.com.uy,Proxy
+HOST-SUFFIX,hsbc.com.vn,Proxy
+HOST-SUFFIX,hsbc.de,Proxy
+HOST-SUFFIX,hsbc.fr,Proxy
+HOST-SUFFIX,hsbc.lk,Proxy
+HOST-SUFFIX,hsbc.net,Proxy
+HOST-SUFFIX,hsbc.uk,Proxy
+HOST-SUFFIX,hsbcamanah.com.my,Proxy
+HOST-SUFFIX,hsbcinnovationbanking.com,Proxy
+HOST-SUFFIX,hsbcinsurance.com.cn,Proxy
+HOST-SUFFIX,hsbcnet.com,Proxy
+HOST-SUFFIX,hsbcprivatebank.com,Proxy
+HOST-SUFFIX,hsbcqh.com.cn,Proxy
+HOST-SUFFIX,hsbctrinkaus.de,Proxy
+HOST-SUFFIX,vv1865.com,Proxy

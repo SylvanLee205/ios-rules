@@ -1,9 +1,0 @@
-# NAME: metart
-# AUTHOR: v2fly/domain-list-community (auto-added)
-# REPO: https://github.com/v2fly/domain-list-community
-# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
-HOST-SUFFIX,metart.com,Proxy
-HOST-SUFFIX,metartnetwork.com,Proxy
-HOST-SUFFIX,metcams.com,Proxy
-HOST-SUFFIX,naiadsystems.com,Proxy
-HOST-SUFFIX,nsimg.net,Proxy

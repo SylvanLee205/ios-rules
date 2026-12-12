@@ -1,0 +1,13 @@
+# NAME: yokaverse
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,dobest.com,Proxy
+HOST-SUFFIX,langrenclub.com,Proxy
+HOST-SUFFIX,sanguosha.cn,Proxy
+HOST-SUFFIX,sanguosha.com,Proxy
+HOST-SUFFIX,xhlsgs.com,Proxy
+HOST-SUFFIX,xinwuji.com,Proxy
+HOST-SUFFIX,yokagames.com,Proxy
+HOST-SUFFIX,yokaverse.com,Proxy
+HOST-SUFFIX,zhuoyou.com,Proxy

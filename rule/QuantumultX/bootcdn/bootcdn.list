@@ -1,8 +1,0 @@
-# NAME: bootcdn
-# AUTHOR: v2fly/domain-list-community (auto-added)
-# REPO: https://github.com/v2fly/domain-list-community
-# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
-HOST-SUFFIX,bootcdn.cn,Proxy
-HOST-SUFFIX,bootcdn.net,Proxy
-HOST-SUFFIX,bootcss.com,Proxy
-HOST-SUFFIX,phpcomposer.com,Proxy

@@ -1,0 +1,11 @@
+# NAME: theporndude
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,porndude2.com,Proxy
+HOST-SUFFIX,porndudecasting.com,Proxy
+HOST-SUFFIX,pornsites.com,Proxy
+HOST-SUFFIX,pornwebmasters.com,Proxy
+HOST-SUFFIX,theporndude.cc,Proxy
+HOST-SUFFIX,theporndude.com,Proxy
+HOST-SUFFIX,theporndude.vip,Proxy

@@ -1,0 +1,52 @@
+# NAME: itunes
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,12diasdepresentesdeitunes.com,Proxy
+HOST-SUFFIX,12diasderegalosdeitunes.cl,Proxy
+HOST-SUFFIX,12diasderegalosdeitunes.co,Proxy
+HOST-SUFFIX,12diasderegalosdeitunes.co.cr,Proxy
+HOST-SUFFIX,12diasderegalosdeitunes.co.ni,Proxy
+HOST-SUFFIX,12diasderegalosdeitunes.co.ve,Proxy
+HOST-SUFFIX,12diasderegalosdeitunes.com,Proxy
+HOST-SUFFIX,12diasderegalosdeitunes.com.co,Proxy
+HOST-SUFFIX,12diasderegalosdeitunes.com.hn,Proxy
+HOST-SUFFIX,12diasderegalosdeitunes.com.ni,Proxy
+HOST-SUFFIX,12diasderegalosdeitunes.com.ve,Proxy
+HOST-SUFFIX,12diasderegalosdeitunes.cr,Proxy
+HOST-SUFFIX,12diasderegalosdeitunes.gt,Proxy
+HOST-SUFFIX,12diasderegalosdeitunes.hn,Proxy
+HOST-SUFFIX,12diasderegalosdeitunes.pe,Proxy
+HOST-SUFFIX,12joursdecadeauxdeitunes.com,Proxy
+HOST-SUFFIX,itun.es,Proxy
+HOST-SUFFIX,itunbes.com,Proxy
+HOST-SUFFIX,ituneas.com,Proxy
+HOST-SUFFIX,itunes-apple.com.akadns.net,Proxy
+HOST-SUFFIX,itunes-radio.net,Proxy
+HOST-SUFFIX,itunes.apple.com,Proxy
+HOST-SUFFIX,itunes.ca,Proxy
+HOST-SUFFIX,itunes.co,Proxy
+HOST-SUFFIX,itunes.co.th,Proxy
+HOST-SUFFIX,itunes.com,Proxy
+HOST-SUFFIX,itunes.hk,Proxy
+HOST-SUFFIX,itunes.mx,Proxy
+HOST-SUFFIX,itunes.org,Proxy
+HOST-SUFFIX,itunes.rio,Proxy
+HOST-SUFFIX,itunes.us,Proxy
+HOST-SUFFIX,itunes12days.com,Proxy
+HOST-SUFFIX,itunesessentials.com,Proxy
+HOST-SUFFIX,itunesfestivals.com,Proxy
+HOST-SUFFIX,itunesiradio.com,Proxy
+HOST-SUFFIX,ituneslatino.com,Proxy
+HOST-SUFFIX,ituneslogin.net,Proxy
+HOST-SUFFIX,itunesmatch.com,Proxy
+HOST-SUFFIX,itunesparty.com,Proxy
+HOST-SUFFIX,itunesradio.com,Proxy
+HOST-SUFFIX,itunesradio.rio,Proxy
+HOST-SUFFIX,itunesradio.tv,Proxy
+HOST-SUFFIX,itunesradio.tw,Proxy
+HOST-SUFFIX,itunesstore.co,Proxy
+HOST-SUFFIX,itunesu.com,Proxy
+HOST-SUFFIX,itunesu.net,Proxy
+HOST-SUFFIX,iutunes.com,Proxy
+HOST-SUFFIX,wwwitunes.com,Proxy

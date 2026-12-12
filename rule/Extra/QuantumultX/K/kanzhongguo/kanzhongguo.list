@@ -1,0 +1,20 @@
+# NAME: kanzhongguo
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,es-visiontimes.com,Proxy
+HOST-SUFFIX,kannewyork.com,Proxy
+HOST-SUFFIX,kanzhongguo.com,Proxy
+HOST-SUFFIX,kanzhongguo.eu,Proxy
+HOST-SUFFIX,secretchina.com,Proxy
+HOST-SUFFIX,trithucvn.net,Proxy
+HOST-SUFFIX,trithucvn.org,Proxy
+HOST-SUFFIX,vct.news,Proxy
+HOST-SUFFIX,visiontimes.com,Proxy
+HOST-SUFFIX,visiontimes.de,Proxy
+HOST-SUFFIX,visiontimes.fr,Proxy
+HOST-SUFFIX,visiontimes.it,Proxy
+HOST-SUFFIX,visiontimes.net,Proxy
+HOST-SUFFIX,visiontimesjp.com,Proxy
+HOST-SUFFIX,vtvan.com,Proxy
+HOST-SUFFIX,watchinese.com,Proxy

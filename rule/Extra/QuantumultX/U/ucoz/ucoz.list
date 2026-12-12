@@ -1,0 +1,41 @@
+# NAME: ucoz
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,at.ua,Proxy
+HOST-SUFFIX,narod.ru,Proxy
+HOST-SUFFIX,scripts-for-ucoz.ru,Proxy
+HOST-SUFFIX,ucoz.ae,Proxy
+HOST-SUFFIX,ucoz.club,Proxy
+HOST-SUFFIX,ucoz.co,Proxy
+HOST-SUFFIX,ucoz.co.il,Proxy
+HOST-SUFFIX,ucoz.co.uk,Proxy
+HOST-SUFFIX,ucoz.com,Proxy
+HOST-SUFFIX,ucoz.com.br,Proxy
+HOST-SUFFIX,ucoz.com.ro,Proxy
+HOST-SUFFIX,ucoz.de,Proxy
+HOST-SUFFIX,ucoz.es,Proxy
+HOST-SUFFIX,ucoz.fr,Proxy
+HOST-SUFFIX,ucoz.hu,Proxy
+HOST-SUFFIX,ucoz.kz,Proxy
+HOST-SUFFIX,ucoz.lv,Proxy
+HOST-SUFFIX,ucoz.md,Proxy
+HOST-SUFFIX,ucoz.net,Proxy
+HOST-SUFFIX,ucoz.org,Proxy
+HOST-SUFFIX,ucoz.pl,Proxy
+HOST-SUFFIX,ucoz.ru,Proxy
+HOST-SUFFIX,ucoz.site,Proxy
+HOST-SUFFIX,ucoz.ua,Proxy
+HOST-SUFFIX,ucozmail.com,Proxy
+HOST-SUFFIX,ucozmedia.com,Proxy
+HOST-SUFFIX,ucozmedia.ru,Proxy
+HOST-SUFFIX,ucoztemplates.com,Proxy
+HOST-SUFFIX,uguide.ru,Proxy
+HOST-SUFFIX,uguide.su,Proxy
+HOST-SUFFIX,ukit.ai,Proxy
+HOST-SUFFIX,ukit.com,Proxy
+HOST-SUFFIX,ukit.group,Proxy
+HOST-SUFFIX,ukit.me,Proxy
+HOST-SUFFIX,ukoz.ru,Proxy
+HOST-SUFFIX,usocial.pro,Proxy
+HOST-SUFFIX,uweb.ru,Proxy

@@ -1,0 +1,29 @@
+# NAME: starworld
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,360-api.cn,Proxy
+HOST-SUFFIX,360-g.cn,Proxy
+HOST-SUFFIX,360-g.net,Proxy
+HOST-SUFFIX,360-game.net,Proxy
+HOST-SUFFIX,360pay.cn,Proxy
+HOST-SUFFIX,360sjyh.cn,Proxy
+HOST-SUFFIX,gamepack.cn,Proxy
+HOST-SUFFIX,qftexpay.cn,Proxy
+HOST-SUFFIX,qikoo.com,Proxy
+HOST-SUFFIX,qiku.com,Proxy
+HOST-SUFFIX,qikucdn.com,Proxy
+HOST-SUFFIX,starworldgames.com,Proxy
+HOST-SUFFIX,theworld.cn,Proxy
+HOST-SUFFIX,warsaga.cn,Proxy
+HOST-SUFFIX,wggames.cn,Proxy
+HOST-SUFFIX,worldofship.cn,Proxy
+HOST-SUFFIX,worldoftank.cn,Proxy
+HOST-SUFFIX,worldoftanks.cn,Proxy
+HOST-SUFFIX,worldoftanks.com.cn,Proxy
+HOST-SUFFIX,wotgame.cn,Proxy
+HOST-SUFFIX,wowsgame.cn,Proxy
+HOST-SUFFIX,woxihuan.com,Proxy
+HOST-SUFFIX,wztsy.cn,Proxy
+HOST-SUFFIX,wztsy.com,Proxy
+HOST-SUFFIX,yiwanzhushou.com,Proxy

@@ -1,0 +1,15 @@
+# NAME: ngrok
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,equinox.io,Proxy
+HOST-SUFFIX,ngrok-agent.com,Proxy
+HOST-SUFFIX,ngrok-free.app,Proxy
+HOST-SUFFIX,ngrok-free.dev,Proxy
+HOST-SUFFIX,ngrok-free.pizza,Proxy
+HOST-SUFFIX,ngrok.app,Proxy
+HOST-SUFFIX,ngrok.com,Proxy
+HOST-SUFFIX,ngrok.dev,Proxy
+HOST-SUFFIX,ngrok.io,Proxy
+HOST-SUFFIX,ngrok.pizza,Proxy
+HOST-SUFFIX,ngrok.pro,Proxy

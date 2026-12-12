@@ -1,9 +1,0 @@
-# NAME: netcraze
-# AUTHOR: v2fly/domain-list-community (auto-added)
-# REPO: https://github.com/v2fly/domain-list-community
-# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
-HOST-SUFFIX,crazedns.ru,Proxy
-HOST-SUFFIX,netcraze.club,Proxy
-HOST-SUFFIX,netcraze.link,Proxy
-HOST-SUFFIX,netcraze.pro,Proxy
-HOST-SUFFIX,netcraze.ru,Proxy

@@ -1,0 +1,11 @@
+# NAME: lysol
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+DOMAIN-SUFFIX,lizol.co.in
+DOMAIN-SUFFIX,lysol.ca
+DOMAIN-SUFFIX,lysol.cl
+DOMAIN-SUFFIX,lysol.co.cr
+DOMAIN-SUFFIX,lysol.com
+DOMAIN-SUFFIX,lysol.com.mx
+DOMAIN-SUFFIX,lysol.net

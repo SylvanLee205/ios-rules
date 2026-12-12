@@ -1,0 +1,8 @@
+# NAME: tendcloud
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,cpatrk.net,Proxy
+HOST-SUFFIX,talkingdata.com,Proxy
+HOST-SUFFIX,talkinggame.com,Proxy
+HOST-SUFFIX,tendcloud.com,Proxy

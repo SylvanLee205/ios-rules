@@ -1,0 +1,24 @@
+# NAME: chinapost
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,11183.com.cn,Proxy
+HOST-SUFFIX,11185.cn,Proxy
+HOST-SUFFIX,chinapost-life.com,Proxy
+HOST-SUFFIX,chinapost.cn,Proxy
+HOST-SUFFIX,chinapost.com.cn,Proxy
+HOST-SUFFIX,chinapostdaily.com.cn,Proxy
+HOST-SUFFIX,chinapostnews.cn,Proxy
+HOST-SUFFIX,chinapostnews.com.cn,Proxy
+HOST-SUFFIX,chnppmuseum.com,Proxy
+HOST-SUFFIX,cnpsec.com,Proxy
+HOST-SUFFIX,cptu.cn,Proxy
+HOST-SUFFIX,cptu.org.cn,Proxy
+HOST-SUFFIX,ctvpost.com,Proxy
+HOST-SUFFIX,ems.com.cn,Proxy
+HOST-SUFFIX,postmail.cn,Proxy
+HOST-SUFFIX,postoa.com.cn,Proxy
+HOST-SUFFIX,psbc.com,Proxy
+HOST-SUFFIX,ule.com,Proxy
+HOST-SUFFIX,ulecdn.com,Proxy
+HOST-SUFFIX,youcash.com,Proxy

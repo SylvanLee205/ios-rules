@@ -1,0 +1,14 @@
+# NAME: mortein
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+DOMAIN-SUFFIX,mortein.co.in
+DOMAIN-SUFFIX,mortein.co.nz
+DOMAIN-SUFFIX,mortein.co.za
+DOMAIN-SUFFIX,mortein.com
+DOMAIN-SUFFIX,mortein.com.au
+DOMAIN-SUFFIX,mortein.com.br
+DOMAIN-SUFFIX,mortein.com.ng
+DOMAIN-SUFFIX,mortein.com.pk
+DOMAIN-SUFFIX,morteincam.com
+DOMAIN-SUFFIX,pifpafarabia.com

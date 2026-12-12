@@ -1,0 +1,22 @@
+# NAME: snapp
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,cdnsnapptrip.com,Proxy
+HOST-SUFFIX,snapp-box.com,Proxy
+HOST-SUFFIX,snapp.cab,Proxy
+HOST-SUFFIX,snapp.doctor,Proxy
+HOST-SUFFIX,snapp.express,Proxy
+HOST-SUFFIX,snapp.ir,Proxy
+HOST-SUFFIX,snapp.ninja,Proxy
+HOST-SUFFIX,snapp.site,Proxy
+HOST-SUFFIX,snapp.supply,Proxy
+HOST-SUFFIX,snapp.taxi,Proxy
+HOST-SUFFIX,snapp.tech,Proxy
+HOST-SUFFIX,snappcloud.io,Proxy
+HOST-SUFFIX,snappfood.dev,Proxy
+HOST-SUFFIX,snappfood.ir,Proxy
+HOST-SUFFIX,snappmaps.ir,Proxy
+HOST-SUFFIX,snapproom.com,Proxy
+HOST-SUFFIX,snappshop.ir,Proxy
+HOST-SUFFIX,snapptrip.com,Proxy

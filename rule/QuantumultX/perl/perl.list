@@ -1,9 +1,0 @@
-# NAME: perl
-# AUTHOR: v2fly/domain-list-community (auto-added)
-# REPO: https://github.com/v2fly/domain-list-community
-# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
-HOST-SUFFIX,cpan.org,Proxy
-HOST-SUFFIX,metacpan.org,Proxy
-HOST-SUFFIX,modperl.pl,Proxy
-HOST-SUFFIX,perl.apache.org,Proxy
-HOST-SUFFIX,perl.org,Proxy

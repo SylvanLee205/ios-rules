@@ -1,0 +1,8 @@
+# NAME: projectpoi
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+DOMAIN-SUFFIX,poi.icu
+DOMAIN-SUFFIX,poi6.net
+DOMAIN-SUFFIX,poihub.com
+DOMAIN-SUFFIX,project-poi.com

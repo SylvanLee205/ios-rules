@@ -1,6 +1,0 @@
-# NAME: apkmirror
-# AUTHOR: v2fly/domain-list-community (auto-added)
-# REPO: https://github.com/v2fly/domain-list-community
-# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
-HOST,apkmirror.disqus.com,Proxy
-HOST-SUFFIX,apkmirror.com,Proxy

@@ -1,0 +1,16 @@
+# NAME: sky
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,sky,Proxy
+HOST-SUFFIX,sky.com,Proxy
+HOST-SUFFIX,skyassets.com,Proxy
+HOST-SUFFIX,skymansion.net,Proxy
+HOST-SUFFIX,skyoceanrescue.com,Proxy
+HOST-SUFFIX,skyoceanrescue.de,Proxy
+HOST-SUFFIX,skyoceanrescue.it,Proxy
+HOST-SUFFIX,skysports.com,Proxy
+HOST-SUFFIX,skysports.fr,Proxy
+HOST-SUFFIX,skysports.ie,Proxy
+HOST-SUFFIX,skysportsonline.com,Proxy
+HOST-SUFFIX,skysportsracing.com,Proxy

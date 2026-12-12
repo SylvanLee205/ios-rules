@@ -1,0 +1,12 @@
+# NAME: soundofhope
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+DOMAIN-SUFFIX,bayvoice.net
+DOMAIN-SUFFIX,ozvoice.org
+DOMAIN-SUFFIX,sohcradio.com
+DOMAIN-SUFFIX,sohfrance.org
+DOMAIN-SUFFIX,soundofhope.eu
+DOMAIN-SUFFIX,soundofhope.kr
+DOMAIN-SUFFIX,soundofhope.org
+DOMAIN-SUFFIX,wanokokorosoh.com

@@ -1,0 +1,32 @@
+# NAME: lanzou
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,baidupan.com,Proxy
+HOST-SUFFIX,ilanzou.com,Proxy
+HOST-SUFFIX,lanosso.com,Proxy
+HOST-SUFFIX,lanrar.com,Proxy
+HOST-SUFFIX,lanzou.com,Proxy
+HOST-SUFFIX,lanzoub.com,Proxy
+HOST-SUFFIX,lanzouc.com,Proxy
+HOST-SUFFIX,lanzoue.com,Proxy
+HOST-SUFFIX,lanzouf.com,Proxy
+HOST-SUFFIX,lanzoug.com,Proxy
+HOST-SUFFIX,lanzouh.com,Proxy
+HOST-SUFFIX,lanzoui.com,Proxy
+HOST-SUFFIX,lanzouj.com,Proxy
+HOST-SUFFIX,lanzouk.com,Proxy
+HOST-SUFFIX,lanzoul.com,Proxy
+HOST-SUFFIX,lanzoum.com,Proxy
+HOST-SUFFIX,lanzouo.com,Proxy
+HOST-SUFFIX,lanzoup.com,Proxy
+HOST-SUFFIX,lanzouq.com,Proxy
+HOST-SUFFIX,lanzous.com,Proxy
+HOST-SUFFIX,lanzout.com,Proxy
+HOST-SUFFIX,lanzouu.com,Proxy
+HOST-SUFFIX,lanzouv.com,Proxy
+HOST-SUFFIX,lanzouw.com,Proxy
+HOST-SUFFIX,lanzoux.com,Proxy
+HOST-SUFFIX,lanzouy.com,Proxy
+HOST-SUFFIX,lanzov.com,Proxy
+HOST-SUFFIX,woozooo.com,Proxy

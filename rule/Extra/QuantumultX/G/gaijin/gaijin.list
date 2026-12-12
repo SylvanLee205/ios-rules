@@ -1,0 +1,17 @@
+# NAME: gaijin
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,acesofthunder.net,Proxy
+HOST-SUFFIX,activematter.game,Proxy
+HOST-SUFFIX,artstorm.com,Proxy
+HOST-SUFFIX,crossout.net,Proxy
+HOST-SUFFIX,crsed.net,Proxy
+HOST-SUFFIX,cubicodyssey.game,Proxy
+HOST-SUFFIX,enlisted.net,Proxy
+HOST-SUFFIX,gaijin.net,Proxy
+HOST-SUFFIX,gaijinent.com,Proxy
+HOST-SUFFIX,modernwarships.com,Proxy
+HOST-SUFFIX,star-conflict.com,Proxy
+HOST-SUFFIX,warthunder.com,Proxy
+HOST-SUFFIX,wtmobile.com,Proxy

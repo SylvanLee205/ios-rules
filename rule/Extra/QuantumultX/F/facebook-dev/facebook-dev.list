@@ -1,0 +1,48 @@
+# NAME: facebook-dev
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,developers.facebook.com,Proxy
+HOST-SUFFIX,accountkit.com,Proxy
+HOST-SUFFIX,atscaleconference.com,Proxy
+HOST-SUFFIX,botorch.org,Proxy
+HOST-SUFFIX,buck.build,Proxy
+HOST-SUFFIX,buckbuild.com,Proxy
+HOST-SUFFIX,componentkit.org,Proxy
+HOST-SUFFIX,draftjs.org,Proxy
+HOST-SUFFIX,f8.com,Proxy
+HOST-SUFFIX,facebookappcenter.info,Proxy
+HOST-SUFFIX,facebookappcenter.net,Proxy
+HOST-SUFFIX,facebookappcenter.org,Proxy
+HOST-SUFFIX,facebookconnect.com,Proxy
+HOST-SUFFIX,facebookdevelopergarage.com,Proxy
+HOST-SUFFIX,faciometrics.com,Proxy
+HOST-SUFFIX,fasttext.cc,Proxy
+HOST-SUFFIX,fbf8.com,Proxy
+HOST-SUFFIX,fbinfer.com,Proxy
+HOST-SUFFIX,fblitho.com,Proxy
+HOST-SUFFIX,fbredex.com,Proxy
+HOST-SUFFIX,fbrell.com,Proxy
+HOST-SUFFIX,flow.dev,Proxy
+HOST-SUFFIX,flow.org,Proxy
+HOST-SUFFIX,flowtype.org,Proxy
+HOST-SUFFIX,frescolib.org,Proxy
+HOST-SUFFIX,hacklang.org,Proxy
+HOST-SUFFIX,hhvm.com,Proxy
+HOST-SUFFIX,makeitopen.com,Proxy
+HOST-SUFFIX,mcrouter.net,Proxy
+HOST-SUFFIX,mcrouter.org,Proxy
+HOST-SUFFIX,messengerdevelopers.com,Proxy
+HOST-SUFFIX,ogp.me,Proxy
+HOST-SUFFIX,opengraphprotocol.com,Proxy
+HOST-SUFFIX,opengraphprotocol.org,Proxy
+HOST-SUFFIX,parse.com,Proxy
+HOST-SUFFIX,pyrobot.org,Proxy
+HOST-SUFFIX,react.com,Proxy
+HOST-SUFFIX,reactjs.com,Proxy
+HOST-SUFFIX,reactjs.org,Proxy
+HOST-SUFFIX,recoiljs.org,Proxy
+HOST-SUFFIX,rocksdb.com,Proxy
+HOST-SUFFIX,rocksdb.net,Proxy
+HOST-SUFFIX,rocksdb.org,Proxy
+HOST-SUFFIX,yogalayout.com,Proxy

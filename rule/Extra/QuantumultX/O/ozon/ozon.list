@@ -1,0 +1,46 @@
+# NAME: ozon
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,ewisdom.us.kg,Proxy
+HOST-SUFFIX,o-courier.ru,Proxy
+HOST-SUFFIX,o3.ru,Proxy
+HOST-SUFFIX,o3t.ru,Proxy
+HOST-SUFFIX,o3team.ru,Proxy
+HOST-SUFFIX,ocourier.ru,Proxy
+HOST-SUFFIX,ozon-credit.ru,Proxy
+HOST-SUFFIX,ozon-dostavka.ru,Proxy
+HOST-SUFFIX,ozon-tech.ru,Proxy
+HOST-SUFFIX,ozon.app,Proxy
+HOST-SUFFIX,ozon.by,Proxy
+HOST-SUFFIX,ozon.com,Proxy
+HOST-SUFFIX,ozon.com.by,Proxy
+HOST-SUFFIX,ozon.com.kz,Proxy
+HOST-SUFFIX,ozon.dev,Proxy
+HOST-SUFFIX,ozon.express,Proxy
+HOST-SUFFIX,ozon.global,Proxy
+HOST-SUFFIX,ozon.kz,Proxy
+HOST-SUFFIX,ozon.li,Proxy
+HOST-SUFFIX,ozon.market,Proxy
+HOST-SUFFIX,ozon.ru,Proxy
+HOST-SUFFIX,ozon.tech,Proxy
+HOST-SUFFIX,ozon.tm,Proxy
+HOST-SUFFIX,ozon.travel,Proxy
+HOST-SUFFIX,ozoncamp.pro,Proxy
+HOST-SUFFIX,ozoncard.ru,Proxy
+HOST-SUFFIX,ozoncom.by,Proxy
+HOST-SUFFIX,ozoncorporate.ru,Proxy
+HOST-SUFFIX,ozone.ru,Proxy
+HOST-SUFFIX,ozonglobalevents.com,Proxy
+HOST-SUFFIX,ozonpartners.by,Proxy
+HOST-SUFFIX,ozonpartners.ru,Proxy
+HOST-SUFFIX,ozonrocet.by,Proxy
+HOST-SUFFIX,ozonroket.by,Proxy
+HOST-SUFFIX,ozonru.co.il,Proxy
+HOST-SUFFIX,ozonru.com,Proxy
+HOST-SUFFIX,ozonru.eu,Proxy
+HOST-SUFFIX,ozonru.me,Proxy
+HOST-SUFFIX,ozonsport.ru,Proxy
+HOST-SUFFIX,ozonstatus.ru,Proxy
+HOST-SUFFIX,ozonusercontent.com,Proxy
+HOST-SUFFIX,rocketozon.by,Proxy

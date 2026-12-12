@@ -1,9 +1,0 @@
-# NAME: kinopoisk
-# AUTHOR: v2fly/domain-list-community (auto-added)
-# REPO: https://github.com/v2fly/domain-list-community
-# NOTE: no blackmatrix7 service existed for this app; policy defaults to Proxy (see rule/MANIFEST.md).
-HOST,kp-config-smart-tv.akamaized.net,Proxy
-HOST,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com,Proxy
-HOST-SUFFIX,kinopoisk-ru.clstorage.net,Proxy
-HOST-SUFFIX,kinopoisk.ru,Proxy
-HOST-SUFFIX,kp.yandex.net,Proxy

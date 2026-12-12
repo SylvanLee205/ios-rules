@@ -1,0 +1,17 @@
+# NAME: nixos
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,nix-community.github.io,Proxy
+HOST-SUFFIX,builtwithnix.org,Proxy
+HOST-SUFFIX,cachix.org,Proxy
+HOST-SUFFIX,mynixos.com,Proxy
+HOST-SUFFIX,nix-community.org,Proxy
+HOST-SUFFIX,nix.dev,Proxy
+HOST-SUFFIX,nix.store,Proxy
+HOST-SUFFIX,nixcon.org,Proxy
+HOST-SUFFIX,nixcon2017.org,Proxy
+HOST-SUFFIX,nixlang.com,Proxy
+HOST-SUFFIX,nixos.org,Proxy
+HOST-SUFFIX,nixos.wiki,Proxy
+HOST-SUFFIX,nixpkgs.org,Proxy

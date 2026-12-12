@@ -1,0 +1,12 @@
+# NAME: firefox
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,mozilla-ohttp.fastly-edge.com,Proxy
+HOST,mozilla.map.fastly.net,Proxy
+HOST-SUFFIX,extendfirefox.com,Proxy
+HOST-SUFFIX,firefox-portal-detection.com,Proxy
+HOST-SUFFIX,firefox.com,Proxy
+HOST-SUFFIX,firefox.hu,Proxy
+HOST-SUFFIX,firefoxtweetmachine.com,Proxy
+HOST-SUFFIX,firefoxusercontent.com,Proxy

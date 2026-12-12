@@ -1,0 +1,55 @@
+# NAME: roblox
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,d1unuk07s6td74.cloudfront.net,Proxy
+HOST,d348twzf7a8p5.cloudfront.net,Proxy
+HOST,devforum-uploads.s3.dualstack.us-east-2.amazonaws.com,Proxy
+HOST,doy2mn9upadnk.cloudfront.net,Proxy
+HOST,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com,Proxy
+HOST,roblox-poc.global.ssl.fastly.net,Proxy
+HOST,robloxcorp.s.llnwi.net,Proxy
+HOST-SUFFIX,blox.com,Proxy
+HOST-SUFFIX,goblocks.com,Proxy
+HOST-SUFFIX,goblox.com,Proxy
+HOST-SUFFIX,gooblox.com,Proxy
+HOST-SUFFIX,humancoexperience.com,Proxy
+HOST-SUFFIX,rblx.co,Proxy
+HOST-SUFFIX,rblx.com,Proxy
+HOST-SUFFIX,rblx.org,Proxy
+HOST-SUFFIX,rbx.com,Proxy
+HOST-SUFFIX,rbxcdn.com,Proxy
+HOST-SUFFIX,rbxinfra.net,Proxy
+HOST-SUFFIX,rbxlabs.com,Proxy
+HOST-SUFFIX,rbxtrk.com,Proxy
+HOST-SUFFIX,ro-blox.com,Proxy
+HOST-SUFFIX,roadblocks.com,Proxy
+HOST-SUFFIX,roblocks.com,Proxy
+HOST-SUFFIX,roblox-api.arkoselabs.com,Proxy
+HOST-SUFFIX,roblox.ca,Proxy
+HOST-SUFFIX,roblox.cc,Proxy
+HOST-SUFFIX,roblox.cl,Proxy
+HOST-SUFFIX,roblox.co.jp,Proxy
+HOST-SUFFIX,roblox.co.uk,Proxy
+HOST-SUFFIX,roblox.com,Proxy
+HOST-SUFFIX,roblox.de,Proxy
+HOST-SUFFIX,roblox.dk,Proxy
+HOST-SUFFIX,roblox.eu,Proxy
+HOST-SUFFIX,roblox.fr,Proxy
+HOST-SUFFIX,roblox.hu,Proxy
+HOST-SUFFIX,roblox.it,Proxy
+HOST-SUFFIX,roblox.jp,Proxy
+HOST-SUFFIX,roblox.kr,Proxy
+HOST-SUFFIX,roblox.mx,Proxy
+HOST-SUFFIX,roblox.net,Proxy
+HOST-SUFFIX,roblox.org,Proxy
+HOST-SUFFIX,roblox.ph,Proxy
+HOST-SUFFIX,roblox.pt,Proxy
+HOST-SUFFIX,roblox.sk,Proxy
+HOST-SUFFIX,roblox.tv,Proxy
+HOST-SUFFIX,roblox.uk,Proxy
+HOST-SUFFIX,roblox.us,Proxy
+HOST-SUFFIX,roblox.vn,Proxy
+HOST-SUFFIX,robloxlabs.com,Proxy
+HOST-SUFFIX,rowblocks.com,Proxy
+HOST-SUFFIX,rowblox.com,Proxy

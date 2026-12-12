@@ -1,0 +1,23 @@
+# NAME: rsshub-3rd
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,holoxx.f5.si,Proxy
+HOST,hub.slarker.me,Proxy
+HOST,rss.4040940.xyz,Proxy
+HOST,rss.datuan.dev,Proxy
+HOST,rss.littlebaby.life,Proxy
+HOST,rss.owo.nz,Proxy
+HOST,rss.wudifeixue.com,Proxy
+HOST,rsshub.asailor.org,Proxy
+HOST,rsshub.email-once.com,Proxy
+HOST,rsshub.henry.wang,Proxy
+HOST,rsshub.isrss.com,Proxy
+HOST,rsshub.ktachibana.party,Proxy
+HOST,rsshub.pseudoyu.com,Proxy
+HOST,rsshub.rss.tips,Proxy
+HOST,rsshub.rssforever.com,Proxy
+HOST,rsshub.umzzz.com,Proxy
+HOST,rsshub.woodland.cafe,Proxy
+HOST,rsshub2.asailor.org,Proxy
+HOST,yangzhi.app,Proxy

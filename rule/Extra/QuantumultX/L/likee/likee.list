@@ -1,0 +1,39 @@
+# NAME: likee
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,agb9r0ad.qllfkl.com,Proxy
+HOST,d1d0w7op819ely.cloudfront.net,Proxy
+HOST,d1fijc56o1fzod.cloudfront.net,Proxy
+HOST,d1nu566dreq9vj.cloudfront.net,Proxy
+HOST,d1ugi9qonif2a2.cloudfront.net,Proxy
+HOST,d20g4xwarzxagx.cloudfront.net,Proxy
+HOST,d26rnz3bwp7rlk.cloudfront.net,Proxy
+HOST,d28odxiw1asdj8.cloudfront.net,Proxy
+HOST,d2be40xdoc0in8.cloudfront.net,Proxy
+HOST,d2fg91fzjsrcv1.cloudfront.net,Proxy
+HOST,d2j7e8uopcv07.cloudfront.net,Proxy
+HOST,d2v9yioq9zuuq2.cloudfront.net,Proxy
+HOST,d31dormfno8pk4.cloudfront.net,Proxy
+HOST,d3lh5kkip965lj.cloudfront.net,Proxy
+HOST,d3nwj80emtnjeo.cloudfront.net,Proxy
+HOST,d3ucl0eqgl80l5.cloudfront.net,Proxy
+HOST,d96jfp62lg3kj.cloudfront.net,Proxy
+HOST,dcb0z5ovq92mz.cloudfront.net,Proxy
+HOST,ddpjwstwtpszg.cloudfront.net,Proxy
+HOST,dstnzhnatv9pz.cloudfront.net,Proxy
+HOST,hb4bbbbb.pmhcjk.com,Proxy
+HOST,nbbb1bb7.pmhcjk.com,Proxy
+HOST,q676790b.pmhcjk.com,Proxy
+HOST-SUFFIX,bnxz.net,Proxy
+HOST-SUFFIX,bystys.tech,Proxy
+HOST-SUFFIX,like-video.com,Proxy
+HOST-SUFFIX,like.video,Proxy
+HOST-SUFFIX,likee.com,Proxy
+HOST-SUFFIX,likee.video,Proxy
+HOST-SUFFIX,likeeapp.ru,Proxy
+HOST-SUFFIX,likeevideo.com,Proxy
+HOST-SUFFIX,likeevideo.ru,Proxy
+HOST-SUFFIX,owxd.xyz,Proxy
+HOST-SUFFIX,uxzw.club,Proxy
+HOST-SUFFIX,yucf.top,Proxy

@@ -1,0 +1,34 @@
+# NAME: epicgames
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,3lateral.com,Proxy
+HOST-SUFFIX,artstation.com,Proxy
+HOST-SUFFIX,artstationmedia.com,Proxy
+HOST-SUFFIX,battlebreakers.com,Proxy
+HOST-SUFFIX,capturingreality.com,Proxy
+HOST-SUFFIX,cubicmotion.com,Proxy
+HOST-SUFFIX,eac-cdn.com,Proxy
+HOST-SUFFIX,easy.ac,Proxy
+HOST-SUFFIX,easyanticheat.net,Proxy
+HOST-SUFFIX,egdownload.fastly-edge.com,Proxy
+HOST-SUFFIX,epicgames.com,Proxy
+HOST-SUFFIX,epicgames.dev,Proxy
+HOST-SUFFIX,epicgamescdn.com,Proxy
+HOST-SUFFIX,fab.com,Proxy
+HOST-SUFFIX,fortnite-vod.akamaized.net,Proxy
+HOST-SUFFIX,fortnite.com,Proxy
+HOST-SUFFIX,hyprsense.com,Proxy
+HOST-SUFFIX,paragon.com,Proxy
+HOST-SUFFIX,playparagon.com,Proxy
+HOST-SUFFIX,quixel.com,Proxy
+HOST-SUFFIX,quixel.se,Proxy
+HOST-SUFFIX,radgametools.com,Proxy
+HOST-SUFFIX,realityscan.com,Proxy
+HOST-SUFFIX,roborecall.com,Proxy
+HOST-SUFFIX,shadowcomplex.com,Proxy
+HOST-SUFFIX,sketchfab.com,Proxy
+HOST-SUFFIX,spyjinx.com,Proxy
+HOST-SUFFIX,twinmotion.com,Proxy
+HOST-SUFFIX,unrealengine.com,Proxy
+HOST-SUFFIX,unrealtournament.com,Proxy

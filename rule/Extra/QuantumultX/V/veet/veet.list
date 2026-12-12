@@ -1,0 +1,47 @@
+# NAME: veet
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,veet.at,Proxy
+HOST-SUFFIX,veet.be,Proxy
+HOST-SUFFIX,veet.ca,Proxy
+HOST-SUFFIX,veet.ch,Proxy
+HOST-SUFFIX,veet.cl,Proxy
+HOST-SUFFIX,veet.co.id,Proxy
+HOST-SUFFIX,veet.co.in,Proxy
+HOST-SUFFIX,veet.co.kr,Proxy
+HOST-SUFFIX,veet.co.nz,Proxy
+HOST-SUFFIX,veet.co.uk,Proxy
+HOST-SUFFIX,veet.co.za,Proxy
+HOST-SUFFIX,veet.com,Proxy
+HOST-SUFFIX,veet.com.ar,Proxy
+HOST-SUFFIX,veet.com.au,Proxy
+HOST-SUFFIX,veet.com.bd,Proxy
+HOST-SUFFIX,veet.com.br,Proxy
+HOST-SUFFIX,veet.com.co,Proxy
+HOST-SUFFIX,veet.com.hk,Proxy
+HOST-SUFFIX,veet.com.mx,Proxy
+HOST-SUFFIX,veet.com.my,Proxy
+HOST-SUFFIX,veet.com.ph,Proxy
+HOST-SUFFIX,veet.com.pk,Proxy
+HOST-SUFFIX,veet.com.sg,Proxy
+HOST-SUFFIX,veet.com.tr,Proxy
+HOST-SUFFIX,veet.de,Proxy
+HOST-SUFFIX,veet.dk,Proxy
+HOST-SUFFIX,veet.es,Proxy
+HOST-SUFFIX,veet.fi,Proxy
+HOST-SUFFIX,veet.fr,Proxy
+HOST-SUFFIX,veet.hu,Proxy
+HOST-SUFFIX,veet.jp,Proxy
+HOST-SUFFIX,veet.nl,Proxy
+HOST-SUFFIX,veet.no,Proxy
+HOST-SUFFIX,veet.pt,Proxy
+HOST-SUFFIX,veet.ro,Proxy
+HOST-SUFFIX,veet.ru,Proxy
+HOST-SUFFIX,veet.se,Proxy
+HOST-SUFFIX,veet.tv,Proxy
+HOST-SUFFIX,veet.us,Proxy
+HOST-SUFFIX,veetarabia.com,Proxy
+HOST-SUFFIX,veetbangladesh.com,Proxy
+HOST-SUFFIX,veetcentroamerica.com,Proxy
+HOST-SUFFIX,veetclub.it,Proxy

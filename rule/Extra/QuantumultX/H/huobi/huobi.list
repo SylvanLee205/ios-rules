@@ -1,0 +1,14 @@
+# NAME: huobi
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,hbabit.com,Proxy
+HOST-SUFFIX,hbfile.net,Proxy
+HOST-SUFFIX,htx.com,Proxy
+HOST-SUFFIX,huobi.com,Proxy
+HOST-SUFFIX,huobi.me,Proxy
+HOST-SUFFIX,huobi.pro,Proxy
+HOST-SUFFIX,huobi.sc,Proxy
+HOST-SUFFIX,huobiasia.vip,Proxy
+HOST-SUFFIX,huobigroup.com,Proxy
+HOST-SUFFIX,huobitoken.com,Proxy

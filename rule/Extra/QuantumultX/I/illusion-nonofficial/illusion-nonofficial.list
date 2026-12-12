@@ -1,0 +1,33 @@
+# NAME: illusion-nonofficial
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,acgcf.com,Proxy
+HOST-SUFFIX,acgdg.com,Proxy
+HOST-SUFFIX,acgdv.com,Proxy
+HOST-SUFFIX,acgfabu.com,Proxy
+HOST-SUFFIX,acgfbw.com,Proxy
+HOST-SUFFIX,acgvipss.com,Proxy
+HOST-SUFFIX,acgwr.com,Proxy
+HOST-SUFFIX,aishegw.com,Proxy
+HOST-SUFFIX,fabuyemian.com,Proxy
+HOST-SUFFIX,illusion111.com,Proxy
+HOST-SUFFIX,illusionas.com,Proxy
+HOST-SUFFIX,illusionchn.com,Proxy
+HOST-SUFFIX,illusiongw.com,Proxy
+HOST-SUFFIX,illusionh.com,Proxy
+HOST-SUFFIX,illusionl.com,Proxy
+HOST-SUFFIX,illusionn2.com,Proxy
+HOST-SUFFIX,illusionn3.com,Proxy
+HOST-SUFFIX,illusionn4.com,Proxy
+HOST-SUFFIX,illusionn5.com,Proxy
+HOST-SUFFIX,illusionxz.com,Proxy
+HOST-SUFFIX,illusiony.com,Proxy
+HOST-SUFFIX,illusionze.com,Proxy
+HOST-SUFFIX,illusnoi.com,Proxy
+HOST-SUFFIX,isgame365.cc,Proxy
+HOST-SUFFIX,isheppc.com,Proxy
+HOST-SUFFIX,lliusno.com,Proxy
+HOST-SUFFIX,noisullifb.com,Proxy
+HOST-SUFFIX,wnoaissulli1.com,Proxy
+HOST-SUFFIX,zzycdz.com,Proxy

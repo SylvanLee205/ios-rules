@@ -1,0 +1,33 @@
+# NAME: wangsu
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,51cdn.com,Proxy
+HOST-SUFFIX,8686c.com,Proxy
+HOST-SUFFIX,cdn20.com,Proxy
+HOST-SUFFIX,cdn30.org,Proxy
+HOST-SUFFIX,cdnmg.com,Proxy
+HOST-SUFFIX,chinanetcenter.com,Proxy
+HOST-SUFFIX,lxdns.cn,Proxy
+HOST-SUFFIX,lxdns.com,Proxy
+HOST-SUFFIX,lxdns.info,Proxy
+HOST-SUFFIX,lxdns.net,Proxy
+HOST-SUFFIX,lxdns.org,Proxy
+HOST-SUFFIX,mwcdns.com,Proxy
+HOST-SUFFIX,mwcloudcdn.com,Proxy
+HOST-SUFFIX,npsv6.com,Proxy
+HOST-SUFFIX,ourdvsss.com,Proxy
+HOST-SUFFIX,qtlcdn.cn,Proxy
+HOST-SUFFIX,qtlcdn.com,Proxy
+HOST-SUFFIX,qtlcdn.net,Proxy
+HOST-SUFFIX,speedws.info,Proxy
+HOST-SUFFIX,speedws.org,Proxy
+HOST-SUFFIX,wangsu.com,Proxy
+HOST-SUFFIX,wscdns.com,Proxy
+HOST-SUFFIX,wscdns.info,Proxy
+HOST-SUFFIX,wscdns.org,Proxy
+HOST-SUFFIX,wsdvs.com,Proxy
+HOST-SUFFIX,wsglb.com,Proxy
+HOST-SUFFIX,wsglb.net,Proxy
+HOST-SUFFIX,wswebcdn.com,Proxy
+HOST-SUFFIX,wswebpic.com,Proxy

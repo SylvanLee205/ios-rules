@@ -1,0 +1,12 @@
+# NAME: youporn
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,extremetube.com,Proxy
+HOST-SUFFIX,keezmovies.com,Proxy
+HOST-SUFFIX,yopornshop.com,Proxy
+HOST-SUFFIX,youporn.com,Proxy
+HOST-SUFFIX,youporngay.com,Proxy
+HOST-SUFFIX,youpornpremium.com,Proxy
+HOST-SUFFIX,youpornru.com,Proxy
+HOST-SUFFIX,ypncdn.com,Proxy
