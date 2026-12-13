@@ -28,5 +28,5 @@ freshness: 370 matched services, 39667 new domains merged, 1045 new services (13
 AdBlock: 109911 unique rules -> 6 platforms
 custom: 1 file(s) merged verbatim: ['Example.list']
 scripts: fmz200=146 ddgksf2013=111 third-party=108 excluded-secrets=1 failed=8
-rewrite: 730 fmz200 apps, 34 ddgksf2013 files, 489 script URLs rewritten, 1349 MITM hostnames
+rewrite: 732 fmz200 apps, 34 ddgksf2013 files, 489 script URLs rewritten, 1349 MITM hostnames
 filter: 262 fmz200 apps, 8 fmz200 files, 10 ddgksf2013 files, 269 per-app lists, 111254 rules in adblock.list
