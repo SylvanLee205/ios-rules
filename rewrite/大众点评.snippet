@@ -7,7 +7,7 @@
 ^https?:\/\/mapi\.dianping\.com\/mapi\/intelliindex url reject-dict
 ^https?:\/\/mapi\.dianping\.com\/wdrpreload\/userprediction url reject
 ^https?:\/\/mapi\.dianping\.com\/adshopping url reject
-^https?:\/\/img\.meituan\.net\/(?>dpmobile|goodsawardpic)\/ url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/zirawell/R-Store/Res/Scripts/AntiAd/dianping.js
+^https?:\/\/img\.meituan\.net\/(?>dpmobile|goodsawardpic)\/ url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/AntiAd/dianping.js
 ^https?:\/\/p\.meituan\.com\/api\/privacy\/config url reject
 ^https?:\/\/rms\.meituan\.com\/api\/v\d\/rmsmina\/c\/queryWechatAdvertisement url reject-dict
 ^https?:\/\/www\.dpfile\.com\/app\/fecommonservice-lottie\/ugc-write-done\/media url reject
@@ -19,7 +19,7 @@
 ^https?:\/\/p\d\.meituan\.net\/nrpresourcevenus\/\w+\.gif url reject-img
 ^https?:\/\/p\d\.meituan\.net\/travelcube\/(?!c129a661)\w+\.gif url reject-img
 ^https?:\/\/ddplus\.meituan\.net\/v\d\/mss_\w+\/(?>ehc|titansx|ddblue|edfu)\/ url reject
-^https?:\/\/ddplus\.meituan\.net\/v\d\/mss_\w+\/picassovc url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/zirawell/R-Store/Res/Scripts/AntiAd/dianping.js
+^https?:\/\/ddplus\.meituan\.net\/v\d\/mss_\w+\/picassovc url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/AntiAd/dianping.js
 
 [mitm]
 hostname = 103.37.155.60, awp-assets.meituan.net, catdot.dianping.com, catfront.dianping.com, ddplus.meituan.net, img.meituan.net, mapi.dianping.com, p.meituan.com

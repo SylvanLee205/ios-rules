@@ -16,10 +16,10 @@ host, hc-ssp.sm.cn, reject
 ^https?:\/\/api\.gotokeep\.com\/ads\/v\d\/ads\/preload url reject
 ^https?:\/\/api\.gotokeep\.com\/training\/box\/config url reject
 ^https?:\/\/api\.gotokeep\.com\/anno\/v\d\/upgrade\/check url reject
-^https?:\/\/api\.gotokeep\.com\/athena\/v\d\/people\/my$ url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/keep.js
-^https?:\/\/api\.gotokeep\.com\/homepage\/v\d\/tab url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/keep.js
-^https?:\/\/api\.gotokeep\.com\/nuocha\/course\/v\d/\w+\/preview url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/keep.js
-^https?:\/\/api\.gotokeep\.com\/sportpage\/sport\/v\d\/mysport url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/keep.js
+^https?:\/\/api\.gotokeep\.com\/athena\/v\d\/people\/my$ url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/keep.js
+^https?:\/\/api\.gotokeep\.com\/homepage\/v\d\/tab url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/keep.js
+^https?:\/\/api\.gotokeep\.com\/nuocha\/course\/v\d/\w+\/preview url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/keep.js
+^https?:\/\/api\.gotokeep\.com\/sportpage\/sport\/v\d\/mysport url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/keep.js
 
 [mitm]
 hostname = api.gotokeep.com, kad.gotokeep.com, static1.keepcdn.com

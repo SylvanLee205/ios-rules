@@ -8,12 +8,12 @@ host, rttrack.ddxq.mobi, reject
 ^https?:\/\/maicai\.api\.ddxq\.mobi\/homeApi\/getHomeAdPop url reject
 ^https?:\/\/maicai\.api\.ddxq\.mobi\/vip\/getVipAd url reject-dict
 ^https?:\/\/maicai\.api\.ddxq\.mobi\/homeApi\/newDetails url response-body suspension response-body random_body
-^https?:\/\/maicai\.api\.ddxq\.mobi\/homeApi\/(?>bottomNavi|homeFlowDetail) url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/zirawell/R-Store/Res/Scripts/AntiAd/ddxq.js
-^https?:\/\/maicai\.api\.ddxq\.mobi\/tool\/getConfig url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/zirawell/R-Store/Res/Scripts/AntiAd/ddxq.js
+^https?:\/\/maicai\.api\.ddxq\.mobi\/homeApi\/(?>bottomNavi|homeFlowDetail) url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/AntiAd/ddxq.js
+^https?:\/\/maicai\.api\.ddxq\.mobi\/tool\/getConfig url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/AntiAd/ddxq.js
 ^https?:\/\/gw\.api\.ddxq\.mobi\/vip-app-service\/vip\/my\/page\/advertising url reject
 ^https:\/\/maicai\.api\.ddxq\.mobi\/homeApi\/queryMyPagePopup url reject-dict
 ^https?:\/\/maicai\.api\.ddxq\.mobi\/homeApi\/userLike url reject-dict
-^https?:\/\/user\.api\.ddxq\.mobi\/userportal-service\/api\/v\d\/user\/queryMyPage url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/zirawell/R-Store/Res/Scripts/AntiAd/ddxq.js
+^https?:\/\/user\.api\.ddxq\.mobi\/userportal-service\/api\/v\d\/user\/queryMyPage url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/AntiAd/ddxq.js
 ^https?:\/\/maicai\.api\.ddxq\.mobi\/cart\/vipGuide url reject-dict
 ^https?:\/\/maicai\.api\.ddxq\.mobi\/order\/getRecommend url reject-dict
 

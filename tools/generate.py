@@ -27,7 +27,8 @@ MULTIPLE upstreams, so no single source can strangle the repo:
             converting them to QX format.
   scripts/  JS scripts referenced by the rewrite rules, mirrored from
             fmz200, ddgksf2013 and the third-party repos the rewrite
-            rules point at, organised by source. Files containing
+            rules point at, laid out flat by app (source recorded
+            in each file's header comment). Files containing
             hardcoded secrets are EXCLUDED, never mirrored.
 
 Upstream acquisition (no per-file GitHub API calls -- that would hit
@@ -66,6 +67,7 @@ from __future__ import annotations
 
 import argparse
 import io
+import json
 import re
 import shutil
 import subprocess
@@ -1088,6 +1090,97 @@ def script_url_to_relpath(url: str) -> str | None:
     return None
 
 
+_GENERIC_SEGMENTS = {
+    "script", "scripts", "quantumultx", "quanx", "qx", "task",
+    "tasks", "rules", "js", "sgmodule", "2020scripts", "proxy-script",
+    "r-store", "res", "raw", "file", "asset",
+}
+
+
+def script_identity_to_target(identity: str) -> str:
+    """Map a script identity (source-encoded path, as returned by
+    script_url_to_relpath) to its published path under scripts/:
+    flat, organised by app, with no author directories. Generic
+    container segments (Scripts/, QuantumultX/, rules/js/ ...) are
+    stripped; the app directory, when present, is kept."""
+    if identity.startswith("fmz200/Scripts/"):
+        return identity[len("fmz200/Scripts/"):]
+    if identity.startswith("fmz200/QuantumultX/scripts/"):
+        return identity[len("fmz200/QuantumultX/scripts/"):]
+    if identity.startswith("fmz200/"):
+        return identity[len("fmz200/"):]
+    if identity.startswith("ddgksf2013/Scripts/"):
+        return identity[len("ddgksf2013/Scripts/"):]
+    if identity.startswith("third-party/"):
+        parts = identity.split("/")[1:]
+        if parts and parts[0] == "gist":
+            return parts[-1]
+        parts = parts[2:]  # drop owner/repo
+        while len(parts) > 1 and parts[0].lower() in _GENERIC_SEGMENTS:
+            parts = parts[1:]
+        return "/".join(parts)
+    return identity
+
+
+def script_owner_tag(identity: str) -> str:
+    """Short source tag used only to disambiguate same-named scripts
+    from different sources (e.g. 555Ad-ddgksf2013.js)."""
+    if identity.startswith("third-party/"):
+        parts = identity.split("/")
+        if len(parts) > 2 and parts[1] == "gist":
+            return parts[2]
+        return parts[1] if len(parts) > 1 else "third-party"
+    return identity.split("/")[0]
+
+
+def script_source_url(identity: str) -> str:
+    """Upstream URL a mirrored script came from (header comment)."""
+    if identity.startswith("fmz200/"):
+        return ("https://github.com/fmz200/wool_scripts/blob/HEAD/"
+                + identity[len("fmz200/"):])
+    if identity.startswith("ddgksf2013/Scripts/"):
+        return ("https://github.com/ddgksf2013/Scripts/blob/HEAD/"
+                + identity[len("ddgksf2013/Scripts/"):])
+    if identity.startswith("third-party/gist/"):
+        parts = identity.split("/")
+        return f"https://gist.github.com/{parts[2]}/{parts[3]}"
+    if identity.startswith("third-party/"):
+        parts = identity.split("/")
+        return (f"https://github.com/{parts[1]}/{parts[2]}"
+                f"/blob/HEAD/{'/'.join(parts[3:])}")
+    return identity
+
+
+def add_source_header(data: bytes, identity: str) -> bytes:
+    """Prepend a one-line source header to a JS script (JSON files
+    cannot carry comments and are left untouched). Idempotent."""
+    if not identity.lower().endswith(".js"):
+        return data
+    if data.startswith(b"// Source:"):
+        return data
+    header = f"// Source: {script_source_url(identity)}\n".encode()
+    return header + data
+
+
+def strip_source_header(data: bytes) -> bytes:
+    if data.startswith(b"// Source:"):
+        nl = data.find(b"\n")
+        if nl != -1:
+            return data[nl + 1:]
+    return data
+
+
+def load_script_map(root: Path) -> dict:
+    """Identity -> published scripts/ path, written by build_scripts
+    to tools/script-map.json (collision suffixes live there)."""
+    p = root / "tools" / "script-map.json"
+    try:
+        data = json.loads(p.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
 def collect_script_urls(text: str) -> set:
     """Collect the script URLs referenced by script-* rewrite rules
     in a text (only the URL after the script-* action, not URLs inside
@@ -1224,6 +1317,7 @@ def build_rewrite(root: Path, upstream_dir: Path,
     # the upstream trees, which build_scripts mirrors). Unmapped URLs
     # stay original.
     scripts_dir = root / "scripts"
+    script_map = load_script_map(root)
     url_map: dict = {}
     unresolved: set = set()
     for text in all_texts.values():
@@ -1232,11 +1326,15 @@ def build_rewrite(root: Path, upstream_dir: Path,
             if rel is None:
                 unresolved.add(url)
                 continue
+            # Published path: flat by app (see
+            # script_identity_to_target); the map carries any
+            # collision suffix build_scripts assigned.
+            target = script_map.get(rel) or script_identity_to_target(rel)
             # The script must exist either in the already-built
             # scripts/ or in an upstream tree we mirror.
-            if (scripts_dir / rel).is_file() or _script_in_upstream(
+            if (scripts_dir / target).is_file() or _script_in_upstream(
                     upstream_dir, rel):
-                url_map[url] = f"{OUR_RAW_BASE}/scripts/{rel}"
+                url_map[url] = f"{OUR_RAW_BASE}/scripts/{target}"
             else:
                 unresolved.add(url)
     stats["urls_unresolved"] = len(unresolved)
@@ -1394,26 +1492,29 @@ def _write_if_changed(dest: Path, text: str) -> bool:
 def build_scripts(root: Path, upstream_dir: Path,
                   skip_upstream: bool) -> dict:
     """Mirror the JS scripts the rewrite rules reference into
-    scripts/, organised by source:
+    scripts/, laid out flat by app (no author directories):
 
-      scripts/fmz200/Scripts/...            fmz200/wool_scripts
-      scripts/fmz200/QuantumultX/scripts/...
-      scripts/ddgksf2013/Scripts/...        ddgksf2013/Scripts
-      scripts/third-party/<owner>/<repo>/...  every other repo the
-            rewrite rules point at (fetched over HTTPS)
+      scripts/<app>/<script>.js   app directory kept when present
+      scripts/<script>.js         single-file scripts at the top
 
-    Same-named scripts from different sources never overwrite each
-    other (they live in different source dirs). Files containing a
-    hardcoded secret are EXCLUDED (never mirrored) and the rewrite
-    URL is left pointing at the original. Returns stats."""
+    The source of each script is recorded in its header comment
+    (// Source: <upstream URL>). Same-named scripts from different
+    sources are disambiguated with a source suffix
+    (555Ad.js / 555Ad-ddgksf2013.js); identical copies collapse to
+    one file. The identity -> published-path mapping is written to
+    tools/script-map.json so build_rewrite can point rewrite rules
+    at the right file. Files containing a hardcoded secret are
+    EXCLUDED (never mirrored) and the rewrite URL is left pointing
+    at the original. Returns stats."""
     stats = {"fmz200": 0, "ddgksf2013": 0, "third_party": 0,
              "excluded_secrets": 0, "failed": 0}
     if skip_upstream:
         return stats
     sc_dir = root / "scripts"
     sc_dir.mkdir(parents=True, exist_ok=True)
+    entries: list = []  # (identity, raw data, stats label)
 
-    def mirror_tree(src: Path, dest: Path, label: str) -> None:
+    def collect_tree(src: Path, identity_prefix: str, label: str) -> None:
         if not src.is_dir():
             return
         for p in sorted(src.rglob("*")):
@@ -1421,31 +1522,27 @@ def build_scripts(root: Path, upstream_dir: Path,
                 continue
             if p.suffix.lower() not in (".js", ".json"):
                 continue
-            rel = p.relative_to(src)
-            target = dest / rel
+            rel = p.relative_to(src).as_posix()
             data = p.read_bytes()
             if looks_like_secret(data):
-                print(f"WARNING: excluded (hardcoded secret): {target}",
-                      file=sys.stderr)
+                print(f"WARNING: excluded (hardcoded secret): "
+                      f"{identity_prefix}/{rel}", file=sys.stderr)
                 stats["excluded_secrets"] += 1
                 continue
-            target.parent.mkdir(parents=True, exist_ok=True)
-            if not target.exists() or target.read_bytes() != data:
-                target.write_bytes(data)
-            stats[label] += 1
+            entries.append((f"{identity_prefix}/{rel}", data, label))
 
     fmz = upstream_dir / "fmz200"
     if fmz.is_dir():
-        mirror_tree(fmz / "Scripts", sc_dir / "fmz200" / "Scripts", "fmz200")
-        mirror_tree(fmz / "QuantumultX" / "scripts",
-                    sc_dir / "fmz200" / "QuantumultX" / "scripts", "fmz200")
+        collect_tree(fmz / "Scripts", "fmz200/Scripts", "fmz200")
+        collect_tree(fmz / "QuantumultX" / "scripts",
+                     "fmz200/QuantumultX/scripts", "fmz200")
     ddg = upstream_dir / "ddgksf2013-Scripts"
     if ddg.is_dir():
-        mirror_tree(ddg, sc_dir / "ddgksf2013" / "Scripts", "ddgksf2013")
+        collect_tree(ddg, "ddgksf2013/Scripts", "ddgksf2013")
     # Third-party scripts referenced by the rewrite rules: collect the
     # script URLs from the UPSTREAM rewrite sources (not from the
     # already-built rewrite/ output, which is empty on a first run)
-    # and fetch each one into scripts/third-party/.
+    # and fetch each one that is not already mirrored.
     urls: set = set()
     _rw_sources: list = []
     _fmz_rw = upstream_dir / "fmz200" / "QuantumultX" / "rewrite"
@@ -1463,49 +1560,85 @@ def build_scripts(root: Path, upstream_dir: Path,
                 _p.read_text(encoding="utf-8", errors="replace"))
         except OSError:
             continue
+    old_map = load_script_map(root)
     for url in sorted(urls):
         rel = script_url_to_relpath(url)
         if rel is None or not rel.startswith("third-party/"):
             continue
-        target = sc_dir / rel
-        if target.is_file():
-            stats["third_party"] += 1
+        existing = old_map.get(rel)
+        if existing and (sc_dir / existing).is_file():
+            data = strip_source_header((sc_dir / existing).read_bytes())
+            entries.append((rel, data, "third_party"))
             continue
         data = fetch_bytes(url)
         if data is None:
             stats["failed"] += 1
             continue
         if looks_like_secret(data):
-            print(f"WARNING: excluded (hardcoded secret): {target}",
+            print(f"WARNING: excluded (hardcoded secret): {rel}",
                   file=sys.stderr)
             stats["excluded_secrets"] += 1
             continue
-        target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_bytes(data)
-        stats["third_party"] += 1
+        entries.append((rel, data, "third_party"))
+    if not entries:
+        print("WARNING: no script sources available; keeping previous "
+              "scripts/ output", file=sys.stderr)
+        return stats
+    # Resolve published paths. Entries arrive in source priority
+    # order (fmz200, ddgksf2013, third-party), so the first source
+    # keeps the clean name and later same-named scripts get a
+    # source suffix; byte-identical copies share one file.
+    used: dict = {}
+    script_map: dict = {}
+    for identity, data, label in entries:
+        base = script_identity_to_target(identity)
+        target = base
+        if target in used and used[target] != data:
+            stem, dot, ext = base.rpartition(".")
+            tag = script_owner_tag(identity)
+            target = f"{stem}-{tag}.{ext}" if dot else f"{base}-{tag}"
+            n = 2
+            while target in used and used[target] != data:
+                target = (f"{stem}-{tag}-{n}.{ext}" if dot
+                          else f"{base}-{tag}-{n}")
+                n += 1
+        used[target] = data
+        script_map[identity] = target
+        stats[label] += 1
+        dest = sc_dir / target
+        out = add_source_header(data, identity)
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        if not dest.exists() or dest.read_bytes() != out:
+            dest.write_bytes(out)
+    # Remove the legacy by-author layout if it is still present.
+    for legacy in ("fmz200", "ddgksf2013", "third-party"):
+        legacy_dir = sc_dir / legacy
+        if legacy_dir.is_dir():
+            shutil.rmtree(legacy_dir)
+    map_path = root / "tools" / "script-map.json"
+    map_path.parent.mkdir(parents=True, exist_ok=True)
+    _write_if_changed(
+        map_path,
+        json.dumps(script_map, ensure_ascii=False, indent=1,
+                   sort_keys=True) + "\n")
     # README for scripts/
     readme = [
         "# scripts/",
         "",
         "JS scripts referenced by the rewrite rules, mirrored here so",
-        "the rewrite rules point at this repo (not at the authors').",
-        "",
-        "- `fmz200/` -- fmz200/wool_scripts (Scripts/ + "
-        "QuantumultX/scripts/)",
-        "- `ddgksf2013/` -- ddgksf2013/Scripts",
-        "- `third-party/<owner>/<repo>/...` -- every other repo the "
-        "rewrite rules point at",
-        "",
-        "Same-named scripts from different sources never overwrite",
-        "each other: they live in different source directories.",
-        "Files containing a hardcoded secret are excluded (see",
-        "tools/generate.py `looks_like_secret`); rewrite rules that",
-        "point at an excluded script keep their original URL.",
+        "the rewrite rules point at this repo. Laid out flat by app;",
+        "each file's header comment records its upstream source.",
+        "Same-named scripts from different sources carry a source",
+        "suffix (e.g. `555Ad.js` / `555Ad-ddgksf2013.js`); the full",
+        "mapping is in `tools/script-map.json`. Files containing a",
+        "hardcoded secret are excluded (see tools/generate.py",
+        "`looks_like_secret`); rewrite rules that point at an",
+        "excluded script keep their original URL.",
         "",
         "Subscribe a script with this repo's raw address, e.g.:",
         "",
         "    https://raw.githubusercontent.com/mingforge/ios-rules/main/"
-        "scripts/fmz200/Scripts/cnftp.js",
+        "scripts/cnftp.js",
         "",
     ]
     _write_if_changed(sc_dir / "README.md", "\n".join(readme))
@@ -1515,7 +1648,6 @@ def build_scripts(root: Path, upstream_dir: Path,
           f"excluded-secrets={stats['excluded_secrets']} "
           f"failed={stats['failed']}")
     return stats
-
 
 
 # ---------------------------------------------------------------------------

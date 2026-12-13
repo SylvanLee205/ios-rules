@@ -7,8 +7,8 @@ host, ad.seeyouyima.com, reject
 ^https:\/\/axxd\.xmseeyouyima\.com\/ad_statistics\? url reject
 ^https:\/\/axxd\.xmseeyouyima\.com\/v1\/getad\? url reject
 ^https:\/\/axxd\.xmseeyouyima\.com\/pregetad\? url reject
-^https:\/\/config-service\.seeyouyima\.com\/api\/configs\/batch\? url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/meiyou/meiyou_ads.js
-^https:\/\/config-service\.seeyouyima\.com\/api\/configs\? url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/meiyou/meiyou_ads.js
+^https:\/\/config-service\.seeyouyima\.com\/api\/configs\/batch\? url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/meiyou/meiyou_ads.js
+^https:\/\/config-service\.seeyouyima\.com\/api\/configs\? url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/meiyou/meiyou_ads.js
 
 [mitm]
 hostname = axxd.xmseeyouyima.com, config-service.seeyouyima.com

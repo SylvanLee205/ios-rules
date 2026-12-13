@@ -34,15 +34,15 @@ host-suffix, da.mgtv.com, reject
 ^https?:\/\/[\d\.]+\/odin\/c1\/(channel\/ads|skin\/config)\? url reject-dict
 ^https?:\/\/damang\.api\.mgtv\.com\/station\/album\/red\/dot\? url reject-dict
 ^https?:\/\/hb-boom\.api\.mgtv\.com\/release\/pullReleaseInfo url reject-dict
-^https?:\/\/me\.bz\.mgtv\.com\/v3\/module\/list\? url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/cnftp.js
-^https?:\/\/mob-st\.bz\.mgtv\.com\/odin\/c1\/channel\/index\? url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/cnftp.js
-^https?:\/\/dc2?\.bz\.mgtv\.com\/dynamic\/v1\/channel\/(index|vrsList)\/\w url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/cnftp.js
-^https?:\/\/mobile\.api\.mgtv\.com\/mobile\/config\? url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/cnftp.js
+^https?:\/\/me\.bz\.mgtv\.com\/v3\/module\/list\? url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cnftp.js
+^https?:\/\/mob-st\.bz\.mgtv\.com\/odin\/c1\/channel\/index\? url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cnftp.js
+^https?:\/\/dc2?\.bz\.mgtv\.com\/dynamic\/v1\/channel\/(index|vrsList)\/\w url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cnftp.js
+^https?:\/\/mobile\.api\.mgtv\.com\/mobile\/config\? url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cnftp.js
 ^https?:\/\/mobile\.api\.mgtv\.com\/v2\/mobile\/checkUpdate\? url reject-dict
-^https?:\/\/mobile\.api\.mgtv\.com\/v10\/video\/info\? url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/cnftp.js
-^https?:\/\/mobile-thor\.api\.mgtv\.com\/v1\/vod\/info\? url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/cnftp.js
+^https?:\/\/mobile\.api\.mgtv\.com\/v10\/video\/info\? url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cnftp.js
+^https?:\/\/mobile-thor\.api\.mgtv\.com\/v1\/vod\/info\? url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cnftp.js
 ^https?:\/\/mobileso\.bz\.mgtv\.com\/spotlight\/search\/v1\? url reject-dict
-^https?:\/\/mobileso\.bz\.mgtv\.com\/mobile\/recommend\/v2\? url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/cnftp.js
+^https?:\/\/mobileso\.bz\.mgtv\.com\/mobile\/recommend\/v2\? url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cnftp.js
 
 [mitm]
 hostname = damang.api.mgtv.com, hb-boom.api.mgtv.com, me.bz.mgtv.com, mob-st.bz.mgtv.com, mobile-thor.api.mgtv.com, mobile.api.mgtv.com, mobileso.bz.mgtv.com

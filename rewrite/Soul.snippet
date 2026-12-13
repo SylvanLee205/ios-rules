@@ -10,23 +10,23 @@ IP-CIDR, 47.97.215.55/32, reject
 IP-CIDR, 47.99.42.29/32, reject
 IP-CIDR, 120.27.235.201/32, reject
 IP-CIDR, 121.196.197.147/32, reject
-^https:\/\/data-collector\.soulapp\.cn\/api\/data\/report\/v\d url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/template/req_replace_body.js
+^https:\/\/data-collector\.soulapp\.cn\/api\/data\/report\/v\d url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/template/req_replace_body.js
 ^https?:\/\/ssp\.soulapp\.cn\/api\/q url reject-dict
 ^https?:\/\/ssp\.soulapp\.cn\/api\/ad\/config url reject-dict
 ^https?:\/\/chat-live\.soulapp\.cn\/live\/planet\/recListV2 url reject-200
 ^https?:\/\/api-chat\.soulapp\.cn\/chat\/entrance\/first url reject-dict
-^https?:\/\/api-account\.soulapp\.cn\/teenager\/config url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/soul/soul_ads.js
-^https?:\/\/api-a\.soulapp\.cn\/v2\/post\/gift\/list url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/soul/soul_ads.js
-^https?:\/\/api-a\.soulapp\.cn\/official\/scene\/module url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/soul/soul_ads.js
-^https?:\/\/api-user\.soulapp\.cn\/furion\/position\/content url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/soul/soul_ads.js
-^https?:\/\/api-user\.soulapp\.cn\/v\d\/planet\/config url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/soul/soul_ads.js
-^https?:\/\/api-chat\.soulapp\.cn\/chat\/limitInfo url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/soul/soul_ads.js
-^https?:\/\/post\.soulapp\.cn\/hot\/soul\/rank url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/soul/soul_ads.js
-^https?:\/\/post\.soulapp\.cn\/v\d\/post\/homepage\/guide\/card url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/soul/soul_ads.js
-^https?:\/\/post\.soulapp\.cn\/v\d\/post\/recSquare\/subTabs url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/soul/soul_ads.js
-^https?:\/\/chat-live\.soulapp\.cn\/chatroom\/chatClassifyRoomList url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/soul/soul_ads.js
-^https?:\/\/gateway-mobile-gray\.soulapp\.cn\/mobile\/app\/version\/queryIos url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/soul/soul_ads.js
-^https?:\/\/47\.110\.187\.87\/winterfell\/v2\/getIpByDomain url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/soul/soul_ads.js
+^https?:\/\/api-account\.soulapp\.cn\/teenager\/config url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/soul/soul_ads.js
+^https?:\/\/api-a\.soulapp\.cn\/v2\/post\/gift\/list url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/soul/soul_ads.js
+^https?:\/\/api-a\.soulapp\.cn\/official\/scene\/module url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/soul/soul_ads.js
+^https?:\/\/api-user\.soulapp\.cn\/furion\/position\/content url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/soul/soul_ads.js
+^https?:\/\/api-user\.soulapp\.cn\/v\d\/planet\/config url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/soul/soul_ads.js
+^https?:\/\/api-chat\.soulapp\.cn\/chat\/limitInfo url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/soul/soul_ads.js
+^https?:\/\/post\.soulapp\.cn\/hot\/soul\/rank url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/soul/soul_ads.js
+^https?:\/\/post\.soulapp\.cn\/v\d\/post\/homepage\/guide\/card url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/soul/soul_ads.js
+^https?:\/\/post\.soulapp\.cn\/v\d\/post\/recSquare\/subTabs url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/soul/soul_ads.js
+^https?:\/\/chat-live\.soulapp\.cn\/chatroom\/chatClassifyRoomList url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/soul/soul_ads.js
+^https?:\/\/gateway-mobile-gray\.soulapp\.cn\/mobile\/app\/version\/queryIos url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/soul/soul_ads.js
+^https?:\/\/47\.110\.187\.87\/winterfell\/v2\/getIpByDomain url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/soul/soul_ads.js
 ^https?:\/\/api-global\.soulapp\.me\/app\/open\/get url reject
 
 [mitm]

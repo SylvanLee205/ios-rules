@@ -12,12 +12,12 @@
 ^https:\/\/j1\.pupuapi\.com\/client\/recommendation\/hub\/interests\/products\/v2 url reject-dict
 ^https:\/\/j1\.pupuapi\.com\/client\/member_card\/premium\/user_center url reject-dict
 ^https:\/\/j1\.pupuapi\.com\/client\/notification\/message_center\/unread_number url jsonjq-response-body .data = []
-^https:\/\/j1\.pupuapi\.com\/client\/search\/hot_keywords\/v3 url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/PupuSplashAds.js
-^https:\/\/j1\.pupuapi\.com\/client\/app_resource\/resource_preload\/list_h5_resource url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/PupuSplashAds.js
-^https:\/\/j1\.pupuapi\.com\/client\/marketing\/advertisement\/v1 url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/PupuSplashAds.js
-^https:\/\/j1\.pupuapi\.com\/client\/search\/hub\/search_box\/products\/v6 url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/PupuSplashAds.js
-^https:\/\/j1\.pupuapi\.com\/client\/order_settlement\/detail url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/PupuSplashAds.js
-^https:\/\/j1\.pupuapi\.com\/client\/order\/orders\/list\/v4 url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/PupuSplashAds.js
+^https:\/\/j1\.pupuapi\.com\/client\/search\/hot_keywords\/v3 url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/PupuSplashAds.js
+^https:\/\/j1\.pupuapi\.com\/client\/app_resource\/resource_preload\/list_h5_resource url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/PupuSplashAds.js
+^https:\/\/j1\.pupuapi\.com\/client\/marketing\/advertisement\/v1 url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/PupuSplashAds.js
+^https:\/\/j1\.pupuapi\.com\/client\/search\/hub\/search_box\/products\/v6 url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/PupuSplashAds.js
+^https:\/\/j1\.pupuapi\.com\/client\/order_settlement\/detail url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/PupuSplashAds.js
+^https:\/\/j1\.pupuapi\.com\/client\/order\/orders\/list\/v4 url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/PupuSplashAds.js
 
 [mitm]
 hostname = j1.pupuapi.com

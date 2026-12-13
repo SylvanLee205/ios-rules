@@ -74,21 +74,21 @@ hostname = mobile-consumer-sapp.chery.cn, xxyx-client-api.xiaoxiaoyouxuan.com, y
 # >>>>>>>>>>>>>>> ✅ A ✅ <<<<<<<<<<<<<<
 # > AcFun
 # hostname = 
-^https:\/\/api\-new\.app\.acfun\.cn\/rest\/app\/user\/personalInfo url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/acfun/acfun.cookie.js
+^https:\/\/api\-new\.app\.acfun\.cn\/rest\/app\/user\/personalInfo url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/acfun/acfun.cookie.js
 
 # > APK.TW
 # hostname = 
-^https://apk.tw\/member.php(.*?)action=login url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/apktw/apktw.cookie.js
+^https://apk.tw\/member.php(.*?)action=login url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/apktw/apktw.cookie.js
 
 # > 阿里云盘任务
 # hostname = auth.alipan.com, auth.aliyundrive.com
-^https:\/\/(auth|aliyundrive)\.alipan\.com\/v2\/account\/token url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/gist/Sliverkiss/33800a98dcd029ba09f8b6fc6f0f5162/raw/aliyun.js
+^https:\/\/(auth|aliyundrive)\.alipan\.com\/v2\/account\/token url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/aliyun.js
 # 阿里云盘签到cookie
-^https:\/\/auth.aliyundrive.com\/v2\/account\/token url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/lowking/Scripts/ali/aliYunPanCheckIn.js
+^https:\/\/auth.aliyundrive.com\/v2\/account\/token url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/ali/aliYunPanCheckIn.js
 
 # > 爱奇艺 cookie
 # hostname = 
-^https:\/\/passport\.iqiyi\.com\/apis\/user\/ url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/NobyDa/Script/iQIYI-DailyBonus/iQIYI.js
+^https:\/\/passport\.iqiyi\.com\/apis\/user\/ url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/iQIYI-DailyBonus/iQIYI.js
 
 
 
@@ -96,11 +96,11 @@ hostname = mobile-consumer-sapp.chery.cn, xxyx-client-api.xiaoxiaoyouxuan.com, y
 # >>>>>>>>>>>>>>> ✅ B ✅ <<<<<<<<<<<<<<
 # > bing获取积分cookie
 # hostname = 
-^https:\/\/rewards\.bing\.com url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/lowking/Scripts/bing/bingPoint.js
+^https:\/\/rewards\.bing\.com url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/bing/bingPoint.js
 
 # > 百度贴吧 cookie
 # hostname = 
-https?:\/\/(c\.tieba\.baidu\.com|180\.97\.\d+\.\d+)\/c\/s\/login url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/NobyDa/Script/BDTieBa-DailyBonus/TieBa.js
+https?:\/\/(c\.tieba\.baidu\.com|180\.97\.\d+\.\d+)\/c\/s\/login url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/BDTieBa-DailyBonus/TieBa.js
 
 # > 百词斩
 # hostname = 
@@ -108,25 +108,25 @@ https?:\/\/(c\.tieba\.baidu\.com|180\.97\.\d+\.\d+)\/c\/s\/login url script-requ
 
 # > 哔哩哔哩漫画
 # hostname = 
-^https:\/\/passport\.biligame\.com\/api\/login\/sso.+?version%22%3A%22(3|4|5) url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/NobyDa/Script/Bilibili-DailyBonus/Manga.js
+^https:\/\/passport\.biligame\.com\/api\/login\/sso.+?version%22%3A%22(3|4|5) url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/Bilibili-DailyBonus/Manga.js
 # 哔哩哔哩大会员特权领取cookie
-https:\/\/api.bilibili.com\/x\/vip\/privilege\/receive url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/lowking/Scripts/bilibili/privilegeReceive.js
+https:\/\/api.bilibili.com\/x\/vip\/privilege\/receive url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/bilibili/privilegeReceive.js
 # 哔哩哔哩番剧监控cookie
-https?:\/\/app.bilibili.com\/x\/v2\/space\/bangumi url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/lowking/Scripts/bilibili/bangumiMonitor.js
+https?:\/\/app.bilibili.com\/x\/v2\/space\/bangumi url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/bilibili/bangumiMonitor.js
 # bilibili
-^https:\/\/(www|live)\.bilibili\.com\/?.? url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/bilibili/bilibili.cookie.js
+^https:\/\/(www|live)\.bilibili\.com\/?.? url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/bilibili/bilibili.cookie.js
 
 
 
 # >>>>>>>>>>>>>>> ✅ C ✅ <<<<<<<<<<<<<<
 # > CSDN
 # hostname = 
-^https:\/\/passport.csdn.net\/v2\/api\/app\/login\/checkAndRefreshToken url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/csdn/csdn.cookie.js
-^https:\/\/gw.csdn.net\/mini-app\/v2\/lucky_draw\/login\/sign_in\? url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/csdn/csdn.cookie.js
+^https:\/\/passport.csdn.net\/v2\/api\/app\/login\/checkAndRefreshToken url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/csdn/csdn.cookie.js
+^https:\/\/gw.csdn.net\/mini-app\/v2\/lucky_draw\/login\/sign_in\? url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/csdn/csdn.cookie.js
 
 # > 彩云
 # hostname = 
-^https?:\/\/api.weather\.com url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/Peng-YM/QuanX/Tasks/caiyun.js
+^https?:\/\/api.weather\.com url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun-Peng-YM.js
 
 
 
@@ -135,24 +135,24 @@ https?:\/\/app.bilibili.com\/x\/v2\/space\/bangumi url script-request-header htt
 # > 滴滴出行-滴滴果园 获取token
 # hostname = game.xiaojukeji.com
 # tips = ddgyToken: 必填，账号token，多账号换行或者@隔开，格式uid&token。uid不可随便填，主要是方便区分账号用
-^https?:\/\/game\.xiaojukeji\.com\/api\/game\/plant\/newWatering\? url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/cookie/get_cookie.js
+^https?:\/\/game\.xiaojukeji\.com\/api\/game\/plant\/newWatering\? url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cookie/get_cookie.js
 
 # > 滴滴打车
 # hostname = epassport.diditaxi.com.cn
 # tips = 微信小程序 -- 滴滴出行, 第一次注册登录后可能需要退出再进一次
-^https:\/\/epassport\.diditaxi\.com\.cn\/passport\/login\/v5\/signInByOpenid url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/cookie/get_cookie.js
+^https:\/\/epassport\.diditaxi\.com\.cn\/passport\/login\/v5\/signInByOpenid url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cookie/get_cookie.js
 
 # > 抖音 抖抖果园
 # hostname = 
-^https://minigame.zijieapi.com/ttgame/game_orchard_ecom/polling_info url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/LinYuanovo/scripts/dygy.js
+^https://minigame.zijieapi.com/ttgame/game_orchard_ecom/polling_info url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/dygy.js
 
 # > 斗鱼鱼吧 获取cookie
 # hostname = 
-^https://yuba.douyu.com/wbapi/web/group/myFollow? url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/lowking/Scripts/douyu/yubaSign.js
+^https://yuba.douyu.com/wbapi/web/group/myFollow? url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/douyu/yubaSign-lowking.js
 
 # > 懂球帝
 # hostname = 
-^https:\/\/api\.dongqiudi\.com\/v2\/user\/is_login url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/dongqiudi/dongqiudi.cookie.js
+^https:\/\/api\.dongqiudi\.com\/v2\/user\/is_login url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/dongqiudi/dongqiudi.cookie.js
 
 # > 豆瓣时间
 # hostname = 
@@ -161,9 +161,9 @@ https?:\/\/app.bilibili.com\/x\/v2\/space\/bangumi url script-request-header htt
 # > 叮咚买菜
 # hostname = 
 # 叮咚农场
-https:\/\/maicai\.api\.ddxq\.mobi\/user\/checkLogin url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/iepngs/Script/dingdong/index.js
+https:\/\/maicai\.api\.ddxq\.mobi\/user\/checkLogin url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/dingdong/index.js
 # 叮咚果园获取Cookie
-https:\/\/farm\.api\.ddxq\.mobi\/api\/v2\/props\/feed url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/iepngs/Script/dingdong/ddgy.js
+https:\/\/farm\.api\.ddxq\.mobi\/api\/v2\/props\/feed url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/dingdong/ddgy.js
 
 
 # >>>>>>>>>>>>>>> ✅ E ✅ <<<<<<<<<<<<<<
@@ -179,11 +179,11 @@ https:\/\/farm\.api\.ddxq\.mobi\/api\/v2\/props\/feed url script-request-header 
 # >>>>>>>>>>>>>>> ✅ F ✅ <<<<<<<<<<<<<<
 # > 飞客茶馆
 # hostname = 
-^https?:\/\/www\.flyert\.com\.cn\/api\/mobile\/index\.php\?module=getdata&.* url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/zirawell/R-Store/Res/Scripts/CheckIn/flyert.js
+^https?:\/\/www\.flyert\.com\.cn\/api\/mobile\/index\.php\?module=getdata&.* url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/CheckIn/flyert.js
 
 # > 樊登读书
 # hostname = 
-^https://api\.dushu\.io/CheckIn url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/fandeng/fandeng.cookie.js
+^https://api\.dushu\.io/CheckIn url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fandeng/fandeng.cookie.js
 
 
 
@@ -198,11 +198,11 @@ https:\/\/farm\.api\.ddxq\.mobi\/api\/v2\/props\/feed url script-request-header 
 # >>>>>>>>>>>>>>> ✅ H ✅ <<<<<<<<<<<<<<
 # > hifini 签到cookie
 # hostname = 
-https:\/\/www.hifini.com\/my.htm url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/lowking/Scripts/hifini/hifiniSign.js
+https:\/\/www.hifini.com\/my.htm url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/hifini/hifiniSign.js
 
 # > 合创
 # hostname = 
-^https:\/\/wxprdapplet\.gac-nio\.com\/community\/userSignIn\/simpleAuth\/front\/v3\.1\.3\.5\/signV2$ url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/hycan/hycan.cookie.js
+^https:\/\/wxprdapplet\.gac-nio\.com\/community\/userSignIn\/simpleAuth\/front\/v3\.1\.3\.5\/signV2$ url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/hycan/hycan.cookie.js
 
 
 
@@ -215,45 +215,45 @@ https:\/\/www.hifini.com\/my.htm url script-request-header https://raw.githubuse
 # > 京东
 # hostname = 
 # 浏览器登录京东，点击右下角我的页面获取
-^https:\/\/home\.m\.jd\.com\/myJd\/(newhome|home)\.action url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/jingdong/jd_cookie.js
+^https:\/\/home\.m\.jd\.com\/myJd\/(newhome|home)\.action url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/jingdong/jd_cookie.js
 
 # > 京东读书
 # hostname = 
-^https:\/\/jdread-api\.jd\.com\/* url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/XidNDD/2020scripts/jddsSign.js
+^https:\/\/jdread-api\.jd\.com\/* url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/jddsSign.js
 
 # > 京东到家
 # hostname = 
-^https:\/\/daojia.jd.com/client(.*?)functionId=signin(.*?)userSigninNew url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/jddj/jddj.cookie.js
+^https:\/\/daojia.jd.com/client(.*?)functionId=signin(.*?)userSigninNew url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/jddj/jddj.cookie.js
 
 # > 建行生活 签到获取cookie
 # hostname = 
-^https:\/\/yunbusiness\.ccb\.com\/(clp_coupon|clp_service)\/txCtrl\?txcode=(A3341A038|autoLogin) url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/FoKit/Scripts/scripts/jhsh_checkIn.js
+^https:\/\/yunbusiness\.ccb\.com\/(clp_coupon|clp_service)\/txCtrl\?txcode=(A3341A038|autoLogin) url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/jhsh_checkIn.js
 
 # > 柚子快报
 # hostname = 
-^http?:\/\/hongbao\.youzikuaibao\.com\/youzi\/* url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/XidNDD/2020scripts/yzkbSign.js
+^http?:\/\/hongbao\.youzikuaibao\.com\/youzi\/* url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/yzkbSign.js
 
 # > 加油广东
 # hostname = 
-^https:\/\/m.gdoil.cn\/webapi\/usersign\/addusersign url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/gdoil/gdoil.cookie.js
+^https:\/\/m.gdoil.cn\/webapi\/usersign\/addusersign url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/gdoil/gdoil.cookie.js
 
 
 
 # >>>>>>>>>>>>>>> ✅ K ✅ <<<<<<<<<<<<<<
 # > 快手果园 获取cookie
 # hostname = 
-^https://ug-fission.kuaishou.com/rest/n/darwin/orchard/water/watering url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/kuaishou/ks_getCookie.js
+^https://ug-fission.kuaishou.com/rest/n/darwin/orchard/water/watering url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/kuaishou/ks_getCookie.js
 
 # > 快看漫画 cookie
 # hostname = 
-^https:\/\/api\.kkmh\.com\/v\d\/passport\/user url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/NobyDa/Script/KuaiKan-DailyBonus/KKMH.js
+^https:\/\/api\.kkmh\.com\/v\d\/passport\/user url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/KuaiKan-DailyBonus/KKMH.js
 
 
 
 # >>>>>>>>>>>>>>> ✅ L ✅ <<<<<<<<<<<<<<
 # > Luka 获取cookie
 # hostname = 
-^https?:\/\/luka\-graphql\.ling\.cn\/graphql\/mobile\?operation=UserInfoWithPendingRobotQuery url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/blackmatrix7/ios_rule_script/script/luka/luka_signin.js
+^https?:\/\/luka\-graphql\.ling\.cn\/graphql\/mobile\?operation=UserInfoWithPendingRobotQuery url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/luka/luka_signin.js
 
 
 
@@ -264,35 +264,35 @@ https:\/\/www.hifini.com\/my.htm url script-request-header https://raw.githubuse
 # 获取token，美团APP点击“我的-个人主页”
 # 新版本
 # 进入“完善资料”，这一步可以获取到用户ID用于更新多账号信息
-https://open.meituan.com/user/v1/info/auditting url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/cookie/get_cookie.js
-;https://open.meituan.com/user/v1/info/audit url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/cookie/get_cookie.js
+https://open.meituan.com/user/v1/info/auditting url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cookie/get_cookie.js
+;https://open.meituan.com/user/v1/info/audit url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cookie/get_cookie.js
 # 旧版本
-https://gaea.meituan.com/mapi/usercenter url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/cookie/get_cookie.js
+https://gaea.meituan.com/mapi/usercenter url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cookie/get_cookie.js
 # 小象买菜 每日自动签到cookie, 打开美团App，选择“美团买菜” - “我的” - “天天领钱”
 ;^https?:\/\/mall\.meituan\.com\/api\/c\/mallcoin\/checkIn\/getWeekCheckInProgressBar\? url script-request-header https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/script/meituan/maicai_checkin.js
 
 # > 美团外卖
 # hostname = 
-^https:\/\/promotion.waimai.meituan.com\/playcenter\/signIn\/(entry|doaction) url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/wmmeituan/wmmeituan.cookie.js
+^https:\/\/promotion.waimai.meituan.com\/playcenter\/signIn\/(entry|doaction) url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/wmmeituan/wmmeituan.cookie.js
 
 # > 芒果TV
 # hostname = 
-^https:\/\/credits.bz.mgtv.com\/user\/creditsTake url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/mgtv/mgtv.cookie.js
+^https:\/\/credits.bz.mgtv.com\/user\/creditsTake url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/mgtv/mgtv.cookie.js
 
 # > 米游社
 # hostname = 
-^https:\/\/api-takumi.mihoyo.com\/apihub\/api\/getGameList url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/mihoyo/mihoyo.cookie.js
+^https:\/\/api-takumi.mihoyo.com\/apihub\/api\/getGameList url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/mihoyo/mihoyo.cookie.js
 
 # > 猫咪音乐网
 # hostname = 
-https:\/\/www.maomicd.com\/plugin.php\?id=k_misign:sign&operation=qiandao url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/maomicd/maomicd.cookie.js
+https:\/\/www.maomicd.com\/plugin.php\?id=k_misign:sign&operation=qiandao url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/maomicd/maomicd.cookie.js
 
 
 
 # >>>>>>>>>>>>>>> ✅ N ✅ <<<<<<<<<<<<<<
 # > nga
 # hostname = 
-^https:\/\/ngabbs.com\/nuke.php\?? url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chouchoui/QuanX/Scripts/nga/nga.cookie.js
+^https:\/\/ngabbs.com\/nuke.php\?? url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/nga/nga.cookie.js
 
 
 
@@ -305,39 +305,39 @@ https:\/\/www.maomicd.com\/plugin.php\?id=k_misign:sign&operation=qiandao url sc
 # >>>>>>>>>>>>>>> ✅ P ✅ <<<<<<<<<<<<<<
 # > 拼多多果园
 # hostname = 
-https://m.pinduoduo.net/proxy/api/api/server/_stm url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/pinduoduo/pdd_getToken.js
+https://m.pinduoduo.net/proxy/api/api/server/_stm url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/pinduoduo/pdd_getToken.js
 
 # > 朴朴签到cookie
 # hostname = 
-https:\/\/cauth.pupuapi.com\/clientauth\/user\/verify_login url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/lowking/Scripts/pupu/pupuCheckIn.js
+https:\/\/cauth.pupuapi.com\/clientauth\/user\/verify_login url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/pupu/pupuCheckIn.js
 
 
 
 # >>>>>>>>>>>>>>> ✅ Q ✅ <<<<<<<<<<<<<<
 # > QQ VipCheckIn
 # hostname = 
-https:\/\/proxy\.vac\.qq\.com\/cgi-bin\/srfentry.fcgi? url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/lowking/Scripts/QQVip/qqVipCheckIn.js
+https:\/\/proxy\.vac\.qq\.com\/cgi-bin\/srfentry.fcgi? url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/QQVip/qqVipCheckIn.js
 
 # > QQ萌宠 cookie
 # hostname = 
-https:\/\/qqpet.jwetech.com\/api\/authorizations url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/lowking/Scripts/QQPet/lkQQPet.js
+https:\/\/qqpet.jwetech.com\/api\/authorizations url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/QQPet/lkQQPet.js
 
 # > 汽车之家极速版
 # hostname = 
-^https:\/\/mobile\.app\.autohome\.com\.cn\/fasthome\/* url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/XidNDD/2020scripts/qczjSign.js
-^http:\/\/mobile\.app\.autohome\.com\.cn\/fasthome\/coin\/* url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/XidNDD/2020scripts/qczjSign.js
+^https:\/\/mobile\.app\.autohome\.com\.cn\/fasthome\/* url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/qczjSign.js
+^http:\/\/mobile\.app\.autohome\.com\.cn\/fasthome\/coin\/* url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/qczjSign.js
 
 # > 去哪儿
 # hostname = 
-^https:\/\/user.qunar.com\/webapi\/member\/signIndexV2.htm url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/qunar/qunar.cookie.js
+^https:\/\/user.qunar.com\/webapi\/member\/signIndexV2.htm url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/qunar/qunar.cookie.js
 
 # > 全民K歌
 # hostname = 
-^https://node\.kg\.qq\.com/webapp/proxy? url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/qmkg/qmkg.cookie.js
+^https://node\.kg\.qq\.com/webapp/proxy? url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/qmkg/qmkg.cookie.js
 
 # > 奇瑞汽车App
 # hostname = mobile-consumer-sapp.chery.cn
-^https:\/\/mobile-consumer-sapp\.chery\.cn\/web\/user\/current\/details\? url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/cookie/get_cookie.js
+^https:\/\/mobile-consumer-sapp\.chery\.cn\/web\/user\/current\/details\? url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cookie/get_cookie.js
 
 
 
@@ -351,32 +351,32 @@ https:\/\/qqpet.jwetech.com\/api\/authorizations url script-response-body https:
 # >>>>>>>>>>>>>>> ✅ S ✅ <<<<<<<<<<<<<<
 # > 什么值得买 (APP点击个人头像/个人资料获取)
 # hostname = 
-^https:\/\/user-api\.smzdm\.com\/users\/info url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/cookie/get_cookie.js
+^https:\/\/user-api\.smzdm\.com\/users\/info url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cookie/get_cookie.js
 
 # > 顺丰速运
 # hostname = mcs-mimp-web.sf-express.com
 # tips = 打开小程序或APP-我的-积分, 捉以下几种url之一,把整个url放到变量 sfsyUrl 里,多账号换行分割
-^https:\/\/mcs-mimp-web\.sf-express\.com\/mcs-mimp\/share\/weChat\/shareGiftReceiveRedirect url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/cookie/get_cookie.js
-^https:\/\/mcs-mimp-web\.sf-express\.com\/mcs-mimp\/share\/app\/shareRedirect url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/cookie/get_cookie.js
+^https:\/\/mcs-mimp-web\.sf-express\.com\/mcs-mimp\/share\/weChat\/shareGiftReceiveRedirect url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cookie/get_cookie.js
+^https:\/\/mcs-mimp-web\.sf-express\.com\/mcs-mimp\/share\/app\/shareRedirect url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cookie/get_cookie.js
 
 # > 水滴筹
 # hostname = 
-^https:\/\/api\.sdbao\.com\/* url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/XidNDD/2020scripts/sdcbxscSign.js
+^https:\/\/api\.sdbao\.com\/* url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/sdcbxscSign.js
 
 # > 水晶DJ
 # hostname = 
-^http:\/\/app\.oscaches\.com\/* url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/XidNDD/2020scripts/sjdjSign.js
+^http:\/\/app\.oscaches\.com\/* url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/sjdjSign.js
 
 # > 时光相册
 # hostname = 
-^https:\/\/api.everphoto.cn\/users\/self\/checkin\/v2 url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/everphoto/everphoto.cookie.js
+^https:\/\/api.everphoto.cn\/users\/self\/checkin\/v2 url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/everphoto/everphoto.cookie.js
 
 # > 苏宁易购
 # hostname = 
-^https:\/\/passport.suning.com\/ids\/login$ url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/suning/suning.cookie.js
-^https:\/\/luckman.suning.com\/luck-web\/sign\/api\/clock_sign.do url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/suning/suning.cookie.js
-^https:\/\/sign.suning.com\/sign-web\/m\/promotion\/sign\/doSign.do url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/suning/suning.cookie.js
-^https:\/\/gameapi.suning.com\/sngame-web\/(api\/signin\/private\/customerSignOperation.do|gateway\/api\/queryPrize.do) url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/suning/suning.cookie.js
+^https:\/\/passport.suning.com\/ids\/login$ url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/suning/suning.cookie.js
+^https:\/\/luckman.suning.com\/luck-web\/sign\/api\/clock_sign.do url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/suning/suning.cookie.js
+^https:\/\/sign.suning.com\/sign-web\/m\/promotion\/sign\/doSign.do url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/suning/suning.cookie.js
+^https:\/\/gameapi.suning.com\/sngame-web\/(api\/signin\/private\/customerSignOperation.do|gateway\/api\/queryPrize.do) url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/suning/suning.cookie.js
 
 
 
@@ -388,15 +388,15 @@ https:\/\/qqpet.jwetech.com\/api\/authorizations url script-response-body https:
 
 # > 太好购
 # hostname = 
-^https:\/\/cxdng\.cpic\.com\.cn\/taieshop\/api\/CustomerFansInfo\/GetFansInfo url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/id77/QuantumultX/task/thg.cookie.js
+^https:\/\/cxdng\.cpic\.com\.cn\/taieshop\/api\/CustomerFansInfo\/GetFansInfo url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/thg.cookie.js
 
 # > 天天挖矿
 # hostname = 
-^https:\/\/operation-api\.jimistore\.com\/* url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/XidNDD/2020scripts/ttwbxcxSign.js
+^https:\/\/operation-api\.jimistore\.com\/* url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/ttwbxcxSign.js
 
 # > 腾讯视频
 # hostname = 
-^https:\/\/access.video.qq.com\/user\/auth_refresh url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/videoqq/videoqq.cookie.js
+^https:\/\/access.video.qq.com\/user\/auth_refresh url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/videoqq/videoqq.cookie.js
 
 
 
@@ -407,7 +407,7 @@ https:\/\/qqpet.jwetech.com\/api\/authorizations url script-response-body https:
 # >>>>>>>>>>>>>>> ✅ V ✅ <<<<<<<<<<<<<<
 # > V2EX
 # hostname = 
-^https:\/\/www\.v2ex\.com\/mission\/daily url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/v2ex/quanx/v2ex.cookie.js
+^https:\/\/www\.v2ex\.com\/mission\/daily url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/v2ex/quanx/v2ex.cookie.js
 
 
 
@@ -415,20 +415,20 @@ https:\/\/qqpet.jwetech.com\/api\/authorizations url script-response-body https:
 # >>>>>>>>>>>>>>> ✅ W ✅ <<<<<<<<<<<<<<
 # > WPS
 # hostname = 
-^https:\/\/zt.wps.cn\/2018\/docer_check_in\/api\/act_list url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/wps/wps.cookie.js
+^https:\/\/zt.wps.cn\/2018\/docer_check_in\/api\/act_list url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/wps/wps.cookie.js
 
 # > 微博 获取cookie
 # hostname = *.weibo.cn, *.weibo.com, weibo.com
-^https:\/\/m?api\.weibo\.c(n|om)\/\d\/users\/show url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/cookie/get_cookie.js
-^https:\/\/api\.weibo\.cn\/\d\/users\/show url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/FoKit/Scripts/scripts/weibo_sign.js
-^https:\/\/api\.weibo\.cn\/2\/logservice\/attach url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/FoKit/Scripts/scripts/weibo_sign.js
-^https:\/\/weibo\.com\/p\/aj\/general\/button\?ajwvr=6&api=http:\/\/i\.huati\.weibo\.com\/aj\/super\/checkin url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/lowking/Scripts/weibo/weiboSTCookie.js
+^https:\/\/m?api\.weibo\.c(n|om)\/\d\/users\/show url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cookie/get_cookie.js
+^https:\/\/api\.weibo\.cn\/\d\/users\/show url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo_sign.js
+^https:\/\/api\.weibo\.cn\/2\/logservice\/attach url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo_sign.js
+^https:\/\/weibo\.com\/p\/aj\/general\/button\?ajwvr=6&api=http:\/\/i\.huati\.weibo\.com\/aj\/super\/checkin url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weiboSTCookie.js
 # 微博超话签到获取cookie
-^https://m?api\.weibo\.c(n|om)\/2\/(cardlist|page\/button) url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/toulanboy/scripts/weibo/weibotalk.cookie.js
+^https://m?api\.weibo\.c(n|om)\/2\/(cardlist|page\/button) url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibotalk.cookie-toulanboy.js
 
 # > 吾爱破解 cookie
 # hostname = 
-https:\/\/www\.52pojie\.cn\/home\.php\? url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/NobyDa/Script/52pojie-DailyBonus/52pojie.js
+https:\/\/www\.52pojie\.cn\/home\.php\? url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/52pojie-DailyBonus/52pojie.js
 
 # > 网易游戏会员
 # hostname = 
@@ -440,19 +440,19 @@ https:\/\/www\.52pojie\.cn\/home\.php\? url script-request-header https://raw.gi
 
 # > 网易云音乐
 # hostname = 
-^https:\/\/music.163.com\/weapi\/user\/level url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/neteasemusic/quanx/neteasemusic.cookie.js
+^https:\/\/music.163.com\/weapi\/user\/level url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/neteasemusic/quanx/neteasemusic.cookie.js
 
 # > 网易新闻
 # hostname = 
-^https:\/\/(.*?)c\.m\.163\.com\/uc\/api\/sign\/v3\/commit url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/neteasenews/neteasenews.cookie.js
+^https:\/\/(.*?)c\.m\.163\.com\/uc\/api\/sign\/v3\/commit url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/neteasenews/neteasenews.cookie.js
 
 # > 网易考拉
 # hostname = 
-^https:\/\/m-bean\.kaola\.com/m/point/sign\.html url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/wykl/wykl.cookie.js
+^https:\/\/m-bean\.kaola\.com/m/point/sign\.html url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/wykl/wykl.cookie.js
 
 # > 微商星球
 # hostname = 
-^https:\/\/api\.momosyb\.com\/(v6|v1)\/(fans|user)\/* url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/XidNDD/2020scripts/wsxqSign.js
+^https:\/\/api\.momosyb\.com\/(v6|v1)\/(fans|user)\/* url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/wsxqSign.js
 
 # > 威锋网
 # hostname = 
@@ -460,7 +460,7 @@ https:\/\/www\.52pojie\.cn\/home\.php\? url script-request-header https://raw.gi
 
 # > 蔚来
 # hostname = 
-^https:\/\/app\.nio\.com\/api\/1\/app\/daily_checkin url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/nio/nio.cookie.js
+^https:\/\/app\.nio\.com\/api\/1\/app\/daily_checkin url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/nio/nio.cookie.js
 
 
 
@@ -471,22 +471,22 @@ https:\/\/www\.52pojie\.cn\/home\.php\? url script-request-header https://raw.gi
 
 # > 携程
 # hostname = 
-^https:\/\/m\.ctrip\.com\/restapi\/soa2\/14946\/json\/userBaseInfo url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/barrym-chen/Script/ctrip/ctrip_cookie.js
+^https:\/\/m\.ctrip\.com\/restapi\/soa2\/14946\/json\/userBaseInfo url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/ctrip/ctrip_cookie.js
 
 # > 喜马拉雅
 # hostname = 
-^https?:\/\/.*\/mobile\-user\/(v1\/)?homePage\/.* url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/ximalaya/ximalaya.cookie.js
+^https?:\/\/.*\/mobile\-user\/(v1\/)?homePage\/.* url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/ximalaya/ximalaya.cookie.js
 
 # > 晓晓优选
 # hostname = xxyx-client-api.xiaoxiaoyouxuan.com
-^https:\/\/xxyx-client-api\.xiaoxiaoyouxuan\.com\/my url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/fmz200/Scripts/cookie/get_cookie.js
+^https:\/\/xxyx-client-api\.xiaoxiaoyouxuan\.com\/my url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cookie/get_cookie.js
 
 
 
 # >>>>>>>>>>>>>>> ✅ Y ✅ <<<<<<<<<<<<<<
 # > 伊利
 # hostname = 
-https:\/\/club\.yili\.com\/MALLIFChe\/MCSWSIAPI\.asmx\/Call url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/id77/QuantumultX/task/yiLi.cookie.js
+https:\/\/club\.yili\.com\/MALLIFChe\/MCSWSIAPI\.asmx\/Call url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/yiLi.cookie.js
 
 
 
@@ -494,17 +494,17 @@ https:\/\/club\.yili\.com\/MALLIFChe\/MCSWSIAPI\.asmx\/Call url script-request-b
 # >>>>>>>>>>>>>>> ✅ Z ✅ <<<<<<<<<<<<<<
 # > 中国电信 获取Cookie
 # hostname = e.dlife.cn, e.189.cn, wapside.189.cn
-^https:\/\/(e\.189\.cn\/store\/user|open\.e\.189\.cn\/api\/logbox\/oauth2\/loginSubmit\.do) url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/FoKit/Scripts/scripts/get_10000_cookie.js
-^https:\/\/wapside\.189\.cn:9001\/api\/home\/sign url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/10000/10000.cookie.js
-^https:\/\/e\.dlife\.cn\/user\/loginMiddle url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/dompling/Script/10000/index.js
+^https:\/\/(e\.189\.cn\/store\/user|open\.e\.189\.cn\/api\/logbox\/oauth2\/loginSubmit\.do) url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/get_10000_cookie.js
+^https:\/\/wapside\.189\.cn:9001\/api\/home\/sign url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/10000/10000.cookie.js
+^https:\/\/e\.dlife\.cn\/user\/loginMiddle url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/10000/index.js
 
 # > 中国联通
 # hostname = act.10010.com, m.client.10010.com
-^https?:\/\/act\.10010\.com\/SigninApp\/signin\/querySigninActivity\.htm url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/10010/10010.cookie.js
-^https?:\/\/act\.10010\.com\/SigninApp(.*?)\/signin\/daySign url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/10010/10010.cookie.js
-^https?:\/\/m\.client\.10010\.com\/dailylottery\/static\/(textdl\/userLogin|active\/findActivityInfo) url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/10010/10010.cookie.js
+^https?:\/\/act\.10010\.com\/SigninApp\/signin\/querySigninActivity\.htm url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/10010/10010.cookie.js
+^https?:\/\/act\.10010\.com\/SigninApp(.*?)\/signin\/daySign url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/10010/10010.cookie.js
+^https?:\/\/m\.client\.10010\.com\/dailylottery\/static\/(textdl\/userLogin|active\/findActivityInfo) url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/10010/10010.cookie.js
 # 打开中国联通app --> 首页的流量查询获取Cookie
-^https?:\/\/m\.client\.10010\.com\/serviceimportantbusiness\/smart\/smartwisdomCommonNew  url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/dompling/Script/10010/index.js
+^https?:\/\/m\.client\.10010\.com\/serviceimportantbusiness\/smart\/smartwisdomCommonNew  url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/10010/index.js
 
 # > 中国移动
 # hostname = 
@@ -513,11 +513,11 @@ https:\/\/club\.yili\.com\/MALLIFChe\/MCSWSIAPI\.asmx\/Call url script-request-b
 
 # > 追书畅读版
 # hostname = 
-^https:\/\/.+zhuishushenqi\.com\/* url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/XidNDD/2020scripts/zscdbSign.js
+^https:\/\/.+zhuishushenqi\.com\/* url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/zscdbSign.js
 
 # > 知音漫客
 # hostname = 
-^https:\/\/getconfig-globalapi\.zymk\.cn\/app_api\/* url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/XidNDD/2020scripts/zymkSign.js
+^https:\/\/getconfig-globalapi\.zymk\.cn\/app_api\/* url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/zymkSign.js
 
 # > 字幕组
 # hostname = 
@@ -526,7 +526,7 @@ https:\/\/club\.yili\.com\/MALLIFChe\/MCSWSIAPI\.asmx\/Call url script-request-b
 
 # > 智行火车
 # hostname = 
-^https:\/\/m\.ctrip\.com/restapi/soa2/14593/json/attendanceDay? url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/third-party/chavyleung/scripts/zxhc/zxhc.cookie.js
+^https:\/\/m\.ctrip\.com/restapi/soa2/14593/json/attendanceDay? url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/zxhc/zxhc.cookie.js
 
 [mitm]
 hostname = *.acfun.cn, *.bilibili.com, *.csdn.net, *.ctrp.com, *.feng.com, *.m.163.com, *.rr.tv, *.rrys2019.com
