@@ -104,8 +104,12 @@ jobs:
 
       - name: 变更概要
         if: steps.diff.outputs.changed == 'true'
+        env:
+          CHANGES: ${{ steps.diff.outputs.changes }}
         run: |
-          echo "### 规则已更新" >> $GITHUB_STEP_SUMMARY
-          echo '```' >> $GITHUB_STEP_SUMMARY
-          echo "${{ steps.diff.outputs.changes }}" >> $GITHUB_STEP_SUMMARY
-          echo '```' >> $GITHUB_STEP_SUMMARY
+          {
+            echo "### 规则已更新"
+            echo '```'
+            printf '%s\n' "$CHANGES" | head -n 100
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
