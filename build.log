@@ -1,4 +1,4 @@
-WARNING: excluded (hardcoded secret): scripts/fmz200/Scripts/PingMe/PingMeSignin.js
+WARNING: excluded (hardcoded secret): fmz200/Scripts/PingMe/PingMeSignin.js
 WARNING: fetch failed, skipping https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/script/eleme/eleme_daily.js: HTTP Error 404: Not Found
 WARNING: fetch failed, skipping https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/script/meituan/maicai_checkin.js: HTTP Error 404: Not Found
 WARNING: fetch failed, skipping https://raw.githubusercontent.com/chavyleung/scripts/master/10086/10086.cookie.js: HTTP Error 404: Not Found
@@ -25,8 +25,8 @@ upstream v2fly: shallow clone ok
 upstream ddranic: shallow clone ok
 ddgksf2013.top: 5 file(s) fetched
 freshness: 370 matched services, 39667 new domains merged, 1045 new services (13955 domains), ddgksf2013.top: 3 lists, 2041 domains
-AdBlock: 109911 unique rules -> 6 platforms
+AdBlock: 109268 unique rules -> 6 platforms
 custom: 1 file(s) merged verbatim: ['Example.list']
 scripts: fmz200=146 ddgksf2013=111 third-party=108 excluded-secrets=1 failed=8
 rewrite: 732 fmz200 apps, 34 ddgksf2013 files, 489 script URLs rewritten, 1349 MITM hostnames
-filter: 262 fmz200 apps, 8 fmz200 files, 10 ddgksf2013 files, 269 per-app lists, 111254 rules in adblock.list
+filter: 262 fmz200 apps, 8 fmz200 files, 10 ddgksf2013 files, 269 per-app lists, 110611 rules in adblock.list
