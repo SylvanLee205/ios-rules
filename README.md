@@ -8,25 +8,21 @@
 
 支持 Quantumult X、Surge、Clash、Loon、Shadowrocket、AdGuard。
 
-**搜索订阅**：https://mingforge.github.io/ios-rules —— 输入服务名，复制直链。
-
-订阅地址格式：
-
-```
-https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/<平台>/<服务名>/<服务名>.list
-```
-
-例如 Quantumult X 的 Apple 规则：
-
-```
-https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/QuantumultX/Apple/Apple.list
-```
-
-长尾服务位于 `rule/Extra/`，重写规则位于 `rewrite/`，去广告规则位于 `filter/`，均可在搜索站找到。
+**搜索订阅**：https://mingforge.github.io/ios-rules
 
 ## 致谢
 
-规则资源来自于网络，感谢 blackmatrix7、v2fly 及各上游维护者。
+规则资源来自于网络，感谢以下上游维护者：
+
+- [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)
+- [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)
+- [ddranic/ios-proxy-rules](https://github.com/ddranic/ios-proxy-rules)
+- [fmz200/wool_scripts](https://github.com/fmz200/wool_scripts)
+- [ddgksf2013](https://github.com/ddgksf2013)（[Filter](https://github.com/ddgksf2013/Filter) / [Rewrite](https://github.com/ddgksf2013/Rewrite) / [Scripts](https://github.com/ddgksf2013/Scripts) / [Profile](https://github.com/ddgksf2013/Profile) / [ddgksf2013.top](https://ddgksf2013.top/)）
+- [privacy-protection-tools/anti-AD](https://github.com/privacy-protection-tools/anti-AD)
+- [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR)
+- [Cats-Team/AdRules](https://github.com/Cats-Team/AdRules)
+- 脚本来源：[chavyleung/scripts](https://github.com/chavyleung/scripts)、[zirawell/R-Store](https://github.com/zirawell/R-Store)、[lowking/Scripts](https://github.com/lowking/Scripts)、[XidNDD/2020scripts](https://github.com/XidNDD/2020scripts)、[app2smile/rules](https://github.com/app2smile/rules)、[NobyDa/Script](https://github.com/NobyDa/Script)、[FoKit/Scripts](https://github.com/FoKit/Scripts)、[rartv/EmbyPublic](https://github.com/rartv/EmbyPublic)、[Sliverkiss/QuantumultX](https://github.com/Sliverkiss/QuantumultX)、[dompling/Script](https://github.com/dompling/Script)、[id77/QuantumultX](https://github.com/id77/QuantumultX)、[iepngs/Script](https://github.com/iepngs/Script)、[zmqcherish/proxy-script](https://github.com/zmqcherish/proxy-script)、[LinYuanovo/scripts](https://github.com/LinYuanovo/scripts)、[Maasea/sgmodule](https://github.com/Maasea/sgmodule)、[Peng-YM/QuanX](https://github.com/Peng-YM/QuanX)、[barrym-chen/Script](https://github.com/barrym-chen/Script)、[chouchoui/QuanX](https://github.com/chouchoui/QuanX)、[ishowshu/qx](https://github.com/ishowshu/qx)、[kokoryh/Script](https://github.com/kokoryh/Script)、[toulanboy/scripts](https://github.com/toulanboy/scripts)、[zZPiglet/Task](https://github.com/zZPiglet/Task)
 
 ## 许可证
 
