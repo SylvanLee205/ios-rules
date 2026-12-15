@@ -225,6 +225,18 @@ def scan_flat(root: Path, sub: str, suffixes: tuple,
     return out
 
 
+_AD_DESC = ("广告", "净化", "开屏", "弹窗", "信息流", "拦截",
+            "简化", "去除", "移除", "去水印")
+
+
+def is_ad_rewrite(entry: dict) -> bool:
+    """Classify by function, not mechanism: ad-blocking / purify
+    rewrites belong in the 去广告 tab (card marked MITM), the
+    重写 tab keeps unlock / redirect / enhancement only."""
+    desc = entry.get("desc", "")
+    return any(k in desc for k in _AD_DESC)
+
+
 # --- Official App Store artwork -------------------------------------------
 
 def _norm(s: str) -> str:
@@ -304,6 +316,9 @@ INDEX_HTML = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23996039'/%3E%3Ctext x='32' y='44' font-size='30' font-weight='700' fill='%23fff8ec' text-anchor='middle' font-family='sans-serif'%3EiR%3C/text%3E%3C/svg%3E">
 <title>ios-rules</title>
 <meta name="description" content="规则资源来自于网络">
@@ -481,7 +496,8 @@ function cardHTML(item){
  }else{
   path=item.path;
   info='<span>'+item.rules.toLocaleString()+' 条</span><span>'+
-   esc(item.path.split(".").pop())+'</span>';
+   esc(item.path.split(".").pop())+'</span>'+
+   (item.mitm?'<span>MITM · 需开重写</span>':"");
  }
  const desc=item.desc?'<span class="desc" title="'+esc(item.desc)+'">'+
   esc(item.desc)+'</span>':"";
@@ -601,7 +617,11 @@ matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>{
   applyTheme("system");});
 applyTheme(document.documentElement.dataset.themeMode||"system");
 function decode(d){
- if(d.v!==2)return d;
+ if(!d||!Array.isArray(d.rule)||!d.rule.length)throw new Error("索引格式旧");
+ d.rewrite=d.rewrite||[];d.filter=d.filter||[];
+ if(!Array.isArray(d.platforms)||!d.platforms.length)
+  d.platforms=[{id:"QuantumultX",label:"Quantumult X"}];
+ if(d.v!==2)throw new Error("索引格式旧");
  const bucket=n=>/[a-z]/i.test(n[0])?n[0].toUpperCase():"0-9";
  d.rule=d.rule.map(([name,extra,icon,per])=>{
   const files={};
@@ -614,21 +634,22 @@ function decode(d){
     path:suf[0]==="!"?suf.slice(1):base+suf,rules}));});
   const o={name,extra:!!extra,files};if(icon)o.icon=icon;return o;});
  for(const k of["rewrite","filter"])
-  d[k]=d[k].map(([name,ext,rules,desc,icon])=>{
-   const o={name,path:k+"/"+name+"."+ext,rules};
-   if(desc)o.desc=desc;if(icon)o.icon=icon;return o;});
+  d[k]=d[k].map(([name,ext,rules,desc,icon,mitm])=>{
+   const o={name,path:(mitm?"rewrite/":k+"/")+name+"."+ext,rules};
+   if(desc)o.desc=desc;if(icon)o.icon=icon;if(mitm)o.mitm=1;return o;});
  return d;}
 async function load(){
+ const ver="?v="+Math.floor(Date.now()/600000);
  const urls=[...new Set([
   "https://mingforge.github.io/ios-rules/index.json",
   "index.json",
   "__CDN_BASE__/docs/index.json",
-  "__RAW_BASE__/docs/index.json"])];
+  "__RAW_BASE__/docs/index.json"])].map(u=>u+ver);
  const ctrls=urls.map(()=>new AbortController());
  const errs=[];
  const attempt=(u,i)=>new Promise((resolve,reject)=>{
   const timer=setTimeout(()=>ctrls[i].abort(),6000);
-  fetch(u,{signal:ctrls[i].signal}).then(async r=>{
+  fetch(u,{signal:ctrls[i].signal,cache:"no-cache"}).then(async r=>{
    clearTimeout(timer);
    if(!r.ok)throw new Error("HTTP "+r.status);
    resolve(decode(await r.json()));
@@ -693,9 +714,11 @@ def _compact(index: dict) -> dict:
         out = []
         for it in items:
             ext = it["path"].rsplit(".", 1)[-1]
-            assert it["path"] == f"{sub}/{it['name']}.{ext}", it
+            src = "rewrite" if it.get("mitm") else sub
+            assert it["path"] == f"{src}/{it['name']}.{ext}", it
             out.append([it["name"], ext, it["rules"],
-                        it.get("desc", ""), it.get("icon", "")])
+                        it.get("desc", ""), it.get("icon", ""),
+                        1 if it.get("mitm") else 0])
         return out
 
     return {"v": 2, "repo": index["repo"],
@@ -710,6 +733,12 @@ def build_site(root: Path, icons_cap: int = 120) -> dict:
     rewrite = scan_flat(root, "rewrite", (".snippet", ".conf"),
                         desc=True)
     filter_ = scan_flat(root, "filter", (".list",))
+    ad_rewrite = [e for e in rewrite if is_ad_rewrite(e)]
+    rewrite = [e for e in rewrite if not is_ad_rewrite(e)]
+    for e in ad_rewrite:
+        e["mitm"] = True
+    filter_ = sorted(filter_ + ad_rewrite,
+                     key=lambda s: s["name"].lower())
     names = sorted({s["name"] for s in rule if not s["extra"]} |
                    {_clean(s["name"]) for s in rewrite + filter_} |
                    set(PLATFORMS))
