@@ -2,7 +2,6 @@
 # AUTHOR: v2fly/domain-list-community (auto-added)
 # REPO: https://github.com/v2fly/domain-list-community
 # NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
-HOST-SUFFIX,alicloudccp.com,Proxy
 HOST-SUFFIX,alipan.com,Proxy
 HOST-SUFFIX,aliyundrive.cloud,Proxy
 HOST-SUFFIX,aliyundrive.com,Proxy

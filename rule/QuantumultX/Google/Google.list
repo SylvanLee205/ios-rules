@@ -989,6 +989,7 @@ HOST-SUFFIX,firebase.io,Google
 HOST-SUFFIX,fitbit.com,Google
 HOST-SUFFIX,flow.google,Google
 HOST-SUFFIX,flow.google.com,Google
+HOST-SUFFIX,g.ai,Google
 HOST-SUFFIX,gbiz,Google
 HOST-SUFFIX,geller-pa.googleapis.com,Google
 HOST-SUFFIX,gemini.google,Google
@@ -1061,6 +1062,7 @@ HOST-SUFFIX,xn--flw351e,Google
 HOST-SUFFIX,xn--qcka1pmc,Google
 HOST-SUFFIX,youtu.be,Google
 HOST-SUFFIX,youtube,Google
+HOST-SUFFIX,youtube-3rd-party.com,Google
 HOST-SUFFIX,youtube-nocookie.com,Google
 HOST-SUFFIX,youtube-ui.l.google.com,Google
 HOST-SUFFIX,youtube.ae,Google

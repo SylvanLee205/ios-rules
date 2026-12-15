@@ -984,6 +984,7 @@ DOMAIN-SUFFIX,firebase.io,no-resolve
 DOMAIN-SUFFIX,fitbit.com,no-resolve
 DOMAIN-SUFFIX,flow.google,no-resolve
 DOMAIN-SUFFIX,flow.google.com,no-resolve
+DOMAIN-SUFFIX,g.ai,no-resolve
 DOMAIN-SUFFIX,gbiz,no-resolve
 DOMAIN-SUFFIX,geller-pa.googleapis.com,no-resolve
 DOMAIN-SUFFIX,gemini.google,no-resolve
@@ -1056,6 +1057,7 @@ DOMAIN-SUFFIX,xn--flw351e,no-resolve
 DOMAIN-SUFFIX,xn--qcka1pmc,no-resolve
 DOMAIN-SUFFIX,youtu.be,no-resolve
 DOMAIN-SUFFIX,youtube,no-resolve
+DOMAIN-SUFFIX,youtube-3rd-party.com,no-resolve
 DOMAIN-SUFFIX,youtube-nocookie.com,no-resolve
 DOMAIN-SUFFIX,youtube-ui.l.google.com,no-resolve
 DOMAIN-SUFFIX,youtube.ae,no-resolve

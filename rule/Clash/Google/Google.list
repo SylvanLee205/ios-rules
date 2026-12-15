@@ -988,6 +988,7 @@ DOMAIN-SUFFIX,firebase.io
 DOMAIN-SUFFIX,fitbit.com
 DOMAIN-SUFFIX,flow.google
 DOMAIN-SUFFIX,flow.google.com
+DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,gbiz
 DOMAIN-SUFFIX,geller-pa.googleapis.com
 DOMAIN-SUFFIX,gemini.google
@@ -1060,6 +1061,7 @@ DOMAIN-SUFFIX,xn--flw351e
 DOMAIN-SUFFIX,xn--qcka1pmc
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,youtube
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube-ui.l.google.com
 DOMAIN-SUFFIX,youtube.ae

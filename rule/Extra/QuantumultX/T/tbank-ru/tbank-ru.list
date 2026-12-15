@@ -76,6 +76,7 @@ HOST-SUFFIX,t-investlab.ru,Proxy
 HOST-SUFFIX,t-j.ru,Proxy
 HOST-SUFFIX,t-ofp.ru,Proxy
 HOST-SUFFIX,t-pulse.ru,Proxy
+HOST-SUFFIX,t-static-wv.ru,Proxy
 HOST-SUFFIX,t-static.ru,Proxy
 HOST-SUFFIX,t-stekovka.ru,Proxy
 HOST-SUFFIX,t-tech.dev,Proxy
@@ -85,6 +86,7 @@ HOST-SUFFIX,t-technologies.ru,Proxy
 HOST-SUFFIX,t-tolk.ru,Proxy
 HOST-SUFFIX,t.finance,Proxy
 HOST-SUFFIX,tb-esim.ru,Proxy
+HOST-SUFFIX,tb.ru,Proxy
 HOST-SUFFIX,tbank-online.com,Proxy
 HOST-SUFFIX,tbank.ru,Proxy
 HOST-SUFFIX,tconf.ru,Proxy

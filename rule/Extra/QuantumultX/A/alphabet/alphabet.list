@@ -312,6 +312,7 @@ HOST-SUFFIX,foofle.com,Proxy
 HOST-SUFFIX,froogle.com,Proxy
 HOST-SUFFIX,fuchsia.dev,Proxy
 HOST-SUFFIX,g-tun.com,Proxy
+HOST-SUFFIX,g.ai,Proxy
 HOST-SUFFIX,g.co,Proxy
 HOST-SUFFIX,g.dev,Proxy
 HOST-SUFFIX,g.page,Proxy
@@ -778,6 +779,7 @@ HOST-SUFFIX,xn--qcka1pmc,Proxy
 HOST-SUFFIX,xplr.co,Proxy
 HOST-SUFFIX,youtu.be,Proxy
 HOST-SUFFIX,youtube,Proxy
+HOST-SUFFIX,youtube-3rd-party.com,Proxy
 HOST-SUFFIX,youtube-nocookie.com,Proxy
 HOST-SUFFIX,youtube-ui.l.google.com,Proxy
 HOST-SUFFIX,youtube.ae,Proxy

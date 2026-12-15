@@ -4,6 +4,11 @@
 # NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
 HOST-SUFFIX,timeweb.cloud,Proxy
 HOST-SUFFIX,timeweb.com,Proxy
+HOST-SUFFIX,timeweb.org,Proxy
 HOST-SUFFIX,timeweb.tech,Proxy
 HOST-SUFFIX,timewebcloud.kz,Proxy
+HOST-SUFFIX,tw1.ru,Proxy
+HOST-SUFFIX,tw1.su,Proxy
+HOST-SUFFIX,twc1.net,Proxy
 HOST-SUFFIX,twcstorage.ru,Proxy
+HOST-SUFFIX,webtm.ru,Proxy
