@@ -600,24 +600,109 @@ matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>{
  if(document.documentElement.dataset.themeMode==="system")
   applyTheme("system");});
 applyTheme(document.documentElement.dataset.themeMode||"system");
+function decode(d){
+ if(d.v!==2)return d;
+ const bucket=n=>/[a-z]/i.test(n[0])?n[0].toUpperCase():"0-9";
+ d.rule=d.rule.map(([name,extra,icon,per])=>{
+  const files={};
+  per.forEach((fs,i)=>{
+   if(!fs)return;
+   const p=d.platforms[i].id;
+   const base=extra?"rule/Extra/"+p+"/"+bucket(name)+"/"+name+"/"+name
+                    :"rule/"+p+"/"+name+"/"+name;
+   files[p]=fs.map(([suf,rules])=>({
+    path:suf[0]==="!"?suf.slice(1):base+suf,rules}));});
+  const o={name,extra:!!extra,files};if(icon)o.icon=icon;return o;});
+ for(const k of["rewrite","filter"])
+  d[k]=d[k].map(([name,ext,rules,desc,icon])=>{
+   const o={name,path:k+"/"+name+"."+ext,rules};
+   if(desc)o.desc=desc;if(icon)o.icon=icon;return o;});
+ return d;}
 async function load(){
- const urls=["https://mingforge.github.io/ios-rules/index.json",
+ const urls=[...new Set([
+  "https://mingforge.github.io/ios-rules/index.json",
   "index.json",
   "__CDN_BASE__/docs/index.json",
-  "__RAW_BASE__/docs/index.json"];
- for(const u of urls){
-  try{const c=new AbortController();setTimeout(()=>c.abort(),8000);
-   const r=await fetch(u,{signal:c.signal});
-   if(r.ok)return await r.json();}catch(e){}}
- throw new Error("index load failed");}
-load().then(d=>{
- DATA=d;
- if(!DATA.platforms.some(p=>p.id===platform))platform="QuantumultX";
- renderTabs();renderPlatforms();renderLine();render(true);
-}).catch(()=>{$("meta").textContent="索引加载失败，请刷新重试。";});
+  "__RAW_BASE__/docs/index.json"])];
+ const ctrls=urls.map(()=>new AbortController());
+ const errs=[];
+ const attempt=(u,i)=>new Promise((resolve,reject)=>{
+  const timer=setTimeout(()=>ctrls[i].abort(),6000);
+  fetch(u,{signal:ctrls[i].signal}).then(async r=>{
+   clearTimeout(timer);
+   if(!r.ok)throw new Error("HTTP "+r.status);
+   resolve(decode(await r.json()));
+  }).catch(e=>{
+   clearTimeout(timer);
+   const why=e.name==="AbortError"?"超时":
+    (e.message||"网络错误");
+   errs.push(new URL(u,location.href).host+": "+why);
+   reject(e);});});
+ try{
+  const d=await Promise.any(urls.map(attempt));
+  ctrls.forEach(c=>c.abort());
+  return d;
+ }catch(e){throw new Error(errs.join("；"));}}
+function start(){
+ $("meta").textContent="加载中…";
+ load().then(d=>{
+  DATA=d;
+  if(!DATA.platforms.some(p=>p.id===platform))platform="QuantumultX";
+  renderTabs();renderPlatforms();renderLine();render(true);
+ }).catch(e=>{
+  $("meta").innerHTML="索引加载失败（"+esc(e.message)+
+   '）。<button class="chip" id="retry">重试</button>';
+  $("retry").addEventListener("click",start);});}
+start();
 </script>
 </body>
 </html>"""
+
+
+
+def _bucket(name: str) -> str:
+    return name[0].upper() if name[:1].isalpha() else "0-9"
+
+
+def _compact(index: dict) -> dict:
+    """Shrink index.json: rule file paths are derivable from
+    name/platform/extra, so store only the suffix after
+    rule/<platform>/<name>/<name> (or the Extra equivalent);
+    non-derivable paths are stored whole with a "!" prefix.
+    923KB -> ~220KB, which matters on slow networks."""
+    rule = []
+    for s in index["rule"]:
+        per_platform = []
+        for platform in PLATFORMS:
+            files = s["files"].get(platform)
+            if not files:
+                per_platform.append(None)
+                continue
+            if s["extra"]:
+                base = (f"rule/Extra/{platform}/{_bucket(s['name'])}/"
+                        f"{s['name']}/{s['name']}")
+            else:
+                base = f"rule/{platform}/{s['name']}/{s['name']}"
+            per_platform.append([
+                [f["path"][len(base):] if f["path"].startswith(base)
+                 else "!" + f["path"], f["rules"]] for f in files])
+        rule.append([s["name"], 1 if s["extra"] else 0,
+                     s.get("icon", ""), per_platform])
+
+    def flat(items, sub):
+        out = []
+        for it in items:
+            ext = it["path"].rsplit(".", 1)[-1]
+            assert it["path"] == f"{sub}/{it['name']}.{ext}", it
+            out.append([it["name"], ext, it["rules"],
+                        it.get("desc", ""), it.get("icon", "")])
+        return out
+
+    return {"v": 2, "repo": index["repo"],
+            "raw_base": index["raw_base"], "cdn_base": index["cdn_base"],
+            "platforms": index["platforms"], "counts": index["counts"],
+            "rule": rule, "rewrite": flat(index["rewrite"], "rewrite"),
+            "filter": flat(index["filter"], "filter")}
 
 
 def build_site(root: Path, icons_cap: int = 120) -> dict:
@@ -652,7 +737,7 @@ def build_site(root: Path, icons_cap: int = 120) -> dict:
         "rewrite": rewrite,
         "filter": filter_,
     }
-    text = json.dumps(index, ensure_ascii=False, separators=(",", ":"))
+    text = json.dumps(_compact(index), ensure_ascii=False, separators=(",", ":"))
     (docs / "index.json").write_text(text + "\n", encoding="utf-8")
     html = (INDEX_HTML.replace("__RAW_BASE__", RAW_BASE)
             .replace("__CDN_BASE__", CDN_BASE))
