@@ -7,7 +7,10 @@ lists -- into one compact JSON index (names, file paths, rule
 counts, official App Store artwork URLs; never rule contents),
 plus a single self-contained static search page with three tabs
 （分流 / 重写 / 去广告）. The same page is served at the root site
-mingforge.github.io, where it fetches this repo's index.json.
+mingforge.github.io. The compact index is embedded into the
+page itself (zero fetch on load; ~41KB gzipped), so rendering
+never depends on a second request succeeding. docs/index.json
+is still written for compatibility.
 
 Icons are official App Store artwork only (iTunes Search API,
 strict name match, cached in tools/app-icons.json). Names without
@@ -638,42 +641,13 @@ function decode(d){
    const o={name,path:(mitm?"rewrite/":k+"/")+name+"."+ext,rules};
    if(desc)o.desc=desc;if(icon)o.icon=icon;if(mitm)o.mitm=1;return o;});
  return d;}
-async function load(){
- const ver="?v="+Math.floor(Date.now()/600000);
- const urls=[...new Set([
-  "https://mingforge.github.io/ios-rules/index.json",
-  "index.json",
-  "__CDN_BASE__/docs/index.json",
-  "__RAW_BASE__/docs/index.json"])].map(u=>u+ver);
- const ctrls=urls.map(()=>new AbortController());
- const errs=[];
- const attempt=(u,i)=>new Promise((resolve,reject)=>{
-  const timer=setTimeout(()=>ctrls[i].abort(),6000);
-  fetch(u,{signal:ctrls[i].signal,cache:"no-cache"}).then(async r=>{
-   clearTimeout(timer);
-   if(!r.ok)throw new Error("HTTP "+r.status);
-   resolve(decode(await r.json()));
-  }).catch(e=>{
-   clearTimeout(timer);
-   const why=e.name==="AbortError"?"超时":
-    (e.message||"网络错误");
-   errs.push(new URL(u,location.href).host+": "+why);
-   reject(e);});});
- try{
-  const d=await Promise.any(urls.map(attempt));
-  ctrls.forEach(c=>c.abort());
-  return d;
- }catch(e){throw new Error(errs.join("；"));}}
 function start(){
- $("meta").textContent="加载中…";
- load().then(d=>{
-  DATA=d;
+ try{
+  DATA=decode(__INDEX_JSON__);
   if(!DATA.platforms.some(p=>p.id===platform))platform="QuantumultX";
   renderTabs();renderPlatforms();renderLine();render(true);
- }).catch(e=>{
-  $("meta").innerHTML="索引加载失败（"+esc(e.message)+
-   '）。<button class="chip" id="retry">重试</button>';
-  $("retry").addEventListener("click",start);});}
+ }catch(e){
+  $("meta").textContent="索引解析失败（"+e.message+"）。请强制刷新页面。";}}
 start();
 </script>
 </body>
@@ -768,8 +742,10 @@ def build_site(root: Path, icons_cap: int = 120) -> dict:
     }
     text = json.dumps(_compact(index), ensure_ascii=False, separators=(",", ":"))
     (docs / "index.json").write_text(text + "\n", encoding="utf-8")
+    embedded = text.replace("</", "<\\/")
     html = (INDEX_HTML.replace("__RAW_BASE__", RAW_BASE)
-            .replace("__CDN_BASE__", CDN_BASE))
+            .replace("__CDN_BASE__", CDN_BASE)
+            .replace("__INDEX_JSON__", embedded))
     (docs / "index.html").write_text(html, encoding="utf-8")
     stats = {
         "rule": len(rule), "rewrite": len(rewrite),
