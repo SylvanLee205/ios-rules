@@ -45,19 +45,41 @@ ICON_ALIASES = {
     "Alipay": "支付宝", "Taobao": "淘宝", "JD": "京东",
     "Pinduoduo": "拼多多", "Xiaohongshu": "小红书", "RED": "小红书",
     "Zhihu": "知乎", "Weibo": "微博", "Baidu": "百度",
-    "Amap": "高德地图", "Meituan": "美团", "Ele": "饿了么",
+    "Amap": "高德地图", "Meituan": "美团", "Ele": "淘宝闪购",
     "DingTalk": "钉钉", "Feishu": "飞书", "Lark": "飞书",
-    "iQIYI": "爱奇艺", "Youku": "优酷", "TencentVideo": "腾讯视频",
+    "iQIYI": "爱奇艺", "Youku": "YOUKU", "TencentVideo": "腾讯视频",
     "MangoTV": "芒果TV", "Kuaishou": "快手", "Genshin": "原神",
     "HonorOfKings": "王者荣耀",
     "QuantumultX": "Quantumult X", "Clash": "Clash - Rule Based Proxy",
     "Surge": "Surge 6", "AdGuard": "AdGuard Ad Blocker for Safari",
+    "Spotify": "Spotify", "YouTube": "YouTube", "Netflix": "Netflix",
+    "Disney": "Disney+", "HBO": "Max", "Twitter": "X",
+    "Facebook": "Facebook", "Instagram": "Instagram",
+    "TikTok": "TikTok", "Telegram": "Telegram", "Whatsapp": "WhatsApp",
+    "Discord": "Discord", "Reddit": "Reddit", "Twitch": "Twitch",
+    "Amazon": "Amazon", "eBay": "eBay", "PayPal": "PayPal",
+    "Microsoft": "Microsoft Copilot", "Google": "Google", "Apple": "Apple Store",
+    "GitHub": "GitHub", "Notion": "Notion", "Slack": "Slack",
+    "Dropbox": "Dropbox", "Outlook": "Microsoft Outlook",
+    "Steam": "Steam", "PlayStation": "PlayStation", "Xbox": "Xbox",
+    "Adobe": "Acrobat Reader", "OpenAI": "ChatGPT", "Claude": "Claude",
+    "Gemini": "Google Gemini", "Wikipedia": "Wikipedia",
+    "Pinterest": "Pinterest", "Snapchat": "Snapchat",
+    "LinkedIn": "LinkedIn", "Teams": "Microsoft Teams",
+    "OneDrive": "Microsoft OneDrive", "iCloud": "iCloud",
+    "TestFlight": "TestFlight", "AmazonPrimeVideo": "Prime Video",
+    "AppleMusic": "Apple Music", "AppleTV": "Apple TV",
+    "GoogleDrive": "Google Drive", "MicrosoftEdge": "Microsoft Edge",
+    "12306": "铁路12306", "AcFun": "AcFun", "Adidas": "adidas",
 }
 _GENERIC_SUFFIX = {"messenger", "mobile", "app", "music", "shopping",
                    "video", "videos", "tv", "plus", "official", "lite",
                    "go", "play", "client", "browser", "mail", "drive",
                    "cloud", "pay", "wallet", "reader", "player", "live",
-                   "streaming"}
+                   "streaming", "and", "podcasts", "podcast", "free",
+                   "for", "ios", "iphone", "ipad", "hd", "one", "home",
+                   "connect", "account", "the", "with", "your", "online",
+                   "selling", "by", "anthropic", "&"}
 
 
 def count_rules(path: Path) -> int:
@@ -257,6 +279,8 @@ def _match_score(term: str, track: str) -> int:
     if n == t:
         return 100
     if t.startswith(n):
+        if re.match(re.escape(term) + r"\s*[:：\-–—]", track, re.I):
+            return 80
         rest = track[len(term):].strip(" -–—:：·+")
         words = [w for w in re.split(r"[\s\-–—:：·/]+", rest.lower()) if w]
         if not rest or all(w in _GENERIC_SUFFIX for w in words):
@@ -303,9 +327,10 @@ def resolve_icons(root: Path, names: list, cap: int) -> dict:
         except (OSError, json.JSONDecodeError):
             cache = {}
     todo = [n for n in names if n not in cache][:cap]
-    if todo:
-        with ThreadPoolExecutor(max_workers=8) as pool:
-            for name, url in zip(todo, pool.map(lookup_icon, todo)):
+    for i in range(0, len(todo), 100):
+        chunk = todo[i:i + 100]
+        with ThreadPoolExecutor(max_workers=16) as pool:
+            for name, url in zip(chunk, pool.map(lookup_icon, chunk)):
                 if url is not None:
                     cache[name] = url
         cache_path.write_text(
@@ -752,9 +777,13 @@ def build_site(root: Path, icons_cap: int = 120) -> dict:
         e["mitm"] = True
     filter_ = sorted(filter_ + ad_rewrite,
                      key=lambda s: s["name"].lower())
-    names = sorted({s["name"] for s in rule if not s["extra"]} |
-                   {_clean(s["name"]) for s in rewrite + filter_} |
-                   set(PLATFORMS))
+    _main = sorted({s["name"] for s in rule if not s["extra"]})
+    _flat = sorted({_clean(s["name"]) for s in rewrite + filter_})
+    _extra = sorted({s["name"] for s in rule if s["extra"]})
+    _famous = [n for n in ICON_ALIASES
+               if n in set(_main + _flat + _extra)]
+    names = list(dict.fromkeys(
+        PLATFORMS + _famous + _main + _flat + _extra))
     icons = resolve_icons(root, names, icons_cap)
     for entry in rule:
         if icons.get(entry["name"]):
