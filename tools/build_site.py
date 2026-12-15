@@ -347,9 +347,12 @@ INDEX_HTML = """<!DOCTYPE html>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235856e8'/%3E%3Ctext x='32' y='44' font-size='30' font-weight='700' fill='%23fff8ec' text-anchor='middle' font-family='sans-serif'%3EiR%3C/text%3E%3C/svg%3E">
-<title>ios-rules</title>
-<meta name="description" content="规则资源来自于网络">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235856e8'/%3E%3Ctext x='32' y='44' font-size='30' font-weight='700' fill='%23fff8ec' text-anchor='middle' font-family='sans-serif'%3ERH%3C/text%3E%3C/svg%3E">
+<title>RuleHub</title>
+<meta property="og:title" content="RuleHub">
+<meta property="og:description" content="规则资源来自于网络">
+<meta name="application-name" content="RuleHub">
+<meta name="description" content="RuleHub — 规则资源来自于网络">
 <script>
 (function(){try{var t=localStorage.getItem("ios-rules-theme")||"system";
 if(["system","light","dark"].indexOf(t)<0){t="system";localStorage.removeItem("ios-rules-theme");}
@@ -498,7 +501,7 @@ aside{position:static;height:auto;padding:30px 22px 20px;gap:20px;border-right:n
 <div class="wrap">
 <aside>
 <div class="brand"><span class="logo"><svg width="46" height="46" viewBox="0 0 48 48" fill="none"><rect x="4" y="4" width="40" height="40" rx="13" fill="url(#lg)"/><path d="M14 19.5 24 13.5l10 6-10 6-10-6Z" fill="#fff" fill-opacity=".96"/><path d="M14 27l10 6 10-6" stroke="#fff" stroke-opacity=".78" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 33.5l10 6 10-6" stroke="#fff" stroke-opacity=".45" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(0,-3.5)"/><defs><linearGradient id="lg" x1="4" y1="4" x2="44" y2="44"><stop stop-color="#0b7f8c"/><stop offset="1" stop-color="#5b5bd6"/></linearGradient></defs></svg></span>
-<div><h1>ios<span class="grad">-rules</span></h1><div class="sub">规则资源来自于网络</div></div></div>
+<div><h1>Rule<span class="grad">Hub</span></h1><div class="sub">规则资源来自于网络</div></div></div>
 <div><p class="side-label">分类</p><nav class="tabs" id="tabs"></nav></div>
 <div><p class="side-label">平台</p><div id="platforms"></div></div>
 <div class="side-foot">
