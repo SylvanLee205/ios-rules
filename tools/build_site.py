@@ -125,18 +125,102 @@ def scan_rules(root: Path) -> list:
     return services
 
 
-def scan_flat(root: Path, sub: str, suffixes: tuple) -> list:
+_DESC_KEYWORDS = ("广告", "净化", "去除", "移除", "解锁", "重定向",
+                  "增强", "简化", "开屏", "弹窗", "会员", "水印")
+
+
+def _short_desc(text: str, limit: int = 30) -> str:
+    text = re.sub(r"\s+", " ", text).strip(" 。")
+    if len(text) <= limit:
+        return text
+    cut = text[:limit]
+    if "（" in cut and "）" not in cut[cut.rindex("（"):]:
+        cut = cut[:cut.rindex("（")]
+    for sep in ("，", "、", "；", ","):
+        if sep in cut[12:]:
+            return cut[:cut.rindex(sep)]
+    return cut.rstrip() + "…"
+
+
+def rewrite_desc(path: Path) -> str:
+    """One-line function description for a rewrite snippet, taken
+    from its header comments (@Function / #!desc / @ScriptName);
+    when the header says nothing, inferred from section comments,
+    the file name and the rule actions inside."""
+    try:
+        text = path.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return "重写规则"
+    head = text[:6000]
+    m = re.search(r"@Function\s+(.+)", head)
+    if m and "共享表格" not in m.group(1) and \
+            re.search(r"[一-鿿]", m.group(1)):
+        return _short_desc(m.group(1))
+    m = re.search(r"^#!name=(.+)", head, re.M)
+    if m and any(k in m.group(1) for k in _DESC_KEYWORDS):
+        return _short_desc(m.group(1))
+    m = re.search(r"^#!desc=(.+)", head, re.M)
+    if m and any(k in m.group(1) for k in _DESC_KEYWORDS):
+        return _short_desc(m.group(1))
+    m = re.search(r"@(?:ScriptName|Name)\s+(.+)", head)
+    if m:
+        name = re.sub(r"\[(?:墨鱼版|墨鱼整理版)\]", "", m.group(1)).strip()
+        if name and name.lower() != path.stem.lower() and \
+                re.search(r"[一-鿿]", name):
+            return _short_desc(name)
+    comments = "\n".join(
+        line for line in text.splitlines()
+        if line.strip().startswith(("#", "//")))
+    tags = []
+    if re.search(r"伪装.{0,8}(?:VIP|Premium|会员)|解锁(?:会员|VIP)", comments):
+        tags.append("解锁会员")
+    if "开屏" in comments:
+        tags.append("去开屏广告")
+    if "信息流" in comments:
+        tags.append("信息流广告")
+    if "弹窗" in comments:
+        tags.append("去弹窗")
+    if "水印" in comments:
+        tags.append("去水印")
+    if "净化" in comments or "Simplify" in path.stem:
+        tags.append("界面净化")
+    if re.search(r"url (?:302|307) ", text) or "重定向" in comments:
+        tags.append("重定向")
+    if "Ads" in path.stem or "广告" in comments:
+        tags.append("去广告")
+    tags = list(dict.fromkeys(tags))[:3]
+    if tags:
+        return " · ".join(tags)
+    if re.search(r"^host(?:-suffix|-keyword)?,.*reject", text, re.M):
+        return "拦截广告域名"
+    if "url reject" in text:
+        return "拦截广告请求"
+    if "script-" in text:
+        return "脚本净化"
+    if re.search(r"url (?:jsonjq-)?(?:response|request)-(?:body|header)",
+                 text):
+        return "改写响应内容"
+    if count_rules(path) == 0:
+        return "暂无规则"
+    return "重写规则"
+
+
+def scan_flat(root: Path, sub: str, suffixes: tuple,
+              desc: bool = False) -> list:
     """rewrite/ and filter/: one entry per file."""
     out = []
     folder = root / sub
     if folder.is_dir():
         for f in sorted(folder.iterdir()):
             if f.is_file() and f.suffix in suffixes:
-                out.append({
+                entry = {
                     "name": f.stem,
                     "path": f.relative_to(root).as_posix(),
                     "rules": count_rules(f),
-                })
+                }
+                if desc:
+                    entry["desc"] = rewrite_desc(f)
+                out.append(entry)
     out.sort(key=lambda s: s["name"].lower())
     return out
 
@@ -315,6 +399,8 @@ h1{font-size:26px;font-weight:650;margin:0;letter-spacing:.2px}
 .card .copy{color:var(--muted);flex:none;display:flex}
 .card.done{border-color:var(--ok)}
 .card.done .copy{color:var(--ok)}
+.card .desc{color:var(--muted);font-size:12.5px;line-height:1.45;
+ white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .card .info{color:var(--muted);font-size:12.5px;display:flex;gap:8px;
  align-items:center;flex-wrap:wrap}
 .chip{border:1px solid var(--line);border-radius:999px;padding:2px 9px;
@@ -355,7 +441,7 @@ h1{font-size:26px;font-weight:650;margin:0;letter-spacing:.2px}
 </div>
 </div>
 </div>
-<p id="meta"></p>
+<p id="meta">加载中…</p>
 <main id="list"></main>
 <div id="sentinel"></div>
 </div>
@@ -397,9 +483,11 @@ function cardHTML(item){
   info='<span>'+item.rules.toLocaleString()+' 条</span><span>'+
    esc(item.path.split(".").pop())+'</span>';
  }
+ const desc=item.desc?'<span class="desc" title="'+esc(item.desc)+'">'+
+  esc(item.desc)+'</span>':"";
  return '<button class="card" data-path="'+esc(path)+'" title="'+esc(item.name)+'">'+
   '<span class="row">'+iconHTML(item)+'<span class="name">'+esc(item.name)+
-  '</span><span class="copy">'+COPY+'</span></span>'+
+  '</span><span class="copy">'+COPY+'</span></span>'+desc+
   '<span class="info">'+info+'</span></button>';}
 function platformLabel(){
  const p=DATA.platforms.find(p=>p.id===platform);return p?p.label:platform;}
@@ -411,7 +499,8 @@ function currentItems(){
  const scored=[];
  for(const i of items){
   const n=norm(i.name),idx=n.indexOf(q);
-  if(idx>=0)scored.push([n===q?0:idx===0?1:2,idx,i]);}
+  if(idx>=0)scored.push([n===q?0:idx===0?1:2,idx,i]);
+  else if(i.desc&&norm(i.desc).includes(q))scored.push([3,0,i]);}
  scored.sort((a,b)=>a[0]-b[0]||a[1]-b[1]||
   a[2].name.localeCompare(b[2].name));
  return scored.map(s=>s[2]);}
@@ -512,11 +601,14 @@ matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>{
   applyTheme("system");});
 applyTheme(document.documentElement.dataset.themeMode||"system");
 async function load(){
- const urls=["index.json",
-  "__RAW_BASE__/docs/index.json",
-  "__CDN_BASE__/docs/index.json"];
+ const urls=["https://mingforge.github.io/ios-rules/index.json",
+  "index.json",
+  "__CDN_BASE__/docs/index.json",
+  "__RAW_BASE__/docs/index.json"];
  for(const u of urls){
-  try{const r=await fetch(u);if(r.ok)return await r.json();}catch(e){}}
+  try{const c=new AbortController();setTimeout(()=>c.abort(),8000);
+   const r=await fetch(u,{signal:c.signal});
+   if(r.ok)return await r.json();}catch(e){}}
  throw new Error("index load failed");}
 load().then(d=>{
  DATA=d;
@@ -530,7 +622,8 @@ load().then(d=>{
 
 def build_site(root: Path, icons_cap: int = 120) -> dict:
     rule = scan_rules(root)
-    rewrite = scan_flat(root, "rewrite", (".snippet", ".conf"))
+    rewrite = scan_flat(root, "rewrite", (".snippet", ".conf"),
+                        desc=True)
     filter_ = scan_flat(root, "filter", (".list",))
     names = sorted({s["name"] for s in rule if not s["extra"]} |
                    {_clean(s["name"]) for s in rewrite + filter_} |

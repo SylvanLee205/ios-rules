@@ -98,6 +98,8 @@ h1{font-size:26px;font-weight:650;margin:0;letter-spacing:.2px}
 .card .copy{color:var(--muted);flex:none;display:flex}
 .card.done{border-color:var(--ok)}
 .card.done .copy{color:var(--ok)}
+.card .desc{color:var(--muted);font-size:12.5px;line-height:1.45;
+ white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .card .info{color:var(--muted);font-size:12.5px;display:flex;gap:8px;
  align-items:center;flex-wrap:wrap}
 .chip{border:1px solid var(--line);border-radius:999px;padding:2px 9px;
@@ -138,7 +140,7 @@ h1{font-size:26px;font-weight:650;margin:0;letter-spacing:.2px}
 </div>
 </div>
 </div>
-<p id="meta"></p>
+<p id="meta">加载中…</p>
 <main id="list"></main>
 <div id="sentinel"></div>
 </div>
@@ -180,9 +182,11 @@ function cardHTML(item){
   info='<span>'+item.rules.toLocaleString()+' 条</span><span>'+
    esc(item.path.split(".").pop())+'</span>';
  }
+ const desc=item.desc?'<span class="desc" title="'+esc(item.desc)+'">'+
+  esc(item.desc)+'</span>':"";
  return '<button class="card" data-path="'+esc(path)+'" title="'+esc(item.name)+'">'+
   '<span class="row">'+iconHTML(item)+'<span class="name">'+esc(item.name)+
-  '</span><span class="copy">'+COPY+'</span></span>'+
+  '</span><span class="copy">'+COPY+'</span></span>'+desc+
   '<span class="info">'+info+'</span></button>';}
 function platformLabel(){
  const p=DATA.platforms.find(p=>p.id===platform);return p?p.label:platform;}
@@ -194,7 +198,8 @@ function currentItems(){
  const scored=[];
  for(const i of items){
   const n=norm(i.name),idx=n.indexOf(q);
-  if(idx>=0)scored.push([n===q?0:idx===0?1:2,idx,i]);}
+  if(idx>=0)scored.push([n===q?0:idx===0?1:2,idx,i]);
+  else if(i.desc&&norm(i.desc).includes(q))scored.push([3,0,i]);}
  scored.sort((a,b)=>a[0]-b[0]||a[1]-b[1]||
   a[2].name.localeCompare(b[2].name));
  return scored.map(s=>s[2]);}
@@ -295,11 +300,14 @@ matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>{
   applyTheme("system");});
 applyTheme(document.documentElement.dataset.themeMode||"system");
 async function load(){
- const urls=["index.json",
-  "https://raw.githubusercontent.com/mingforge/ios-rules/main/docs/index.json",
-  "https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main/docs/index.json"];
+ const urls=["https://mingforge.github.io/ios-rules/index.json",
+  "index.json",
+  "https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main/docs/index.json",
+  "https://raw.githubusercontent.com/mingforge/ios-rules/main/docs/index.json"];
  for(const u of urls){
-  try{const r=await fetch(u);if(r.ok)return await r.json();}catch(e){}}
+  try{const c=new AbortController();setTimeout(()=>c.abort(),8000);
+   const r=await fetch(u,{signal:c.signal});
+   if(r.ok)return await r.json();}catch(e){}}
  throw new Error("index load failed");}
 load().then(d=>{
  DATA=d;
