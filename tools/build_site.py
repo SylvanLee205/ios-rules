@@ -12,10 +12,11 @@ page itself (zero fetch on load; ~41KB gzipped), so rendering
 never depends on a second request succeeding. docs/index.json
 is still written for compatibility.
 
-Icons are official App Store artwork only (iTunes Search API,
-strict name match, cached in tools/app-icons.json). Names without
-a confident match get no icon; the page falls back to a letter.
-Third-party redrawn icon sets are never used.
+Icons are official artwork only: App Store artwork (iTunes
+Search API, strict name match) or, for names with no app, the
+official site favicon derived from the rule domains. Cached in
+tools/app-icons.json; the page falls back to a letter when an
+icon fails to load. Third-party redrawn icon sets are never used.
 
 Usage: python3 tools/build_site.py [--root DIR] [--icons-cap N]
 Deterministic apart from icon-cache growth: sorted output, no
@@ -409,7 +410,7 @@ border-color:color-mix(in srgb,var(--accent) 26%,transparent);box-shadow:var(--s
 #platforms::-webkit-scrollbar{display:none}
 #platforms button{display:flex;align-items:center;gap:11px;background:none;border:none;cursor:pointer;color:var(--muted);
 font-size:14px;font-weight:550;padding:8px 12px;border-radius:12px;white-space:nowrap;opacity:.78;transition:.16s;text-align:left}
-#platforms button img{width:26px;height:26px}
+#platforms button img{width:26px;height:26px;border-radius:22%;object-fit:contain}
 #platforms button .pletter{width:26px;height:26px;color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:750;font-size:16px}
 #platforms button:hover{opacity:1;color:var(--text);background:color-mix(in srgb,var(--text) 4%,transparent)}
 #platforms button.on{color:var(--text);font-weight:680;opacity:1;background:color-mix(in srgb,var(--text) 5%,transparent)}
@@ -455,7 +456,7 @@ html[data-theme="dark"] .card::before{background:linear-gradient(160deg,rgba(255
 .card:active{transform:scale(.985)}
 .card:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .card .row{display:flex;align-items:center;gap:14px;min-width:0}
-.card img.icon{width:50px;height:50px;flex:none}
+.card img.icon{width:50px;height:50px;flex:none;border-radius:22%;object-fit:contain}
 .card .letter{width:50px;height:50px;flex:none;display:flex;align-items:center;justify-content:center;
 font-size:26px;font-weight:780;background:linear-gradient(135deg,var(--accent),var(--accent2));
 -webkit-background-clip:text;background-clip:text;color:transparent}
@@ -539,9 +540,16 @@ else if(_l)localStorage.removeItem("ios-rules-line");}catch(e){}
 const norm=s=>s.toLowerCase().replace(/[\\s\\-_·.]+/g,"");
 const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function iconHTML(item){
- if(item.icon)return '<img class="icon" loading="lazy" alt="" src="'+esc(item.icon)+'">';
- const ch=[...item.name][0]||"?";
- return '<span class="letter">'+esc(ch.toUpperCase())+'</span>';}
+ const ch=esc(([...item.name][0]||"?").toUpperCase());
+ if(item.icon)return '<img class="icon" loading="lazy" alt="" data-ch="'+ch+
+  '" onerror="iconFail(this)" src="'+esc(item.icon)+'">';
+ return '<span class="letter">'+ch+'</span>';}
+function iconFail(img){
+ const src=img.getAttribute("src")||"";
+ if(src.endsWith("/favicon.ico")){
+  img.src=src.replace(/[/]favicon[.]ico$/,"/apple-touch-icon.png");return;}
+ const s=document.createElement("span");s.className="letter";
+ s.textContent=img.dataset.ch||"?";img.replaceWith(s);}
 function urlFor(path){
  return (line==="raw"?DATA.raw_base:DATA.cdn_base)+"/"+
   path.split("/").map(encodeURIComponent).join("/");}
