@@ -641,11 +641,28 @@ function decode(d){
    const o={name,path:(mitm?"rewrite/":k+"/")+name+"."+ext,rules};
    if(desc)o.desc=desc;if(icon)o.icon=icon;if(mitm)o.mitm=1;return o;});
  return d;}
+function refresh(){
+ // Best-effort freshness: embedded index already rendered, so a
+ // failed/slow fetch changes nothing. Root site copy is only
+ // re-pushed manually; this keeps it current between pushes.
+ const urls=["https://mingforge.github.io/ios-rules/index.json",
+  "__CDN_BASE__/docs/index.json"];
+ urls.forEach(u=>{
+  const c=new AbortController();
+  setTimeout(()=>c.abort(),8000);
+  fetch(u,{signal:c.signal,cache:"no-cache"})
+   .then(r=>r.ok?r.json():Promise.reject())
+   .then(j=>{
+    const d=decode(j);
+    if(JSON.stringify(d.counts)!==JSON.stringify(DATA.counts)){
+     DATA=d;renderTabs();renderPlatforms();render(true);}})
+   .catch(()=>{});});}
 function start(){
  try{
   DATA=decode(__INDEX_JSON__);
   if(!DATA.platforms.some(p=>p.id===platform))platform="QuantumultX";
   renderTabs();renderPlatforms();renderLine();render(true);
+  refresh();
  }catch(e){
   $("meta").textContent="索引解析失败（"+e.message+"）。请强制刷新页面。";}}
 start();
