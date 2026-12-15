@@ -35,7 +35,12 @@ h1{font-size:26px;font-weight:650;margin:0;letter-spacing:.2px}
 #themeBtn{background:none;border:1px solid var(--line);color:var(--muted);
  border-radius:999px;padding:6px 14px;font-size:13px;cursor:pointer}
 #themeBtn:hover{color:var(--accent);border-color:var(--accent)}
-.sticky{position:sticky;top:0;z-index:5;background:var(--bg);
+.sticky{position:sticky;top:0;z-index:50;
+ background:color-mix(in srgb,var(--bg) 90%,transparent);
+ -webkit-backdrop-filter:blur(14px) saturate(1.4);
+ backdrop-filter:blur(14px) saturate(1.4);
+ box-shadow:0 0 0 100vmax color-mix(in srgb,var(--bg) 90%,transparent);
+ clip-path:inset(0 -100vmax);
  padding:20px 0 12px;margin-top:8px}
 .tabs{display:flex;gap:34px;border-bottom:1px solid var(--line)}
 .tabs button{background:none;border:none;color:var(--muted);cursor:pointer;
