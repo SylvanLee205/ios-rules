@@ -327,6 +327,7 @@ INDEX_HTML = """<!DOCTYPE html>
 <meta name="description" content="规则资源来自于网络">
 <script>
 (function(){try{var t=localStorage.getItem("ios-rules-theme")||"system";
+if(["system","light","dark"].indexOf(t)<0){t="system";localStorage.removeItem("ios-rules-theme");}
 var dark=t==="dark"||(t==="system"&&matchMedia("(prefers-color-scheme: dark)").matches);
 document.documentElement.dataset.theme=dark?"dark":"light";
 document.documentElement.dataset.themeMode=t;}catch(e){}})();
@@ -472,8 +473,12 @@ let DATA=null,tab="rule",platform="QuantumultX",line="raw",shown=0,results=[];
 const queries={rule:"",rewrite:"",filter:""};
 const PLACEHOLDER={rule:"搜索分流规则",rewrite:"搜索重写片段",filter:"搜索去广告规则"};
 const LABEL={rule:"分流",rewrite:"重写",filter:"去广告"};
-try{platform=localStorage.getItem("ios-rules-platform")||platform;
-line=localStorage.getItem("ios-rules-line")||line;}catch(e){}
+try{var _p=localStorage.getItem("ios-rules-platform");
+var _l=localStorage.getItem("ios-rules-line");
+if(typeof _p==="string"&&/^[A-Za-z0-9_-]{1,32}$/.test(_p))platform=_p;
+else if(_p)localStorage.removeItem("ios-rules-platform");
+if(_l==="raw"||_l==="cdn")line=_l;
+else if(_l)localStorage.removeItem("ios-rules-line");}catch(e){}
 const norm=s=>s.toLowerCase().replace(/[\\s\\-_·.]+/g,"");
 const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function iconHTML(item){
@@ -609,7 +614,8 @@ function applyTheme(mode){
   matchMedia("(prefers-color-scheme: dark)").matches);
  document.documentElement.dataset.theme=dark?"dark":"light";
  document.documentElement.dataset.themeMode=mode;
- $("themeBtn").textContent=THEMES.find(t=>t[0]===mode)[1];
+ const th=THEMES.find(t=>t[0]===mode)||THEMES[0];mode=th[0];
+ $("themeBtn").textContent=th[1];
  try{localStorage.setItem("ios-rules-theme",mode);}catch(e){}}
 $("themeBtn").addEventListener("click",()=>{
  const cur=document.documentElement.dataset.themeMode||"system";
@@ -657,14 +663,25 @@ function refresh(){
     if(JSON.stringify(d.counts)!==JSON.stringify(DATA.counts)){
      DATA=d;renderTabs();renderPlatforms();render(true);}})
    .catch(()=>{});});}
-function start(){
- try{
+window.addEventListener("error",function(ev){
+ if(!DATA)$("meta").innerHTML="页面脚本出错（"+esc(String(ev.message||"未知"))+
+  "）。<button onclick='location.reload(true)'>重新加载</button>";});
+setTimeout(function(){if(!DATA&&$("meta").textContent.indexOf("加载中")===0)
+ $("meta").innerHTML="加载超时。<button onclick='location.reload(true)'>重新加载</button>";},4000);
+function boot(){
   DATA=decode(__INDEX_JSON__);
   if(!DATA.platforms.some(p=>p.id===platform))platform="QuantumultX";
   renderTabs();renderPlatforms();renderLine();render(true);
-  refresh();
+  refresh();}
+function start(){
+ try{boot();
  }catch(e){
-  $("meta").textContent="索引解析失败（"+e.message+"）。请强制刷新页面。";}}
+  try{["ios-rules-theme","ios-rules-platform","ios-rules-line"]
+   .forEach(k=>localStorage.removeItem(k));}catch(_){}
+  platform="QuantumultX";line="raw";
+  try{boot();return;}catch(_){}
+  $("meta").innerHTML="索引解析失败（"+esc(e.message)+
+   "）。<button onclick='location.reload(true)'>重新加载</button>";}}
 start();
 </script>
 </body>
