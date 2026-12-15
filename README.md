@@ -8,7 +8,7 @@
 
 支持 Quantumult X、Surge、Clash、Loon、Shadowrocket、AdGuard。
 
-**搜索订阅**：https://mingforge.github.io/ios-rules
+**搜索订阅**：https://mingforge.github.io
 
 ## 致谢
 

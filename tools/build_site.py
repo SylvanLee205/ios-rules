@@ -1,28 +1,60 @@
 #!/usr/bin/env python3
 """Build the ios-rules search site (docs/index.html + docs/index.json).
 
-Scans rule/ (flat main layer) and rule/Extra/ (v2fly long-tail
-layer) and emits a compact JSON index -- service name, platform,
-Extra flag, file paths and rule counts only, never rule contents --
-plus a single self-contained static search page. The page lets
-anyone find a service by name and copy its raw / jsDelivr
-subscription links without browsing GitHub directories (which
-truncate at 1000 entries).
+Indexes three collections -- rule/ (flat main layer + rule/Extra/
+v2fly long-tail layer), rewrite/ snippets and filter/ ad-block
+lists -- into one compact JSON index (names, file paths, rule
+counts, official App Store artwork URLs; never rule contents),
+plus a single self-contained static search page with three tabs
+（分流 / 重写 / 去广告）. The same page is served at the root site
+mingforge.github.io, where it fetches this repo's index.json.
 
-Usage: python3 tools/build_site.py [--root DIR]
-Deterministic: sorted output, no timestamps.
+Icons are official App Store artwork only (iTunes Search API,
+strict name match, cached in tools/app-icons.json). Names without
+a confident match get no icon; the page falls back to a letter.
+Third-party redrawn icon sets are never used.
+
+Usage: python3 tools/build_site.py [--root DIR] [--icons-cap N]
+Deterministic apart from icon-cache growth: sorted output, no
+timestamps.
 """
 
 from __future__ import annotations
 
 import argparse
 import json
+import re
+import urllib.parse
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 PLATFORMS = ["QuantumultX", "Surge", "Clash", "Loon", "Shadowrocket",
              "AdGuard"]
+PLATFORM_LABELS = {"QuantumultX": "Quantumult X"}
 RAW_BASE = "https://raw.githubusercontent.com/mingforge/ios-rules/main"
 CDN_BASE = "https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main"
+
+# Search terms for names whose App Store listing differs.
+ICON_ALIASES = {
+    "WeChat": "微信", "Bilibili": "哔哩哔哩", "BiliBili": "哔哩哔哩",
+    "Douyin": "抖音", "QQMusic": "QQ音乐", "NetEaseMusic": "网易云音乐",
+    "Alipay": "支付宝", "Taobao": "淘宝", "JD": "京东",
+    "Pinduoduo": "拼多多", "Xiaohongshu": "小红书", "RED": "小红书",
+    "Zhihu": "知乎", "Weibo": "微博", "Baidu": "百度",
+    "Amap": "高德地图", "Meituan": "美团", "Ele": "饿了么",
+    "DingTalk": "钉钉", "Feishu": "飞书", "Lark": "飞书",
+    "iQIYI": "爱奇艺", "Youku": "优酷", "TencentVideo": "腾讯视频",
+    "MangoTV": "芒果TV", "Kuaishou": "快手", "Genshin": "原神",
+    "HonorOfKings": "王者荣耀",
+    "QuantumultX": "Quantumult X", "Clash": "Clash - Rule Based Proxy",
+    "Surge": "Surge 6", "AdGuard": "AdGuard Ad Blocker for Safari",
+}
+_GENERIC_SUFFIX = {"messenger", "mobile", "app", "music", "shopping",
+                   "video", "videos", "tv", "plus", "official", "lite",
+                   "go", "play", "client", "browser", "mail", "drive",
+                   "cloud", "pay", "wallet", "reader", "player", "live",
+                   "streaming"}
 
 
 def count_rules(path: Path) -> int:
@@ -51,98 +83,136 @@ def service_files(root: Path, svc_dir: Path) -> list:
     return files
 
 
-def primary_domain(root: Path, name: str, files: list) -> str:
-    """Best-guess main domain of a service, for its site icon."""
-    domains = []
-    for f in files[:1]:
-        try:
-            text = (root / f["path"]).read_text(
-                encoding="utf-8", errors="replace")
-        except OSError:
-            continue
-        for line in text.splitlines():
-            s = line.strip()
-            if not s or s.startswith("#") or s.startswith("//"):
-                continue
-            parts = s.split(",")
-            if len(parts) >= 2 and parts[0].strip().upper() in (
-                    "DOMAIN-SUFFIX", "HOST-SUFFIX", "DOMAIN", "HOST"):
-                d = parts[1].strip().lower().lstrip(".")
-                if "." in d and "*" not in d:
-                    domains.append(d)
-    if not domains:
-        return ""
-    key = "".join(c for c in name.lower() if c.isalnum())
-    named = [d for d in domains
-             if key and key in d.replace("-", "").replace(".", "")]
-    pool = named or domains
-    # Prefer registrable-looking domains: fewest labels, then shortest.
-    exact = [d for d in pool
-             if d.split(".")[0].replace("-", "") == key]
-    if exact:
-        pool = exact
-    return min(pool, key=lambda d: (d.count("."),
-                                    0 if d.endswith(".com") else 1,
-                                    len(d)))
-
-
-def scan(root: Path) -> list:
-    services = []
+def scan_rules(root: Path) -> list:
+    """One entry per service, files grouped by platform."""
+    by_name: dict = {}
     rule_dir = root / "rule"
+
+    def add(name, platform, extra, files):
+        entry = by_name.setdefault(name, {"name": name, "extra": extra,
+                                          "files": {}})
+        entry["extra"] = entry["extra"] and extra
+        entry["files"].setdefault(platform, []).extend(files)
+
     for platform in PLATFORMS:
         plat_dir = rule_dir / platform
-        if not plat_dir.is_dir():
-            continue
-        # Platform-root list files (AdBlock, Example, ...).
-        for f in sorted(plat_dir.iterdir()):
-            if f.is_file() and f.suffix in (".list", ".txt"):
-                services.append({
-                    "name": f.stem,
-                    "platform": platform,
-                    "extra": False,
-                    "files": [{
+        if plat_dir.is_dir():
+            for f in sorted(plat_dir.iterdir()):
+                if f.is_file() and f.suffix in (".list", ".txt"):
+                    add(f.stem, platform, False, [{
                         "path": f.relative_to(root).as_posix(),
-                        "rules": count_rules(f),
-                    }],
-                })
-        # Main-layer services: rule/<Platform>/<Service>/.
-        for svc_dir in sorted(plat_dir.iterdir()):
-            if not svc_dir.is_dir():
-                continue
-            files = service_files(root, svc_dir)
-            if files:
-                services.append({
-                    "name": svc_dir.name,
-                    "platform": platform,
-                    "extra": False,
-                    "files": files,
-                })
-        # Extra layer: rule/Extra/<Platform>/<Bucket>/<Service>/.
+                        "rules": count_rules(f)}])
+            for svc_dir in sorted(plat_dir.iterdir()):
+                if svc_dir.is_dir():
+                    files = service_files(root, svc_dir)
+                    if files:
+                        add(svc_dir.name, platform, False, files)
         extra_dir = rule_dir / "Extra" / platform
         if extra_dir.is_dir():
             for bucket_dir in sorted(extra_dir.iterdir()):
                 if not bucket_dir.is_dir():
                     continue
                 for svc_dir in sorted(bucket_dir.iterdir()):
-                    if not svc_dir.is_dir():
-                        continue
-                    files = service_files(root, svc_dir)
-                    if files:
-                        services.append({
-                            "name": svc_dir.name,
-                            "platform": platform,
-                            "extra": True,
-                            "files": files,
-                        })
-    services.sort(key=lambda s: (s["name"].lower(), s["platform"],
-                                 s["extra"]))
-    cache = {}
+                    if svc_dir.is_dir():
+                        files = service_files(root, svc_dir)
+                        if files:
+                            add(svc_dir.name, platform, True, files)
+    services = sorted(by_name.values(),
+                      key=lambda s: (s["extra"], s["name"].lower()))
     for s in services:
-        if s["name"] not in cache:
-            cache[s["name"]] = primary_domain(root, s["name"], s["files"])
-        if cache[s["name"]]:
-            s["domain"] = cache[s["name"]]
+        s["files"] = {p: s["files"][p] for p in PLATFORMS
+                      if p in s["files"]}
     return services
+
+
+def scan_flat(root: Path, sub: str, suffixes: tuple) -> list:
+    """rewrite/ and filter/: one entry per file."""
+    out = []
+    folder = root / sub
+    if folder.is_dir():
+        for f in sorted(folder.iterdir()):
+            if f.is_file() and f.suffix in suffixes:
+                out.append({
+                    "name": f.stem,
+                    "path": f.relative_to(root).as_posix(),
+                    "rules": count_rules(f),
+                })
+    out.sort(key=lambda s: s["name"].lower())
+    return out
+
+
+# --- Official App Store artwork -------------------------------------------
+
+def _norm(s: str) -> str:
+    return "".join(c for c in s.lower() if c.isalnum())
+
+
+def _clean(name: str) -> str:
+    return re.sub(r"[（(].*?[)）]", "", name).strip()
+
+
+def _match_score(term: str, track: str) -> int:
+    n, t = _norm(term), _norm(track)
+    if not n or not t:
+        return 0
+    if n == t:
+        return 100
+    if t.startswith(n):
+        rest = track[len(term):].strip(" -–—:：·+")
+        words = [w for w in re.split(r"[\s\-–—:：·/]+", rest.lower()) if w]
+        if not rest or all(w in _GENERIC_SUFFIX for w in words):
+            return 80
+    return 0
+
+
+def _itunes_search(term: str, country: str) -> list:
+    url = "https://itunes.apple.com/search?" + urllib.parse.urlencode(
+        {"term": term, "entity": "software", "limit": 5,
+         "country": country})
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        return json.load(resp).get("results", [])
+
+
+def lookup_icon(name: str):
+    """Artwork URL, '' for a confident no-match, None on transient
+    failure (not cached, retried next run)."""
+    term = ICON_ALIASES.get(name, _clean(name))
+    countries = (["cn", "us"] if re.search(r"[一-鿿]", term)
+                 else ["us", "cn"])
+    best, best_score = "", 0
+    for country in countries:
+        try:
+            results = _itunes_search(term, country)
+        except Exception:
+            return None
+        for r in results:
+            score = _match_score(term, r.get("trackName", ""))
+            if score > best_score:
+                best, best_score = r.get("artworkUrl100", ""), score
+        if best_score >= 80:
+            break
+    return best if best_score >= 80 else ""
+
+
+def resolve_icons(root: Path, names: list, cap: int) -> dict:
+    cache_path = root / "tools" / "app-icons.json"
+    cache = {}
+    if cache_path.exists():
+        try:
+            cache = json.loads(cache_path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            cache = {}
+    todo = [n for n in names if n not in cache][:cap]
+    if todo:
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            for name, url in zip(todo, pool.map(lookup_icon, todo)):
+                if url is not None:
+                    cache[name] = url
+        cache_path.write_text(
+            json.dumps(cache, ensure_ascii=False, sort_keys=True,
+                       indent=0) + "\n", encoding="utf-8")
+    return cache
 
 
 INDEX_HTML = """<!DOCTYPE html>
@@ -150,344 +220,344 @@ INDEX_HTML = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23e8930c%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2730%27 font-weight=%27800%27 fill=%27%23fff8ec%27 text-anchor=%27middle%27 font-family=%27sans-serif%27%3EiR%3C/text%3E%3C/svg%3E">
-<title>ios-rules 分流规则搜索</title>
-<meta name="description" content="自有 iOS 分流规则库：QuantumultX / Surge / Clash / Loon / Shadowrocket / AdGuard，每日多源合并更新，搜索服务名复制订阅直链。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23996039'/%3E%3Ctext x='32' y='44' font-size='30' font-weight='700' fill='%23fff8ec' text-anchor='middle' font-family='sans-serif'%3EiR%3C/text%3E%3C/svg%3E">
+<title>ios-rules</title>
+<meta name="description" content="规则资源来自于网络">
+<script>
+(function(){try{var t=localStorage.getItem("ios-rules-theme")||"system";
+var dark=t==="dark"||(t==="system"&&matchMedia("(prefers-color-scheme: dark)").matches);
+document.documentElement.dataset.theme=dark?"dark":"light";
+document.documentElement.dataset.themeMode=t;}catch(e){}})();
+</script>
 <style>
-:root{color-scheme:light;--bg:#fdf6ea;--panel:#fffdf8;--panel2:#ffffff;
- --line:#f0e2c8;--text:#3d3225;--muted:#9a8a72;--amber:#e8930c;
- --amber2:#c77400;--soft:#fbeed3}
+:root{--bg:#f7f5ef;--card:#fffdf8;--search:#fffefb;--text:#302c26;
+ --muted:#786f63;--line:#e8e3d9;--accent:#996039;--soft:#f1e5d6;
+ --ok:#487553;--shadow:0 8px 24px rgba(90,64,32,.08)}
+html[data-theme="dark"]{--bg:#191815;--card:#24231f;--search:#2b2925;
+ --text:#ede8de;--muted:#aaa296;--line:#39362f;--accent:#d9a477;
+ --soft:#403328;--ok:#8fc59a;--shadow:0 8px 24px rgba(0,0,0,.35)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);
- font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",
- "Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
-a{color:var(--amber2);text-decoration:none}
-a:hover{text-decoration:underline}
-.hero{position:relative;overflow:hidden;padding:56px 20px 34px;
- text-align:center;
- background:radial-gradient(760px 320px at 50% -100px,
- rgba(242,169,59,.35),transparent 65%),
- linear-gradient(180deg,#fff3da,#fdf6ea)}
-.logo{width:54px;height:54px;margin:0 auto 16px;border-radius:15px;
- background:linear-gradient(140deg,#ffb340,#e07b1f);
+ font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC",
+ "Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased;
+ transition:background .18s,color .18s}
+.wrap{max-width:1120px;margin:0 auto;padding:36px 40px 64px}
+header{display:flex;align-items:flex-start;justify-content:space-between}
+h1{font-size:26px;font-weight:650;margin:0;letter-spacing:.2px}
+.sub{color:var(--muted);font-size:13px;margin-top:5px}
+#themeBtn{background:none;border:1px solid var(--line);color:var(--muted);
+ border-radius:999px;padding:6px 14px;font-size:13px;cursor:pointer}
+#themeBtn:hover{color:var(--accent);border-color:var(--accent)}
+.sticky{position:sticky;top:0;z-index:5;background:var(--bg);
+ padding:20px 0 12px;margin-top:8px}
+.tabs{display:flex;gap:34px;border-bottom:1px solid var(--line)}
+.tabs button{background:none;border:none;color:var(--muted);cursor:pointer;
+ font-size:16px;font-weight:600;padding:8px 2px 11px;position:relative}
+.tabs button .n{font-size:12px;font-weight:400;margin-left:6px;opacity:.75}
+.tabs button.on{color:var(--text)}
+.tabs button.on::after{content:"";position:absolute;left:0;right:0;bottom:-1px;
+ height:3px;border-radius:3px;background:var(--accent)}
+.search{position:relative;margin-top:16px}
+.search svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);
+ color:var(--muted)}
+#q{width:100%;height:52px;padding:0 52px 0 48px;font-size:16px;
+ border:1px solid var(--line);border-radius:14px;background:var(--search);
+ color:var(--text);outline:none}
+#q:focus{border-color:var(--accent);
+ box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 25%,transparent)}
+#q::placeholder{color:var(--muted)}
+.kbd{position:absolute;right:16px;top:50%;transform:translateY(-50%);
+ color:var(--muted);font-size:13px;border:1px solid var(--line);
+ border-radius:6px;padding:1px 7px}
+#clear{position:absolute;right:12px;top:50%;transform:translateY(-50%);
+ background:none;border:none;color:var(--muted);font-size:18px;
+ cursor:pointer;display:none;padding:4px 8px}
+.bar{display:flex;align-items:center;justify-content:space-between;
+ gap:16px;margin-top:14px;flex-wrap:wrap}
+#platforms{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;
+ padding:2px 0}
+#platforms::-webkit-scrollbar{display:none}
+#platforms button{background:none;border:none;cursor:pointer;color:var(--muted);
+ display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:500;
+ padding:6px 1px;position:relative;white-space:nowrap;min-height:40px}
+#platforms button img{width:24px;height:24px}
+#platforms button .pletter{width:24px;height:24px;color:var(--accent);
  display:flex;align-items:center;justify-content:center;
- font-size:27px;font-weight:800;color:#fff8ec;
- box-shadow:0 10px 26px rgba(224,123,31,.35)}
-h1{font-size:36px;margin:0;letter-spacing:.5px;color:#43331c}
-h1 .amber{color:var(--amber)}
-.tagline{color:var(--muted);font-size:15px;margin:10px auto 0;
- max-width:560px;line-height:1.65}
-.stats{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;
- margin:22px 0 4px}
-.stat{background:rgba(255,255,255,.75);border:1px solid var(--line);
- border-radius:12px;padding:9px 18px;min-width:104px;
- box-shadow:0 3px 12px rgba(180,130,50,.08)}
-.stat b{display:block;font-size:19px;color:var(--amber2)}
-.stat span{font-size:12px;color:var(--muted)}
-.searchwrap{max-width:680px;margin:26px auto 0;position:relative}
-.searchwrap svg{position:absolute;left:18px;top:50%;
- transform:translateY(-50%);opacity:.45}
-#q{width:100%;padding:17px 20px 17px 50px;font-size:17px;
- border-radius:999px;border:1px solid #ecd9b4;background:#fffdf8;
- color:var(--text);outline:none;
- box-shadow:0 12px 30px rgba(180,130,50,.16)}
-#q::placeholder{color:#bfae93}
-#q:focus{border-color:var(--amber);
- box-shadow:0 0 0 3px rgba(242,169,59,.25),0 12px 30px rgba(180,130,50,.16)}
-.hot{margin:15px auto 0;color:var(--muted);font-size:13px}
-.hot button{margin:0 3px;padding:4px 12px;border-radius:999px;
- border:1px solid var(--line);background:rgba(255,255,255,.7);
- color:#7a6a50;font-size:13px;cursor:pointer}
-.hot button:hover{border-color:var(--amber);color:var(--amber2)}
-.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
-.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;
- margin:30px 0 6px}
-.tabs button{padding:8px 18px;border-radius:999px;
- border:1px solid var(--line);background:var(--panel);
- color:#7a6a50;font-size:14.5px;cursor:pointer;transition:.15s;
- box-shadow:0 2px 8px rgba(180,130,50,.06)}
-.tabs button:hover{border-color:#e3c88f}
-.tabs button.on{background:var(--amber);border-color:var(--amber);
- color:#2a1a00;font-weight:700}
-.tabs button .n{opacity:.65;font-size:12px;margin-left:5px}
-#meta{color:var(--muted);font-size:13.5px;text-align:center;
- margin:14px 0 4px}
-#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));
- gap:13px;padding:14px 0 8px}
-.card{background:var(--panel);border:1px solid var(--line);
- border-radius:15px;padding:16px 17px 14px;transition:.15s;
- box-shadow:0 3px 14px rgba(180,130,50,.07)}
-.card:hover{border-color:#e8cf9c;background:var(--panel2);
- transform:translateY(-1px);box-shadow:0 8px 22px rgba(180,130,50,.13)}
-.card .top{display:flex;align-items:center;gap:8px;min-height:24px}
-.avatar{position:relative;overflow:hidden;flex:none;width:38px;height:38px;border-radius:11px;
+ font-weight:700;font-size:15px}
+#platforms button{opacity:.65}
+#platforms button:hover{opacity:1}
+#platforms button.on{color:var(--text);font-weight:650;opacity:1}
+#platforms button.on::after{content:"";position:absolute;left:0;right:0;
+ bottom:0;height:2px;border-radius:2px;background:var(--accent)}
+.line{display:flex;border:1px solid var(--line);border-radius:9px;
+ overflow:hidden;flex:none}
+.line button{background:none;border:none;color:var(--muted);font-size:12.5px;
+ padding:6px 13px;cursor:pointer}
+.line button.on{background:var(--soft);color:var(--text);font-weight:600}
+#meta{color:var(--muted);font-size:12.5px;margin:16px 0 0}
+#list{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;
+ margin-top:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;
+ padding:16px;min-height:88px;cursor:pointer;text-align:left;color:var(--text);
+ font:inherit;display:flex;flex-direction:column;gap:10px;width:100%;
+ content-visibility:auto;contain-intrinsic-size:auto 88px;
+ transition:transform .12s,border-color .12s,box-shadow .12s}
+.card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.card:active{transform:scale(.985)}
+.card:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.card .row{display:flex;align-items:center;gap:11px;min-width:0}
+.card img.icon{width:40px;height:40px;flex:none}
+.card .letter{width:40px;height:40px;flex:none;color:var(--accent);
  display:flex;align-items:center;justify-content:center;
- font-size:17px;font-weight:750;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.18)}
-.card .top .name{flex:1;min-width:0}
-.avatar-letter{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
-.avatar img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;border-radius:11px;background:transparent}
-.name{font-size:16.5px;font-weight:650;word-break:break-all}
-.badge{flex:none;font-size:11px;padding:2px 8px;border-radius:999px;
- background:var(--soft);color:#a07c3f}
-.badge.extra{background:#fde8c4;color:var(--amber2)}
-.info{color:var(--muted);font-size:13px;margin-top:6px}
-.btns{display:flex;gap:8px;margin-top:13px;flex-wrap:wrap}
-.btns button{flex:1;padding:8px 6px;border-radius:9px;
- border:1px solid #ecd9b4;background:#fffaf0;color:#6b5a3e;
- font-size:13px;cursor:pointer;white-space:nowrap;transition:.15s}
-.btns button:hover{border-color:var(--amber);color:var(--amber2)}
-.btns button.done{background:var(--amber);border-color:var(--amber);
- color:#fff8ec;font-weight:700}
-.morefiles{margin-top:11px;border-top:1px dashed var(--line);
- padding-top:11px;display:none}
-.card.open .morefiles{display:block}
-.file{margin:9px 0}
-.fname{font-size:12.5px;color:#7a6a50;word-break:break-all}
-.toggle{margin-top:11px;background:none;border:none;color:var(--muted);
- font-size:13px;cursor:pointer;padding:0}
-.toggle:hover{color:var(--amber2)}
-.empty{grid-column:1/-1;text-align:center;color:var(--muted);
- padding:52px 0;font-size:15px}
-#more[hidden]{display:none}
-#more{display:block;margin:20px auto 6px;padding:11px 34px;
- border-radius:999px;border:1px solid var(--line);
- background:var(--panel);color:var(--text);font-size:15px;cursor:pointer}
-#more:hover{border-color:var(--amber);color:var(--amber2)}
-footer{max-width:1040px;margin:34px auto 0;padding:22px 18px 40px;
- border-top:1px solid var(--line);color:var(--muted);
- font-size:13.5px;line-height:1.8}
-@media(max-width:560px){h1{font-size:29px}.hero{padding-top:40px}
- #list{grid-template-columns:1fr}}
-
-@media(prefers-color-scheme:dark){
-:root:not([data-theme="light"]){color-scheme:dark;--bg:#14110d;
- --panel:#201b15;--panel2:#27211a;--line:#38301f;--text:#f0e8da;
- --muted:#a89a82;--amber:#f2a93b;--amber2:#ffc25e;--soft:#332a1a}
-:root:not([data-theme="light"]) .hero{
- background:radial-gradient(760px 320px at 50% -100px,
- rgba(242,169,59,.24),transparent 65%),
- linear-gradient(180deg,#211a11,#14110d)}
-:root:not([data-theme="light"]) h1{color:#f5ecdc}
-:root:not([data-theme="light"]) .stat{background:rgba(255,255,255,.05)}
-:root:not([data-theme="light"]) #q{background:#211c15;
- border-color:#453a26;box-shadow:0 12px 30px rgba(0,0,0,.45)}
-:root:not([data-theme="light"]) #q::placeholder{color:#7d7059}
-:root:not([data-theme="light"]) .hot button{background:rgba(255,255,255,.05);
- color:#cbbfa5}
-:root:not([data-theme="light"]) .tabs button{color:#cbbfa5;
- box-shadow:none}
-:root:not([data-theme="light"]) .card{box-shadow:0 3px 14px rgba(0,0,0,.3)}
-:root:not([data-theme="light"]) .btns button{background:#2a2318;
- border-color:#453a26;color:#e5d9c2}
-:root:not([data-theme="light"]) .fname{color:#cbbfa5}
-}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#14110d;
- --panel:#201b15;--panel2:#27211a;--line:#38301f;--text:#f0e8da;
- --muted:#a89a82;--amber:#f2a93b;--amber2:#ffc25e;--soft:#332a1a}
-:root[data-theme="dark"] .hero{
- background:radial-gradient(760px 320px at 50% -100px,
- rgba(242,169,59,.24),transparent 65%),
- linear-gradient(180deg,#211a11,#14110d)}
-:root[data-theme="dark"] h1{color:#f5ecdc}
-:root[data-theme="dark"] .stat{background:rgba(255,255,255,.05)}
-:root[data-theme="dark"] #q{background:#211c15;border-color:#453a26;
- box-shadow:0 12px 30px rgba(0,0,0,.45)}
-:root[data-theme="dark"] #q::placeholder{color:#7d7059}
-:root[data-theme="dark"] .hot button{background:rgba(255,255,255,.05);
- color:#cbbfa5}
-:root[data-theme="dark"] .tabs button{color:#cbbfa5;box-shadow:none}
-:root[data-theme="dark"] .card{box-shadow:0 3px 14px rgba(0,0,0,.3)}
-:root[data-theme="dark"] .btns button{background:#2a2318;
- border-color:#453a26;color:#e5d9c2}
-:root[data-theme="dark"] .fname{color:#cbbfa5}
-#theme{position:absolute;top:18px;right:18px;width:42px;height:42px;
- border-radius:50%;border:1px solid var(--line);background:var(--panel);
- color:var(--text);font-size:18px;cursor:pointer;line-height:1}
-#theme:hover{border-color:var(--amber)}
-:root[data-theme="dark"] .tabs button.on{color:#2a1a00}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .tabs button.on{color:#2a1a00}}
+ font-size:20px;font-weight:700}
+.card .name{flex:1;min-width:0;font-size:15px;font-weight:550;
+ white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .copy{color:var(--muted);flex:none;display:flex}
+.card.done{border-color:var(--ok)}
+.card.done .copy{color:var(--ok)}
+.card .info{color:var(--muted);font-size:12.5px;display:flex;gap:8px;
+ align-items:center;flex-wrap:wrap}
+.chip{border:1px solid var(--line);border-radius:999px;padding:2px 9px;
+ font-size:11.5px;color:var(--muted);background:none;cursor:pointer}
+.chip:hover{color:var(--accent);border-color:var(--accent)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:56px 0}
+#toast{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom));
+ transform:translate(-50%,16px);background:var(--text);color:var(--bg);
+ padding:10px 20px;border-radius:999px;font-size:14px;opacity:0;
+ pointer-events:none;transition:.2s;z-index:9;max-width:88vw;
+ white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){#list{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.wrap{padding:24px 16px 48px}
+ #list{grid-template-columns:repeat(2,1fr);gap:10px}
+ .card{min-height:80px;padding:12px}.tabs{gap:0}
+ .tabs button{flex:1;text-align:center}}
 </style>
 </head>
 <body>
-<div class="hero">
- <button id="theme" title="切换白天/夜间">◐</button>
- <div class="logo">iR</div>
- <h1>ios<span class="amber">-</span>rules</h1>
- <p class="tagline">规则资源来自于网络 · 搜服务名，复制订阅直链</p>
- <div class="stats">
-  <div class="stat"><b id="st-services">…</b><span>服务总数</span></div>
-  <div class="stat"><b>6</b><span>客户端</span></div>
-  <div class="stat"><b>每日</b><span>自动更新</span></div>
- </div>
- <div class="searchwrap">
-  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
-   stroke="#3d3225" stroke-width="2.4" stroke-linecap="round">
-   <circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
-  <input id="q" type="search" placeholder="搜索服务，如 Netflix、OpenAI、Telegram…"
-   autocomplete="off" autofocus>
- </div>
- <div class="hot">热门：
-  <button data-k="Netflix">Netflix</button>
-  <button data-k="YouTube">YouTube</button>
-  <button data-k="Telegram">Telegram</button>
-  <button data-k="OpenAI">OpenAI</button>
-  <button data-k="Spotify">Spotify</button>
-  <button data-k="Disney">Disney+</button>
-  <button data-k="Apple">Apple</button>
-  <button data-k="Google">Google</button>
- </div>
-</div>
 <div class="wrap">
- <div class="tabs" id="tabs"></div>
- <div id="meta">加载中…</div>
- <main id="list"></main>
- <button id="more" hidden>显示更多</button>
+<header>
+<div><h1>ios-rules</h1><div class="sub">规则资源来自于网络</div></div>
+<button id="themeBtn" title="昼夜模式">跟随系统</button>
+</header>
+<div class="sticky">
+<nav class="tabs" id="tabs"></nav>
+<div class="search">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+<input id="q" type="search" autocomplete="off" placeholder="搜索分流规则">
+<span class="kbd" id="kbd">/</span>
+<button id="clear" aria-label="清空">×</button>
 </div>
+<div class="bar">
+<div id="platforms"></div>
+<div class="line" id="line">
+<button data-line="raw" class="on">raw</button><button data-line="cdn">jsDelivr</button>
+</div>
+</div>
+</div>
+<p id="meta"></p>
+<main id="list"></main>
+<div id="sentinel"></div>
+</div>
+<div id="toast"></div>
 <script>
-"use strict";
-const RAW="__RAW_BASE__/", CDN="__CDN_BASE__/";
-const PAGE=60;
-let all=[], platform="QuantumultX", query="", shown=PAGE;
 const $=id=>document.getElementById(id);
-function esc(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",
- ">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function filtered(){
- const q=query.trim().toLowerCase();
- const rows=all.filter(s=>s.platform===platform &&
-  (!q||s.name.toLowerCase().includes(q)));
- if(q)rows.sort((a,b)=>{
-  const an=a.name.toLowerCase(),bn=b.name.toLowerCase();
-  const as=an.startsWith(q)?0:1,bs=bn.startsWith(q)?0:1;
-  return as-bs||an.length-bn.length||an.localeCompare(bn)});
- return rows;
-}
-function avatar(s){
- let h=0;for(const c of s.name)h=(h*31+c.charCodeAt(0))%360;
- const letter=(s.name.match(/[A-Za-z0-9]/)||["?"])[0].toUpperCase();
- const bg="linear-gradient(140deg,hsl("+h+",62%,58%),hsl("+
-  ((h+36)%360)+",62%,44%))";
- const slug=s.name.toLowerCase().replace(/[^a-z0-9]+/g,"-")
-  .replace(/^-|-$/g,"");
- const urls=["https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/"+
-  slug+".svg",
-  "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/"+
-  slug+".png"];
- if(s.domain){
-  urls.push("https://icons.duckduckgo.com/ip3/"+s.domain+".ico");
-  urls.push("https://www.google.com/s2/favicons?domain="+s.domain+"&sz=64")}
- return '<span class="avatar" style="background:'+bg+'">'+
-  '<img class="svc-icon" loading="lazy" alt="" data-urls="'+
-  esc(urls.join(" "))+'" src="'+esc(urls[0])+'">'+
-  '<span class="avatar-letter">'+letter+"</span></span>"}
-function btns(f){
- return '<div class="btns">'+
-  '<button data-url="'+esc(RAW+f.path)+'">复制 raw 直链</button>'+
-  '<button data-url="'+esc(CDN+f.path)+'">复制 jsDelivr 直链</button>'+
-  "</div>"}
-function render(){
- const rows=filtered();
- $("meta").textContent=platform+" 共 "+rows.length+" 个服务"+
-  (query?" · 搜索「"+query+"」":"");
- const html=rows.slice(0,shown).map(s=>{
-  const total=s.files.reduce((a,f)=>a+f.rules,0);
-  const first=s.files[0];
-  const rest=s.files.slice(1).map(f=>
-   '<div class="file"><div class="fname">'+esc(f.path)+" · "+f.rules+
-   " 条</div>"+btns(f)+"</div>").join("");
-  return '<div class="card"><div class="top">'+avatar(s)+'<span class="name">'+
-   esc(s.name)+"</span>"+
-   (s.extra?'<span class="badge extra">Extra</span>':
-    '<span class="badge">常用</span>')+
-   '</div><div class="info">'+total+" 条规则"+
-   (s.files.length>1?" · "+s.files.length+" 个文件":"")+"</div>"+
-   btns(first)+
-   (rest?'<button class="toggle">展开其余 '+(s.files.length-1)+
-    ' 个文件 ▾</button><div class="morefiles">'+rest+"</div>":"")+
-   "</div>"}).join("");
- $("list").innerHTML=html||
-  '<div class="empty">没找到「'+esc(query)+'」，换个名字试试。</div>';
- $("more").hidden=rows.length<=shown;
- document.querySelectorAll(".toggle").forEach(t=>{
-  t.addEventListener("click",()=>{
-   const card=t.closest(".card");
-   card.classList.toggle("open");
-   t.textContent=card.classList.contains("open")?"收起 ▴":
-    t.textContent.replace("收起 ▴","展开其余文件 ▾")})});
- document.querySelectorAll(".btns button").forEach(b=>{
-  b.addEventListener("click",async()=>{
-   const label=b.textContent;
-   try{await navigator.clipboard.writeText(b.dataset.url);
-    b.textContent="已复制 ✓";b.classList.add("done")}
-   catch(e){prompt("复制这个链接：",b.dataset.url)}
-   setTimeout(()=>{b.textContent=label;b.classList.remove("done")},
-    1500)})});
-}
-function buildTabs(platforms){
- $("tabs").innerHTML=platforms.map(p=>{
-  const n=all.filter(s=>s.platform===p).length;
-  return '<button data-p="'+esc(p)+'"'+(p===platform?' class="on"':"")+
-   ">"+esc(p)+'<span class="n">'+n+"</span></button>"}).join("");
- document.querySelectorAll("#tabs button").forEach(b=>{
-  b.addEventListener("click",()=>{
-   platform=b.dataset.p;shown=PAGE;buildTabs(platforms);render()})});
-}
-const themeBtn=$("theme");
+const COPY='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>';
+const CHECK='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
+let DATA=null,tab="rule",platform="QuantumultX",line="raw",shown=0,results=[];
+const queries={rule:"",rewrite:"",filter:""};
+const PLACEHOLDER={rule:"搜索分流规则",rewrite:"搜索重写片段",filter:"搜索去广告规则"};
+const LABEL={rule:"分流",rewrite:"重写",filter:"去广告"};
+try{platform=localStorage.getItem("ios-rules-platform")||platform;
+line=localStorage.getItem("ios-rules-line")||line;}catch(e){}
+const norm=s=>s.toLowerCase().replace(/[\\s\\-_·.]+/g,"");
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function iconHTML(item){
+ if(item.icon)return '<img class="icon" loading="lazy" alt="" src="'+esc(item.icon)+'">';
+ const ch=[...item.name][0]||"?";
+ return '<span class="letter">'+esc(ch.toUpperCase())+'</span>';}
+function urlFor(path){
+ return (line==="raw"?DATA.raw_base:DATA.cdn_base)+"/"+
+  path.split("/").map(encodeURIComponent).join("/");}
+function primaryFile(item){
+ const files=item.files[platform]||[];
+ return files.find(f=>f.path.endsWith(".list"))||files[0];}
+function cardHTML(item){
+ let info="",path="";
+ if(tab==="rule"){
+  const f=primaryFile(item);path=f.path;
+  info='<span>'+esc(platformLabel())+'</span><span>'+f.rules.toLocaleString()+' 条</span>';
+  const extra=(item.files[platform]||[]).filter(x=>x!==f);
+  for(const x of extra)
+   info+='<button class="chip" data-path="'+esc(x.path)+'">'+
+    esc(x.path.split(".").pop())+'</button>';
+  if(item.extra)info+='<span>Extra</span>';
+ }else{
+  path=item.path;
+  info='<span>'+item.rules.toLocaleString()+' 条</span><span>'+
+   esc(item.path.split(".").pop())+'</span>';
+ }
+ return '<button class="card" data-path="'+esc(path)+'" title="'+esc(item.name)+'">'+
+  '<span class="row">'+iconHTML(item)+'<span class="name">'+esc(item.name)+
+  '</span><span class="copy">'+COPY+'</span></span>'+
+  '<span class="info">'+info+'</span></button>';}
+function platformLabel(){
+ const p=DATA.platforms.find(p=>p.id===platform);return p?p.label:platform;}
+function currentItems(){
+ let items=DATA[tab];
+ if(tab==="rule")items=items.filter(i=>i.files[platform]);
+ const q=norm(queries[tab]);
+ if(!q)return items;
+ const scored=[];
+ for(const i of items){
+  const n=norm(i.name),idx=n.indexOf(q);
+  if(idx>=0)scored.push([n===q?0:idx===0?1:2,idx,i]);}
+ scored.sort((a,b)=>a[0]-b[0]||a[1]-b[1]||
+  a[2].name.localeCompare(b[2].name));
+ return scored.map(s=>s[2]);}
+function render(reset){
+ if(reset){results=currentItems();shown=0;$("list").innerHTML="";}
+ const next=results.slice(shown,shown+96);
+ $("list").insertAdjacentHTML("beforeend",
+  next.map(cardHTML).join("")||
+  (shown?"":'<div class="empty">没有匹配的规则</div>'));
+ shown+=next.length;
+ $("meta").textContent=results.length.toLocaleString()+" 个"+
+  (tab==="rule"?"服务":tab==="rewrite"?"片段":"文件");}
+function renderTabs(){
+ $("tabs").innerHTML=Object.keys(LABEL).map(k=>
+  '<button data-tab="'+k+'" class="'+(k===tab?"on":"")+'">'+LABEL[k]+
+  '<span class="n">'+DATA.counts[k].toLocaleString()+'</span></button>'
+ ).join("");}
+function renderPlatforms(){
+ $("platforms").style.visibility=tab==="rule"?"visible":"hidden";
+ $("platforms").innerHTML=DATA.platforms.map(p=>
+  '<button data-platform="'+p.id+'" class="'+(p.id===platform?"on":"")+'">'+
+  (p.icon?'<img alt="" src="'+esc(p.icon)+'">':
+   '<span class="pletter">'+esc(p.label[0])+'</span>')+
+  esc(p.label)+'</button>').join("");}
+function renderLine(){
+ for(const b of $("line").children)
+  b.classList.toggle("on",b.dataset.line===line);}
+let toastTimer;
+function toast(msg){
+ const t=$("toast");t.textContent=msg;t.classList.add("show");
+ clearTimeout(toastTimer);
+ toastTimer=setTimeout(()=>t.classList.remove("show"),1500);}
+async function copy(card,path,name){
+ const url=urlFor(path);
+ try{await navigator.clipboard.writeText(url);}
+ catch(e){
+  const ta=document.createElement("textarea");ta.value=url;
+  document.body.appendChild(ta);ta.select();
+  document.execCommand("copy");ta.remove();}
+ card.classList.add("done");
+ card.querySelector(".copy").innerHTML=CHECK;
+ toast("已复制 "+name);
+ setTimeout(()=>{card.classList.remove("done");
+  card.querySelector(".copy").innerHTML=COPY;},1500);}
+$("list").addEventListener("click",e=>{
+ const card=e.target.closest(".card");if(!card)return;
+ const chip=e.target.closest(".chip");
+ copy(card,chip?chip.dataset.path:card.dataset.path,card.title);});
+$("tabs").addEventListener("click",e=>{
+ const b=e.target.closest("[data-tab]");if(!b)return;
+ tab=b.dataset.tab;$("q").value=queries[tab];
+ $("q").placeholder=PLACEHOLDER[tab];syncClear();
+ renderTabs();renderPlatforms();render(true);});
+$("platforms").addEventListener("click",e=>{
+ const b=e.target.closest("[data-platform]");if(!b)return;
+ platform=b.dataset.platform;
+ try{localStorage.setItem("ios-rules-platform",platform);}catch(err){}
+ renderPlatforms();render(true);});
+$("line").addEventListener("click",e=>{
+ const b=e.target.closest("[data-line]");if(!b)return;
+ line=b.dataset.line;
+ try{localStorage.setItem("ios-rules-line",line);}catch(err){}
+ renderLine();});
+let debounce;
+function syncClear(){
+ const has=$("q").value.length>0;
+ $("clear").style.display=has?"block":"none";
+ $("kbd").style.display=has?"none":"block";}
+$("q").addEventListener("input",()=>{
+ queries[tab]=$("q").value;syncClear();
+ clearTimeout(debounce);debounce=setTimeout(()=>render(true),60);});
+$("clear").addEventListener("click",()=>{
+ $("q").value="";queries[tab]="";syncClear();render(true);$("q").focus();});
+document.addEventListener("keydown",e=>{
+ if(e.isComposing)return;
+ if((e.key==="/"&&document.activeElement!==$("q"))||
+    ((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==="k")){
+  e.preventDefault();$("q").focus();$("q").select();}
+ if(e.key==="Escape"&&document.activeElement===$("q")){
+  if($("q").value)$("clear").click();else $("q").blur();}});
+new IntersectionObserver(es=>{
+ if(es[0].isIntersecting&&DATA&&shown<results.length)render(false);
+}).observe($("sentinel"));
+const THEMES=[["system","跟随系统"],["light","浅色"],["dark","深色"]];
 function applyTheme(mode){
- if(mode==="auto")document.documentElement.removeAttribute("data-theme");
- else document.documentElement.dataset.theme=mode;
- themeBtn.textContent=mode==="auto"?"◐":mode==="dark"?"☾":"☀";
- themeBtn.title="主题："+(mode==="auto"?"跟随系统":
-  mode==="dark"?"夜间":"白天")+"（点击切换）";
- try{localStorage.setItem("ios-rules-theme",mode)}catch(e){}}
-let themeMode="auto";
-try{themeMode=localStorage.getItem("ios-rules-theme")||"auto"}catch(e){}
-applyTheme(themeMode);
-themeBtn.addEventListener("click",()=>{
- themeMode=themeMode==="auto"?"dark":themeMode==="dark"?"light":"auto";
- applyTheme(themeMode)});
-$("q").addEventListener("input",e=>{query=e.target.value;shown=PAGE;render()});
-$("more").addEventListener("click",()=>{shown+=PAGE;render()});
-document.querySelectorAll(".hot button").forEach(b=>{
- b.addEventListener("click",()=>{
-  $("q").value=b.dataset.k;query=b.dataset.k;shown=PAGE;render();
-  window.scrollTo({top:document.querySelector(".tabs").offsetTop-20,
-   behavior:"smooth"})})});
-function iconNext(img){
- const urls=img.dataset.urls.split(" ");
- const i=urls.indexOf(img.src);
- if(i>=0&&i<urls.length-1)img.src=urls[i+1];
- else img.remove()}
-document.addEventListener("error",e=>{
- const img=e.target;
- if(img.classList&&img.classList.contains("svc-icon"))iconNext(img)},true);
-document.addEventListener("load",e=>{
- const img=e.target;
- if(!img.classList||!img.classList.contains("svc-icon"))return;
- if(img.naturalWidth<=16&&img.src.includes("duckduckgo")){
-  iconNext(img);return}
- const letter=img.parentElement.querySelector(".avatar-letter");
- if(letter)letter.style.display="none";},true);
-fetch("index.json").then(r=>r.json()).then(d=>{
- all=d.services;
- const names=new Set(all.map(s=>s.name.toLowerCase()));
- $("st-services").textContent=names.size.toLocaleString();
- buildTabs(d.platforms);render();
-}).catch(()=>{$("meta").textContent="索引加载失败，请刷新重试。"});
+ const dark=mode==="dark"||(mode==="system"&&
+  matchMedia("(prefers-color-scheme: dark)").matches);
+ document.documentElement.dataset.theme=dark?"dark":"light";
+ document.documentElement.dataset.themeMode=mode;
+ $("themeBtn").textContent=THEMES.find(t=>t[0]===mode)[1];
+ try{localStorage.setItem("ios-rules-theme",mode);}catch(e){}}
+$("themeBtn").addEventListener("click",()=>{
+ const cur=document.documentElement.dataset.themeMode||"system";
+ const next=THEMES[(THEMES.findIndex(t=>t[0]===cur)+1)%3][0];
+ applyTheme(next);});
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>{
+ if(document.documentElement.dataset.themeMode==="system")
+  applyTheme("system");});
+applyTheme(document.documentElement.dataset.themeMode||"system");
+async function load(){
+ const urls=["index.json",
+  "__RAW_BASE__/docs/index.json",
+  "__CDN_BASE__/docs/index.json"];
+ for(const u of urls){
+  try{const r=await fetch(u);if(r.ok)return await r.json();}catch(e){}}
+ throw new Error("index load failed");}
+load().then(d=>{
+ DATA=d;
+ if(!DATA.platforms.some(p=>p.id===platform))platform="QuantumultX";
+ renderTabs();renderPlatforms();renderLine();render(true);
+}).catch(()=>{$("meta").textContent="索引加载失败，请刷新重试。";});
 </script>
 </body>
 </html>"""
 
 
-def build_site(root: Path) -> dict:
-    services = scan(root)
+def build_site(root: Path, icons_cap: int = 120) -> dict:
+    rule = scan_rules(root)
+    rewrite = scan_flat(root, "rewrite", (".snippet", ".conf"))
+    filter_ = scan_flat(root, "filter", (".list",))
+    names = sorted({s["name"] for s in rule if not s["extra"]} |
+                   {_clean(s["name"]) for s in rewrite + filter_} |
+                   set(PLATFORMS))
+    icons = resolve_icons(root, names, icons_cap)
+    for entry in rule:
+        if icons.get(entry["name"]):
+            entry["icon"] = icons[entry["name"]]
+    for entry in rewrite + filter_:
+        if icons.get(_clean(entry["name"])):
+            entry["icon"] = icons[_clean(entry["name"])]
     docs = root / "docs"
     docs.mkdir(parents=True, exist_ok=True)
     index = {
         "repo": "mingforge/ios-rules",
         "raw_base": RAW_BASE,
         "cdn_base": CDN_BASE,
-        "platforms": PLATFORMS,
-        "services": services,
+        "platforms": [{
+            "id": p,
+            "label": PLATFORM_LABELS.get(p, p),
+            "icon": icons.get(p, ""),
+        } for p in PLATFORMS],
+        "counts": {"rule": len(rule), "rewrite": len(rewrite),
+                   "filter": len(filter_)},
+        "rule": rule,
+        "rewrite": rewrite,
+        "filter": filter_,
     }
     text = json.dumps(index, ensure_ascii=False, separators=(",", ":"))
     (docs / "index.json").write_text(text + "\n", encoding="utf-8")
@@ -495,13 +565,14 @@ def build_site(root: Path) -> dict:
             .replace("__CDN_BASE__", CDN_BASE))
     (docs / "index.html").write_text(html, encoding="utf-8")
     stats = {
-        "services": len(services),
-        "extra": sum(1 for s in services if s["extra"]),
+        "rule": len(rule), "rewrite": len(rewrite),
+        "filter": len(filter_),
+        "icons": sum(1 for v in icons.values() if v),
         "index_bytes": len(text.encode("utf-8")),
     }
-    print(f"site: {stats['services']} service entries "
-          f"({stats['extra']} Extra), index.json "
-          f"{stats['index_bytes']} bytes -> docs/")
+    print(f"site: rule {stats['rule']}, rewrite {stats['rewrite']}, "
+          f"filter {stats['filter']}, icons {stats['icons']}, "
+          f"index.json {stats['index_bytes']} bytes -> docs/")
     return stats
 
 
@@ -509,8 +580,10 @@ def main(argv: list | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", default=".",
                         help="repo root (default: .)")
+    parser.add_argument("--icons-cap", type=int, default=120,
+                        help="max new icon lookups per run")
     args = parser.parse_args(argv)
-    build_site(Path(args.root))
+    build_site(Path(args.root), args.icons_cap)
     return 0
 
 
