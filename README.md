@@ -1,7 +1,7 @@
 # ios-rules
 
 [![每日规则更新](https://github.com/mingforge/ios-rules/actions/workflows/daily-update.yml/badge.svg)](https://github.com/mingforge/ios-rules/actions/workflows/daily-update.yml)
-![服务数](https://img.shields.io/badge/%E6%9C%8D%E5%8A%A1-1746-blue)
+![服务数](https://img.shields.io/badge/%E6%9C%8D%E5%8A%A1-1742-blue)
 ![License](https://img.shields.io/badge/license-GPL--3.0-green)
 
 分流、重写与去广告规则集，多源合并，每日自动更新。

@@ -547,8 +547,14 @@ def scan_rules(root: Path) -> list:
     rule_dir = root / "rule"
 
     def add(name, platform, extra, files):
-        entry = by_name.setdefault(name, {"name": name, "extra": extra,
-                                          "files": {}})
+        # Case-insensitive: HiNet (main) and hinet (Extra) are one
+        # service; two same-name cards only confuse. The non-Extra
+        # spelling wins as the display name.
+        entry = by_name.setdefault(name.lower(),
+                                   {"name": name, "extra": extra,
+                                    "files": {}})
+        if not extra:
+            entry["name"] = name
         entry["extra"] = entry["extra"] and extra
         entry_platform = "Mihomo" if platform in (
             "Clash", "Mihomo") else platform
@@ -610,6 +616,8 @@ def scan_rules(root: Path) -> list:
             kept, seen = [], {}
             for f in files:
                 if not f["rules"]:
+                    continue
+                if any(k["path"] == f["path"] for k in kept):
                     continue
                 base = f["path"].rsplit("/", 1)[-1]
                 if base in seen:
@@ -1235,24 +1243,32 @@ function cardHTML(item){
   for(const x of extra){
    const base=x.path.split("/").pop();
    let label=base.startsWith(item.name+"_")
-    ?base.slice(item.name.length+1):base.split(".").pop();
+    ?base.slice(item.name.length+1).replace(/_/g,"·").replace(/\\.(?=[^.]+$)/,"·")
+    :base.split(".").pop();
    if(platform==="Mihomo")
     label=(x.path.includes("/Mihomo/")?"Mihomo·":"Clash·")+label;
    info+='<button class="chip" data-path="'+esc(x.path)+'">'+
     esc(label)+'</button>';}
   if(item.extra)info+='<span class="tag">Extra</span>';
  }else{
-  const f=item.files[platform]||{path:item.path,rules:item.rules,dropped:0};
-  path=f.path;
+  const variants=item.files[platform]||
+   [{path:item.path,rules:item.rules}];
+  const f=variants[0];path=f.path;
   info='<span class="tag">'+esc(platformLabel())+'</span>'+
    '<span class="tag">共 '+f.rules.toLocaleString()+' 条</span>'+
-   (platform==="QuantumultX"||!["snippet","conf"].includes(f.path.split(".").pop())
+   (variants.length<2&&(platform==="QuantumultX"||!["snippet","conf"].includes(f.path.split(".").pop()))
      ?'<span class="tag">'+esc(f.path.split(".").pop())+'</span>':"")+
    (item.mitm===1&&["QuantumultX","Surge","Loon","Shadowrocket","Stash"].includes(platform)
      ?'<span class="tag mitm">MITM · 需开重写</span>':"")+
-
    (!f.rules?'<span class="tag">该客户端无可转换规则</span>':"")+
    (DATA.updated?'<span class="upd">'+relTime(DATA.updated)+'</span>':"");
+  // Merged same-name card: every variant is its own copy chip
+  // (.snippet purification / .list domain intercept on QX).
+  if(variants.length>1)
+   for(const x of variants)
+    info+='<button class="chip" data-path="'+esc(x.path)+'">.'+
+     esc(x.path.split(".").pop())+' · '+x.rules.toLocaleString()+
+     ' 条</button>';
  }
  const desc='<span class="desc" title="'+esc(item.desc||"")+'">'+
   esc(item.desc||"")+'</span>';
@@ -1408,7 +1424,7 @@ function decode(d){
  d.rewrite=d.rewrite||[];d.filter=d.filter||[];
  if(!Array.isArray(d.platforms)||!d.platforms.length)
   d.platforms=[{id:"QuantumultX",label:"Quantumult X"}];
- if(d.v!==3)throw new Error("索引格式旧");
+ if(d.v!==3&&d.v!==4)throw new Error("索引格式旧");
  const bucket=n=>/[a-z]/i.test(n[0])?n[0].toUpperCase():"0-9";
  d.rule=d.rule.map(([name,extra,icon,per,zh,types])=>{
   const files={};
@@ -1433,15 +1449,23 @@ function decode(d){
    const o={name,path:src+"/"+name+"."+ext,rules,files:{}};
    (per||[]).forEach((v,i)=>{
     if(!v)return;const pid=d.platforms[i].id;
-    let path;
-    if(pid==="QuantumultX")path=o.path;
-    else if(k==="filter"&&name==="adblock"&&!mitm){
-     const disk=pid==="Mihomo"?"Mihomo":pid;
+    const native=src+"/"+pid+"/"+name+"."+(src==="rewrite"?REXT:FEXT)[pid];
+    const adblock=()=>{const disk=pid==="Mihomo"?"Mihomo":pid;
      const e={AdGuard:"txt",Anywhere:"arrs",Mihomo:"yaml",
       Egern:"yaml",SingBox:"json",Stash:"yaml"}[pid]||"list";
-     path="rule/"+disk+"/AdBlock."+e;}
-    else path=src+"/"+pid+"/"+name+"."+(src==="rewrite"?REXT:FEXT)[pid];
-    o.files[pid]={path,rules:v[0],dropped:v[1]};});
+     return "rule/"+disk+"/AdBlock."+e;};
+    if(d.v===3){ // legacy single-file shape
+     let path;
+     if(pid==="QuantumultX")path=o.path;
+     else if(k==="filter"&&name==="adblock"&&!mitm)path=adblock();
+     else path=native;
+     o.files[pid]=[{path,rules:v[0]}];return;}
+    o.files[pid]=v.map(([code,rules])=>({rules,path:
+     code==="f"?"filter/"+name+".list":
+     code==="r"?"rewrite/"+name+"."+ext:
+     code==="n"?native:
+     code==="a"?adblock():
+     code.slice(1)}));});
    if(desc)o.desc=desc;if(icon)o.icon=icon;if(mitm)o.mitm=mitm;
    if(zh)o.zh=zh;if(types&&types.length)o.types=types;return o;});
  // Counts always derived from the arrays themselves, so the sidebar
@@ -1528,28 +1552,92 @@ def _compact(index: dict) -> dict:
                      s.get("zh", ""), s.get("types", [])])
 
     def flat(items, sub):
+        # v4: per-client value is a variant list [[code, rules], ...]
+        # (merged same-name cards carry .list + .snippet on QX).
+        # Codes keep paths derivable: f=filter/<name>.list,
+        # r=rewrite/<name>.<ext>, n=rewrite/<client>/<name>.<native>,
+        # a=rule/<client>/AdBlock.*, "!<path>" = stored whole.
         out = []
         for it in items:
             ext = it["path"].rsplit(".", 1)[-1]
-            src = "rewrite" if it.get("mitm") else sub
-            assert it["path"] == f"{src}/{it['name']}.{ext}", it
             per = []
             for entry in PLATFORMS:
-                f = it.get("files", {}).get(entry)
-                per.append([f["rules"], f.get("dropped", 0)]
-                           if f else None)
+                variants = it.get("files", {}).get(entry)
+                if not variants:
+                    per.append(None)
+                    continue
+                coded = []
+                for f in variants:
+                    path = f["path"]
+                    if path == f"filter/{it['name']}.list":
+                        code = "f"
+                    elif path == f"rewrite/{it['name']}.{ext}":
+                        code = "r"
+                    elif path.startswith(f"rewrite/{entry}/"):
+                        code = "n"
+                    elif "/AdBlock." in path:
+                        code = "a"
+                    else:
+                        code = "!" + path
+                    coded.append([code, f["rules"]])
+                per.append(coded)
             out.append([it["name"], ext, it["rules"],
                         it.get("desc", ""), it.get("icon", ""),
                         int(it.get("mitm") or 0),
                         it.get("zh", ""), it.get("types", []), per])
         return out
 
-    return {"v": 3, "updated": index.get("updated", 0),
+    return {"v": 4, "updated": index.get("updated", 0),
             "repo": index["repo"],
             "raw_base": index["raw_base"], "cdn_base": index["cdn_base"],
             "platforms": index["platforms"], "counts": index["counts"],
             "rule": rule, "rewrite": flat(index["rewrite"], "rewrite"),
             "filter": flat(index["filter"], "filter")}
+
+
+def merge_flat(entries: list) -> list:
+    """Merge same-name flat entries into one multi-variant card.
+
+    去广告 had 252 same-name pairs: filter/<name>.list (QX domain
+    intercept, ddgksf2013) + rewrite/<name>.snippet (script
+    purification, fmz200, with native modules for other clients).
+    Two identical-looking cards; now one card whose per-client
+    file list carries both variants as chips. files[platform]
+    becomes a list of variants for every flat entry."""
+    by_name: dict = {}
+    for e in entries:
+        by_name.setdefault(e["name"].lower(), []).append(e)
+    out = []
+    for group in by_name.values():
+        # Snippet (rewrite-sourced) entry is primary: richer desc,
+        # native files for non-QX clients.
+        group.sort(key=lambda e: 0 if e["path"].startswith("rewrite/")
+                   else 1)
+        primary = dict(group[0])
+        files: dict = {}
+        types: list = []
+        for e in group:
+            for t in e.get("types", []):
+                if t not in types:
+                    types.append(t)
+            for platform, f in e.get("files", {}).items():
+                variants = files.setdefault(platform, [])
+                if all(v["path"] != f["path"] for v in variants):
+                    variants.append(f)
+        # QX variant order: snippet first (card click), list chip.
+        for variants in files.values():
+            variants.sort(key=lambda f: 0 if f["path"].startswith(
+                "rewrite/") else 1)
+        primary["files"] = files
+        primary["types"] = types
+        mitms = [int(e.get("mitm") or 0) for e in group]
+        primary["mitm"] = 1 if 1 in mitms else (2 if 2 in mitms else 0)
+        if not primary.get("desc"):
+            primary["desc"] = next(
+                (e["desc"] for e in group if e.get("desc")), "")
+        out.append(primary)
+    out.sort(key=lambda e: e["name"].lower())
+    return out
 
 
 def build_site(root: Path, icons_cap: int = 120) -> dict:
@@ -1571,8 +1659,8 @@ def build_site(root: Path, icons_cap: int = 120) -> dict:
         if not e.get("desc"):
             e["desc"] = ("去广告域名集" if e["name"] == "adblock"
                          else "拦截广告域名")
-    filter_ = sorted(filter_ + ad_rewrite,
-                     key=lambda s: s["name"].lower())
+    filter_ = merge_flat(filter_ + ad_rewrite)
+    rewrite = merge_flat(rewrite)
     _main = sorted({s["name"] for s in rule if not s["extra"]})
     _flat = sorted({_clean(s["name"]) for s in rewrite + filter_})
     _extra = sorted({s["name"] for s in rule if s["extra"]})
