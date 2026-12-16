@@ -1,8 +1,0 @@
-name = 太平洋电脑
-# Converted from rewrite/太平洋电脑.snippet by tools/convert_clients.py
-# DROPPED: 12 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = agent-count.pconline.com.cn, mrobot.pcauto.com.cn, mrobot.pconline.com.cn
-0, 0, ^https?://mrobot\.pconline\.com\.cn/s/onlineinfo/ad/, 2
-0, 0, ^https?://agent-count\.pconline\.com\.cn/counter/adAnalyse/, 2
-0, 0, ^https?://mrobot\.(pcauto|pconline)\.com\.cn/v\d/ad\dp, 2
-0, 0, ^https?://mrobot\.pcauto\.com\.cn/xsp/s/auto/info/(ad|preload), 2

@@ -1,4 +1,0 @@
-name = 花小猪
-# Converted from rewrite/花小猪.snippet by tools/convert_clients.py
-hostname = res.hongyibo.com.cn
-0, 0, ^https?://res\.hongyibo\.com\.cn/os/gs/resapi/activity/mget\?_t, 4, e30=

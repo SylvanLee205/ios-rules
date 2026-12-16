@@ -1,4 +1,0 @@
-name = 稀饭动漫
-# Converted from rewrite/稀饭动漫.snippet by tools/convert_clients.py
-hostname = pzoap.moedot.net
-0, 0, ^https?://pzoap\.moedot\.net/xgapp\.php/v2/top_notice, 2

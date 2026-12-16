@@ -1,4 +1,0 @@
-name = TruthSocial
-# Converted from rewrite/TruthSocial.snippet by tools/convert_clients.py
-hostname = truthsocial.com
-0, 0, ^https?://truthsocial\.com/api/v\d/truth/ads, 2

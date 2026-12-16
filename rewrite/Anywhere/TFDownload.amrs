@@ -1,4 +1,0 @@
-name = TFDownload
-# Converted from rewrite/TFDownload.conf by tools/convert_clients.py
-hostname = testflight.apple.com
-0, 4, ^https?://testflight\.apple\.com/v2/accounts/.*/apps/\d*/builds/\d*/install, storefrontId" : ".*", "storefrontId"" : ""143441-1,29"""

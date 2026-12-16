@@ -1,4 +1,0 @@
-name = 讯飞
-# Converted from rewrite/讯飞.snippet by tools/convert_clients.py
-hostname = imeclient.openspeech.cn
-0, 0, ^https?://imeclient\.openspeech\.cn/adservice/, 2

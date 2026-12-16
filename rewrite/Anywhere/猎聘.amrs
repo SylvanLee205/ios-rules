@@ -1,5 +1,0 @@
-name = 猎聘
-# Converted from rewrite/猎聘.snippet by tools/convert_clients.py
-hostname = api-ac.liepin.com, api-wanda.liepin.com
-0, 0, ^https?://api-ac\.liepin\.com/api/com\.liepin\.cyclops\.live\.get-ad-cards, 4, e30=
-0, 0, ^https?://api-wanda\.liepin\.com/api/com\.liepin\.cbp\.baizhong\.op\.v2-show-4app, 2

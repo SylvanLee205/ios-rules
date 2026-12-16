@@ -1,5 +1,0 @@
-name = 滴滴出行
-# Converted from rewrite/滴滴出行.snippet by tools/convert_clients.py
-# DROPPED: 10 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = common.diditaxi.com.cn, conf.diditaxi.com.cn, ct.xiaojukeji.com, daijia.kuaidadi.com, freight.xiaojukeji.com, hd.xiaojukeji.com, res.xiaojukeji.com
-0, 0, ^https?://hd\.xiaojukeji\.com/d, 4, e30=

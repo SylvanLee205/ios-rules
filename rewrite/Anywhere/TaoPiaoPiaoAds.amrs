@@ -1,4 +1,0 @@
-name = TaoPiaoPiaoAds
-# Converted from rewrite/TaoPiaoPiaoAds.conf by tools/convert_clients.py
-# DROPPED: 9 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = acs.m.taobao.com

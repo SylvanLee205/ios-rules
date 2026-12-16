@@ -1,4 +1,0 @@
-name = 拉卡拉
-# Converted from rewrite/拉卡拉.snippet by tools/convert_clients.py
-hostname = gmp.lakala.com, wallet.lakala.com
-0, 0, ^https://(?:gmp|wallet)\.lakala\.com/(?:gmp/openapi/v2/resource_space/getResourceSpace|m/(?:a/lama/mgt/activity/biz/query/byMerInfo|lama/mgt/activity/(?:bank|biz)/query/list)), 4, e30=

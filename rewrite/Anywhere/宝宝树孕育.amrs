@@ -1,8 +1,0 @@
-name = 宝宝树孕育
-# Converted from rewrite/宝宝树孕育.snippet by tools/convert_clients.py
-hostname = aimg.babytreeimg.com, go.babytree.com, mapiweb.babytree.com, plough.babytree.com
-0, 0, ^https?://aimg\.babytreeimg\.com/group1/M00/*/*/.*.jpg, 2
-0, 0, ^https?://plough\.babytree\.com/plough\.do, 2
-0, 0, ^https?://mapiweb\.babytree\.com/newapi/luban/behavior/receive, 2
-0, 0, ^https?://go\.babytree\.com/go_pregnancy/api/index_activity/get_app_index_activity, 2
-0, 0, ^https?://go\.babytree\.com/go_tool/api/feeding_record/get_home_banner_info, 4, e30=

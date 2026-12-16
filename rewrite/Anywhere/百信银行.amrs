@@ -1,4 +1,0 @@
-name = 百信银行
-# Converted from rewrite/百信银行.snippet by tools/convert_clients.py
-hostname = mres.aibank.com
-0, 0, ^https?://mres\.aibank\.com/app/resource/cim/cim0000001/.+\.jpg, 2

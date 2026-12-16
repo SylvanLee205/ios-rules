@@ -1,4 +1,0 @@
-name = 腾讯游戏社区
-# Converted from rewrite/腾讯游戏社区.snippet by tools/convert_clients.py
-hostname = static.gameplus.qq.com
-0, 0, ^https?://static\.gameplus\.qq\.com/img/\d{10}-\d{4}$, 2

@@ -1,4 +1,0 @@
-name = 美团众包
-# Converted from rewrite/美团众包.snippet by tools/convert_clients.py
-hostname = peisongapi.meituan.com
-0, 0, ^https?://peisongapi\.meituan\.com/client/getInitiateImage, 2

@@ -1,4 +1,0 @@
-name = 友邻优课
-# Converted from rewrite/友邻优课.snippet by tools/convert_clients.py
-hostname = new-app-api.ylyk.com
-0, 0, ^https?://new-app-api\.ylyk\.com/v\d/user/myinfo/adviser, 2

@@ -1,9 +1,0 @@
-name = 美柚
-# Converted from rewrite/美柚.snippet by tools/convert_clients.py
-# DROPPED: 3 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = axxd.xmseeyouyima.com, config-service.seeyouyima.com
-0, 0, ^http://x\.seeyouyima\.com/adx/staticstics\?, 2
-0, 0, ^https://axxd\.xmseeyouyima\.com/ad/, 2
-0, 0, ^https://axxd\.xmseeyouyima\.com/ad_statistics\?, 2
-0, 0, ^https://axxd\.xmseeyouyima\.com/v1/getad\?, 2
-0, 0, ^https://axxd\.xmseeyouyima\.com/pregetad\?, 2

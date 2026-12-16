@@ -1,4 +1,0 @@
-name = LocSim
-# Converted from rewrite/LocSim.snippet by tools/convert_clients.py
-hostname = app.aa-ab.com
-0, 0, ^https?://app\.aa-ab\.com/home, 2

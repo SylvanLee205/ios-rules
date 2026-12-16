@@ -1,4 +1,0 @@
-name = 华彩生活
-# Converted from rewrite/华彩生活.snippet by tools/convert_clients.py
-hostname = static.creditcard.hxb.com.cn
-0, 0, ^https?://static\.creditcard\.hxb\.com\.cn/mcube/apps/group\d/M00/00/2[A-Z0-9]{1}/amRG7WO.+\.jpg, 2

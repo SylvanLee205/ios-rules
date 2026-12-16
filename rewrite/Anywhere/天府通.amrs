@@ -1,4 +1,0 @@
-name = 天府通
-# Converted from rewrite/天府通.snippet by tools/convert_clients.py
-hostname = ams-cdn.cdtft.cn
-0, 0, ^https?://ams-cdn\.cdtft\.cn/prod/tft-ams/, 4, e30=

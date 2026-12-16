@@ -1,9 +1,0 @@
-name = 马蜂窝
-# Converted from rewrite/马蜂窝.snippet by tools/convert_clients.py
-# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = mapi.mafengwo.cn
-0, 0, ^https?://mapi\.mafengwo\.cn/(travelguide/)?ad, 2
-0, 0, ^https?://mapi\.mafengwo\.cn/widget/note/get_widget_note, 2
-0, 0, ^https?://mapi\.mafengwo\.cn/system/update/check_update, 4, e30=
-0, 0, ^https?://mapi\.mafengwo\.cn/system/config/(get|mark)_(push|alert)_config, 4, e30=
-0, 0, ^https?://mapi\.mafengwo\.cn/system/push/get_local_push_config, 2

@@ -1,4 +1,0 @@
-name = 映客直播
-# Converted from rewrite/映客直播.snippet by tools/convert_clients.py
-hostname = service.busi.inke.cn
-0, 0, ^https?://service\.busi\.inke\.cn/api/flash/screen, 2

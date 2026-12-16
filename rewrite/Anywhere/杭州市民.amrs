@@ -1,5 +1,0 @@
-name = 杭州市民
-# Converted from rewrite/杭州市民.snippet by tools/convert_clients.py
-hostname = ads.iconntech.com, smkmp.96225.com
-0, 0, ^https?://ads\.iconntech\.com/resource-delivery/*/.*.(jpg|png), 2
-0, 0, ^https?://smkmp\.96225\.com/smkcenter/ad/, 2

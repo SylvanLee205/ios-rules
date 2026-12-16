@@ -1,5 +1,0 @@
-name = 怪兽充电
-# Converted from rewrite/怪兽充电.snippet by tools/convert_clients.py
-# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = aag.enmonster.com, awg.enmonster.com
-0, 0, ^https?://aag\.enmonster\.com/apa/index/advert/skin, 2

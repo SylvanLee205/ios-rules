@@ -1,4 +1,0 @@
-name = 锦江荟APP
-# Converted from rewrite/锦江荟APP.snippet by tools/convert_clients.py
-hostname = booking.bestwehotel.com
-0, 0, ^https://booking\.bestwehotel\.com/proxy/trip-hotel-banner/activity/getActivityInfo, 2

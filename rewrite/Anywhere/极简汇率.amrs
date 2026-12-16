@@ -1,4 +1,0 @@
-name = 极简汇率
-# Converted from rewrite/极简汇率.snippet by tools/convert_clients.py
-hostname = explorer.tratao.com
-0, 0, ^https?://explorer\.tratao\.com/api/client/v4/xtransfer/ad/, 2

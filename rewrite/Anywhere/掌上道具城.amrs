@@ -1,4 +1,0 @@
-name = 掌上道具城
-# Converted from rewrite/掌上道具城.snippet by tools/convert_clients.py
-hostname = djcapp.game.qq.com
-0, 0, ^https?://djcapp\.game\.qq\.com/daoju/igw/main/\?_service=welink\.ad\.list&_ret_key=result&site_set, 2

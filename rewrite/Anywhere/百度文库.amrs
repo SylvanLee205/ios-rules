@@ -1,4 +1,0 @@
-name = 百度文库
-# Converted from rewrite/百度文库.snippet by tools/convert_clients.py
-hostname = appwk.baidu.com
-0, 0, ^https?://appwk\.baidu\.com/xpage/interface/wknaad, 2

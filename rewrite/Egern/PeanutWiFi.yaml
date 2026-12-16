@@ -1,9 +1,0 @@
-name: "PeanutWiFi"
-description: "Converted from rewrite/PeanutWiFi.snippet"
-rules:
-  - domain:
-      match: "adnew.wifi8.com"
-      policy: REJECT
-  - domain:
-      match: "adfile.wifi8.com"
-      policy: REJECT

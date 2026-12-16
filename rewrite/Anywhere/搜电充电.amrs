@@ -1,4 +1,0 @@
-name = 搜电充电
-# Converted from rewrite/搜电充电.snippet by tools/convert_clients.py
-hostname = wxs-weixin.sd.zhumanggroup.com
-0, 0, ^https?://wxs-weixin\.sd\.zhumanggroup\.com/api/v2/ad, 4, e30=

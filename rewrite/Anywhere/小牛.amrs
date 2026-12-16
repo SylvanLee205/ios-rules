@@ -1,4 +1,0 @@
-name = 小牛
-# Converted from rewrite/小牛.snippet by tools/convert_clients.py
-hostname = app-api.niu.com
-0, 0, ^https?://app-api\.niu\.com/v\d/advertisement/, 2

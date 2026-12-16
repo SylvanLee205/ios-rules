@@ -1,4 +1,0 @@
-name = 一起考教师
-# Converted from rewrite/一起考教师.snippet by tools/convert_clients.py
-hostname = api.17kjs.com
-0, 0, ^https?://api\.17kjs\.com/meta/ads_targets, 2

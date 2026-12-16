@@ -1,6 +1,0 @@
-name = 天府银行小程序
-# Converted from rewrite/天府银行小程序.snippet by tools/convert_clients.py
-hostname = chl.tf.cn, wechat.tf.cn
-1, 4, ^https?://chl\.tf\.cn/channelmg/sys/socso/order/queryOrderInfo, "imgUrl", "imgUrl0"
-0, 0, ^https?://chl\.tf\.cn/channelmg/sys/socso/socsonew/queryIsRealNameAdertInfo, 4, e30=
-0, 0, ^https?://wechat\.tf\.cn/mini-financial/model/queryPopup, 4, e30=

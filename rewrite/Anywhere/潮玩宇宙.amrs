@@ -1,4 +1,0 @@
-name = 潮玩宇宙
-# Converted from rewrite/潮玩宇宙.snippet by tools/convert_clients.py
-hostname = ios-api.lucklyworld.com
-0, 0, ^https?://ios-api\.lucklyworld\.com/v6/api/config/startup, 4, e30=

@@ -1,6 +1,0 @@
-name: "ForceInstallTF"
-description: "Converted from rewrite/ForceInstallTF.conf"
-# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
-mitm:
-  hostnames:
-    - "testflight.apple.com"

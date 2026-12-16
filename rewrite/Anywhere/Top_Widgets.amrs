@@ -1,4 +1,0 @@
-name = Top_Widgets
-# Converted from rewrite/Top_Widgets.snippet by tools/convert_clients.py
-hostname = top-widgets-api.xiaozujian.com
-0, 0, ^https?://top-widgets-api\.xiaozujian\.com/api/ad/config, 2

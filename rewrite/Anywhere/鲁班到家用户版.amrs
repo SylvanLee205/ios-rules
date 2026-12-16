@@ -1,4 +1,0 @@
-name = 鲁班到家用户版
-# Converted from rewrite/鲁班到家用户版.snippet by tools/convert_clients.py
-hostname = order-app-api.lbdj.com
-0, 0, ^https://order-app-api\.lbdj\.com/lbdj/apporder/ad/, 4, e30=

@@ -1,5 +1,0 @@
-name = udn_news
-# Converted from rewrite/udn_news.snippet by tools/convert_clients.py
-hostname = pagead2.googleadservices.com, pubads.g.doubleclick.net
-0, 0, ^https?://pubads.g.doubleclick.net/gampad/ads, 2
-0, 0, ^https?://pagead2.googleadservices.com/pagead/adview, 2

@@ -1,4 +1,0 @@
-name = omofun
-# Converted from rewrite/omofun.snippet by tools/convert_clients.py
-hostname = 103.91.210.141
-0, 0, ^https?://103\.91\.210\.141\:2515/xgapp\.php/v2/top_notice, 2

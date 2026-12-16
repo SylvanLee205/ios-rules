@@ -1,8 +1,0 @@
-name = 爱奇艺
-# Converted from rewrite/爱奇艺.snippet by tools/convert_clients.py
-# DROPPED: 57 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = access.if.iqiyi.com, act.vip.iqiyi.com, cards.iqiyi.com, comment-card.iqiyi.com, iface2.iqiyi.com, kjp.cupid.iqiyi.com, search.video.iqiyi.com, t7z.cupid.iqiyi.com
-0, 0, ^https?://act\.vip\.iqiyi\.com/interact/api/v2/show\?, 4, e30=
-0, 0, ^https?://iface2\.iqiyi\.com/ivos/interact/video/data\?, 4, e30=
-0, 0, ^https?://iface2\.iqiyi\.com/video/3\.0/v_interface_proxy\?, 4, e30=
-0, 0, ^https?://iface2\.iqiyi\.com/views_pop/3\.0/pop_control\?, 4, e30=

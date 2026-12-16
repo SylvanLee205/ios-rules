@@ -1,9 +1,0 @@
-name: "Makeding_(苏州思杰马克丁)"
-description: "Converted from rewrite/Makeding_(苏州思杰马克丁).snippet"
-rules:
-  - domain_suffix:
-      match: "cjmakeding.com"
-      policy: REJECT
-  - domain_suffix:
-      match: "makeding.com"
-      policy: REJECT

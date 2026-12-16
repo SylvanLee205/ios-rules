@@ -1,7 +1,0 @@
-name = 中通快递
-# Converted from rewrite/中通快递.snippet by tools/convert_clients.py
-hostname = hdgateway.zto.com
-0, 0, ^https?://hdgateway\.zto\.com/getApolloConfig, 4, e30=
-0, 0, ^https?://hdgateway\.zto\.com/track, 4, e30=
-0, 0, ^https?://hdgateway\.zto\.com/getAdInfo, 4, e30=
-0, 0, ^https?://hdgateway\.zto\.com/listJumperShow, 4, e30=

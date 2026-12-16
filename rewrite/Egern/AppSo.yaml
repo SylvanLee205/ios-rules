@@ -1,8 +1,0 @@
-name: "AppSo"
-description: "Converted from rewrite/AppSo.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/sso\\.ifanr\\.com\\/jiong\\/IOS\\/appso\\/splash\\/"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "sso.ifanr.com"

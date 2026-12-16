@@ -1,5 +1,0 @@
-name = 海马爸比
-# Converted from rewrite/海马爸比.snippet by tools/convert_clients.py
-hostname = hmbaby.simshine.cn
-0, 0, ^https?://hmbaby\.simshine\.cn/admin/filter/crowdFunding/getNewProductData, 4, e30=
-0, 0, ^https?://hmbaby\.simshine\.cn/admin/filter/advert/getAdvertLists, 4, e30=

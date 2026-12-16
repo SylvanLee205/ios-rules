@@ -1,4 +1,0 @@
-name = 工银E生活
-# Converted from rewrite/工银E生活.snippet by tools/convert_clients.py
-hostname = pv.elife.icbc.com.cn
-0, 0, ^https?://pv\.elife\.icbc\.com\.cn/OFSTPV/utm\.gif, 2

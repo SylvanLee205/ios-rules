@@ -1,9 +1,0 @@
-name: "58汽车"
-description: "Converted from rewrite/58汽车.snippet"
-rules:
-  - domain_suffix:
-      match: "58.xgo.com.cn"
-      policy: REJECT
-  - domain_suffix:
-      match: "imp.xgo.com.cn"
-      policy: REJECT

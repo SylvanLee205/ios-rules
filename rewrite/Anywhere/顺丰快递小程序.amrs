@@ -1,9 +1,0 @@
-name = 顺丰快递小程序
-# Converted from rewrite/顺丰快递小程序.snippet by tools/convert_clients.py
-hostname = mcs-mimp-web.sf-express.com, ucmp-static.sf-express.com, ucmp.sf-express.com
-0, 0, ^https?://mcs-mimp-web\.sf-express\.com/mcs-mimp/integralPlanet/getCxAdvertiseList, 4, e30=
-0, 0, ^https?://ucmp-static\.sf-express\.com/proxy/wxbase/wxTicket/wxLiveStreamInfo\?pageNo, 4, e30=
-0, 0, ^https?://ucmp\.sf-express\.com/proxy/esgcempcore/memberGoods/pointMallService/goodsList, 4, e30=
-0, 0, ^https?://ucmp\.sf-express\.com/proxy/operation-platform/info-flow-adver/query, 4, e30=
-0, 0, ^https?://ucmp\.sf-express\.com/proxy/esgcempcore/memberManage/memberEquity/queryRecommendEquity, 4, e30=
-0, 0, ^https?://ucmp\.sf-express\.com/proxy/esgcempcore/memberActLengthy/fullGiveActivityService/fullGiveInfo, 4, e30=

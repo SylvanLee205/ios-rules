@@ -1,4 +1,0 @@
-name = 两步路
-# Converted from rewrite/两步路.snippet by tools/convert_clients.py
-# DROPPED: 2 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = helper.2bulu.com

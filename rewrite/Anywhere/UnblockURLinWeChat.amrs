@@ -1,4 +1,0 @@
-name = UnblockURLinWeChat
-# Converted from rewrite/UnblockURLinWeChat.conf by tools/convert_clients.py
-# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = security.wechat.com, weixin110.qq.com

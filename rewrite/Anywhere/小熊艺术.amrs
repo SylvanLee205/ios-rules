@@ -1,4 +1,0 @@
-name = 小熊艺术
-# Converted from rewrite/小熊艺术.snippet by tools/convert_clients.py
-hostname = xiaoxiongmeishu.com
-0, 0, ^https://www\.xiaoxiongmeishu\.com/api/(home/v1/config/appInit|s/v1/popup/createCouponPopup), 2

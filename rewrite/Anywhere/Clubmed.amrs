@@ -1,4 +1,0 @@
-name = Clubmed
-# Converted from rewrite/Clubmed.snippet by tools/convert_clients.py
-hostname = clubmed.bd.clubmedmnp.com
-0, 0, ^https?://clubmed\.bd\.clubmedmnp\.com/miniorder/api/basic/common, 4, e30=

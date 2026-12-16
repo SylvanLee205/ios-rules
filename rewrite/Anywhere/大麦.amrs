@@ -1,5 +1,0 @@
-name = 大麦
-# Converted from rewrite/大麦.snippet by tools/convert_clients.py
-hostname = acs.m.taobao.com, amdc.m.taobao.com
-0, 0, ^https?://acs\.m\.taobao\.com/gw/mtop\.damai\.wireless\.home\.welcome, 2
-0, 0, ^https?://amdc\.m\.taobao\.com/amdc/mobileDispatch\?appkey=23782110, 2

@@ -1,4 +1,0 @@
-name = 和风天气
-# Converted from rewrite/和风天气.snippet by tools/convert_clients.py
-hostname = hfapp-service.qweather.net
-0, 0, ^https?://hfapp-service\.qweather\.net/v\d\.\d/app/ad/list\?, 4, e30=

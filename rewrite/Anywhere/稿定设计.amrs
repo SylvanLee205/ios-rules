@@ -1,4 +1,0 @@
-name = 稿定设计
-# Converted from rewrite/稿定设计.snippet by tools/convert_clients.py
-hostname = qiye.gaoding.com
-0, 0, ^https://qiye\.gaoding\.com/api/v3/oc/v2/delivery-pits/ios-splash/, 4, e30=

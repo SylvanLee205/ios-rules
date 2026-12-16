@@ -1,4 +1,0 @@
-name = 新片场
-# Converted from rewrite/新片场.snippet by tools/convert_clients.py
-hostname = app.xinpianchang.com
-0, 0, ^https?://app\.xinpianchang\.com/open_screen\?, 2

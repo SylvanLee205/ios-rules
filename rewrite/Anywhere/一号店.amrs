@@ -1,4 +1,0 @@
-name = 一号店
-# Converted from rewrite/一号店.snippet by tools/convert_clients.py
-hostname = venus.yhd.com
-0, 0, ^https?://venus\.yhd\.com/memhome/launchConfig, 2

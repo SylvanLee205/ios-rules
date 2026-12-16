@@ -1,4 +1,0 @@
-name = 票根
-# Converted from rewrite/票根.snippet by tools/convert_clients.py
-hostname = pss.txffp.com
-0, 0, ^https?://pss\.txffp\.com/piaogen/images/launchScreen/, 2

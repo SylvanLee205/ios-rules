@@ -1,4 +1,0 @@
-name = 全家便利店
-# Converted from rewrite/全家便利店.snippet by tools/convert_clients.py
-hostname = fmapp.chinafamilymart.com.cn
-0, 0, ^https?://fmapp\.chinafamilymart\.com\.cn/api/app/biz/base/appversion/latest, 2

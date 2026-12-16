@@ -1,4 +1,0 @@
-name = 京东健康
-# Converted from rewrite/京东健康.snippet by tools/convert_clients.py
-hostname = m.360buyimg.com
-0, 0, ^https?://m\.360buyimg\.com/babel/jfs/t1/[0-9]{6}/[0-9]{2}/[0-9]{5}/[0-9]{6}/.*.jpg, 2

@@ -1,4 +1,0 @@
-name = 小特_-_首选特斯拉中文社区
-# Converted from rewrite/小特_-_首选特斯拉中文社区.snippet by tools/convert_clients.py
-hostname = lcen.xiaote.net
-1, 4, ^https?://lcen\.xiaote\.net/api/graphql, screenSplashAd, random-response

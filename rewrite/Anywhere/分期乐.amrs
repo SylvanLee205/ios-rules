@@ -1,5 +1,0 @@
-name = 分期乐
-# Converted from rewrite/分期乐.snippet by tools/convert_clients.py
-hostname = fm.fenqile.com
-0, 0, ^https?://fm\.fenqile\.com/routev2/other/getfloatAd\.json, 3
-0, 0, ^https?://fm\.fenqile\.com/routev2/other/startImg\.json, 3

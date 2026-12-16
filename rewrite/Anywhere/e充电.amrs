@@ -1,4 +1,0 @@
-name = e充电
-# Converted from rewrite/e充电.snippet by tools/convert_clients.py
-hostname = cdn-evone-ceph.echargenet.com
-0, 0, ^https?://cdn-evone-ceph\.echargenet\.com/gw-emas-cdn/63c4e3b558bb610008969f89, 2

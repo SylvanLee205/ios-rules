@@ -1,8 +1,0 @@
-name = 高德地图
-# Converted from rewrite/高德地图.snippet by tools/convert_clients.py
-# DROPPED: 14 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = amap-aos-info-nogw.amap.com, m5.amap.com, optimus-ads.amap.com
-0, 0, ^https?://m5\.amap\.com/ws/shield/dsp/app/startup/init\?, 4, e30=
-0, 0, ^https?://m5\.amap\.com/ws/valueadded/, 2
-0, 0, ^https?://optimus-ads\.amap\.com/uploadimg/[a-zA-Z0-9]+.gif, 2
-0, 0, ^https?://amap-aos-info-nogw\.amap\.com/ws/aos/alimama/splash_screen_rt, 2

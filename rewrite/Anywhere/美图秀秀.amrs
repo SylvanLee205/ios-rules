@@ -1,6 +1,0 @@
-name = 美图秀秀
-# Converted from rewrite/美图秀秀.snippet by tools/convert_clients.py
-# DROPPED: 12 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = adui.tg.meitu.com, mea.meitudata.com
-0, 0, ^https?://mea\.meitudata\.com/kaiping, 2
-0, 0, ^https?://adui\.tg\.meitu\.com, 4, e30=

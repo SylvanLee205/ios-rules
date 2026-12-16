@@ -1,4 +1,0 @@
-name = 兴业生活
-# Converted from rewrite/兴业生活.snippet by tools/convert_clients.py
-hostname = file.cibfintech.com
-0, 0, ^https?://file\.cibfintech\.com/file/M0[1-9]{1}/*/*/.*.zip, 3

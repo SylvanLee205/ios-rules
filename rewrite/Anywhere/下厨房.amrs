@@ -1,6 +1,0 @@
-name = 下厨房
-# Converted from rewrite/下厨房.snippet by tools/convert_clients.py
-hostname = api.xiachufang.com
-0, 0, ^http?://.*\.pglstatp-toutiao\.com, 2
-0, 0, ^http://res1\.hubcloud\.com\.cn, 2
-0, 0, ^https?://api\.xiachufang\.com/v\d/ad/, 2

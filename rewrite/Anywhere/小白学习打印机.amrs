@@ -1,4 +1,0 @@
-name = 小白学习打印机
-# Converted from rewrite/小白学习打印机.snippet by tools/convert_clients.py
-hostname = api.xbxxhz.com
-0, 0, ^https?://api\.xbxxhz\.com/big_data/v1/home_pages, 2

@@ -1,6 +1,0 @@
-name = 天天基金
-# Converted from rewrite/天天基金.snippet by tools/convert_clients.py
-hostname = appactive.1234567.com.cn, j5.dfcfw.com
-0, 0, ^https?://j5\.dfcfw\.com/WG/conf/202[0-9]{5}/.*.(jpg|png), 2
-0, 0, ^https?://j5\.dfcfw\.com/WG/appconf/202[0-9]{5}/.*.(jpg|png), 2
-0, 0, ^https?://appactive\.1234567\.com\.cn/AppoperationApi/OperationService/GetAppStartImg, 2

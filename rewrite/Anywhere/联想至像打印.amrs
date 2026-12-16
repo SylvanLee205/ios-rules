@@ -1,4 +1,0 @@
-name = 联想至像打印
-# Converted from rewrite/联想至像打印.snippet by tools/convert_clients.py
-hostname = abcapi.lenovoimage.com
-0, 0, ^https://abcapi\.lenovoimage\.com/v1/promote/startup, 4, e30=

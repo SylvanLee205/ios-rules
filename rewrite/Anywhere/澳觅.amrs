@@ -1,4 +1,0 @@
-name = 澳觅
-# Converted from rewrite/澳觅.snippet by tools/convert_clients.py
-hostname = interface.aomiapp.com
-0, 0, ^https?://interface\.aomiapp\.com/aomi-ads, 2

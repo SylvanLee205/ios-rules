@@ -1,6 +1,0 @@
-name = 米家
-# Converted from rewrite/米家.snippet by tools/convert_clients.py
-# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = home.mi.com
-0, 0, ^https?://home\.mi\.com/cgi-op/api/v1/recommendation/(banner|carousel/banners|myTab|openingBanner), 4, e30=
-0, 0, ^https?://home\.mi\.com/cgi-op/api/v1/resource/realtime/openingBanner, 4, e30=

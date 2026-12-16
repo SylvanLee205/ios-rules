@@ -1,7 +1,0 @@
-name = 脉脉
-# Converted from rewrite/脉脉.snippet by tools/convert_clients.py
-# DROPPED: 2 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = open.taou, taou.com
-0, 0, ^https://(h3\.)?open\.taou\.com/maimai/adshow\?, 4, e30=
-0, 0, ^https://(h3\.)?open\.taou\.com/maimai/pay/v5/check_gift\?, 4, e30=
-0, 0, ^https://(h3\.)?open\.taou\.com/maimai/go_gossip_darwin/external/v2/query_flow_cards\?, 4, e30=

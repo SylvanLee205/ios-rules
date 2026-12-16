@@ -1,8 +1,0 @@
-name: "LocSim"
-description: "Converted from rewrite/LocSim.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/app\\.aa-ab\\.com\\/home"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "app.aa-ab.com"

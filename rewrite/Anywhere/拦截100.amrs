@@ -1,4 +1,0 @@
-name = 拦截100
-# Converted from rewrite/拦截100.snippet by tools/convert_clients.py
-hostname = tagit.hyhuo.com
-0, 0, ^https?://tagit\.hyhuo\.com/recover/list, 2

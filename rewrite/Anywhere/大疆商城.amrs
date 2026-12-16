@@ -1,4 +1,0 @@
-name = 大疆商城
-# Converted from rewrite/大疆商城.snippet by tools/convert_clients.py
-hostname = se-api.djiits.com
-0, 0, ^https://se-api\.djiits\.com/api/components/launch_ad\.json\?abbrv_url=1&country=cn&language=zh-CN, 4, e30=

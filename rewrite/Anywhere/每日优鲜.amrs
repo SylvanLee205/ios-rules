@@ -1,5 +1,0 @@
-name = 每日优鲜
-# Converted from rewrite/每日优鲜.snippet by tools/convert_clients.py
-hostname = j-image.missfresh.cn
-0, 0, ^https?://j-image\.missfresh\.cn/img_(.+)\.gif$, 2
-0, 0, ^https?://j-image\.missfresh\.cn/img_(.+)\.(jpg|jpeg|gif|png)\?iopcmd=convert&dst=webp&q=85$, 2

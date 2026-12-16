@@ -1,5 +1,0 @@
-name = 京东读书
-# Converted from rewrite/京东读书.snippet by tools/convert_clients.py
-hostname = jdread-api.jd.com
-0, 0, ^https?://jdread-api\.jd\.com/jdread/api/channel/module/opens, 2
-0, 0, ^https?://jdread-api\.jd\.com/jdread/api/popup, 2

@@ -1,5 +1,0 @@
-name = 迅游加速器
-# Converted from rewrite/迅游加速器.snippet by tools/convert_clients.py
-hostname = portal-xunyou.qingcdn.com
-0, 0, ^https?://portal-xunyou\.qingcdn\.com/api/v\d/ios/ads/, 2
-0, 0, ^https?://portal-xunyou\.qingcdn\.com/api/v\d/ios/configs/(?>splash_ad|ad_urls), 2

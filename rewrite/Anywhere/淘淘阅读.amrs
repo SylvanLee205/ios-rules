@@ -1,4 +1,0 @@
-name = 淘淘阅读
-# Converted from rewrite/淘淘阅读.snippet by tools/convert_clients.py
-hostname = bid.adview.cn
-0, 0, ^https?://bid\.adview\.cn/agent/getAd, 2

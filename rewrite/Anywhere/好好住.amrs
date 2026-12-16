@@ -1,4 +1,0 @@
-name = 好好住
-# Converted from rewrite/好好住.snippet by tools/convert_clients.py
-hostname = api.haohaozhu.cn
-0, 0, ^https?://api\.haohaozhu\.cn/index\.php/home/AppInit/getStartPhoto, 2

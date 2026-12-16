@@ -1,4 +1,0 @@
-name = 猫耳FM
-# Converted from rewrite/猫耳FM.snippet by tools/convert_clients.py
-hostname = app.missevan.com
-0, 0, ^https?://app\.missevan\.com/site/launch\?, 2

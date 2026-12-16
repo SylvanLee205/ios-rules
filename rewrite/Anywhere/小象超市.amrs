@@ -1,6 +1,0 @@
-name = 小象超市
-# Converted from rewrite/小象超市.snippet by tools/convert_clients.py
-hostname = mall.meituan.com, portal-portm.meituan.com
-0, 0, ^https?://portal-portm\.meituan\.com/horn_ios/mergeRequest, 4, e30=
-0, 0, ^https?://mall\.meituan\.com/api/c/homepage/splash, 4, e30=
-0, 0, ^https?://mall\.meituan\.com/api/c/homepage/bubble/operate/info, 4, e30=

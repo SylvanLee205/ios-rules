@@ -1,6 +1,0 @@
-name: "Huawei_AspiegelBot"
-description: "Converted from rewrite/Huawei_AspiegelBot.snippet"
-rules:
-  - ip_cidr:
-      match: "114.119.160.0/21"
-      policy: REJECT

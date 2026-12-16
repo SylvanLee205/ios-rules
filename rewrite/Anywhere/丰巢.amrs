@@ -1,7 +1,0 @@
-name = 丰巢
-# Converted from rewrite/丰巢.snippet by tools/convert_clients.py
-hostname = consumer.fcbox.com, dsp.fcbox.com, external.fcbox.com, rtm.fcbox.com
-0, 0, ^https://dsp\.fcbox\.com/adSearch/get\?, 2
-0, 0, ^https://external\.fcbox\.com/wxgw/post/suggestion/query, 2
-0, 0, ^https://rtm\.fcbox\.com/rtsWeb/api/resource/ad/queryAd, 2
-0, 0, ^https?://consumer\.fcbox\.com/v\d/ad/, 2

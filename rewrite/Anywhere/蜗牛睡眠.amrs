@@ -1,5 +1,0 @@
-name = 蜗牛睡眠
-# Converted from rewrite/蜗牛睡眠.snippet by tools/convert_clients.py
-hostname = snailsleep.net
-0, 0, ^https?://snailsleep\.net/snail/v\d/adTask/, 2
-0, 0, ^https?://snailsleep\.net/snail/v\d/screen/qn/get\?, 2

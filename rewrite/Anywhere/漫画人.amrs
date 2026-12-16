@@ -1,6 +1,0 @@
-name = 漫画人
-# Converted from rewrite/漫画人.snippet by tools/convert_clients.py
-hostname = mangaapi.manhuaren.com
-0, 0, ^https?://mangaapi\.manhuaren\.com/v\d/public/getStartPageAds, 2
-0, 0, "^https?://.*mangaapi\.manhuaren\.\w{2,4}/v\d/public/(getStartUpMessage|getStartPageAds|getShelfActivity)", 2
-0, 0, "^https?://.*mangaapi\.manhuaren\.\w{2,4}/v\d/ad", 2

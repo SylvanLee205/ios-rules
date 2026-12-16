@@ -1,7 +1,0 @@
-name = 买单吧
-# Converted from rewrite/买单吧.snippet by tools/convert_clients.py
-# DROPPED: 3 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = creditcard.bankcomm.cn, creditcard.bankcomm.com, creditcardapp.bankcomm.cn, creditcardapp.bankcomm.com
-0, 0, ^https?://creditcard\.bankcomm\.(com|cn)/tfimg/public00/M00/[a-zA-Z0-9]{2}/[a-zA-Z0-9]{2}/[a-zA-Z0-9-]{30}\.(jpg|jpeg), 2
-0, 0, ^https?://creditcardapp\.bankcomm\.(com|cn)/mappweb_interface/common/(qryPopAds|qryLaunchAds)\.do, 2
-0, 0, ^https?://creditcardapp\.bankcomm\.(com|cn)/mappweb_interaction/appInfo/appNewestVersion, 2

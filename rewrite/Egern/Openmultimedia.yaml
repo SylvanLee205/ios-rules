@@ -1,6 +1,0 @@
-name: "Openmultimedia"
-description: "Converted from rewrite/Openmultimedia.snippet"
-rules:
-  - domain_suffix:
-      match: "ad.openmultimedia.biz"
-      policy: REJECT

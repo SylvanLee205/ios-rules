@@ -1,5 +1,0 @@
-name = 广汽传祺
-# Converted from rewrite/广汽传祺.snippet by tools/convert_clients.py
-hostname = gsp.gacmotor.com
-0, 0, ^https?://gsp\.gacmotor\.com/gateway/webapi/baseinfo/advertise/getAdvertiseByPositionCode\?positionCode=1, 4, e30=
-0, 0, ^https?://gsp\.gacmotor\.com/gateway/app-api/app/version/latestupdate\?flatform=2&innerVersion=, 4, e30=

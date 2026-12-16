@@ -1,4 +1,0 @@
-name = 中羽在线
-# Converted from rewrite/中羽在线.snippet by tools/convert_clients.py
-hostname = app.badmintoncn.com
-0, 0, ^https?://app\.badmintoncn\.com/mag/operative/v\d/ad/listNotEndByPlace\?place=first_page, 2

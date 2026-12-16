@@ -1,5 +1,0 @@
-name = TieBaAds
-# Converted from rewrite/TieBaAds.conf by tools/convert_clients.py
-# DROPPED: 7 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = tieba.baidu.com, tiebac.baidu.com
-0, 0, ^https?://tieba(c)?\.baidu\.com/c/f/ad/getFeedAd, 2

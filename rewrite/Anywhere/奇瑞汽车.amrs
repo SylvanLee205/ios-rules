@@ -1,4 +1,0 @@
-name = 奇瑞汽车
-# Converted from rewrite/奇瑞汽车.snippet by tools/convert_clients.py
-hostname = mobile-consumer-sapp.chery.cn
-0, 0, ^https://mobile-consumer-sapp\.chery\.cn/web/position/getShowList\?displayPlatform=1&tabType=0&, 4, e30=

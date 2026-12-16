@@ -1,6 +1,0 @@
-name = lofter
-# Converted from rewrite/lofter.snippet by tools/convert_clients.py
-hostname = ad.lofter.com, images.pinduoduo.com, lofter.lf127.net
-0, 0, ^https?://ad\.lofter.com/v1\.1/yitou/madr, 2
-0, 0, ^https?://images\.pinduoduo\.com/marketing\_api, 2
-0, 0, ^https?://lofter\.lf127\.net/ad\-material, 2

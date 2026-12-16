@@ -1,4 +1,0 @@
-name = 秒拍
-# Converted from rewrite/秒拍.snippet by tools/convert_clients.py
-hostname = b-api.ins.miaopai.com
-0, 0, ^https?://b-api\.ins\.miaopai\.com/\d/ad/, 2

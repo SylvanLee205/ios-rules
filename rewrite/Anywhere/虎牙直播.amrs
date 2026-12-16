@@ -1,8 +1,0 @@
-name = 虎牙直播
-# Converted from rewrite/虎牙直播.snippet by tools/convert_clients.py
-# DROPPED: 7 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = business.msstatic.com, cdn.wup.huya.com, cdnfile1.msstatic.com, live-ads.huya.com
-0, 0, ^https?://cdn\.wup\.huya\.com/launch/queryHttpDns$, 2
-0, 0, ^https?://business\.msstatic\.com/advertiser/material, 2
-0, 0, ^https?://cdnfile1\.msstatic\.com/cdnfile/appad/, 3
-0, 0, ^https?://live-ads\.huya\.com/live/getAllEntrance.*$, 4, e30=

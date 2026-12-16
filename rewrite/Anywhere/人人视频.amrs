@@ -1,6 +1,0 @@
-name = 人人视频
-# Converted from rewrite/人人视频.snippet by tools/convert_clients.py
-# DROPPED: 16 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = api.rr.tv
-0, 0, ^https?://api\.rr\.tv/.*?Version, 2
-0, 0, https://api.rr.tv/storage/business/rootName/app/homePage\?dataType=JSON, 4, e30=

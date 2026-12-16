@@ -1,4 +1,0 @@
-name = 兴业证券
-# Converted from rewrite/兴业证券.snippet by tools/convert_clients.py
-hostname = static.xyzq.cn
-0, 0, ^https?://static.xyzq.cn/image/splash/opera3.*.jpg, 2

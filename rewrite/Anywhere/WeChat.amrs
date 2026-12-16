@@ -1,4 +1,0 @@
-name = WeChat
-# Converted from rewrite/WeChat.conf by tools/convert_clients.py
-hostname = mp.weixin.qq.com
-1, 4, ^https?://mp\.weixin\.qq\.com/mp/getappmsgad, advertisement, ddgksf2013

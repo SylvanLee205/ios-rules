@@ -1,4 +1,0 @@
-name = Vista看天下
-# Converted from rewrite/Vista看天下.snippet by tools/convert_clients.py
-hostname = open3.vistastory.com
-0, 0, ^https?://open3\.vistastory\.com/v\d/api/inde/loading_ad, 2

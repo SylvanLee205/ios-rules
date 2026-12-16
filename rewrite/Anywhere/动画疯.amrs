@@ -1,5 +1,0 @@
-name = 动画疯
-# Converted from rewrite/动画疯.snippet by tools/convert_clients.py
-# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = api.gamer.com.tw
-0, 0, ^https?://api\.gamer\.com\.tw/mobile_app/anime/v\d/anime_get_question\.php, 4, e30=

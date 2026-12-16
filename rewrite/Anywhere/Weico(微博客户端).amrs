@@ -1,4 +1,0 @@
-name = Weico(微博客户端)
-# Converted from rewrite/Weico(微博客户端).snippet by tools/convert_clients.py
-hostname = overseas.weico.cc
-0, 0, ^https?://overseas\.weico\.cc/portal\.php\?a=get_coopen_ads, 2

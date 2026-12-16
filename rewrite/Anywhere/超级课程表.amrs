@@ -1,5 +1,0 @@
-name = 超级课程表
-# Converted from rewrite/超级课程表.snippet by tools/convert_clients.py
-# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = 182.92.244.70
-0, 0, ^https?://182\.92\.244\.70/d/json, 4, e30=

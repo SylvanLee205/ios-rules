@@ -1,4 +1,0 @@
-name = 淘票票
-# Converted from rewrite/淘票票.snippet by tools/convert_clients.py
-hostname = acs.m.taobao.com
-0, 0, ^https?://acs\.m\.taobao\.com/gw/mtop\.film\.mtopadvertiseapi\.(queryadvertise|queryloadingbanner)/, 2

@@ -1,5 +1,0 @@
-name = 深圳通
-# Converted from rewrite/深圳通.snippet by tools/convert_clients.py
-# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = ecard.shenzhentong.com
-0, 0, ^https?://ecard\.shenzhentong\.com/wxweb/bwxppub2/QryAdvertList\.do, 2

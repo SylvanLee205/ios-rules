@@ -1,8 +1,0 @@
-name = 小芒
-# Converted from rewrite/小芒.snippet by tools/convert_clients.py
-# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = mgesq.api.mgtv.com
-0, 0, ^https://mgesq\.api\.mgtv\.com/v2/goods/guess_you_like, 4, e30=
-0, 0, https://mgesq.api.mgtv.com/v2/user/center/icon, 4, e30=
-0, 0, ^https://mgesq\.api\.mgtv\.com/search/goods/rank, 4, e30=
-0, 0, ^https://mgesq\.api\.mgtv\.com/user/center/config, 4, e30=

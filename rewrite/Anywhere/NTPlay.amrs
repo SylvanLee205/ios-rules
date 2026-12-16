@@ -1,4 +1,0 @@
-name = NTPlay
-# Converted from rewrite/NTPlay.snippet by tools/convert_clients.py
-hostname = blog.nilbt.com
-0, 0, ^https?://blog\.nilbt\.com/static/api/update, 2

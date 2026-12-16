@@ -1,4 +1,0 @@
-name = 小合拓展
-# Converted from rewrite/小合拓展.snippet by tools/convert_clients.py
-hostname = xhtz.oss-cn-guangzhou.aliyuncs.com
-0, 0, ^https?://xhtz.oss-cn-guangzhou\.aliyuncs\.com/home/member/.+\.png$, 2

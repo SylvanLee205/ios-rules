@@ -1,4 +1,0 @@
-name = 腾讯地图
-# Converted from rewrite/腾讯地图.snippet by tools/convert_clients.py
-hostname = 4gimg.map.qq.com
-0, 0, ^https?://4gimg\.map\.qq\.com/mwaSplash/, 2

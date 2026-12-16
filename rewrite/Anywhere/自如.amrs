@@ -1,5 +1,0 @@
-name = 自如
-# Converted from rewrite/自如.snippet by tools/convert_clients.py
-hostname = ztoread.ziroom.com
-0, 0, ^https?://ztoread\.ziroom\.com/foka-card-api/popup/v2/get, 4, e30=
-0, 0, ^https?://ztoread\.ziroom\.com/ymerApi/v\d/index/open, 4, e30=

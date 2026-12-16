@@ -1,5 +1,0 @@
-name = 联想
-# Converted from rewrite/联想.snippet by tools/convert_clients.py
-# DROPPED: 17 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = api.club.lenovo.cn
-0, 0, ^https?://api\.club\.lenovo\.cn/common/open_ad, 2

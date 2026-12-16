@@ -1,4 +1,0 @@
-name = 平安壹钱包
-# Converted from rewrite/平安壹钱包.snippet by tools/convert_clients.py
-hostname = mobile.1qianbao.com
-0, 0, ^https?://mobile\.1qianbao\.com/mtp-web/ui/op_common_query_business_yqb\.json, 2

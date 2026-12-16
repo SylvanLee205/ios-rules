@@ -1,4 +1,0 @@
-name = 旅法师营地
-# Converted from rewrite/旅法师营地.snippet by tools/convert_clients.py
-hostname = iyingdi.cn
-0, 0, ^https?://www\.iyingdi\.cn/ad, 2

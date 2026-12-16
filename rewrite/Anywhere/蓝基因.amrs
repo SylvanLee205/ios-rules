@@ -1,5 +1,0 @@
-name = 蓝基因
-# Converted from rewrite/蓝基因.snippet by tools/convert_clients.py
-# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = tk.lanjiyin.com.cn
-0, 0, ^https?://tk\.lanjiyin\.com\.cn/ad/getAdList, 2

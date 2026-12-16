@@ -1,4 +1,0 @@
-name = 妈妈网孕育
-# Converted from rewrite/妈妈网孕育.snippet by tools/convert_clients.py
-hostname = qimg.cdnmama.com
-0, 0, ^https?://qimg\.cdnmama\.com/rd, 4, e30=

@@ -1,8 +1,0 @@
-name = 大师兄
-# Converted from rewrite/大师兄.snippet by tools/convert_clients.py
-hostname = adservice.sigmob.cn, sdk.alibaba.com.ailbaba.me
-0, 0, ^https?://sdk\.alibaba\.com\.ailbaba\.me/xgapp\.php/v\d/version, 2
-0, 0, ^https?://sdk\.alibaba\.com\.ailbaba\.me/xgapp\.php/v\d/advert\?position=[^2]+, 2
-0, 0, ^https?://sdk\.alibaba\.com\.ailbaba\.me/xgapp\.php/v\d/top_notice\?, 2
-0, 0, ^https?://sdk\.alibaba\.com\.ailbaba\.me/(dsx|xgapp)\.php/v\d/(top_notice\?|version|advert\?position=[^2]+), 2
-1, 4, ^https?://adservice\.sigmob\.cn/extconfig, false, true

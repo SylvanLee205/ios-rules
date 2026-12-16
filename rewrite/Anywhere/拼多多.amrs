@@ -1,6 +1,0 @@
-name = 拼多多
-# Converted from rewrite/拼多多.snippet by tools/convert_clients.py
-hostname = api.pinduoduo.com, api.yangkeduo.com, mobile.yangkeduo.com
-0, 0, ^https?://api\.(pinduoduo|yangkeduo)\.com/api/cappuccino/splash, 2
-0, 0, ^https?://api\.pinduoduo\.com/api/aquarius/hungary/global/homepage\?, 4, e30=
-1, 4, ^https?://mobile\.yangkeduo\.com/proxy/api/api/express/post/waybill/red_packet/goods_list$, "list":\[.+\], "list":[]

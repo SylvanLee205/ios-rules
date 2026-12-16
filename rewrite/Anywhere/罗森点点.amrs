@@ -1,5 +1,0 @@
-name = 罗森点点
-# Converted from rewrite/罗森点点.snippet by tools/convert_clients.py
-# DROPPED: 2 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = lawsonapi.yorentown.com, plt.yorentown.com
-0, 0, ^https://plt\.yorentown\.com/pltapp/v1/banner, 4, e30=

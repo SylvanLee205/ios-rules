@@ -1,4 +1,0 @@
-name = 智行APP
-# Converted from rewrite/智行APP.snippet by tools/convert_clients.py
-hostname = m.ctrip.com
-0, 0, ^https?://m\.ctrip\.com/restapi/soa2/13916/scjson/tripAds, 4, e30=

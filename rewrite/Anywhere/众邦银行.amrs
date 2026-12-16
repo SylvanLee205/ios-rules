@@ -1,4 +1,0 @@
-name = 众邦银行
-# Converted from rewrite/众邦银行.snippet by tools/convert_clients.py
-hostname = direct.z-bank.com
-0, 0, ^https?://direct\.z-bank\.com/portal/AdvertImageDownLoad4Mobile\.do, 2

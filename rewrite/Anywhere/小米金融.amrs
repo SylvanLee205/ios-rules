@@ -1,5 +1,0 @@
-name = 小米金融
-# Converted from rewrite/小米金融.snippet by tools/convert_clients.py
-hostname = api.jr.mi.com
-0, 0, ^https?://api\.jr\.mi\.com/v\d/adv/, 2
-0, 0, ^https?://api\.jr\.mi\.com/jr/api/playScreen, 2

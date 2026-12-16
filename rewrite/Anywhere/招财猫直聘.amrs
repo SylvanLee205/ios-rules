@@ -1,4 +1,0 @@
-name = 招财猫直聘
-# Converted from rewrite/招财猫直聘.snippet by tools/convert_clients.py
-hostname = beehiveapi.58.com
-0, 0, ^https?://beehiveapi\.58\.com/adplace/zcm, 4, e30=

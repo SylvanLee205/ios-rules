@@ -1,6 +1,0 @@
-name = 奈菲影视
-# Converted from rewrite/奈菲影视.snippet by tools/convert_clients.py
-hostname = nfmovies.com
-0, 0, ^https?://www\.nfmovies\.com/pic/tu/, 3
-0, 0, ^https?://www\.nfmovies\.com/templets/default/images/logos, 3
-0, 0, ^https?://www\.nfmovies\.com/uploads/images/play\.jpg, 3

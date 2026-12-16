@@ -1,4 +1,0 @@
-name = 来电
-# Converted from rewrite/来电.snippet by tools/convert_clients.py
-hostname = mobile-api.imlaidian.com
-0, 0, ^https?://mobile-api\.imlaidian\.com/api/args, 4, e30=

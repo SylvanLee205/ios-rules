@@ -1,5 +1,0 @@
-name = WPS
-# Converted from rewrite/WPS.snippet by tools/convert_clients.py
-hostname = ios.wps.cn, mobile-pic.cache.iciba.com
-0, 0, ^https?://ios\.wps\.cn/ad-statistics-service, 2
-0, 0, ^https?://mobile-pic\.cache\.iciba\.com/feeds_ad/, 2

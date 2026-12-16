@@ -1,5 +1,0 @@
-name = 网易蜗牛读书
-# Converted from rewrite/网易蜗牛读书.snippet by tools/convert_clients.py
-hostname = easyreadfs.nosdn.127.net, p.du.163.com
-0, 0, ^https?://easyreadfs\.nosdn\.127\.net/ad-material/, 2
-0, 0, ^https?://p\.du\.163\.com/ad/, 2

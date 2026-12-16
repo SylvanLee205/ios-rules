@@ -1,6 +1,0 @@
-name = 叮嗒出行
-# Converted from rewrite/叮嗒出行.snippet by tools/convert_clients.py
-# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = img.admobile.top, webcdn.m.qq.com
-0, 0, ^https?://img\.admobile\.top/admobile-adRequest/.*.(jpg|png), 2
-0, 0, ^https?://webcdn\.m\.qq\.com/qiantu/upload/202[0-9]{5}/.*.(jpg|png), 2

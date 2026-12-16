@@ -1,4 +1,0 @@
-name = 开源中国
-# Converted from rewrite/开源中国.snippet by tools/convert_clients.py
-hostname = oschina.net
-0, 0, ^https?://www\.oschina\.net/action/apiv2/get_launcher, 3

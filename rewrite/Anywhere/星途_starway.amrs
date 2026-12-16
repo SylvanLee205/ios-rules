@@ -1,5 +1,0 @@
-name = 星途_starway
-# Converted from rewrite/星途_starway.snippet by tools/convert_clients.py
-hostname = app.chinahxzq.com.cn
-0, 0, ^https?://app\.chinahxzq\.com\.cn:9302/starway-api/ad, 4, e30=
-0, 0, ^https?://app\.chinahxzq\.com\.cn/starway/adShow, 4, e30=

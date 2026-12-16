@@ -1,4 +1,0 @@
-name = 友邦
-# Converted from rewrite/友邦.snippet by tools/convert_clients.py
-hostname = e-static.aia.com.cn
-0, 0, ^https?://e-static\.aia\.com\.cn/kyh/resourcefolder/ads, 4, e30=

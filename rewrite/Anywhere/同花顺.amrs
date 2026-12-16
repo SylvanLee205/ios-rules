@@ -1,7 +1,0 @@
-name = 同花顺
-# Converted from rewrite/同花顺.snippet by tools/convert_clients.py
-# DROPPED: 3 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = adm.10jqka.com.cn, iphone.ac.qq.com, stat.10jqka.com.cn
-0, 0, ^https?://adm\.10jqka\.com\.cn/interface/ad/recommend, 2
-0, 0, ^https?://iphone\.ac\.qq\.com/.*/Support/(getSystemConf|bootScreen), 2
-0, 0, ^https?://stat\.10jqka\.com\.cn/q\?ld=mobile&id=ad, 4, e30=

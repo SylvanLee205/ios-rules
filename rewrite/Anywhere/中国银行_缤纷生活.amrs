@@ -1,4 +1,0 @@
-name = 中国银行_缤纷生活
-# Converted from rewrite/中国银行_缤纷生活.snippet by tools/convert_clients.py
-hostname = mlife.jf365.boc.cn
-0, 0, ^https?://mlife\.jf365\.boc\.cn/AppPrj/FirstPic\.do\?txnId=2PIC000001, 2

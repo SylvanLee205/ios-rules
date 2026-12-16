@@ -1,4 +1,0 @@
-name = 新浪新闻
-# Converted from rewrite/新浪新闻.snippet by tools/convert_clients.py
-hostname = edit.sinaapp.com
-0, 0, ^https?://edit\.sinaapp\.com/ua\?t=adv, 2

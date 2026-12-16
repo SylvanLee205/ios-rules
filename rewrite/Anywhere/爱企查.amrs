@@ -1,4 +1,0 @@
-name = 爱企查
-# Converted from rewrite/爱企查.snippet by tools/convert_clients.py
-hostname = b2baifanfan.baidu.com
-0, 0, ^https?://b2baifanfan\.baidu\.com/crm/web/b2b/im/common/getConfigByDeviceNum, 2

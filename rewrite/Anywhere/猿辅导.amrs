@@ -1,4 +1,0 @@
-name = 猿辅导
-# Converted from rewrite/猿辅导.snippet by tools/convert_clients.py
-hostname = xyst.yuanfudao.com
-0, 0, ^https?://xyst\.yuanfudao\.com/iphone/splashesV\d, 2

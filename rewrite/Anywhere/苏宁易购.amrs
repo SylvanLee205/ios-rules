@@ -1,7 +1,0 @@
-name = 苏宁易购
-# Converted from rewrite/苏宁易购.snippet by tools/convert_clients.py
-# DROPPED: 5 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = image.suning.cn, luckman.suning.com, mpcs.suning.com
-0, 0, ^https?://mpcs\.suning\.com/mpcs/dm/getDmInfo, 2
-0, 0, ^https?://image\.suning\.cn/uimg/ma/ad/, 2
-0, 0, ^https?://luckman\.suning\.com/luck-web/policy/v\d/msf/index\.do, 2

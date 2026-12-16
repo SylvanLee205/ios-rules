@@ -1,8 +1,0 @@
-name = 笑容加
-# Converted from rewrite/笑容加.snippet by tools/convert_clients.py
-# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = myusmile.online, wemallh5.usmile.com
-0, 0, ^https?://myusmile\.online/user/version/requestAppUpdate, 4, e30=
-0, 0, ^https?://myusmile\.online/user/version/requestFirmwareUpdate/, 2
-0, 0, ^https?://wemallh5\.usmile\.com/api/sp-portal/store/usmile/activity/dayCheck\?pop, 4, e30=
-0, 0, ^https?://www\.myusmile\.online/user/userTagRecord/popup, 2

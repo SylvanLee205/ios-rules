@@ -1,6 +1,0 @@
-name = 农业银行
-# Converted from rewrite/农业银行.snippet by tools/convert_clients.py
-hostname = enjoy.cdn-static.abchina.com, firefly.abchina.com.cn, midc.cdn-static.abchina.com.cn
-0, 0, ^https?://midc\.cdn-static\.abchina\.com\.cn/distributecenterimg/file/download/(ed64|74b5), 2
-0, 0, ^https?://enjoy\.cdn-static\.abchina\.com/yx-engine-web/file/download/(?!7dc2|fe96|cea3|06a8|1b11|d57b|6918|61db|2d58|aa23|), 2
-0, 0, ^https?://firefly\.abchina\.com\.cn/firefly-collection/Collect, 2

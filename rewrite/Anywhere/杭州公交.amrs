@@ -1,4 +1,0 @@
-name = 杭州公交
-# Converted from rewrite/杭州公交.snippet by tools/convert_clients.py
-hostname = m.ibuscloud.com
-0, 0, ^https?://m\.ibuscloud\.com/v\d/app/getStartPage, 2

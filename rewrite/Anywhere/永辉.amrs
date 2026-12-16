@@ -1,4 +1,0 @@
-name = 永辉
-# Converted from rewrite/永辉.snippet by tools/convert_clients.py
-hostname = api.yonghuivip.com
-0, 0, ^https?://api\.yonghuivip\.com/web/shensuan/ad/getAd, 2

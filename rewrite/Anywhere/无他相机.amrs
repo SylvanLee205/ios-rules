@@ -1,5 +1,0 @@
-name = 无他相机
-# Converted from rewrite/无他相机.snippet by tools/convert_clients.py
-hostname = api-release.wuta-cam.com, res-release.wuta-cam.com
-0, 0, ^https?://api-release\.wuta-cam\.com/ad_tree, 2
-0, 0, ^https?://res-release\.wuta-cam\.com/json/ads_component_cache\.json, 2

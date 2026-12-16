@@ -1,4 +1,0 @@
-name = 樊登读书
-# Converted from rewrite/樊登读书.snippet by tools/convert_clients.py
-hostname = gateway-api.dushu365.com
-0, 0, ^https?://gateway-api\.dushu365\.com/chief-orch/config/config/v100/appConfig, 2

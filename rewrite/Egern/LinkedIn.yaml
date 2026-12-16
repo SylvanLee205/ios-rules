@@ -1,6 +1,0 @@
-name: "LinkedIn"
-description: "Converted from rewrite/LinkedIn.snippet"
-rules:
-  - domain_suffix:
-      match: "ads.linkedin.com"
-      policy: REJECT

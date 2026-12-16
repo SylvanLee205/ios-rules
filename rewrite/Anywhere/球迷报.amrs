@@ -1,5 +1,0 @@
-name = 球迷报
-# Converted from rewrite/球迷报.snippet by tools/convert_clients.py
-hostname = a.qiumibao.com
-0, 0, ^https?://a\.qiumibao\.com/activities/config\.php, 2
-0, 0, ^https?://a\.qiumibao\.com/ios/config/\?version_code=, 2

@@ -1,5 +1,0 @@
-name = 百度翻译
-# Converted from rewrite/百度翻译.snippet by tools/convert_clients.py
-hostname = mime.baidu.com
-0, 0, ^https?://mime\.baidu\.com/v\d/IosStart/getStartInfo, 2
-0, 0, ^https?://mime\.baidu\.com/v\d/activity/advertisement, 2

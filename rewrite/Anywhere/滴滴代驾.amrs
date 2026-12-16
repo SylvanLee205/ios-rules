@@ -1,5 +1,0 @@
-name = 滴滴代驾
-# Converted from rewrite/滴滴代驾.snippet by tools/convert_clients.py
-hostname = as.xiaojukeji.com, daijia.kuaidadi.com
-0, 0, ^https?://as\.xiaojukeji\.com/ep/as/conf\?ns=daijia-front&name=, 4, e30=
-0, 0, ^https?://daijia\.kuaidadi\.com/gateway\?api=prado\.cms\.delivery\.batch&apiVe, 4, e30=

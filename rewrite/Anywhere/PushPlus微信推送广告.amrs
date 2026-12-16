@@ -1,4 +1,0 @@
-name = PushPlus微信推送广告
-# Converted from rewrite/PushPlus微信推送广告.snippet by tools/convert_clients.py
-hostname = pushplus.plus
-1, 4, ^https?://www\.pushplus\.plus.*, (<head>), $1<style type="text/css">  div.container.py-3.text-center {display: none! important} </style />

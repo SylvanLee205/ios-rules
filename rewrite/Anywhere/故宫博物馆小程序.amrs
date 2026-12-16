@@ -1,4 +1,0 @@
-name = 故宫博物馆小程序
-# Converted from rewrite/故宫博物馆小程序.snippet by tools/convert_clients.py
-hostname = gugongmini.dpm.org.cn
-0, 0, ^https?://gugongmini\.dpm\.org\.cn/gugong_applet/open-screen, 4, e30=

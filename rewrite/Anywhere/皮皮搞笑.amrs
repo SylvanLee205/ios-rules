@@ -1,4 +1,0 @@
-name = 皮皮搞笑
-# Converted from rewrite/皮皮搞笑.snippet by tools/convert_clients.py
-hostname = adapi.izuiyou.com
-0, 0, ^https?://adapi\.izuiyou\.com/ad/fetch_api_ads\?, 4, e30=

@@ -1,4 +1,0 @@
-name = 云麦
-# Converted from rewrite/云麦.snippet by tools/convert_clients.py
-hostname = restapi.iyunmai.com
-0, 0, ^https?://restapi\.iyunmai\.com/api/ios/ad/, 2

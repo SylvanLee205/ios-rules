@@ -1,5 +1,0 @@
-name = 澎湃新闻
-# Converted from rewrite/澎湃新闻.snippet by tools/convert_clients.py
-# DROPPED: 5 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = adpai.thepaper.cn
-0, 0, ^https?://adpai\.thepaper\.cn/.+&ad=, 2

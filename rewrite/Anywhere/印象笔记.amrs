@@ -1,4 +1,0 @@
-name = 印象笔记
-# Converted from rewrite/印象笔记.snippet by tools/convert_clients.py
-hostname = app.yinxiang.com
-0, 0, ^https?://app\.yinxiang\.com/ads/, 2

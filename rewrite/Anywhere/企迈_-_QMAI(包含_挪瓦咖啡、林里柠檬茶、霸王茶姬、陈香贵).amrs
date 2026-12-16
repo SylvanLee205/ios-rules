@@ -1,5 +1,0 @@
-name = 企迈_-_QMAI(包含_挪瓦咖啡、林里柠檬茶、霸王茶姬、陈香贵)
-# Converted from rewrite/企迈_-_QMAI(包含_挪瓦咖啡、林里柠檬茶、霸王茶姬、陈香贵).snippet by tools/convert_clients.py
-# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = miniapp.qmai.cn, qmai.cn
-0, 0, ^https?://(?>webapi|miniapp)\.qmai\.cn/web/cmk-center/marketing/canvas/advert, 2

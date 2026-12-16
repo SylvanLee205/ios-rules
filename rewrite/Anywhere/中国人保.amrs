@@ -1,7 +1,0 @@
-name = 中国人保
-# Converted from rewrite/中国人保.snippet by tools/convert_clients.py
-# DROPPED: 2 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = zgrb.epicc.com.cn
-0, 0, ^https?://zgrb\.epicc\.com\.cn/G-HAPP/h/headlines/queryHeadlines, 2
-0, 0, ^https?://zgrb\.epicc\.com\.cn/G-HAPP/a/update/startupPage/v, 4, e30=
-0, 0, ^https?://zgrb\.epicc\.com\.cn/G-HAPP/a/config/guessYouLike/v, 4, e30=

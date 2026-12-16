@@ -1,8 +1,0 @@
-name = 富途牛牛
-# Converted from rewrite/富途牛牛.snippet by tools/convert_clients.py
-hostname = api.futunn.com, apid.futunn.com
-0, 0, ^https?://api\.futunn\.com/v2/optimus/my-homepage-config, 4, e30=
-0, 0, ^https?://api\.futunn\.com/v2/config/promote-config, 4, e30=
-0, 0, ^https?://api\d\.futunn\.com/ad/, 2
-0, 0, ^https?://api\.futunn\.com/v\d/ad/, 2
-0, 0, ^https?://api\.futunn\.com/treasure-chest/box-data, 2

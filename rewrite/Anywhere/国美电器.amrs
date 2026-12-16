@@ -1,6 +1,0 @@
-name = 国美电器
-# Converted from rewrite/国美电器.snippet by tools/convert_clients.py
-# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = prom.mobile.gome.com.cn
-0, 0, ^https?://prom\.mobile\.gome\.com\.cn/mobile/promotion/promscms/\w+\.jsp, 2
-0, 0, ^https?://prom\.mobile\.gome\.com\.cn/mobile/promotion/promscms/sale\w+\.jsp, 2

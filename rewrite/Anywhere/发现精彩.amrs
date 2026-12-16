@@ -1,5 +1,0 @@
-name = 发现精彩
-# Converted from rewrite/发现精彩.snippet by tools/convert_clients.py
-hostname = static.95508.com
-0, 0, ^https?://static\.95508\.com/mmg/images/ads/.+/(.+1125?.+2436|.+%.+%|.+_.+_), 4, e30=
-0, 0, ^https?://static\.95508\.com/mmg/ciop/sysabbr/cmep/images/(apppopupads|popupads), 4, e30=

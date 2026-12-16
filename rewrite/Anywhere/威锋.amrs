@@ -1,4 +1,0 @@
-name = 威锋
-# Converted from rewrite/威锋.snippet by tools/convert_clients.py
-hostname = api.wfdata.club
-0, 0, ^https?://api\.wfdata\.club/v\d/yesfeng/(infoCenterAd|yesList), 2

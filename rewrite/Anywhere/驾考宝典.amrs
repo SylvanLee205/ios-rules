@@ -1,6 +1,0 @@
-name = 驾考宝典
-# Converted from rewrite/驾考宝典.snippet by tools/convert_clients.py
-hostname = 789.kakamobi.cn, kakamobi.cn, smart.789.image.mucang.cn
-0, 0, ^https?://\w+\.kakamobi\.cn/api/open/v\d/advert-sdk/, 2
-0, 0, ^https?://789\.kakamobi\.cn/.+adver, 3
-0, 0, ^https?://smart\.789\.image\.mucang\.cn/advert, 3

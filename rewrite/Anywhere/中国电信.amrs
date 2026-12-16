@@ -1,6 +1,0 @@
-name = 中国电信
-# Converted from rewrite/中国电信.snippet by tools/convert_clients.py
-# DROPPED: 6 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = cloud.189.cn, zt-app.go189.cn
-0, 0, ^https?://cloud\.189\.cn/include/splash/, 2
-0, 0, ^https?://zt-app\.go189\.cn/zt-app/welcome/.*?Animation, 3

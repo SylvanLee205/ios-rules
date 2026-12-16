@@ -1,5 +1,0 @@
-name = 云宝宝大数据
-# Converted from rewrite/云宝宝大数据.snippet by tools/convert_clients.py
-hostname = nnapp.cloudbae.cn
-0, 0, ^https?://nnapp\.cloudbae\.cn:\d+/mc/api/advert/, 2
-0, 0, ^https?://nnapp\.cloudbae\.cn/mc/api/advert/, 2

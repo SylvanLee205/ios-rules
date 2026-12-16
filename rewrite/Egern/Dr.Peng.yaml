@@ -1,6 +1,0 @@
-name: "Dr.Peng"
-description: "Converted from rewrite/Dr.Peng.snippet"
-rules:
-  - ip_cidr:
-      match: "211.161.101.110/32"
-      policy: REJECT

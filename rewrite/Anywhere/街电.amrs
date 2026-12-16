@@ -1,4 +1,0 @@
-name = 街电
-# Converted from rewrite/街电.snippet by tools/convert_clients.py
-hostname = s.jiediankeji.com
-0, 0, ^https?://s\.jiediankeji\.com/adv, 4, e30=

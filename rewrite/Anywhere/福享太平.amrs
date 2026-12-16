@@ -1,4 +1,0 @@
-name = 福享太平
-# Converted from rewrite/福享太平.snippet by tools/convert_clients.py
-hostname = ecloud.tppension.cntaiping.com
-0, 0, ^https://ecloud\.tppension\.cntaiping\.com/fxtpplatform/common/anonymous/common/page/queryStartPageNew\?language=zh-CN, 4, e30=

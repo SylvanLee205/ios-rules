@@ -1,4 +1,0 @@
-name = 天山云TV
-# Converted from rewrite/天山云TV.snippet by tools/convert_clients.py
-hostname = tsytv.com.cn
-0, 0, ^https?://www\.tsytv\.com\.cn/api/app/ios/ads, 3

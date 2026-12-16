@@ -1,5 +1,0 @@
-name = 曹操专车
-# Converted from rewrite/曹操专车.snippet by tools/convert_clients.py
-hostname = cap.caocaokeji.cn, ptmpcap.caocaokeji.cn
-0, 0, ^https?://ptmpcap\.caocaokeji\.cn/advert-bss/, 3
-0, 0, ^https?://cap\.caocaokeji\.cn/advert-bss/, 2

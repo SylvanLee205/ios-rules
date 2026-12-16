@@ -1,5 +1,0 @@
-name = Oray
-# Converted from rewrite/Oray.snippet by tools/convert_clients.py
-hostname = slapi.oray.net
-0, 0, ^https?://slapi\.oray\.net/client/ad, 2
-0, 0, ^https?://slapi\.oray\.net/adver, 2

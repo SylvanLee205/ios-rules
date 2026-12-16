@@ -1,4 +1,0 @@
-name = 腾讯乘车码
-# Converted from rewrite/腾讯乘车码.snippet by tools/convert_clients.py
-hostname = ccmsupport-sz.tenpay.com
-0, 0, ^https?://ccmsupport-sz\.tenpay\.com/cgi-bin/common/ccm_page_element.cgi, 2

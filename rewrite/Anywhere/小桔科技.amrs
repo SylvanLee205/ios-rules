@@ -1,6 +1,0 @@
-name = 小桔科技
-# Converted from rewrite/小桔科技.snippet by tools/convert_clients.py
-hostname = ct.xiaojukeji.com, res.xiaojukeji.com
-0, 0, ^https?://ct\.xiaojukeji\.com/agent/v3/feeds, 2
-0, 0, ^https?://res\.xiaojukeji\.com/resapi/activity/get(Ruled|Preload|PasMultiNotices), 2
-0, 0, ^https?://res\.xiaojukeji\.com/resapi/activity/mget, 2

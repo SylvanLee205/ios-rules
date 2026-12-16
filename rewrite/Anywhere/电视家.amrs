@@ -1,5 +1,0 @@
-name = 电视家
-# Converted from rewrite/电视家.snippet by tools/convert_clients.py
-hostname = api.gaoqingdianshi.com, cdn.dianshihome.com
-0, 0, ^https?://api\.gaoqingdianshi\.com/api/v\d/ad/, 2
-0, 0, ^https?://cdn\.dianshihome\.com/static/ad/, 2

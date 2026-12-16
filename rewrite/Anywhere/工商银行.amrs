@@ -1,4 +1,0 @@
-name = 工商银行
-# Converted from rewrite/工商银行.snippet by tools/convert_clients.py
-hostname = v.icbc.com.cn
-0, 0, ^https?://v\.icbc\.com\.cn/userfiles/Resources/WAP/advertisement/, 2

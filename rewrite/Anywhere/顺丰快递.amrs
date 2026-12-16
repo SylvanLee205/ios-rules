@@ -1,7 +1,0 @@
-name = 顺丰快递
-# Converted from rewrite/顺丰快递.snippet by tools/convert_clients.py
-hostname = ccsp-egmas.sf-express.com, ucmp.sf-express.com
-0, 0, ^https?://ucmp\.sf-express\.com/proxy/esgcempcore/memberGoods/pointMallService/goodsList, 4, e30=
-0, 0, ^https?://ccsp-egmas\.sf-express\.com/cx-app-video/video/app/video/labelClusterList, 4, e30=
-0, 0, ^https?://ccsp-egmas\.sf-express\.com/cx-app-base/base/app/ad/queryInfoFlow, 4, e30=
-0, 0, ^https?://ccsp-egmas\.sf-express\.com/cx-app-base/base/app/bms/queryRecommend, 4, e30=

@@ -1,4 +1,0 @@
-name = TT语音
-# Converted from rewrite/TT语音.snippet by tools/convert_clients.py
-hostname = ga-album-cdnqn.52tt.com
-0, 0, ^https?://ga-album-cdnqn\.52tt\.com/prod-yunying/.+.jpg, 4, e30=

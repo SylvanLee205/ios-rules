@@ -1,4 +1,0 @@
-name = 广州农商银行
-# Converted from rewrite/广州农商银行.snippet by tools/convert_clients.py
-hostname = mbank.grcbank.com
-0, 0, ^https?://mbank\.grcbank\.com/ydyh/resources/startpage/.*.(jpg|png), 2

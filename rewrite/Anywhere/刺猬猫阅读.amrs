@@ -1,4 +1,0 @@
-name = 刺猬猫阅读
-# Converted from rewrite/刺猬猫阅读.snippet by tools/convert_clients.py
-hostname = app.hbooker.com
-0, 0, ^https?://app\.hbooker\.com/setting/get_startpage_url_list, 2

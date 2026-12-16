@@ -1,4 +1,0 @@
-name = 界面新闻
-# Converted from rewrite/界面新闻.snippet by tools/convert_clients.py
-hostname = img.jiemian.com
-0, 0, ^https?://img\.jiemian\.com/ads/, 2

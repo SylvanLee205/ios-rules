@@ -1,5 +1,0 @@
-name = 小熊拦截
-# Converted from rewrite/小熊拦截.snippet by tools/convert_clients.py
-hostname = spamblocker-api.zeekstudio.com
-0, 0, ^https://spamblocker-api\.zeekstudio\.com/profile, 4, e30=
-0, 0, ^https://spamblocker-api\.zeekstudio\.com/checkVersion, 4, e30=

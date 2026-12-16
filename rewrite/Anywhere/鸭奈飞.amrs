@@ -1,4 +1,0 @@
-name = 鸭奈飞
-# Converted from rewrite/鸭奈飞.snippet by tools/convert_clients.py
-hostname = pipi.4kya.com
-0, 0, ^https?://pipi\.4kya\.com//xgapp\.php/v3/advert\.position=[^2]+, 2

@@ -1,8 +1,0 @@
-name = Google
-# Converted from rewrite/Google.snippet by tools/convert_clients.py
-# DROPPED: 51 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = googleapis.com, pagead2.googlesyndication.com
-0, 0, ^https?://.+\.googleapis.com/.+ad_break, 3
-0, 0, ^https?://.+\.googleapis.com/.+log_event, 3
-0, 0, ^https?://.+\.googleapis.com/adsmeasurement, 3
-0, 0, ^https?://pagead2\.googlesyndication\.com/pagead/, 3

@@ -1,8 +1,0 @@
-name = 盯盯拍
-# Converted from rewrite/盯盯拍.snippet by tools/convert_clients.py
-hostname = apphw.ddpai.com, com.cn, ddpai.com, init.sms.mob.com, pglstatp-toutiao.com
-0, 0, ^https?://.*\.pglstatp-toutiao\.com/.*ad.*, 2
-0, 0, ^https?://api\.htp\.ad-scope\.com\.cn.*, 2
-0, 0, ^https?://appgw\.ddpai\.com.*/ad/list.*, 2
-0, 0, ^https?://init\.sms\.mob\.com/.*sdk/init.*, 2
-0, 0, ^https?://apphw\.ddpai\.com:\d+/onroad/api/v\d/\w+/list, 4, e30=

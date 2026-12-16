@@ -1,4 +1,0 @@
-name = 嗨学
-# Converted from rewrite/嗨学.snippet by tools/convert_clients.py
-hostname = haixue.com
-0, 0, ^https://www\.haixue\.com/advert/app/adInfo/v1/queryAdByPositionCode, 4, e30=

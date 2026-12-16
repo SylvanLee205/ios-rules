@@ -1,4 +1,0 @@
-name = 正气助手
-# Converted from rewrite/正气助手.snippet by tools/convert_clients.py
-hostname = apio.zhengqi100.com
-0, 0, ^https?://apio\.zhengqi100\.com/forum/thread/listsHome, 4, e30=

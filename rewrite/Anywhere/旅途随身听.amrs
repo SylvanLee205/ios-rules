@@ -1,5 +1,0 @@
-name = 旅途随身听
-# Converted from rewrite/旅途随身听.snippet by tools/convert_clients.py
-# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = 1314zhilv.com
-0, 0, ^https?://www\.1314zhilv\.com/ltsstnew/(guideScenic/getRecentlyUpdatedScenic|city/getWeatherByCityName), 4, e30=

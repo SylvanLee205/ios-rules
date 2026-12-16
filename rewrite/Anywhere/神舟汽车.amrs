@@ -1,4 +1,0 @@
-name = 神舟汽车
-# Converted from rewrite/神舟汽车.snippet by tools/convert_clients.py
-hostname = img01.10101111cdn.com
-0, 0, ^https?://img01\.10101111cdn\.com/adpos/share/, 3

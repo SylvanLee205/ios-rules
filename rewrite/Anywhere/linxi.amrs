@@ -1,4 +1,0 @@
-name = linxi
-# Converted from rewrite/linxi.snippet by tools/convert_clients.py
-hostname = api.internetofcity.cn
-0, 0, ^https?://api\.internetofcity\.cn/api/resource/anon/popups/(getSplashList|getList), 2

@@ -1,6 +1,0 @@
-name = 腾讯新闻
-# Converted from rewrite/腾讯新闻.snippet by tools/convert_clients.py
-# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = news.ssp.qq.com, r.inews.qq.com
-0, 0, ^https?://r\.inews\.qq\.com/(adsBlacklist|getFullScreenPic|getQQNewsRemoteConfig), 2
-0, 0, ^https?://r\.inews\.qq\.com/(getBannerAds|getNewsRemoteConfig|getSplash|searchHotCatList|upLoadLoc), 2

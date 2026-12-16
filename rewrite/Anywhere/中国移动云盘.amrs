@@ -1,8 +1,0 @@
-name = 中国移动云盘
-# Converted from rewrite/中国移动云盘.snippet by tools/convert_clients.py
-hostname = ad.mcloud.139.com, mcmm.caiyun.feixin.10086.cn, middle.yun.139.com, mrp.mcloud.139.com
-0, 0, ^https?://mcmm\.caiyun\.feixin\.10086\.cn:80/mcmm/api/IAdvert, 2
-0, 0, ^https?://mcmm\.caiyun\.feixin\.10086\.cn:80/mcmm/api/v\d/getAdverts, 2
-0, 0, ^https?://middle\.yun\.139\.com/openapi/cardConfig/queryCardInfoV3, 2
-0, 0, ^https?://ad\.mcloud\.139\.com/advertapi/adv-filter/adv-filter/AdInfoFilter/getAdInfos, 4, e30=
-0, 0, ^https?://mrp\.mcloud\.139\.com/mc/mc-client-service/openapi/letter/query, 4, e30=

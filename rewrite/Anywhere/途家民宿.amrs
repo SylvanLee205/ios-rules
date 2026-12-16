@@ -1,6 +1,0 @@
-name = 途家民宿
-# Converted from rewrite/途家民宿.snippet by tools/convert_clients.py
-hostname = client.tujia.com
-0, 0, ^https?://client\.tujia\.com/bnbapp-node, 4, e30=
-1, 4, ^https?://client\.tujia\.com/bnbapp-node/app/portal/getportalconfig/bnb/v2, """banners"":\[.+\],", """banners"":[],"
-0, 0, ^https?://client\.tujia\.com/bnbapp-node/app/(promotion/popup/getpopupups/bnb|portal/getStartPictureAdvertising), 2

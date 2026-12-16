@@ -1,4 +1,0 @@
-name = 少数派
-# Converted from rewrite/少数派.snippet by tools/convert_clients.py
-hostname = ios.sspai.com
-0, 0, https://ios.sspai.com/api/v3/recommend/page/get\?ad.*ios_home_modal, 2

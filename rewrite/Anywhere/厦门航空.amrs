@@ -1,4 +1,0 @@
-name = 厦门航空
-# Converted from rewrite/厦门航空.snippet by tools/convert_clients.py
-hostname = mobileapi.xiamenair.com
-0, 0, ^https://mobileapi\.xiamenair\.com/mobile-starter, 2

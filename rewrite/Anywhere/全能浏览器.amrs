@@ -1,4 +1,0 @@
-name = 全能浏览器
-# Converted from rewrite/全能浏览器.snippet by tools/convert_clients.py
-hostname = mi.gdt.qq.com
-0, 0, ^https?://mi\.gdt\.qq\.com/gdt_mview\.fcg\?posid=, 4, e30=

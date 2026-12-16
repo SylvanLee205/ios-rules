@@ -1,3 +1,0 @@
-name = 淘淘搜
-# Converted from rewrite/淘淘搜.snippet by tools/convert_clients.py
-# DROPPED: 4 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere

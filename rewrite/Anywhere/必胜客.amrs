@@ -1,5 +1,0 @@
-name = 必胜客
-# Converted from rewrite/必胜客.snippet by tools/convert_clients.py
-hostname = res.pizzahut.com.cn
-0, 0, ^https?://res\.pizzahut\.com\.cn/CRM/phad/member/app/member, 2
-0, 0, ^https?://res\.pizzahut\.com\.cn/CRM/phad/apphome/apphome, 2

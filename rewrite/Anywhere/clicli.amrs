@@ -1,4 +1,0 @@
-name = clicli
-# Converted from rewrite/clicli.snippet by tools/convert_clients.py
-hostname = js-ad.ayximgs.com.ad-universe-cdn.hzhcbkj.cn
-0, 0, ^https?://js-ad\.ayximgs\.com\.ad-universe-cdn\.hzhcbkj\.cn/xgapp\.php/v2/top_notice, 2

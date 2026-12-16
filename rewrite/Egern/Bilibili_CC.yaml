@@ -1,8 +1,0 @@
-name: "Bilibili_CC"
-description: "Converted from rewrite/Bilibili_CC.conf"
-# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
-mitm:
-  hostnames:
-    - "aisubtitle.hdslb.com"
-    - "hdslb.com"
-    - "i0.hdslb.com"

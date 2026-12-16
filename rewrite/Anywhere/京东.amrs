@@ -1,5 +1,0 @@
-name = 京东
-# Converted from rewrite/京东.snippet by tools/convert_clients.py
-# DROPPED: 17 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = api.m.jd.com
-0, 0, ^https?://api\.m\.jd\.com/client\.action\?functionId=getWidgetV1052, 2

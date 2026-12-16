@@ -1,6 +1,0 @@
-name = 快手
-# Converted from rewrite/快手.snippet by tools/convert_clients.py
-# DROPPED: 9 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = apissl.gifshow.com, apissl.ksapisrv.com, az2-api-idc.gifshow.com, az2-api-idc.ksapisrv.com, az2-api-js.gifshow.com, az2-api-js.ksapisrv.com, az2-api.gifshow.com, az2-api.ksapisrv.com, az2-live.ksapisrv.com, az4-api-idc.ksapisrv.com, az4-api.ksapisrv.com
-0, 0, ^https://az2-api\.ksapisrv\.com/rest/n/taskCenter/task/report\?, 4, e30=
-0, 0, ^https://az2-api\.ksapisrv\.com/rest/n/ad/, 4, e30=

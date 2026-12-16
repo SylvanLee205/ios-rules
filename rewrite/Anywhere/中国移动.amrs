@@ -1,7 +1,0 @@
-name = 中国移动
-# Converted from rewrite/中国移动.snippet by tools/convert_clients.py
-# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = app.10086.cn, client.app.coc.10086.cn
-0, 0, ^https?://client\.app\.coc\.10086\.cn/biz-orange/DN/init/startInit, 2
-0, 0, ^https?://client\.app\.coc\.10086\.cn/biz-orange/DN/explorePage/getAdverList, 2
-0, 0, ^https?://(client\.app\.coc|app)\.10086\.cn/biz-orange/DN/emotionMarket, 2

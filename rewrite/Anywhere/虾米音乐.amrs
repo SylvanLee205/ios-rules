@@ -1,4 +1,0 @@
-name = 虾米音乐
-# Converted from rewrite/虾米音乐.snippet by tools/convert_clients.py
-hostname = acs.m.taobao.com
-0, 0, ^https?://acs\.m\.taobao\.com/gw/mtop\.alimusic\.common\.mobileservice\.startinit/, 2

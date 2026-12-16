@@ -1,4 +1,0 @@
-name = 爱思助手
-# Converted from rewrite/爱思助手.snippet by tools/convert_clients.py
-hostname = list-app-m.i4.cn
-0, 0, ^https?://list-app-m\.i4\.cn/(adclickcb|getHotSearchList|getopfstadinfo)\.xhtml, 2

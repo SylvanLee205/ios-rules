@@ -1,6 +1,0 @@
-name: "365日历"
-description: "Converted from rewrite/365日历.snippet"
-rules:
-  - domain_suffix:
-      match: "ad.365rili.com"
-      policy: REJECT

@@ -1,4 +1,0 @@
-name = 日淘任意门
-# Converted from rewrite/日淘任意门.snippet by tools/convert_clients.py
-hostname = app.meruki.cn
-0, 0, ^https?://app\.meruki\.cn/\?n=Sig\.Front\.AppFront\.GetOpenAdDoorzo, 4, e30=

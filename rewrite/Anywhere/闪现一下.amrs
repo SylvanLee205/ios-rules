@@ -1,4 +1,0 @@
-name = 闪现一下
-# Converted from rewrite/闪现一下.snippet by tools/convert_clients.py
-hostname = api.gameplus.qq.com
-0, 0, ^https?://api\.gameplus\.qq\.com/community\.OnloadSrv/GetPreloadScreenInfo, 2

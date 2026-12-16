@@ -1,6 +1,0 @@
-name = 迅雷
-# Converted from rewrite/迅雷.snippet by tools/convert_clients.py
-# DROPPED: 16 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = api-shoulei-ssl.xunlei.com, images.client.vip.xunlei.com
-0, 0, ^https?://images\.client\.vip\.xunlei\.com/.+?/advert/, 2
-0, 0, ^https?://api-shoulei-ssl\.xunlei\.com/flowhub/v\d/slots:batchGet, 2

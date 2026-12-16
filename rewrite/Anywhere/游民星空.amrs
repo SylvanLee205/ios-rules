@@ -1,6 +1,0 @@
-name = 游民星空
-# Converted from rewrite/游民星空.snippet by tools/convert_clients.py
-# DROPPED: 3 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = gamersky.com
-0, 0, ^http://.+\.gamersky\.com/.+/adSystem/ad/.+, 4, e30=
-0, 0, https://.+\.gamersky.com/v1/statisticAd, 4, e30=

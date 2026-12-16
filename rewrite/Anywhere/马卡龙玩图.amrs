@@ -1,5 +1,0 @@
-name = 马卡龙玩图
-# Converted from rewrite/马卡龙玩图.snippet by tools/convert_clients.py
-hostname = app.api.versa-ai.com, static01.versa-ai.com
-0, 0, ^https?://app\.api\.versa-ai\.com/launch/ads\?, 2
-0, 0, ^https?://static01\.versa-ai\.com/upload/ec0ba51d68f9/.*.jpg, 2

@@ -1,8 +1,0 @@
-name = 嘀嗒出行
-# Converted from rewrite/嘀嗒出行.snippet by tools/convert_clients.py
-hostname = adx-cn.anythinktech.com, capis-d.didapinche.com, capis.didapinche.com, didapinche.com
-0, 0, ^https?://capis(-\d)?\.didapinche\.com/adbase, 2
-0, 0, ^https?://capis(-\d)?\.didapinche\.com/ad/, 2
-0, 0, ^https?://adx-cn\.anythinktech\.com/bid, 4, e30=
-0, 0, ^https?://capis(-?\w*)?\.didapinche\.com/publish/api/upgrade, 4, e30=
-0, 0, ^https?://www\.didapinche\.com/app/adstat/, 2

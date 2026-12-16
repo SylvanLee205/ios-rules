@@ -1,4 +1,0 @@
-name = 菠萝包轻小说
-# Converted from rewrite/菠萝包轻小说.snippet by tools/convert_clients.py
-hostname = api.sfacg.com
-0, 0, ^https?://api\.sfacg\.com/ioscfg, 2

@@ -1,6 +1,0 @@
-name = 阿里云盘
-# Converted from rewrite/阿里云盘.snippet by tools/convert_clients.py
-# DROPPED: 2 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = api.alipan.com, member.alipan.com
-0, 0, ^https://api\.alipan\.com/adrive/v1/file/getTopFolders, 4, e30=
-0, 0, ^https://member\.alipan\.com/v2/activity/sign_in_luckyBottle, 4, e30=

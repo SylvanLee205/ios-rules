@@ -1,6 +1,0 @@
-name = 滴滴青桔
-# Converted from rewrite/滴滴青桔.snippet by tools/convert_clients.py
-# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = pt-starimg.didistatic.com, xiaojukeji.com
-0, 0, ^https?://pt-starimg\.didistatic\.com/static/starimg/node/.*.(jpg|png|gif), 2
-0, 0, ^https?://omgup[0-9]{1}\.xiaojukeji\.com/api, 2

@@ -1,6 +1,0 @@
-name = 乐刻
-# Converted from rewrite/乐刻.snippet by tools/convert_clients.py
-hostname = lens.leoao.com
-0, 0, ^https?://lens\.leoao\.com/lens/conduct/app/rpc/v2/com\.lefit\.dubbo\.cms\.api\.front\.AppAdvertisingFrontService/getAppAdvertisingNew, 4, e30=
-0, 0, ^https?://lens\.leoao\.com/lens/conduct/app/rpc/v2/com\.lefit\.dubbo\.cms\.api\.bff\.ClientFrontFacade/queryHomeMiddleInfo, 4, e30=
-0, 0, ^https?://lens\.leoao\.com/lens/conduct/app/rpc/v2/com\.lefit\.dubbo\.cms\.api\.front\.AdvertiseConfigFrontService/getAdvertiseConfigNew, 4, e30=

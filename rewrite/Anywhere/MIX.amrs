@@ -1,4 +1,0 @@
-name = MIX
-# Converted from rewrite/MIX.snippet by tools/convert_clients.py
-hostname = dispatcher.camera360.com
-0, 0, ^https?://dispatcher\.camera360\.com/api/v\d/list$, 2

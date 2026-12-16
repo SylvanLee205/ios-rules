@@ -1,6 +1,0 @@
-name = U净
-# Converted from rewrite/U净.snippet by tools/convert_clients.py
-hostname = ads.zhinengxiyifang.cn, adsoss.zhinengxiyifang.cn, api-marketing.zhinengxiyifang.cn
-0, 0, ^https?://api-marketing\.zhinengxiyifang\.cn/api/v2/cloudcode/wechat/bid, 2
-0, 0, ^https?://adsoss\.zhinengxiyifang\.cn/ads, 2
-0, 0, ^https?://ads\.zhinengxiyifang\.cn/api/v1\.1/ads/*, 2

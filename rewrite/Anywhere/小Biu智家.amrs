@@ -1,4 +1,0 @@
-name = 小Biu智家
-# Converted from rewrite/小Biu智家.snippet by tools/convert_clients.py
-hostname = shcss.suning.com
-0, 0, ^https?://shcss\.suning\.com/shcss-web/api/appImage/queryAppImage\.do, 2

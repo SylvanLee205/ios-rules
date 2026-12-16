@@ -1,5 +1,0 @@
-name = 网易大神
-# Converted from rewrite/网易大神.snippet by tools/convert_clients.py
-hostname = god.gameyw.netease.com, ok.166.net
-0, 0, ^https?://god\.gameyw\.netease\.com/v\d/ad, 4, e30=
-0, 0, ^https?://ok\.166\.net/reunionpub/202[2-9]{1}-[0-9]{2}-[0-9]{2}/ntesgod_cms/.*.jpg$, 2

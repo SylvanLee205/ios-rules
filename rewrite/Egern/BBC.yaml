@@ -1,6 +1,0 @@
-name: "BBC"
-description: "Converted from rewrite/BBC.snippet"
-rules:
-  - domain_suffix:
-      match: "visualscience.external.bbc.co.uk"
-      policy: REJECT

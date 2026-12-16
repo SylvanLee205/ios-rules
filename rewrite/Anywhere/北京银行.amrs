@@ -1,4 +1,0 @@
-name = 北京银行
-# Converted from rewrite/北京银行.snippet by tools/convert_clients.py
-hostname = cdnmobibank.bankofbeijing.com.cn
-0, 0, ^https?://cdnmobibank\.bankofbeijing\.com\.cn/cdn/MarketingCloud/.+/.+/99_1/.+\.jpg, 2

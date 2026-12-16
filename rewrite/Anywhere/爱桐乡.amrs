@@ -1,4 +1,0 @@
-name = 爱桐乡
-# Converted from rewrite/爱桐乡.snippet by tools/convert_clients.py
-hostname = mapi.txcmapp.com
-0, 0, ^https?://mapi\.txcmapp\.com/api/open/atx2/ad\.php, 2

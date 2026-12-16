@@ -1,6 +1,0 @@
-name = 我爱卡社区管家
-# Converted from rewrite/我爱卡社区管家.snippet by tools/convert_clients.py
-hostname = api.51credit.com
-0, 0, ^https?://api\.51credit\.com/app/popup/appPopup, 4, e30=
-0, 0, ^https?://api\.51credit\.com/ks/a/list\?, 4, e30=
-0, 0, ^https?://api\.51credit\.com/bbs/app/api/v\d/topic/chat, 4, e30=

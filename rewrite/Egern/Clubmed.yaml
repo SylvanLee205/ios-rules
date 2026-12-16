@@ -1,8 +1,0 @@
-name: "Clubmed"
-description: "Converted from rewrite/Clubmed.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/clubmed\\.bd\\.clubmedmnp\\.com\\/miniorder\\/api\\/basic\\/common"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "clubmed.bd.clubmedmnp.com"

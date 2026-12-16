@@ -1,3 +1,0 @@
-name = 寻医问药
-# Converted from rewrite/寻医问药.snippet by tools/convert_clients.py
-# DROPPED: 8 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere

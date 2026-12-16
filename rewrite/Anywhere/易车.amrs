@@ -1,7 +1,0 @@
-name = 易车
-# Converted from rewrite/易车.snippet by tools/convert_clients.py
-# DROPPED: 6 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = api.ycapp.yiche.com, cheyouapi.ycapp.yiche.com
-0, 0, ^https?://api\.ycapp\.yiche\.com/appnews/getadlist, 3
-0, 0, ^https?://api\.ycapp\.yiche\.com/yicheapp/getadlist, 3
-0, 0, ^https?://cheyouapi\.ycapp\.yiche\.com/appforum/getusermessagecount, 3

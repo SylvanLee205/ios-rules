@@ -1,4 +1,0 @@
-name = 腾讯游戏
-# Converted from rewrite/腾讯游戏.snippet by tools/convert_clients.py
-hostname = qt.qq.com
-0, 0, ^https?://qt\.qq\.com/lua/mengyou/get_splash_screen_info, 2
