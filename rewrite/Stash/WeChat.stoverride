@@ -1,6 +1,0 @@
-name: "WeChat"
-desc: "Converted from rewrite/WeChat.conf"
-# DROPPED: 1 rule(s) Stash cannot express
-http:
-  mitm:
-    - "mp.weixin.qq.com"

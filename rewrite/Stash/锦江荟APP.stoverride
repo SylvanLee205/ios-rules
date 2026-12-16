@@ -1,7 +1,0 @@
-name: "锦江荟APP"
-desc: "Converted from rewrite/锦江荟APP.snippet"
-http:
-  mitm:
-    - "booking.bestwehotel.com"
-  url-rewrite:
-    - "^https:\\/\\/booking\\.bestwehotel\\.com\\/proxy\\/trip-hotel-banner\\/activity\\/getActivityInfo - reject-200"

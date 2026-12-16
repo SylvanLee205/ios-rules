@@ -1,6 +1,0 @@
-name: "TFDownload"
-desc: "Converted from rewrite/TFDownload.conf"
-# DROPPED: 1 rule(s) Stash cannot express
-http:
-  mitm:
-    - "testflight.apple.com"

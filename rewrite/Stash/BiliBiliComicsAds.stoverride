@@ -1,6 +1,0 @@
-name: "BiliBiliComicsAds"
-desc: "Converted from rewrite/BiliBiliComicsAds.conf"
-# DROPPED: 20 rule(s) Stash cannot express
-http:
-  mitm:
-    - "manga.bilibili.com"
