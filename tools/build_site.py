@@ -688,16 +688,22 @@ def flat_platform_files(root: Path, sub: str, src: Path) -> dict:
     return files
 
 
-_AD_DESC = ("广告", "净化", "开屏", "弹窗", "信息流", "拦截",
-            "简化", "去除", "移除", "去水印")
+_SCRIPT_KINDS = ("script-", "jsonjq-", "response-body",
+                 "echo-response", "request-body", "request-header")
 
 
-def is_ad_rewrite(entry: dict) -> bool:
-    """Classify by function, not mechanism: ad-blocking / purify
-    rewrites belong in the 去广告 tab (card marked MITM), the
-    重写 tab keeps unlock / redirect / enhancement only."""
-    desc = entry.get("desc", "")
-    return any(k in desc for k in _AD_DESC)
+def is_ad_rewrite(root: Path, entry: dict) -> bool:
+    """分类定版: 脚本净化 -> 重写, 域名拦截 -> 去广告.
+    An entry containing script/body-modification rules is a
+    rewrite; host-only and url-reject-only entries are domain
+    blocking and belong in 去广告 (card marked MITM)."""
+    try:
+        text = (root / entry["path"]).read_text(
+            encoding="utf-8", errors="replace")
+    except OSError:
+        return False
+    kinds = re.findall(r"\burl(?:-and-header)?\s+([a-z0-9-]+)", text)
+    return not any(k.startswith(_SCRIPT_KINDS) for k in kinds)
 
 
 # --- Official App Store artwork -------------------------------------------
@@ -1345,8 +1351,8 @@ def build_site(root: Path, icons_cap: int = 120) -> dict:
     rewrite = scan_flat(root, "rewrite", (".snippet", ".conf"),
                         desc=True)
     filter_ = scan_flat(root, "filter", (".list",))
-    ad_rewrite = [e for e in rewrite if is_ad_rewrite(e)]
-    rewrite = [e for e in rewrite if not is_ad_rewrite(e)]
+    ad_rewrite = [e for e in rewrite if is_ad_rewrite(root, e)]
+    rewrite = [e for e in rewrite if not is_ad_rewrite(root, e)]
     for e in ad_rewrite:
         e["mitm"] = True
     filter_ = sorted(filter_ + ad_rewrite,
