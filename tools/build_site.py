@@ -28,6 +28,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import time
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -73,6 +74,92 @@ ICON_ALIASES = {
     "GoogleDrive": "Google Drive", "MicrosoftEdge": "Microsoft Edge",
     "12306": "铁路12306", "AcFun": "AcFun", "Adidas": "adidas",
 }
+
+# Chinese display names (README headings cover most; these fill gaps).
+ZH_NAMES = {
+    "ChinaIPs": "中国IP", "China": "中国", "Lan": "局域网",
+    "Proxy": "代理", "Direct": "直连", "Global": "全球",
+    "WeChat": "微信", "Bilibili": "哔哩哔哩", "BiliBili": "哔哩哔哩",
+    "Douyin": "抖音", "QQMusic": "QQ音乐", "NetEaseMusic": "网易云音乐",
+    "Alipay": "支付宝", "Taobao": "淘宝", "JD": "京东",
+    "Pinduoduo": "拼多多", "Xiaohongshu": "小红书", "RED": "小红书",
+    "Zhihu": "知乎", "Weibo": "微博", "Baidu": "百度",
+    "Amap": "高德地图", "Meituan": "美团", "DingTalk": "钉钉",
+    "Feishu": "飞书", "iQIYI": "爱奇艺", "TencentVideo": "腾讯视频",
+    "MangoTV": "芒果TV", "Kuaishou": "快手", "Genshin": "原神",
+    "HonorOfKings": "王者荣耀", "12306": "铁路12306",
+    "Apple": "苹果", "Microsoft": "微软", "Google": "谷歌",
+    "Amazon": "亚马逊", "Tencent": "腾讯", "Alibaba": "阿里巴巴",
+    "ByteDance": "字节跳动", "NetEase": "网易", "BaiduMap": "百度地图",
+    "Ctrip": "携程", "Didi": "滴滴", "PDD": "拼多多",
+    "ChinaMobile": "中国移动", "ChinaTelecom": "中国电信",
+    "ChinaUnicom": "中国联通", "ChinaMax": "中国大陆",
+    "ChinaMedia": "国内媒体", "ChinaNews": "国内新闻",
+    "Game": "游戏", "Games": "游戏", "Video": "视频",
+    "Music": "音乐", "Social": "社交", "Shopping": "购物",
+    "Finance": "金融", "Bank": "银行", "Education": "教育",
+    "Travel": "旅行", "Food": "美食", "Health": "健康",
+    "Ai": "AI", "AI": "AI", "Copilot": "Microsoft Copilot",
+    "eBay": "eBay", "Yandex": "Yandex", "Akamai": "Akamai",
+}
+
+# Icon overrides: cached matches that are the wrong product
+# (Yandex matched Yandex Mail) or generic names that matched a
+# random app (Proxy/Direct/China/Global) -> letter instead.
+ICON_OVERRIDES = {
+    "Yandex": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/31/a1/3c31a178-bb8d-7b8a-2a95-f8d4f8e19658/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/100x100bb.jpg",
+    "Proxy": "", "Direct": "", "China": "", "Global": "", "Lan": "",
+}
+
+_TYPE_MAP = {"DOMAIN": "HOST", "DOMAIN-SUFFIX": "HOST-SUFFIX",
+             "DOMAIN-KEYWORD": "HOST-KEYWORD", "IP-CIDR6": "IP6-CIDR",
+             "IP6-CIDR": "IP6-CIDR", "HOST": "HOST",
+             "HOST-SUFFIX": "HOST-SUFFIX", "HOST-KEYWORD": "HOST-KEYWORD",
+             "IP-CIDR": "IP-CIDR", "IP-ASN": "IP-ASN",
+             "URL-REGEX": "URL-REGEX", "USER-AGENT": "USER-AGENT",
+             "PROCESS-NAME": "PROCESS-NAME", "GEOIP": "GEOIP",
+             "MATCH": "MATCH", "FINAL": "FINAL"}
+_TYPE_ORDER = ["HOST", "HOST-SUFFIX", "HOST-KEYWORD", "IP-CIDR",
+               "IP6-CIDR", "IP-ASN", "URL-REGEX", "USER-AGENT",
+               "PROCESS-NAME", "GEOIP", "MATCH", "FINAL"]
+
+
+def rule_types(path: Path) -> list:
+    """Rule-type tags present in a list file (HOST/IP-CIDR/...)."""
+    found = set()
+    try:
+        with path.open(encoding="utf-8", errors="replace") as fh:
+            for line in fh:
+                s = line.strip().lstrip("- ").strip()
+                if not s or s.startswith(("#", "//")):
+                    continue
+                head = s.split(",", 1)[0].strip().upper()
+                if head in _TYPE_MAP:
+                    found.add(_TYPE_MAP[head])
+    except OSError:
+        pass
+    return [t for t in _TYPE_ORDER if t in found]
+
+
+def zh_name(root: Path, name: str) -> str:
+    if name in ZH_NAMES:
+        return ZH_NAMES[name]
+    for platform in PLATFORMS:
+        readme = root / "rule" / platform / name / "README.md"
+        if readme.is_file():
+            try:
+                head = readme.read_text(encoding="utf-8",
+                                        errors="replace")[:300]
+            except OSError:
+                continue
+            m = re.search(r"^#\s*(.+)$", head, re.M)
+            if m:
+                title = re.sub(r"^[^\w\u4e00-\u9fff]+", "",
+                               m.group(1)).strip()
+                if re.search(r"[\u4e00-\u9fff]", title):
+                    return title
+    return ""
+
 _GENERIC_SUFFIX = {"messenger", "mobile", "app", "music", "shopping",
                    "video", "videos", "tv", "plus", "official", "lite",
                    "go", "play", "client", "browser", "mail", "drive",
@@ -148,6 +235,16 @@ def scan_rules(root: Path) -> list:
     for s in services:
         s["files"] = {p: s["files"][p] for p in PLATFORMS
                       if p in s["files"]}
+        s["zh"] = zh_name(root, s["name"])
+        primary = None
+        for p in PLATFORMS:
+            files = s["files"].get(p) or []
+            primary = next((f for f in files
+                            if f["path"].endswith(".list")),
+                           files[0] if files else None)
+            if primary:
+                break
+        s["types"] = rule_types(root / primary["path"]) if primary else []
     return services
 
 
@@ -246,6 +343,8 @@ def scan_flat(root: Path, sub: str, suffixes: tuple,
                 }
                 if desc:
                     entry["desc"] = rewrite_desc(f)
+                entry["types"] = rule_types(f)
+                entry["zh"] = ZH_NAMES.get(_clean(f.stem), "")
                 out.append(entry)
     out.sort(key=lambda s: s["name"].lower())
     return out
@@ -465,6 +564,11 @@ white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .card .copy{color:var(--faint);flex:none;display:flex;opacity:0;transform:translate(3px,-3px);transition:.18s var(--ease)}
 .card:hover .copy{opacity:1;transform:none;color:var(--accent)}
 .card.done{border-color:var(--ok)}.card.done .copy{opacity:1;transform:none;color:var(--ok)}
+.card .zh{color:var(--muted);font-size:13px;margin-top:-6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .types{display:flex;gap:6px;flex-wrap:wrap}
+.card .types .tt{font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--muted);
+background:color-mix(in srgb,var(--text) 5%,transparent);border-radius:8px;padding:3px 9px}
+.card .info .upd{color:var(--accent);font-weight:650}
 .card .desc{color:var(--muted);font-size:13px;line-height:1.55;display:-webkit-box;
 -webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .card .desc:empty{display:none}
@@ -485,14 +589,20 @@ html[data-theme="dark"] #toast{background:rgba(232,242,244,.93);color:#0a181e}
 #toast.show{opacity:1;transform:translate(-50%,0) scale(1)}
 @media(max-width:1180px){#list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:900px){
-.wrap{grid-template-columns:minmax(0,1fr)}
-aside{position:static;height:auto;padding:30px 22px 20px;gap:20px;border-right:none;border-bottom:1px solid var(--line)}
+.wrap{grid-template-columns:minmax(0,1fr);min-height:0}
+aside{position:static;height:auto;padding:22px 18px 14px;gap:14px;border-right:none;border-bottom:1px solid var(--line);align-self:start}
+.side-foot{margin-top:0}
+#platforms{padding-bottom:2px}
+#platforms button{padding:7px 10px}
+.content .hero{display:none}
 .brand{display:flex;align-items:center;gap:16px}.brand h1{margin:0;font-size:30px}.brand .sub{margin-top:4px}
 .tabs .seg{flex-direction:row}.tabs button{justify-content:center}.tabs button .n{margin-left:2px}
 #platforms{flex-direction:row;overflow-x:auto}.side-foot{flex-direction:row}.side-foot>*{flex:1}
 .side-label{display:none}
 .content{padding:26px 20px 64px}.sticky{top:12px}}
-@media(max-width:560px){#list{gap:12px}.card{padding:17px;min-height:130px}
+@media(max-width:560px){#list{grid-template-columns:minmax(0,1fr);gap:12px}.card{padding:17px;min-height:0}
+.card .copy{opacity:.55;transform:none}
+#q{height:54px;font-size:16px}
 .card img.icon,.card .letter{width:40px;height:40px}.card .name{font-size:15px}
 .tabs button{padding:10px 4px;font-size:13.5px;white-space:nowrap;gap:5px}.tabs button .n{padding:1px 6px;font-size:11px}}
 @media(prefers-reduced-motion:reduce){.card{animation:none}*{transition:none!important}}
@@ -556,11 +666,18 @@ function urlFor(path){
 function primaryFile(item){
  const files=item.files[platform]||[];
  return files.find(f=>f.path.endsWith(".list"))||files[0];}
+function relTime(ts){
+ if(!ts)return "";
+ const diff=Math.max(0,Date.now()/1000-ts);
+ if(diff<3600)return Math.max(1,Math.floor(diff/60))+" 分钟前更新";
+ if(diff<86400)return Math.floor(diff/3600)+" 小时前更新";
+ return Math.floor(diff/86400)+" 天前更新";}
 function cardHTML(item){
  let info="",path="";
  if(tab==="rule"){
   const f=primaryFile(item);path=f.path;
-  info='<span class="tag">'+esc(platformLabel())+'</span><span class="tag">'+f.rules.toLocaleString()+' 条</span>';
+  info='<span class="tag">'+esc(platformLabel())+'</span><span class="tag">共 '+f.rules.toLocaleString()+' 条</span>'+
+   (DATA.updated?'<span class="upd">'+relTime(DATA.updated)+'</span>':"");
   const extra=(item.files[platform]||[]).filter(x=>x!==f);
   for(const x of extra)
    info+='<button class="chip" data-path="'+esc(x.path)+'">'+
@@ -568,15 +685,18 @@ function cardHTML(item){
   if(item.extra)info+='<span class="tag">Extra</span>';
  }else{
   path=item.path;
-  info='<span class="tag">'+item.rules.toLocaleString()+' 条</span><span class="tag">'+
+  info='<span class="tag">共 '+item.rules.toLocaleString()+' 条</span><span class="tag">'+
    esc(item.path.split(".").pop())+'</span>'+
    (item.mitm?'<span class="tag mitm">MITM · 需开重写</span>':"");
  }
  const desc='<span class="desc" title="'+esc(item.desc||"")+'">'+
   esc(item.desc||"")+'</span>';
+ const zh=item.zh?'<span class="zh">'+esc(item.zh)+'</span>':"";
+ const types=(item.types&&item.types.length)?
+  '<span class="types">'+item.types.map(t=>'<span class="tt">'+esc(t)+'</span>').join("")+'</span>':"";
  return '<article class="card" tabindex="0" role="button" data-path="'+esc(path)+'" title="'+esc(item.name)+'">'+
   '<span class="row">'+iconHTML(item)+'<span class="name">'+esc(item.name)+
-  '</span><span class="copy">'+COPY+'</span></span>'+desc+
+  '</span><span class="copy">'+COPY+'</span></span>'+zh+desc+types+
   '<span class="info">'+info+'</span></article>';}
 function platformLabel(){
  const p=DATA.platforms.find(p=>p.id===platform);return p?p.label:platform;}
@@ -589,7 +709,8 @@ function currentItems(){
  for(const i of items){
   const n=norm(i.name),idx=n.indexOf(q);
   if(idx>=0)scored.push([n===q?0:idx===0?1:2,idx,i]);
-  else if(i.desc&&norm(i.desc).includes(q))scored.push([3,0,i]);}
+  else if((i.desc&&norm(i.desc).includes(q))||
+          (i.zh&&norm(i.zh).includes(q)))scored.push([3,0,i]);}
  scored.sort((a,b)=>a[0]-b[0]||a[1]-b[1]||
   a[2].name.localeCompare(b[2].name));
  return scored.map(s=>s[2]);}
@@ -701,7 +822,7 @@ function decode(d){
   d.platforms=[{id:"QuantumultX",label:"Quantumult X"}];
  if(d.v!==2)throw new Error("索引格式旧");
  const bucket=n=>/[a-z]/i.test(n[0])?n[0].toUpperCase():"0-9";
- d.rule=d.rule.map(([name,extra,icon,per])=>{
+ d.rule=d.rule.map(([name,extra,icon,per,zh,types])=>{
   const files={};
   per.forEach((fs,i)=>{
    if(!fs)return;
@@ -710,11 +831,13 @@ function decode(d){
                     :"rule/"+p+"/"+name+"/"+name;
    files[p]=fs.map(([suf,rules])=>({
     path:suf[0]==="!"?suf.slice(1):base+suf,rules}));});
-  const o={name,extra:!!extra,files};if(icon)o.icon=icon;return o;});
+  const o={name,extra:!!extra,files};if(icon)o.icon=icon;
+  if(zh&&zh!==name)o.zh=zh;if(types&&types.length)o.types=types;return o;});
  for(const k of["rewrite","filter"])
-  d[k]=d[k].map(([name,ext,rules,desc,icon,mitm])=>{
+  d[k]=d[k].map(([name,ext,rules,desc,icon,mitm,zh,types])=>{
    const o={name,path:(mitm?"rewrite/":k+"/")+name+"."+ext,rules};
-   if(desc)o.desc=desc;if(icon)o.icon=icon;if(mitm)o.mitm=1;return o;});
+   if(desc)o.desc=desc;if(icon)o.icon=icon;if(mitm)o.mitm=1;
+   if(zh&&zh!==name)o.zh=zh;if(types&&types.length)o.types=types;return o;});
  return d;}
 function refresh(){
  // Best-effort freshness: embedded index already rendered, so a
@@ -785,7 +908,8 @@ def _compact(index: dict) -> dict:
                 [f["path"][len(base):] if f["path"].startswith(base)
                  else "!" + f["path"], f["rules"]] for f in files])
         rule.append([s["name"], 1 if s["extra"] else 0,
-                     s.get("icon", ""), per_platform])
+                     s.get("icon", ""), per_platform,
+                     s.get("zh", ""), s.get("types", [])])
 
     def flat(items, sub):
         out = []
@@ -795,10 +919,12 @@ def _compact(index: dict) -> dict:
             assert it["path"] == f"{src}/{it['name']}.{ext}", it
             out.append([it["name"], ext, it["rules"],
                         it.get("desc", ""), it.get("icon", ""),
-                        1 if it.get("mitm") else 0])
+                        1 if it.get("mitm") else 0,
+                        it.get("zh", ""), it.get("types", [])])
         return out
 
-    return {"v": 2, "repo": index["repo"],
+    return {"v": 2, "updated": index.get("updated", 0),
+            "repo": index["repo"],
             "raw_base": index["raw_base"], "cdn_base": index["cdn_base"],
             "platforms": index["platforms"], "counts": index["counts"],
             "rule": rule, "rewrite": flat(index["rewrite"], "rewrite"),
@@ -824,6 +950,7 @@ def build_site(root: Path, icons_cap: int = 120) -> dict:
     names = list(dict.fromkeys(
         PLATFORMS + _famous + _main + _flat + _extra))
     icons = resolve_icons(root, names, icons_cap)
+    icons.update(ICON_OVERRIDES)
     for entry in rule:
         if icons.get(entry["name"]):
             entry["icon"] = icons[entry["name"]]
@@ -833,6 +960,7 @@ def build_site(root: Path, icons_cap: int = 120) -> dict:
     docs = root / "docs"
     docs.mkdir(parents=True, exist_ok=True)
     index = {
+        "updated": int(time.time()),
         "repo": "mingforge/ios-rules",
         "raw_base": RAW_BASE,
         "cdn_base": CDN_BASE,
