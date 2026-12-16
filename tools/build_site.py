@@ -713,14 +713,99 @@ def is_ad_rewrite(root: Path, entry: dict) -> bool:
     """分类定版: 脚本净化 -> 重写, 域名拦截 -> 去广告.
     An entry containing script/body-modification rules is a
     rewrite; host-only and url-reject-only entries are domain
-    blocking and belong in 去广告 (card marked MITM)."""
+    blocking and belong in 去广告 (card marked MITM). A 302/307
+    redirect rewrites the request, so it is a rewrite too even
+    with no script (General/Q-Search/UposRedirect)."""
     try:
         text = (root / entry["path"]).read_text(
             encoding="utf-8", errors="replace")
     except OSError:
         return False
     kinds = re.findall(r"\burl(?:-and-header)?\s+([a-z0-9-]+)", text)
-    return not any(k.startswith(_SCRIPT_KINDS) for k in kinds)
+    return not any(k.startswith(_SCRIPT_KINDS) or k in ("302", "307")
+                   for k in kinds)
+
+
+def _native_is_rewrite(path: Path) -> bool:
+    """Mechanism of an upstream-native non-QX module: True when it
+    modifies traffic (script / body or header rewrite / jq /
+    redirect), False when it only blocks (REJECT rules, url
+    reject, Map Local, mock/echo responses)."""
+    try:
+        text = path.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return False
+    text = "\n".join(
+        line for line in text.splitlines()
+        if not line.strip().startswith(("#", "//", ";")))
+    if re.search(r"then script\(|redirect\(\s*30[27]\b", text):
+        return True
+    # Loon response/request body/json/header replacement; a
+    # .mock(...) is a canned-response block, not a rewrite.
+    if re.search(r"(?:response|request)\.(?:body|json|headers?)\."
+                 r"(?!mock\b)", text):
+        return True
+    if re.search(r"\[(?:Body|Header) Rewrite\]", text):
+        return True
+    if re.search(r"^\s+(?:body|header)-rewrite:", text, re.M):
+        return True
+    if "http-response-jq" in text or "http-request-jq" in text:
+        return True
+    # Surge/Shadowrocket [Script] section with a real script;
+    # Stash script: providers, excluding echoResponse mocks.
+    if re.search(r"\[Script\]", text) and re.search(
+            r"script-path|http-(?:request|response)", text):
+        return True
+    if re.search(r"^\s+script:\s*$", text, re.M) and \
+            "script-providers" in text:
+        providers = re.findall(
+            r'^\s+(?:"([^"]+)"|([\w.-]+)):\s*\n\s+url:', text, re.M)
+        providers = [a or b for a, b in providers]
+        if any("echoresponse" not in p.lower() for p in providers):
+            return True
+    # Surge/Shadowrocket/Stash url-rewrite redirect line.
+    if re.search(r"\s30[27]\s*$", text, re.M):
+        return True
+    return False
+
+
+def split_cross_client(root: Path, rewrite: list, filter_: list):
+    """Classification is judged on the QX file, but a native
+    module's mechanism can differ per client (QX script vs
+    native pure-block, or QX pure-reject vs native body
+    rewrite). Clone such an entry into the other tab carrying
+    only the mismatched clients; the original keeps the clients
+    whose mechanism matches its tab. QX stays on the original."""
+    import copy
+    for src_tab, dst_tab, want_rewrite in (
+            (rewrite, filter_, True), (filter_, rewrite, False)):
+        clones = []
+        for entry in src_tab:
+            mismatched = {}
+            for platform, f in list(entry.get("files", {}).items()):
+                if platform == "QuantumultX":
+                    continue
+                if _native_is_rewrite(root / f["path"]) != want_rewrite:
+                    mismatched[platform] = f
+            if not mismatched:
+                continue
+            for platform in mismatched:
+                del entry["files"][platform]
+            clone = copy.deepcopy(entry)
+            clone["files"] = mismatched
+            if want_rewrite:
+                # Rewrite-tab entry whose native files only block:
+                # clone lives in 去广告, files under rewrite/.
+                clone["mitm"] = True
+            else:
+                # 去广告 entry whose native files modify traffic:
+                # clone lives in 重写, no MITM-ad marker.
+                clone.pop("mitm", None)
+                if clone.get("desc", "").startswith("拦截"):
+                    clone["desc"] = "脚本净化"
+            clones.append(clone)
+        dst_tab.extend(clones)
+        dst_tab.sort(key=lambda s: s["name"].lower())
 
 
 # --- Official App Store artwork -------------------------------------------
@@ -1389,6 +1474,7 @@ def build_site(root: Path, icons_cap: int = 120) -> dict:
         e["mitm"] = True
     filter_ = sorted(filter_ + ad_rewrite,
                      key=lambda s: s["name"].lower())
+    split_cross_client(root, rewrite, filter_)
     _main = sorted({s["name"] for s in rule if not s["extra"]})
     _flat = sorted({_clean(s["name"]) for s in rewrite + filter_})
     _extra = sorted({s["name"] for s in rule if s["extra"]})
