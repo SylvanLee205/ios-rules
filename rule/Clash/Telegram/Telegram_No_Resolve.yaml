@@ -57,3 +57,6 @@ payload:
   - IP-ASN,59930,no-resolve
   - IP-ASN,62014,no-resolve
   - IP-ASN,62041,no-resolve
+  - IP-CIDR,91.105.192.0/23,no-resolve
+  - IP-CIDR,95.161.64.0/20,no-resolve
+  - IP-CIDR,185.76.151.0/24,no-resolve

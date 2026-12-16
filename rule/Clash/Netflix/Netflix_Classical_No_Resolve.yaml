@@ -1167,3 +1167,5 @@ payload:
   - IP-CIDR6,2a00:86c0::/32,no-resolve
   - IP-CIDR6,2a03:5640::/32,no-resolve
   - PROCESS-NAME,com.netflix.mediaclient
+  - IP-CIDR,9.187.0.0/16,no-resolve
+  - IP-CIDR,9.188.0.0/16,no-resolve

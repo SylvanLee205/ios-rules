@@ -546,6 +546,13 @@ def parse_v2fly_file(path: Path) -> tuple[set, set]:
         line = raw.strip()
         if not line or line.startswith("#"):
             continue
+        # Strip attributes (@cn/@ads/@telemetry...) and trailing
+        # comments: "2mdn.net @ads" is still a domain of this
+        # category (geosite semantics); dropping attributed lines
+        # silently lost ~475 domains across 88 services.
+        line = line.split(" @")[0].split(" #")[0].strip()
+        if not line:
+            continue
         if line.startswith("include:"):
             inc = line[len("include:"):].strip()
             if inc:

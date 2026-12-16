@@ -109,6 +109,12 @@ ZH_NAMES = {
 ICON_OVERRIDES = {
     "Yandex": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/31/a1/3c31a178-bb8d-7b8a-2a95-f8d4f8e19658/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/100x100bb.jpg",
     "Proxy": "", "Direct": "", "China": "", "Global": "", "Lan": "",
+    # Wrong favicons derived from CDN/infrastructure domains.
+    "blockAppleUpdate": "", "ssrcloud": "", "comfy-ui-launcher": "",
+    "feishu": "https://www.feishu.cn/favicon.ico",
+    "lark-global": "https://www.larksuite.com/favicon.ico",
+    "debian": "https://www.debian.org/favicon.ico",
+    "oschina": "https://www.oschina.net/favicon.ico",
 }
 
 _TYPE_MAP = {"DOMAIN": "HOST", "DOMAIN-SUFFIX": "HOST-SUFFIX",
@@ -212,14 +218,31 @@ def scan_rules(root: Path) -> list:
         if plat_dir.is_dir():
             for f in sorted(plat_dir.iterdir()):
                 if f.is_file() and f.suffix in (".list", ".txt"):
+                    if f.stem == "Example":
+                        continue  # commented template, 0 rules
                     add(f.stem, platform, False, [{
                         "path": f.relative_to(root).as_posix(),
                         "rules": count_rules(f)}])
+            top_names = {d.name for d in plat_dir.iterdir() if d.is_dir()}
             for svc_dir in sorted(plat_dir.iterdir()):
                 if svc_dir.is_dir():
                     files = service_files(root, svc_dir)
                     if files:
                         add(svc_dir.name, platform, False, files)
+                    # Nested category services (Cloud/*, Game/*,
+                    # Assassin'sCreed/*) were invisible on the site.
+                    # Skip variants that duplicate a top-level
+                    # service (AdGuardSDNSFilter/Direct) and test
+                    # variants (ChinaIPs/ChinaIPsTest).
+                    for sub in sorted(svc_dir.iterdir()):
+                        if not sub.is_dir():
+                            continue
+                        if sub.name in top_names or \
+                                sub.name.endswith("Test"):
+                            continue
+                        sub_files = service_files(root, sub)
+                        if sub_files:
+                            add(sub.name, platform, False, sub_files)
         extra_dir = rule_dir / "Extra" / platform
         if extra_dir.is_dir():
             for bucket_dir in sorted(extra_dir.iterdir()):

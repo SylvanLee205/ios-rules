@@ -63,3 +63,6 @@ DOMAIN-SUFFIX,fragment.com,no-resolve
 DOMAIN-SUFFIX,ton.org,no-resolve
 DOMAIN-SUFFIX,toncenter.com,no-resolve
 # ===== END AUTO-MERGED =====
+IP-CIDR,91.105.192.0/23,no-resolve
+IP-CIDR,95.161.64.0/20,no-resolve
+IP-CIDR,185.76.151.0/24,no-resolve
