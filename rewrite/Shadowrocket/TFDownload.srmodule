@@ -1,6 +1,0 @@
-#!name=TFDownload
-#!desc=Converted from rewrite/TFDownload.conf by tools/convert_clients.py
-#!desc=DROPPED 1 rule(s) this client cannot express
-
-[MITM]
-hostname = %APPEND% testflight.apple.com

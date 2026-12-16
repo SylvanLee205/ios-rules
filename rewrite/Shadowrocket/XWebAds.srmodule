@@ -1,8 +1,0 @@
-#!name=XWebAds
-#!desc=Converted from rewrite/XWebAds.snippet by tools/convert_clients.py
-
-[Script]
-XWebAds_0 = type=http-response,pattern=^https?:\/\/x\.com\/i\/api\/graphql\/[^\/]+\/(HomeTimeline|HomeLatestTimeline|TweetDetail),requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/X/X_ads.js
-
-[MITM]
-hostname = %APPEND% x.com

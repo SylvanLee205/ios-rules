@@ -1,6 +1,0 @@
-#!name=BiliBiliComicsAds
-#!desc=Converted from rewrite/BiliBiliComicsAds.conf by tools/convert_clients.py
-#!desc=DROPPED 20 rule(s) this client cannot express
-
-[MITM]
-hostname = %APPEND% manga.bilibili.com

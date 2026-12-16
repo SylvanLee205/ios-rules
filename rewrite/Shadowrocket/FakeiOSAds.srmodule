@@ -1,9 +1,0 @@
-#!name=FakeiOSAds
-#!desc=Converted from rewrite/FakeiOSAds.conf by tools/convert_clients.py
-#!desc=DROPPED 1 rule(s) this client cannot express
-
-[URL Rewrite]
-^http:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,4}(:\d+)?\/.*?\/v\d\/(version|notice\?|top_notice\?|advert\?position=[^2]+) - reject-200
-
-[MITM]
-hostname = %APPEND% app.dsx.ac
