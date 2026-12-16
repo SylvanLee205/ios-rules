@@ -1,8 +1,0 @@
-name: "小熊艺术"
-description: "Converted from rewrite/小熊艺术.snippet"
-url_rewrites:
-  - match: "^https:\\/\\/www\\.xiaoxiongmeishu\\.com\\/api\\/(home\\/v1\\/config\\/appInit|s\\/v1\\/popup\\/createCouponPopup)"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "xiaoxiongmeishu.com"

@@ -1,8 +1,0 @@
-#!name=锦江荟APP
-#!desc=Converted from rewrite/锦江荟APP.snippet by tools/convert_clients.py
-
-[Rewrite]
-^https:\/\/booking\.bestwehotel\.com\/proxy\/trip-hotel-banner\/activity\/getActivityInfo reject-200
-
-[Mitm]
-hostname = booking.bestwehotel.com

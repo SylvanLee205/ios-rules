@@ -1,8 +1,0 @@
-name: "Top_Widgets"
-description: "Converted from rewrite/Top_Widgets.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/top-widgets-api\\.xiaozujian\\.com\\/api\\/ad\\/config"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "top-widgets-api.xiaozujian.com"

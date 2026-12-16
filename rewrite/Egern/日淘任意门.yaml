@@ -1,8 +1,0 @@
-name: "日淘任意门"
-description: "Converted from rewrite/日淘任意门.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/app\\.meruki\\.cn\\/\\?n=Sig\\.Front\\.AppFront\\.GetOpenAdDoorzo"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "app.meruki.cn"

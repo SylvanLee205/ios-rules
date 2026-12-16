@@ -1,9 +1,0 @@
-#!name=FakeiOSAds
-#!desc=Converted from rewrite/FakeiOSAds.conf by tools/convert_clients.py
-
-[Rewrite]
-^http:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,4}(:\d+)?\/api\/v\d\/config\/getConfigList\.do jsonjq-response-body '.data |= map(select(.keyName | test("config\\.(ad|search|recommend)") | not))'
-^http:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,4}(:\d+)?\/.*?\/v\d\/(version|notice\?|top_notice\?|advert\?position=[^2]+) reject-200
-
-[Mitm]
-hostname = app.dsx.ac

@@ -1,8 +1,0 @@
-name: "好好住"
-description: "Converted from rewrite/好好住.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/api\\.haohaozhu\\.cn\\/index\\.php\\/home\\/AppInit\\/getStartPhoto"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "api.haohaozhu.cn"

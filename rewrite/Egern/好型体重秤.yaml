@@ -1,8 +1,0 @@
-name: "好型体重秤"
-description: "Converted from rewrite/好型体重秤.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/open\\.fitdays\\.cn\\/uploads\\/ad\\/"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "open.fitdays.cn"

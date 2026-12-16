@@ -1,8 +1,0 @@
-name: "简讯"
-description: "Converted from rewrite/简讯.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/api\\.tipsoon\\.com\\/api\\/v1\\/top\\/ad"
-    location: "http://reject-img/"
-mitm:
-  hostnames:
-    - "api.tipsoon.com"

@@ -1,8 +1,0 @@
-name: "大智慧"
-description: "Converted from rewrite/大智慧.snippet"
-url_rewrites:
-  - match: "^https?://ssp\\.dzh\\.com\\.cn/v2api/adgroupjson"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "ssp.dzh.com.cn"

@@ -1,9 +1,0 @@
-name: "Turn"
-description: "Converted from rewrite/Turn.snippet"
-rules:
-  - domain_suffix:
-      match: "ad.turn.com"
-      policy: REJECT
-  - domain_suffix:
-      match: "d.turn.com"
-      policy: REJECT

@@ -1,8 +1,0 @@
-name: "全能浏览器"
-description: "Converted from rewrite/全能浏览器.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/mi\\.gdt\\.qq\\.com\\/gdt_mview\\.fcg\\?posid="
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "mi.gdt.qq.com"

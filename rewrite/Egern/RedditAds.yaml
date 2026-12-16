@@ -1,6 +1,0 @@
-name: "RedditAds"
-description: "Converted from rewrite/RedditAds.conf"
-# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
-mitm:
-  hostnames:
-    - "gql-fed.reddit.com"

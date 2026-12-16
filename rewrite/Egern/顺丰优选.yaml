@@ -1,8 +1,0 @@
-name: "顺丰优选"
-description: "Converted from rewrite/顺丰优选.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/mapi\\.sfbest\\.com\\/brokerservice-server\\/cms\\/getPositionById.*"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "mapi.sfbest.com"

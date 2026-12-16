@@ -1,8 +1,0 @@
-name: "一号店"
-description: "Converted from rewrite/一号店.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/venus\\.yhd\\.com\\/memhome\\/launchConfig"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "venus.yhd.com"

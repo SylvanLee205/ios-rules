@@ -1,8 +1,0 @@
-name: "日产智联"
-description: "Converted from rewrite/日产智联.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/oneapph5\\.dongfeng-nissan\\.com\\.cn\\/mb-gw\\/vmsp-discover\\/rest\\/business-service\\/v1\\/advert\\/advertinfo"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "oneapph5.dongfeng-nissan.com.cn"

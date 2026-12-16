@@ -1,8 +1,0 @@
-name: "印象笔记"
-description: "Converted from rewrite/印象笔记.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/app\\.yinxiang\\.com\\/ads\\/"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "app.yinxiang.com"

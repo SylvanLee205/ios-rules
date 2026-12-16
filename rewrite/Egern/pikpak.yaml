@@ -1,8 +1,0 @@
-name: "pikpak"
-description: "Converted from rewrite/pikpak.snippet"
-url_rewrites:
-  - match: "https://access.mypikpak.com/access_controller/v1/area_accessible"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "access.mypikpak.com"

@@ -1,8 +1,0 @@
-name: "众邦银行"
-description: "Converted from rewrite/众邦银行.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/direct\\.z-bank\\.com\\/portal\\/AdvertImageDownLoad4Mobile\\.do"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "direct.z-bank.com"

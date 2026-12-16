@@ -1,8 +1,0 @@
-name: "安徽掌上10000"
-description: "Converted from rewrite/安徽掌上10000.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/www\\.ahzs10000\\.com\\/palmhall\\/client\\/base\\/newVerson_getStartUp\\.action"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "ahzs10000.com"

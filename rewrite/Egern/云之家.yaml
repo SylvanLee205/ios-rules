@@ -1,6 +1,0 @@
-name: "云之家"
-description: "Converted from rewrite/云之家.snippet"
-rules:
-  - domain_suffix:
-      match: "ad.yunzhijia.com"
-      policy: REJECT

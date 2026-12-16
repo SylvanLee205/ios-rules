@@ -1,9 +1,0 @@
-name: "抖音"
-description: "Converted from rewrite/抖音.snippet"
-rules:
-  - domain_keyword:
-      match: "bds.snssdk.com"
-      policy: REJECT
-  - domain_keyword:
-      match: "p3.pstatp.com"
-      policy: REJECT

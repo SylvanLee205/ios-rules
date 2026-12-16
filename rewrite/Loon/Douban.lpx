@@ -1,8 +1,0 @@
-#!name=Douban
-#!desc=Converted from rewrite/Douban.conf by tools/convert_clients.py
-
-[Script]
-http-response ^https?:\/\/m\.douban\.com\/(home_guide|movie|tv|book|group|music) script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/douban.js, requires-body=true, tag=Douban_0
-
-[Mitm]
-hostname = m.douban.com

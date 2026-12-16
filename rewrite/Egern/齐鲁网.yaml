@@ -1,9 +1,0 @@
-name: "齐鲁网"
-description: "Converted from rewrite/齐鲁网.snippet"
-rules:
-  - domain_suffix:
-      match: "g3.iqilu.com"
-      policy: REJECT
-  - domain_suffix:
-      match: "g4.iqilu.com"
-      policy: REJECT

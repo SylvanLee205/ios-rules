@@ -1,8 +1,0 @@
-#!name=Clubmed
-#!desc=Converted from rewrite/Clubmed.snippet by tools/convert_clients.py
-
-[Rewrite]
-^https?:\/\/clubmed\.bd\.clubmedmnp\.com\/miniorder\/api\/basic\/common reject-dict
-
-[Mitm]
-hostname = clubmed.bd.clubmedmnp.com

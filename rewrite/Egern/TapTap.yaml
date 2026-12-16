@@ -1,8 +1,0 @@
-name: "TapTap"
-description: "Converted from rewrite/TapTap.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/api\\.taptapdada\\.com\\/startup-logo\\/v\\d\\/combo\\?"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "api.taptapdada.com"

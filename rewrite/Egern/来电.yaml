@@ -1,8 +1,0 @@
-name: "来电"
-description: "Converted from rewrite/来电.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/mobile-api\\.imlaidian\\.com\\/api\\/args"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "mobile-api.imlaidian.com"

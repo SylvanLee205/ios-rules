@@ -1,6 +1,0 @@
-name: "互传"
-description: "Converted from rewrite/互传.snippet"
-rules:
-  - domain_suffix:
-      match: "ad.apk.vivo.com.cn"
-      policy: REJECT

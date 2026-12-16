@@ -1,6 +1,0 @@
-name: "沪江网校"
-description: "Converted from rewrite/沪江网校.snippet"
-rules:
-  - domain_suffix:
-      match: "mc.hujiang.com"
-      policy: REJECT

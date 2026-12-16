@@ -1,6 +1,0 @@
-name: "XWebAds"
-description: "Converted from rewrite/XWebAds.snippet"
-# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
-mitm:
-  hostnames:
-    - "x.com"

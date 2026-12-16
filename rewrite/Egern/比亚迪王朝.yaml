@@ -1,8 +1,0 @@
-name: "比亚迪王朝"
-description: "Converted from rewrite/比亚迪王朝.snippet"
-url_rewrites:
-  - match: "^https:\\/\\/cache\\.bydauto\\.com\\.cn\\/dilink_user_upload\\/20"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "cache.bydauto.com.cn"

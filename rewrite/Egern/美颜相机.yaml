@@ -1,9 +1,0 @@
-name: "美颜相机"
-description: "Converted from rewrite/美颜相机.snippet"
-rules:
-  - domain:
-      match: "adui.tg.meitu.com"
-      policy: REJECT
-  - domain:
-      match: "aaid.uyunad.com"
-      policy: REJECT

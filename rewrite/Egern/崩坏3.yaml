@@ -1,6 +1,0 @@
-name: "崩坏3"
-description: "Converted from rewrite/崩坏3.snippet"
-rules:
-  - domain_suffix:
-      match: "ad.bh3.com"
-      policy: REJECT

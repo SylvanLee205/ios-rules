@@ -1,6 +1,0 @@
-name: "巨潮资讯"
-description: "Converted from rewrite/巨潮资讯.snippet"
-rules:
-  - domain_suffix:
-      match: "ad.cninfo.com.cn"
-      policy: REJECT

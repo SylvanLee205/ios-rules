@@ -1,8 +1,0 @@
-name: "小白学习打印机"
-description: "Converted from rewrite/小白学习打印机.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/api\\.xbxxhz\\.com\\/big_data\\/v1\\/home_pages"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "api.xbxxhz.com"

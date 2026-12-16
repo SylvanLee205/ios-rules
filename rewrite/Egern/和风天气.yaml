@@ -1,8 +1,0 @@
-name: "和风天气"
-description: "Converted from rewrite/和风天气.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/hfapp-service\\.qweather\\.net\\/v\\d\\.\\d\\/app\\/ad\\/list\\?"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "hfapp-service.qweather.net"

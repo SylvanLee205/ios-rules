@@ -1,8 +1,0 @@
-name: "飞猫管家"
-description: "Converted from rewrite/飞猫管家.snippet"
-url_rewrites:
-  - match: "^https:\\/\\/app\\.flymodem\\.com\\.cn\\/Appapi\\/Public\\/welecome"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "app.flymodem.com.cn"

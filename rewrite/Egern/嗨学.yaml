@@ -1,8 +1,0 @@
-name: "嗨学"
-description: "Converted from rewrite/嗨学.snippet"
-url_rewrites:
-  - match: "^https:\\/\\/www\\.haixue\\.com\\/advert\\/app\\/adInfo\\/v1\\/queryAdByPositionCode"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "haixue.com"

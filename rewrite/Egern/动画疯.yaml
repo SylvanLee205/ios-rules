@@ -1,9 +1,0 @@
-name: "动画疯"
-description: "Converted from rewrite/动画疯.snippet"
-# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
-url_rewrites:
-  - match: "^https?:\\/\\/api\\.gamer\\.com\\.tw\\/mobile_app\\/anime\\/v\\d\\/anime_get_question\\.php"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "api.gamer.com.tw"

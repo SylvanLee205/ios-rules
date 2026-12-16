@@ -1,6 +1,0 @@
-name: "收钱吧"
-description: "Converted from rewrite/收钱吧.snippet"
-rules:
-  - domain:
-      match: "ads-shopping.shouqianba.com"
-      policy: REJECT

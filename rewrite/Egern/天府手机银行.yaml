@@ -1,8 +1,0 @@
-name: "天府手机银行"
-description: "Converted from rewrite/天府手机银行.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/cgbank\\.oss-cn-shenzhen\\.aliyuncs\\.com\\/visual\\/advertisingImg\\/.+.jpg"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "cgbank.oss-cn-shenzhen.aliyuncs.com"

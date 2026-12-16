@@ -1,8 +1,0 @@
-name: "住这儿"
-description: "Converted from rewrite/住这儿.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/z\\.onewo\\.com\\/passer\\/api\\/ads\\/v1\\/8\\/list"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "z.onewo.com"

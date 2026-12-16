@@ -1,8 +1,0 @@
-name: "银盛小Y管家"
-description: "Converted from rewrite/银盛小Y管家.snippet"
-url_rewrites:
-  - match: "^https:\\/\\/ads\\.ysepay\\.com\\/ads\\/ctrl\\/getAdvertisingInfo"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "ads.ysepay.com"

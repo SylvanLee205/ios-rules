@@ -1,8 +1,0 @@
-name: "微店"
-description: "Converted from rewrite/微店.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/thor\\.weidian\\.com\\/ares\\/home\\.splash"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "thor.weidian.com"

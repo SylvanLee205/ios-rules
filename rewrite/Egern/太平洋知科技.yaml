@@ -1,8 +1,0 @@
-name: "太平洋知科技"
-description: "Converted from rewrite/太平洋知科技.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/mrobot\\.pconline\\.com\\.cn\\/s-900\\/onlineinfo\\/cms\\/launch"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "mrobot.pconline.com.cn"

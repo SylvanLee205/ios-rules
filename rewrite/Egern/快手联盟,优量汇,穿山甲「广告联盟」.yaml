@@ -1,8 +1,0 @@
-name: "快手联盟,优量汇,穿山甲「广告联盟」"
-description: "Converted from rewrite/快手联盟,优量汇,穿山甲「广告联盟」.snippet"
-# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
-mitm:
-  hostnames:
-    - "api-access.pangolin-sdk-toutiao.com"
-    - "mi.gdt.qq.com"
-    - "open.e.kuaishou.com"

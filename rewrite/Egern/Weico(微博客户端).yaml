@@ -1,8 +1,0 @@
-name: "Weico(微博客户端)"
-description: "Converted from rewrite/Weico(微博客户端).snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/overseas\\.weico\\.cc\\/portal\\.php\\?a=get_coopen_ads"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "overseas.weico.cc"

@@ -1,9 +1,0 @@
-name: "华为商城"
-description: "Converted from rewrite/华为商城.snippet"
-rules:
-  - domain_suffix:
-      match: "hiad.vmall.com"
-      policy: REJECT
-  - domain_suffix:
-      match: "ad.hicloud.com"
-      policy: REJECT

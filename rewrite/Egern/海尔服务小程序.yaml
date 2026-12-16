@@ -1,8 +1,0 @@
-name: "海尔服务小程序"
-description: "Converted from rewrite/海尔服务小程序.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/service\\.haiersmarthomes\\.com\\/management\\/banner\\/getBannerList\\?source=4"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "service.haiersmarthomes.com"

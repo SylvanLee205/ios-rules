@@ -1,6 +1,0 @@
-name: "妈妈网"
-description: "Converted from rewrite/妈妈网.snippet"
-rules:
-  - domain_suffix:
-      match: "ad.mama.cn"
-      policy: REJECT

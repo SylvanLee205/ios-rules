@@ -1,6 +1,0 @@
-name: "招商证券"
-description: "Converted from rewrite/招商证券.snippet"
-# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
-mitm:
-  hostnames:
-    - "marketing.cmschina.com"

@@ -1,9 +1,0 @@
-name: "莱充"
-description: "Converted from rewrite/莱充.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/(mobile|shop)\\.laichon\\.com\\/api\\/(v1\\/goods\\/goodsList|exposureAdvStatistics|getWebAdvList)"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "mobile.laichon.com"
-    - "shop.laichon.com"

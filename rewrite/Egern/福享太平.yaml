@@ -1,8 +1,0 @@
-name: "福享太平"
-description: "Converted from rewrite/福享太平.snippet"
-url_rewrites:
-  - match: "^https:\\/\\/ecloud\\.tppension\\.cntaiping\\.com\\/fxtpplatform\\/common\\/anonymous\\/common\\/page\\/queryStartPageNew\\?language=zh-CN"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "ecloud.tppension.cntaiping.com"

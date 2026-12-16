@@ -1,8 +1,0 @@
-name: "中关村在线"
-description: "Converted from rewrite/中关村在线.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/apicloud\\.zol\\.com\\.cn\\/Article\\/WapLaunchLogo"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "apicloud.zol.com.cn"

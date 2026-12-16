@@ -1,8 +1,0 @@
-name: "一刻相册"
-description: "Converted from rewrite/一刻相册.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/issuecdn\\.baidupcs\\.com\\/issue\\/netdisk\\/ts_ad\\/"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "issuecdn.baidupcs.com"

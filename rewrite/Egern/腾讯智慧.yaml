@@ -1,9 +1,0 @@
-name: "腾讯智慧"
-description: "Converted from rewrite/腾讯智慧.snippet"
-rules:
-  - domain_suffix:
-      match: "tencentmind.com"
-      policy: REJECT
-  - domain_suffix:
-      match: "p.tencentmind.com"
-      policy: REJECT

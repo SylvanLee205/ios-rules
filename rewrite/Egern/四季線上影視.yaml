@@ -1,8 +1,0 @@
-name: "四季線上影視"
-description: "Converted from rewrite/四季線上影視.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/service\\.4gtv\\.tv\\/4gtv\\/Data\\/(?>GetAD|ADLog)"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "service.4gtv.tv"

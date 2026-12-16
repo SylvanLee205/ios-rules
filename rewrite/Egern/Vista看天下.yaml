@@ -1,8 +1,0 @@
-name: "Vista看天下"
-description: "Converted from rewrite/Vista看天下.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/open3\\.vistastory\\.com\\/v\\d\\/api\\/inde/loading_ad"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "open3.vistastory.com"

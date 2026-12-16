@@ -1,6 +1,0 @@
-name: "多多视频"
-description: "Converted from rewrite/多多视频.snippet"
-rules:
-  - domain_suffix:
-      match: "bayescom.com"
-      policy: REJECT

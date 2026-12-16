@@ -1,9 +1,0 @@
-name: "新华网"
-description: "Converted from rewrite/新华网.snippet"
-rules:
-  - domain_suffix:
-      match: "tmisc.home.news.cn"
-      policy: REJECT
-  - domain_suffix:
-      match: "webd.home.news.cn"
-      policy: REJECT

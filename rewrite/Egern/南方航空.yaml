@@ -1,8 +1,0 @@
-name: "南方航空"
-description: "Converted from rewrite/南方航空.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/3g\\.csair\\.com\\/CSMBP\\/bookProcess\\/homepopup\\/queryAdvertisement"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "3g.csair.com"

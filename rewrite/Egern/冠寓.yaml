@@ -1,8 +1,0 @@
-name: "冠寓"
-description: "Converted from rewrite/冠寓.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/guanyu\\.longfor\\.com\\/app-server\\/api\\/v1\\/main\\/start"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "guanyu.longfor.com"

@@ -1,8 +1,0 @@
-name: "杭州公交"
-description: "Converted from rewrite/杭州公交.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/m\\.ibuscloud\\.com\\/v\\d\\/app\\/getStartPage"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "m.ibuscloud.com"

@@ -1,8 +1,0 @@
-name: "全民K歌"
-description: "Converted from rewrite/全民K歌.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/y\\.gtimg\\.cn\\/music\\/common\\/\\/upload\\/kg_ad\\/.+?\\d{3,4}x\\d{4}"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "y.gtimg.cn"

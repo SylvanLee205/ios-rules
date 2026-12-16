@@ -1,8 +1,0 @@
-name: "机核网"
-description: "Converted from rewrite/机核网.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/www\\.gcores\\.com\\/gapi\\/v1\\/app-start-pages\\?page"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "gcores.com"

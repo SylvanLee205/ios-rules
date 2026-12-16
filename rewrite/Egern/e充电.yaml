@@ -1,8 +1,0 @@
-name: "e充电"
-description: "Converted from rewrite/e充电.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/cdn-evone-ceph\\.echargenet\\.com\\/gw-emas-cdn\\/63c4e3b558bb610008969f89"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "cdn-evone-ceph.echargenet.com"

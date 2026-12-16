@@ -1,8 +1,0 @@
-name: "乐橙"
-description: "Converted from rewrite/乐橙.snippet"
-url_rewrites:
-  - match: "^https:\\/\\/dl-cu-hz\\.lechange\\.cn\\/oms-online\\/advertisementPush"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "dl-cu-hz.lechange.cn"

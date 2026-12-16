@@ -1,8 +1,0 @@
-name: "盈立智投"
-description: "Converted from rewrite/盈立智投.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/hz\\.yxzq\\.com\\/news-configserver\\/api\\/v1\\/query\\/banner_advertisement"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "hz.yxzq.com"

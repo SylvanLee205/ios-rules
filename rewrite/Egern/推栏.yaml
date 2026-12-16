@@ -1,8 +1,0 @@
-name: "推栏"
-description: "Converted from rewrite/推栏.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/m\\.pvp\\.xoyo\\.com\\/conf\\/server-mapping"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "m.pvp.xoyo.com"

@@ -1,8 +1,0 @@
-name: "京东健康"
-description: "Converted from rewrite/京东健康.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/m\\.360buyimg\\.com\\/babel\\/jfs\\/t1\\/[0-9]{6}\\/[0-9]{2}\\/[0-9]{5}\\/[0-9]{6}\\/.*.jpg"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "m.360buyimg.com"

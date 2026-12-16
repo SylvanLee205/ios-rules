@@ -1,8 +1,0 @@
-name: "北京首汽"
-description: "Converted from rewrite/北京首汽.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/gateway\\.shouqiev\\.com\\/fsda\\/app\\/bootImage\\.json"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "gateway.shouqiev.com"

@@ -1,9 +1,0 @@
-name: "旅途随身听"
-description: "Converted from rewrite/旅途随身听.snippet"
-# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
-url_rewrites:
-  - match: "^https?:\\/\\/www\\.1314zhilv\\.com\\/ltsstnew\\/(guideScenic\\/getRecentlyUpdatedScenic|city\\/getWeatherByCityName)"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "1314zhilv.com"

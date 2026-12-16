@@ -1,8 +1,0 @@
-name: "丁香医生"
-description: "Converted from rewrite/丁香医生.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/dxy\\.com\\/app\\/i\\/ask\\/biz\\/feed\\/launch"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "dxy.com"

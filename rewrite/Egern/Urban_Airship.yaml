@@ -1,9 +1,0 @@
-name: "Urban_Airship"
-description: "Converted from rewrite/Urban_Airship.snippet"
-rules:
-  - domain_suffix:
-      match: "urbanairship.com"
-      policy: REJECT
-  - domain_suffix:
-      match: "combine.urbanairship.com"
-      policy: REJECT

@@ -1,8 +1,0 @@
-name: "中国广电"
-description: "Converted from rewrite/中国广电.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/app\\.10099\\.com\\.cn\\/contact-web\\/api\\/version\\/getFlashScreenPage"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "app.10099.com.cn"

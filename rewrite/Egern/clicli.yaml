@@ -1,8 +1,0 @@
-name: "clicli"
-description: "Converted from rewrite/clicli.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/js-ad\\.ayximgs\\.com\\.ad-universe-cdn\\.hzhcbkj\\.cn\\/xgapp\\.php\\/v2\\/top_notice"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "js-ad.ayximgs.com.ad-universe-cdn.hzhcbkj.cn"

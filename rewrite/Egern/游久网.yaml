@@ -1,6 +1,0 @@
-name: "游久网"
-description: "Converted from rewrite/游久网.snippet"
-rules:
-  - domain_suffix:
-      match: "gg.uuu9.com"
-      policy: REJECT

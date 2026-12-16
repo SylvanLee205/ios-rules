@@ -1,8 +1,0 @@
-name: "淘淘阅读"
-description: "Converted from rewrite/淘淘阅读.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/bid\\.adview\\.cn\\/agent\\/getAd"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "bid.adview.cn"

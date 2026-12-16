@@ -1,8 +1,0 @@
-name: "百度文库"
-description: "Converted from rewrite/百度文库.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/appwk\\.baidu\\.com\\/xpage\\/interface\\/wknaad"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "appwk.baidu.com"

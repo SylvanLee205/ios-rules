@@ -1,8 +1,0 @@
-name: "神舟汽车"
-description: "Converted from rewrite/神舟汽车.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/img01\\.10101111cdn\\.com\\/adpos\\/share\\/"
-    location: "http://reject-img/"
-mitm:
-  hostnames:
-    - "img01.10101111cdn.com"

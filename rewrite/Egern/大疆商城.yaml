@@ -1,8 +1,0 @@
-name: "大疆商城"
-description: "Converted from rewrite/大疆商城.snippet"
-url_rewrites:
-  - match: "^https:\\/\\/se-api\\.djiits\\.com\\/api\\/components\\/launch_ad\\.json\\?abbrv_url=1&country=cn&language=zh-CN"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "se-api.djiits.com"

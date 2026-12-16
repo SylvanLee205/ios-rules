@@ -1,8 +1,0 @@
-name: "猫耳FM"
-description: "Converted from rewrite/猫耳FM.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/app\\.missevan\\.com\\/site\\/launch\\?"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "app.missevan.com"

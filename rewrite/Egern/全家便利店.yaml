@@ -1,8 +1,0 @@
-name: "全家便利店"
-description: "Converted from rewrite/全家便利店.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/fmapp\\.chinafamilymart\\.com\\.cn\\/api\\/app\\/biz\\/base\\/appversion\\/latest"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "fmapp.chinafamilymart.com.cn"

@@ -1,8 +1,0 @@
-name: "天翼云盘"
-description: "Converted from rewrite/天翼云盘.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/api\\.cloud\\.189\\.cn\\/guns\\/(img\\/recommendedPosition|getOpenscreenBanners)"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "api.cloud.189.cn"

@@ -1,6 +1,0 @@
-name: "团油"
-description: "Converted from rewrite/团油.snippet"
-rules:
-  - domain_keyword:
-      match: "img1.czb365.com"
-      policy: REJECT

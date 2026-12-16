@@ -1,6 +1,0 @@
-name: "中国平安"
-description: "Converted from rewrite/中国平安.snippet"
-rules:
-  - domain_suffix:
-      match: "events.pingan.com"
-      policy: REJECT

@@ -1,6 +1,0 @@
-name: "酷安"
-description: "Converted from rewrite/酷安.snippet"
-# DROPPED: 3 rule(s); Egern script API is incompatible with QX $done scripts
-mitm:
-  hostnames:
-    - "api.coolapk.com"

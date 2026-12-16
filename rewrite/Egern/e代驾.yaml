@@ -1,8 +1,0 @@
-name: "e代驾"
-description: "Converted from rewrite/e代驾.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/pic\\.edaijia\\.cn\\/adsplash\\/"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "pic.edaijia.cn"

@@ -1,8 +1,0 @@
-name: "腾讯游戏"
-description: "Converted from rewrite/腾讯游戏.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/qt\\.qq\\.com\\/lua\\/mengyou\\/get_splash_screen_info"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "qt.qq.com"

@@ -1,8 +1,0 @@
-name: "长城炼金术"
-description: "Converted from rewrite/长城炼金术.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/fintechappdr\\.cgws\\.com\\/api\\/business-operation\\/app\\/a\\/flash\\/window\\/get\\?type=2"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "fintechappdr.cgws.com"

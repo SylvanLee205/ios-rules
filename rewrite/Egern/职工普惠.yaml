@@ -1,8 +1,0 @@
-name: "职工普惠"
-description: "Converted from rewrite/职工普惠.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/preprod\\.cdzghome\\.com:8100\\/banner\\/bootUp"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "preprod.cdzghome.com"

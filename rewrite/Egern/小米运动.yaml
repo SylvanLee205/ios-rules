@@ -1,8 +1,0 @@
-name: "小米运动"
-description: "Converted from rewrite/小米运动.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/api-mifit.+?\\.huami\\.com\\/discovery\\/mi\\/discovery\\/.+?_ad\\?"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "huami.com"

@@ -1,8 +1,0 @@
-name: "票星球"
-description: "Converted from rewrite/票星球.snippet"
-url_rewrites:
-  - match: "^https:\\/\\/appapi\\.caiyicloud\\.com\\/cyy_gatewayapi\\/home\\/pub\\/v3\\/banners\\/app_start_page"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "appapi.caiyicloud.com"

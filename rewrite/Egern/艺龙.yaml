@@ -1,9 +1,0 @@
-name: "艺龙"
-description: "Converted from rewrite/艺龙.snippet"
-rules:
-  - domain_suffix:
-      match: "d.elong.cn"
-      policy: REJECT
-  - domain_suffix:
-      match: "mhuodong.elong.com"
-      policy: REJECT

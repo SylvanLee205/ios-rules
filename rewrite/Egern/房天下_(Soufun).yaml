@@ -1,9 +1,0 @@
-name: "房天下_(Soufun)"
-description: "Converted from rewrite/房天下_(Soufun).snippet"
-rules:
-  - domain_suffix:
-      match: "click1n.soufun.com"
-      policy: REJECT
-  - domain_suffix:
-      match: "countubn.light.soufun.com"
-      policy: REJECT

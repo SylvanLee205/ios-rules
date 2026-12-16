@@ -1,8 +1,0 @@
-name: "萤石"
-description: "Converted from rewrite/萤石.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/i\\.ys7\\.com\\/api\\/ads"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "i.ys7.com"

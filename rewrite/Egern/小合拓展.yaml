@@ -1,8 +1,0 @@
-name: "小合拓展"
-description: "Converted from rewrite/小合拓展.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/xhtz.oss-cn-guangzhou\\.aliyuncs\\.com\\/home\\/member\\/.+\\.png$"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "xhtz.oss-cn-guangzhou.aliyuncs.com"

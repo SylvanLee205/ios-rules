@@ -1,6 +1,0 @@
-name: "X(Twitter)网页版去广告"
-description: "Converted from rewrite/X(Twitter)网页版去广告.snippet"
-# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
-mitm:
-  hostnames:
-    - "x.com"

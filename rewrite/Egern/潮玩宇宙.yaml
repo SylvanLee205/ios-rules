@@ -1,8 +1,0 @@
-name: "潮玩宇宙"
-description: "Converted from rewrite/潮玩宇宙.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/ios-api\\.lucklyworld\\.com\\/v6\\/api\\/config\\/startup"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "ios-api.lucklyworld.com"

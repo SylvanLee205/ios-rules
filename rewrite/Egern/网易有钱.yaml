@@ -1,8 +1,0 @@
-name: "网易有钱"
-description: "Converted from rewrite/网易有钱.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/client\\.mail\\.163\\.com\\/apptrack\\/confinfo\\/searchMultiAds"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "client.mail.163.com"

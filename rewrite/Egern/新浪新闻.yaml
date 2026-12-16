@@ -1,8 +1,0 @@
-name: "新浪新闻"
-description: "Converted from rewrite/新浪新闻.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/edit\\.sinaapp\\.com\\/ua\\?t=adv"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "edit.sinaapp.com"

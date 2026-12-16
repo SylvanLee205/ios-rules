@@ -1,8 +1,0 @@
-name: "讯飞"
-description: "Converted from rewrite/讯飞.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/imeclient\\.openspeech\\.cn\\/adservice\\/"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "imeclient.openspeech.cn"

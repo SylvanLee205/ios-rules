@@ -1,8 +1,0 @@
-name: "电E宝"
-description: "Converted from rewrite/电E宝.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/app\\.95598pay\\.com\\/debapi\\/adsite\\/"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "app.95598pay.com"

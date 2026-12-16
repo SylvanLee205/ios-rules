@@ -1,6 +1,0 @@
-name: "广州地铁乘车码"
-description: "Converted from rewrite/广州地铁乘车码.snippet"
-rules:
-  - domain:
-      match: "apis.alenable.com"
-      policy: REJECT

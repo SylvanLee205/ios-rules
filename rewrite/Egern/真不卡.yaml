@@ -1,9 +1,0 @@
-name: "真不卡"
-description: "Converted from rewrite/真不卡.snippet"
-rules:
-  - domain_suffix:
-      match: "ttayy.cn"
-      policy: REJECT
-  - domain_suffix:
-      match: "zhengxiaoliu.top"
-      policy: REJECT

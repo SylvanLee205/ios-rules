@@ -1,8 +1,0 @@
-name: "永辉"
-description: "Converted from rewrite/永辉.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/api\\.yonghuivip\\.com\\/web\\/shensuan\\/ad\\/getAd"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "api.yonghuivip.com"

@@ -1,8 +1,0 @@
-name: "稿定设计"
-description: "Converted from rewrite/稿定设计.snippet"
-url_rewrites:
-  - match: "^https:\\/\\/qiye\\.gaoding\\.com\\/api\\/v3\\/oc\\/v2\\/delivery-pits\\/ios-splash\\/"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "qiye.gaoding.com"

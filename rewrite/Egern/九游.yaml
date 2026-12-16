@@ -1,6 +1,0 @@
-name: "九游"
-description: "Converted from rewrite/九游.snippet"
-rules:
-  - domain_suffix:
-      match: "ad.9game.cn"
-      policy: REJECT

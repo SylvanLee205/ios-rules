@@ -1,8 +1,0 @@
-name: "鲁班到家用户版"
-description: "Converted from rewrite/鲁班到家用户版.snippet"
-url_rewrites:
-  - match: "^https:\\/\\/order-app-api\\.lbdj\\.com\\/lbdj\\/apporder\\/ad\\/"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "order-app-api.lbdj.com"

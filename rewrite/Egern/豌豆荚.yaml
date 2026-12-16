@@ -1,6 +1,0 @@
-name: "豌豆荚"
-description: "Converted from rewrite/豌豆荚.snippet"
-rules:
-  - domain_suffix:
-      match: "push.wandoujia.com"
-      policy: REJECT

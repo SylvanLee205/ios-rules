@@ -1,8 +1,0 @@
-name: "妈妈网孕育"
-description: "Converted from rewrite/妈妈网孕育.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/qimg\\.cdnmama\\.com\\/rd"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "qimg.cdnmama.com"

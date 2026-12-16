@@ -1,9 +1,0 @@
-name: "百词斩"
-description: "Converted from rewrite/百词斩.snippet"
-rules:
-  - domain:
-      match: "advertise.baicizhan.com"
-      policy: REJECT
-  - domain:
-      match: "advertise.baicizhan.org"
-      policy: REJECT

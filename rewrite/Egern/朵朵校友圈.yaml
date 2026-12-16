@@ -1,6 +1,0 @@
-name: "朵朵校友圈"
-description: "Converted from rewrite/朵朵校友圈.snippet"
-rules:
-  - domain_suffix:
-      match: "ad.duoduo.link"
-      policy: REJECT

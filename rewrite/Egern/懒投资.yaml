@@ -1,8 +1,0 @@
-name: "懒投资"
-description: "Converted from rewrite/懒投资.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/ios\\.lantouzi\\.com\\/api\\/startpage"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "ios.lantouzi.com"

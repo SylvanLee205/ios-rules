@@ -1,8 +1,0 @@
-name: "爱回收"
-description: "Converted from rewrite/爱回收.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/gw\\.aihuishou\\.com\\/app-portal\\/home\\/getadvertisement"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "gw.aihuishou.com"

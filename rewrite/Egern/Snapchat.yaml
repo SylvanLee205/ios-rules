@@ -1,9 +1,0 @@
-name: "Snapchat"
-description: "Converted from rewrite/Snapchat.snippet"
-rules:
-  - domain:
-      match: "ads.snapchat.com"
-      policy: REJECT
-  - domain:
-      match: "adsapi.snapchat.com"
-      policy: REJECT

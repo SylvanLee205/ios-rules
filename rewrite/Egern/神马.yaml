@@ -1,8 +1,0 @@
-name: "神马"
-description: "Converted from rewrite/神马.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/editor\\.sm\\.cn\\/launch_picture"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "editor.sm.cn"

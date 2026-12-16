@@ -1,8 +1,0 @@
-name: "京东云无线宝"
-description: "Converted from rewrite/京东云无线宝.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/router-app-api\\.jdcloud\\.com\\/v\\d\\/board\\/routerAppSplash"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "router-app-api.jdcloud.com"

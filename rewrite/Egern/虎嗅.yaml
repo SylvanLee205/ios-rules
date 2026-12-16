@@ -1,8 +1,0 @@
-name: "虎嗅"
-description: "Converted from rewrite/虎嗅.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/api-ad-product\\.huxiu\\.com\\/Api\\/Product\\/SDK\\/Advert\\/Query\\/queryAdvertListInfo"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "api-ad-product.huxiu.com"

@@ -1,6 +1,0 @@
-name: "小小影视"
-description: "Converted from rewrite/小小影视.snippet"
-rules:
-  - domain:
-      match: "39d83s.com"
-      policy: REJECT

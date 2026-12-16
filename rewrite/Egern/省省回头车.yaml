@@ -1,8 +1,0 @@
-name: "省省回头车"
-description: "Converted from rewrite/省省回头车.snippet"
-url_rewrites:
-  - match: "^https:\\/\\/www\\.ymm56\\.com\\/short-distance-match-app\\/openAppAd"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "ymm56.com"

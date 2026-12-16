@@ -1,6 +1,0 @@
-name: "VIVO商城"
-description: "Converted from rewrite/VIVO商城.snippet"
-rules:
-  - domain_keyword:
-      match: "paradisestatic.vivo.com.cn"
-      policy: REJECT

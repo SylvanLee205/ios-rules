@@ -1,8 +1,0 @@
-name: "鸭奈飞"
-description: "Converted from rewrite/鸭奈飞.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/pipi\\.4kya\\.com\\/\\/xgapp\\.php\\/v3\\/advert\\.position=[^2]+"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "pipi.4kya.com"

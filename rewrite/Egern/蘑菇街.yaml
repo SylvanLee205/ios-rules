@@ -1,6 +1,0 @@
-name: "蘑菇街"
-description: "Converted from rewrite/蘑菇街.snippet"
-rules:
-  - domain_suffix:
-      match: "traffic.mogujie.com"
-      policy: REJECT

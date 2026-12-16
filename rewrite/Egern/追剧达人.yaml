@@ -1,8 +1,0 @@
-name: "追剧达人"
-description: "Converted from rewrite/追剧达人.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/zjdr666\\.com\\/zjdr\\.php\\/v\\d\\/(version|top_notice\\?|advert\\?position=[^2]+)"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "zjdr666.com"

@@ -1,9 +1,0 @@
-name: "中国日报"
-description: "Converted from rewrite/中国日报.snippet"
-rules:
-  - domain_suffix:
-      match: "same.chinadaily.com.cn"
-      policy: REJECT
-  - domain_suffix:
-      match: "usercollection.chinadaily.com.cn"
-      policy: REJECT

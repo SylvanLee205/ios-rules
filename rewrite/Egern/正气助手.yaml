@@ -1,8 +1,0 @@
-name: "正气助手"
-description: "Converted from rewrite/正气助手.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/apio\\.zhengqi100\\.com\\/forum\\/thread\\/listsHome"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "apio.zhengqi100.com"

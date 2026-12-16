@@ -1,8 +1,0 @@
-name: "贝太厨房"
-description: "Converted from rewrite/贝太厨房.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/channel\\.beitaichufang\\.com\\/channel\\/api\\/v\\d\\/promote\\/ios\\/start\\/page"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "channel.beitaichufang.com"

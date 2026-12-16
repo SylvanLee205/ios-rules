@@ -1,8 +1,0 @@
-#!name=EndlessGoogle
-#!desc=Converted from rewrite/EndlessGoogle.conf by tools/convert_clients.py
-
-[Script]
-http-response ^https?:\/\/www\.google\..*\/search script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/endlessgoogle.js, requires-body=true, tag=EndlessGoogle_0
-
-[Mitm]
-hostname = www.google.*

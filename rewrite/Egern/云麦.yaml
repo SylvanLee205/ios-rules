@@ -1,8 +1,0 @@
-name: "云麦"
-description: "Converted from rewrite/云麦.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/restapi\\.iyunmai\\.com\\/api\\/ios\\/ad\\/"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "restapi.iyunmai.com"

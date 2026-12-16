@@ -1,9 +1,0 @@
-name: "宝宝树"
-description: "Converted from rewrite/宝宝树.snippet"
-rules:
-  - domain_suffix:
-      match: "titan.babytree.com"
-      policy: REJECT
-  - domain_suffix:
-      match: "titan01.babytree.com"
-      policy: REJECT

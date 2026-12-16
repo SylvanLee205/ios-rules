@@ -1,8 +1,0 @@
-name: "樊登读书"
-description: "Converted from rewrite/樊登读书.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/gateway-api\\.dushu365\\.com\\/chief-orch\\/config\\/config\\/v100\\/appConfig"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "gateway-api.dushu365.com"

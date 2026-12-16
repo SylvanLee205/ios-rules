@@ -1,9 +1,0 @@
-name: "Photoable"
-description: "Converted from rewrite/Photoable.snippet"
-rules:
-  - domain:
-      match: "regist.fotoable.com"
-      policy: REJECT
-  - domain:
-      match: "cdn.adapi.fotoable.com"
-      policy: REJECT

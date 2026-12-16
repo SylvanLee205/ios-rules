@@ -1,8 +1,0 @@
-name: "育学园"
-description: "Converted from rewrite/育学园.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/.*\\.yuxueyuan\\.cn\\/yxy-api-gateway\\/api\\/json\\/advert\\/getsAdStartScreen"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "yuxueyuan.cn"

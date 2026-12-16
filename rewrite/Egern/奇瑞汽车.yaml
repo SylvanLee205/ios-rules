@@ -1,8 +1,0 @@
-name: "奇瑞汽车"
-description: "Converted from rewrite/奇瑞汽车.snippet"
-url_rewrites:
-  - match: "^https:\\/\\/mobile-consumer-sapp\\.chery\\.cn\\/web\\/position\\/getShowList\\?displayPlatform=1&tabType=0&"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "mobile-consumer-sapp.chery.cn"

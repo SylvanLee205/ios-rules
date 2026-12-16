@@ -1,9 +1,0 @@
-name: "购物党"
-description: "Converted from rewrite/购物党.snippet"
-rules:
-  - domain_suffix:
-      match: "browser.gwdang.com"
-      policy: REJECT
-  - domain_suffix:
-      match: "router.gwdang.com"
-      policy: REJECT

@@ -1,8 +1,0 @@
-name: "吉林银行"
-description: "Converted from rewrite/吉林银行.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/cdn\\.jlbank\\.com\\.cn\\/jlstaticresource\\/APPSTART"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "cdn.jlbank.com.cn"

@@ -1,6 +1,0 @@
-name: "美丽修行"
-description: "Converted from rewrite/美丽修行.snippet"
-# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
-mitm:
-  hostnames:
-    - "api.bevol.com"

@@ -1,8 +1,0 @@
-name: "菠萝包轻小说"
-description: "Converted from rewrite/菠萝包轻小说.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/api\\.sfacg\\.com\\/ioscfg"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "api.sfacg.com"

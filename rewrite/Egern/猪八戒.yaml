@@ -1,8 +1,0 @@
-name: "猪八戒"
-description: "Converted from rewrite/猪八戒.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/fastbuyer\\.zbj\\.com\\/configure\\/screenAdConfig\\/"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "fastbuyer.zbj.com"

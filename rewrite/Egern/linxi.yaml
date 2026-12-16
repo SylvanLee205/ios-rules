@@ -1,8 +1,0 @@
-name: "linxi"
-description: "Converted from rewrite/linxi.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/api\\.internetofcity\\.cn\\/api\\/resource\\/anon\\/popups\\/(getSplashList|getList)"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "api.internetofcity.cn"

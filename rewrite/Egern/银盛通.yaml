@@ -1,8 +1,0 @@
-name: "银盛通"
-description: "Converted from rewrite/银盛通.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/ad\\.ysepay\\.com\\/yst-ad\\/ST101001\\/[0-9]{11}\\.jpg"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "ad.ysepay.com"

@@ -1,8 +1,0 @@
-name: "苏周到"
-description: "Converted from rewrite/苏周到.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/szdmobile\\.suzhou\\.gov\\.cn\\/thirdapp-center\\/appUpdate\\/update"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "szdmobile.suzhou.gov.cn"

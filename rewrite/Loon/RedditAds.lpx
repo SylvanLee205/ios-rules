@@ -1,8 +1,0 @@
-#!name=RedditAds
-#!desc=Converted from rewrite/RedditAds.conf by tools/convert_clients.py
-
-[Script]
-http-response ^https?:\/\/gql-fed\.reddit\.com\/$ script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/reddit-ddgksf2013.js, requires-body=true, tag=RedditAds_0
-
-[Mitm]
-hostname = gql-fed.reddit.com

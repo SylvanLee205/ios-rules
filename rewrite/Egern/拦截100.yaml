@@ -1,8 +1,0 @@
-name: "拦截100"
-description: "Converted from rewrite/拦截100.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/tagit\\.hyhuo\\.com\\/recover\\/list"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "tagit.hyhuo.com"

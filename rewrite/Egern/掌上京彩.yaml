@@ -1,8 +1,0 @@
-name: "掌上京彩"
-description: "Converted from rewrite/掌上京彩.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/cdn-xyk-app\\.bankofbeijing\\.com\\.cn\\/cdn\\/resource\\/image\\/advertise"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "cdn-xyk-app.bankofbeijing.com.cn"

@@ -1,6 +1,0 @@
-name: "小米商城"
-description: "Converted from rewrite/小米商城.snippet"
-# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
-mitm:
-  hostnames:
-    - "api.m.mi.com"

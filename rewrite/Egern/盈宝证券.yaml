@@ -1,8 +1,0 @@
-name: "盈宝证券"
-description: "Converted from rewrite/盈宝证券.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/api\\.winbull8\\.com\\/v1\\/marketing\\/(advert|activity)\\/(list|page)"
-    location: "http://reject-dict/"
-mitm:
-  hostnames:
-    - "api.winbull8.com"

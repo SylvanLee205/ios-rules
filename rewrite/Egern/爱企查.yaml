@@ -1,8 +1,0 @@
-name: "爱企查"
-description: "Converted from rewrite/爱企查.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/b2baifanfan\\.baidu\\.com\\/crm\\/web\\/b2b\\/im\\/common\\/getConfigByDeviceNum"
-    location: "http://reject-200/"
-mitm:
-  hostnames:
-    - "b2baifanfan.baidu.com"

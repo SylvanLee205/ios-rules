@@ -1,8 +1,0 @@
-name: "比特球云盘"
-description: "Converted from rewrite/比特球云盘.snippet"
-url_rewrites:
-  - match: "^https?:\\/\\/pan-api\\.bitqiu\\.com\\/activity\\/getPromoteGuide"
-    location: "http://reject/"
-mitm:
-  hostnames:
-    - "pan-api.bitqiu.com"
