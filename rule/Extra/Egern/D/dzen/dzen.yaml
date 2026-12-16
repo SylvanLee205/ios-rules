@@ -4,3 +4,5 @@ no_resolve: true
 domain_suffix_set:
   - dzen.ru
   - dzeninfra.ru
+  - log.dzen.ru
+  - ms.dzen.ru

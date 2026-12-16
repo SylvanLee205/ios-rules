@@ -376,6 +376,17 @@ ICON_OVERRIDES = {
     "2KGames": "https://assets.2k.com/1a6ngf98576c/6kwxRrfZJukhNb1IVQQ1ej/6cadad09ca1cb84e5c2e138851387cc7/favicon-96x96.png",
     "SingBox": "https://sing-box.sagernet.org/assets/icon.svg",
     "Stash": "https://stash.ws/icon.png",
+    # Wrong favicons from lookalike domains (guard.me / easy.me /
+    # china.com / apple-dns.net are not these projects) and
+    # generic names that matched Apple Mail / China Mobile.
+    "AdGuardSDNSFilter": "https://adguard.com/favicon.ico",
+    "EasyPrivacy": "",
+    "ChinaMax": "", "ChinaMaxNoIP": "", "ChinaMaxNoMedia": "",
+    "ChinaNoMedia": "",
+    "Mail": "", "Mailru": "https://mail.ru/favicon.ico",
+    "mailcom": "",
+    "iCloudPrivateRelay": "https://www.icloud.com/favicon.ico",
+    "apple-intelligence": "https://www.apple.com/favicon.ico",
 }
 
 _TYPE_MAP = {"DOMAIN": "HOST", "DOMAIN-SUFFIX": "HOST-SUFFIX",
@@ -391,20 +402,54 @@ _TYPE_ORDER = ["HOST", "HOST-SUFFIX", "HOST-KEYWORD", "IP-CIDR",
                "PROCESS-NAME", "GEOIP", "MATCH", "FINAL"]
 
 
+_ARRS_TYPES = {"0": "IP-CIDR", "1": "IP6-CIDR", "2": "HOST-SUFFIX",
+               "3": "HOST-KEYWORD", "4": "PROCESS-NAME"}
+_JSON_TYPES = {"domain": "HOST", "domain_suffix": "HOST-SUFFIX",
+               "domain_keyword": "HOST-KEYWORD",
+               "domain_regex": "URL-REGEX", "ip_cidr": "IP-CIDR"}
+_YAML_SET_TYPES = {"domain_set": "HOST",
+                   "domain_suffix_set": "HOST-SUFFIX",
+                   "domain_keyword_set": "HOST-KEYWORD",
+                   "ip_cidr_set": "IP-CIDR"}
+
+
 def rule_types(path: Path) -> list:
-    """Rule-type tags present in a list file (HOST/IP-CIDR/...)."""
+    """Rule-type tags present in a list file (HOST/IP-CIDR/...),
+    whatever the platform format: TYPE,value lines, Anywhere
+    .arrs type IDs, SingBox JSON keys, Egern *_set keys."""
     found = set()
+    suffix = path.suffix.lower()
     try:
-        with path.open(encoding="utf-8", errors="replace") as fh:
-            for line in fh:
-                s = line.strip().lstrip("- ").strip()
-                if not s or s.startswith(("#", "//")):
-                    continue
-                head = s.split(",", 1)[0].strip().upper()
-                if head in _TYPE_MAP:
-                    found.add(_TYPE_MAP[head])
+        text = path.read_text(encoding="utf-8", errors="replace")
     except OSError:
-        pass
+        return []
+    if suffix == ".json":
+        try:
+            doc = json.loads(text)
+        except ValueError:
+            doc = {}
+        for rule in doc.get("rules", []):
+            if isinstance(rule, dict):
+                for key, values in rule.items():
+                    if key in _JSON_TYPES and values:
+                        found.add(_JSON_TYPES[key])
+        return [t for t in _TYPE_ORDER if t in found]
+    for line in text.splitlines():
+        s = line.strip().lstrip("- ").strip().strip("'\"")
+        if not s or s.startswith(("#", "//")):
+            continue
+        if suffix in (".arrs", ".amrs"):
+            head = s.split(",", 1)[0].strip()
+            if head in _ARRS_TYPES:
+                found.add(_ARRS_TYPES[head])
+            continue
+        key = s.split(":", 1)[0].strip()
+        if key in _YAML_SET_TYPES:
+            found.add(_YAML_SET_TYPES[key])
+            continue
+        head = s.split(",", 1)[0].strip().upper()
+        if head in _TYPE_MAP:
+            found.add(_TYPE_MAP[head])
     return [t for t in _TYPE_ORDER if t in found]
 
 
@@ -440,16 +485,47 @@ _GENERIC_SUFFIX = {"messenger", "mobile", "app", "music", "shopping",
 
 
 def count_rules(path: Path) -> int:
-    """Count rule lines: non-empty, not comments (# or //)."""
-    n = 0
+    """Count actual rules, per format -- structural lines are not
+    rules (Anywhere name=, YAML payload:/*_set: keys, SingBox
+    JSON braces/keys used to inflate derived-platform counts).
+    - .json (SingBox): sum of the rule arrays.
+    - .yaml: payload/set items ("- ...") only.
+    - .arrs/.amrs (Anywhere): "<type-id>, ..." lines only.
+    - everything else: non-empty, non-comment lines, minus
+      [section] headers and hostname= module lines."""
+    suffix = path.suffix.lower()
     try:
-        with path.open(encoding="utf-8", errors="replace") as fh:
-            for line in fh:
-                s = line.strip()
-                if s and not s.startswith("#") and not s.startswith("//"):
-                    n += 1
+        text = path.read_text(encoding="utf-8", errors="replace")
     except OSError:
         return 0
+    if suffix == ".json":
+        try:
+            doc = json.loads(text)
+        except ValueError:
+            return 0
+        n = 0
+        for rule in doc.get("rules", []):
+            if isinstance(rule, dict):
+                n += sum(len(v) for v in rule.values()
+                         if isinstance(v, list))
+        return n
+    n = 0
+    for line in text.splitlines():
+        s = line.strip()
+        if not s or s.startswith(("#", "//")):
+            continue
+        if suffix in (".yaml", ".yml"):
+            if s.startswith("- "):
+                n += 1
+        elif suffix in (".arrs", ".amrs"):
+            if re.match(r"\d+\s*,", s):
+                n += 1
+        elif s.startswith("[") and s.endswith("]"):
+            continue
+        elif re.match(r"hostname\s*=", s, re.I):
+            continue
+        else:
+            n += 1
     return n
 
 
@@ -482,7 +558,10 @@ def scan_rules(root: Path) -> list:
         plat_dir = rule_dir / platform
         if plat_dir.is_dir():
             for f in sorted(plat_dir.iterdir()):
-                if f.is_file() and f.suffix in (".list", ".txt"):
+                # Top-level AdBlock.* in every format (.yaml/.json/
+                # .arrs derived copies were invisible to the index).
+                if f.is_file() and f.suffix in (
+                        ".list", ".txt", ".yaml", ".json", ".arrs"):
                     if f.stem == "Example":
                         continue  # commented template, 0 rules
                     add(f.stem, platform, False, [{
@@ -521,6 +600,38 @@ def scan_rules(root: Path) -> list:
     services = sorted(by_name.values(),
                       key=lambda s: (s["extra"], s["name"].lower()))
     for s in services:
+        # Drop zero-rule files (ChinaASN/MOOMusic on clients that
+        # cannot express IP-ASN/USER-AGENT): an empty download is
+        # worse than hiding that client for the service. Also
+        # drop byte-identical duplicates under the same basename
+        # (Assassin'sCreed nested under both Assassin'sCreed/ and
+        # Game/ showed as two identical variant chips).
+        for platform, files in list(s["files"].items()):
+            kept, seen = [], {}
+            for f in files:
+                if not f["rules"]:
+                    continue
+                base = f["path"].rsplit("/", 1)[-1]
+                if base in seen:
+                    def body(rel):
+                        try:
+                            return [ln.strip() for ln in
+                                    (root / rel).read_text(
+                                        encoding="utf-8",
+                                        errors="replace").splitlines()
+                                    if ln.strip() and not
+                                    ln.strip().startswith("#")]
+                        except OSError:
+                            return None
+                    # Same rules, only header dates differ.
+                    if body(f["path"]) == body(seen[base]):
+                        continue
+                seen.setdefault(base, f["path"])
+                kept.append(f)
+            if kept:
+                s["files"][platform] = kept
+            else:
+                del s["files"][platform]
         s["files"] = {p: s["files"][p] for p in PLATFORMS
                       if p in s["files"]}
         s["zh"] = zh_name(root, s["name"])
@@ -951,7 +1062,7 @@ font-size:14px;font-weight:550;padding:6px 12px;flex:1 1 auto;min-height:36px;bo
 .hero b{color:var(--text);font-weight:700}
 .sticky{position:sticky;top:18px;z-index:50}
 .search{position:relative}
-.search svg{position:absolute;left:22px;top:50%;transform:translateY(-50%);color:var(--faint);transition:color .15s}
+.search svg{position:absolute;left:22px;top:50%;transform:translateY(-50%);color:var(--muted);transition:color .15s}
 .search:focus-within svg{color:var(--accent)}
 #q{width:100%;height:62px;padding:0 60px 0 56px;font-size:17px;border:1px solid var(--line);border-radius:20px;
 background:var(--panel);-webkit-backdrop-filter:blur(24px) saturate(1.6);backdrop-filter:blur(24px) saturate(1.6);
@@ -1025,7 +1136,7 @@ aside{position:static;height:auto;overflow:visible;padding:22px 18px 14px;gap:14
 .content .hero{display:none}
 .brand{display:flex;align-items:center;gap:16px}.brand h1{margin:0;font-size:30px}.brand .sub{margin-top:4px}
 .tabs .seg{flex-direction:row}.tabs button{justify-content:center}.tabs button .n{margin-left:2px}
-#platforms{flex-direction:row;overflow-x:auto;overflow-y:hidden;flex:none;justify-content:flex-start}#platforms button{flex:none;min-height:0}.plat-wrap{flex:none}.side-foot{flex-direction:row}.side-foot>*{flex:1}
+#platforms{flex-direction:row;overflow-x:auto;overflow-y:hidden;flex:none;justify-content:flex-start;scrollbar-width:none}#platforms button{flex:none;min-height:0}.plat-wrap{flex:none}.side-foot{flex-direction:row}.side-foot>*{flex:1}
 .side-label{display:none}
 .content{padding:26px 20px 64px}.sticky{top:12px}}
 @media(max-width:560px){#list{grid-template-columns:minmax(0,1fr);gap:12px}.card{padding:17px;min-height:0}
@@ -1140,11 +1251,12 @@ function cardHTML(item){
    (item.mitm===1&&["QuantumultX","Surge","Loon","Shadowrocket","Stash"].includes(platform)
      ?'<span class="tag mitm">MITM · 需开重写</span>':"")+
 
-   (!f.rules?'<span class="tag">该客户端无可转换规则</span>':"");
+   (!f.rules?'<span class="tag">该客户端无可转换规则</span>':"")+
+   (DATA.updated?'<span class="upd">'+relTime(DATA.updated)+'</span>':"");
  }
  const desc='<span class="desc" title="'+esc(item.desc||"")+'">'+
   esc(item.desc||"")+'</span>';
- const zh=item.zh?'<span class="zh">'+esc(item.zh)+'</span>':"";
+ const zh=(item.zh&&item.zh!==item.name)?'<span class="zh">'+esc(item.zh)+'</span>':"";
  const types=(item.types&&item.types.length)?
   '<span class="types">'+item.types.map(t=>'<span class="tt">'+esc(typeLabel(t))+'</span>').join("")+'</span>':"";
  return '<article class="card" tabindex="0" role="button" data-path="'+esc(path)+'" title="'+esc(item.name)+'">'+
@@ -1194,7 +1306,7 @@ function renderTabs(){
  // (host lists must not masquerade as rewrites). Filter stays.
  if(NO_MITM.includes(platform)&&tab==="rewrite"){
   tab="filter";$("q").value=queries[tab];
-  $("q").placeholder=PLACEHOLDER[tab];}
+  $("q").placeholder=PLACEHOLDER[tab];syncClear();}
  // Sidebar shows totals; the meta line shows the platform-filtered
  // count with its platform name (1733 total vs 1730 on QX).
  const counts={rule:DATA.rule.filter(i=>i.files[platform]).length,

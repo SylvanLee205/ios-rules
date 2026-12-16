@@ -6,16 +6,47 @@ domain_suffix_set:
   - acctdns.net
   - aegis.qq.com
   - aitransfy.com
+  - ap-bangkok.myqcloud.com
+  - ap-bangkok.tencentcos.cn
+  - ap-bangkok.tencentcos.com
+  - ap-bangkok.tencentcos.com.cn
+  - ap-hongkong.myqcloud.com
+  - ap-hongkong.tencentcos.cn
+  - ap-hongkong.tencentcos.com
+  - ap-hongkong.tencentcos.com.cn
+  - ap-jakarta.myqcloud.com
+  - ap-jakarta.tencentcos.cn
+  - ap-jakarta.tencentcos.com
+  - ap-jakarta.tencentcos.com.cn
+  - ap-mumbai.myqcloud.com
+  - ap-mumbai.tencentcos.cn
+  - ap-mumbai.tencentcos.com
+  - ap-mumbai.tencentcos.com.cn
+  - ap-seoul.myqcloud.com
+  - ap-seoul.tencentcos.cn
+  - ap-seoul.tencentcos.com
+  - ap-seoul.tencentcos.com.cn
+  - ap-singapore.myqcloud.com
+  - ap-singapore.tencentcos.cn
+  - ap-singapore.tencentcos.com
+  - ap-singapore.tencentcos.com.cn
+  - ap-tokyo.myqcloud.com
+  - ap-tokyo.tencentcos.cn
+  - ap-tokyo.tencentcos.com
+  - ap-tokyo.tencentcos.com.cn
   - apaas-zone-test.com
   - apdcdn.com
   - apdcdn.net
   - apigwtencent.com
+  - bj.file.myqcloud.com
   - bkapigw.com
   - bkapps.com
   - bkclouds.cc
   - bktencent.com
   - build9s.io
   - byodonline.com
+  - ca.file.myqcloud.com
+  - cd.file.myqcloud.com
   - cdn-go.cn
   - cdndoctor.com
   - cdngot.com
@@ -34,6 +65,15 @@ domain_suffix_set:
   - computeinit.com
   - comsenz.com
   - coolsite.vip
+  - cosbj.myqcloud.com
+  - cosca.myqcloud.com
+  - coscd.myqcloud.com
+  - cosger.myqcloud.com
+  - cosgz.myqcloud.com
+  - coshk.myqcloud.com
+  - cossgp.myqcloud.com
+  - cossh.myqcloud.com
+  - costj.myqcloud.com
   - dcloudlive.com
   - dcloudlive.net
   - dcloudsp.com
@@ -78,14 +118,25 @@ domain_suffix_set:
   - edgeone.cool
   - edgeonedy1.com
   - essurl.com
+  - eu-frankfurt.myqcloud.com
+  - eu-frankfurt.tencentcos.cn
+  - eu-frankfurt.tencentcos.com
+  - eu-frankfurt.tencentcos.com.cn
+  - eu-moscow.myqcloud.com
+  - eu-moscow.tencentcos.cn
+  - eu-moscow.tencentcos.com
+  - eu-moscow.tencentcos.com.cn
   - exmailgz.com
   - fsphere.cn
   - gaapqcloud.com
+  - ger.file.myqcloud.com
   - gitdrone.cn
   - gmedev.cn
   - govqcloud.com
   - gsadds.com
   - gtm.pub
+  - gz.file.myqcloud.com
+  - hk.file.myqcloud.com
   - hr-welink.com
   - idcgcloudcs.com
   - iemiq.com
@@ -104,6 +155,18 @@ domain_suffix_set:
   - my-qcloud.com
   - myelasticsearch.com
   - myqcloud.com
+  - na-ashburn.myqcloud.com
+  - na-ashburn.tencentcos.cn
+  - na-ashburn.tencentcos.com
+  - na-ashburn.tencentcos.com.cn
+  - na-siliconvalley.myqcloud.com
+  - na-siliconvalley.tencentcos.cn
+  - na-siliconvalley.tencentcos.com
+  - na-siliconvalley.tencentcos.com.cn
+  - na-toronto.myqcloud.com
+  - na-toronto.tencentcos.cn
+  - na-toronto.tencentcos.com
+  - na-toronto.tencentcos.com.cn
   - onexmail.com
   - openapp.run
   - oracle-tencent.cn
@@ -145,7 +208,13 @@ domain_suffix_set:
   - rumt-sg.com
   - rumt-us.com
   - rumt-zh.com
+  - sa-saopaulo.myqcloud.com
+  - sa-saopaulo.tencentcos.cn
+  - sa-saopaulo.tencentcos.com
+  - sa-saopaulo.tencentcos.com.cn
   - serverlesscloud.cn
+  - sgp.file.myqcloud.com
+  - sh.file.myqcloud.com
   - smtcdns.com
   - smtcdns.net
   - spcdntip.com
@@ -261,6 +330,7 @@ domain_suffix_set:
   - tidaas.com
   - timatrix.com.cn
   - timmerse.com
+  - tj.file.myqcloud.com
   - tlivecdn.com
   - tlivemcdn.com
   - tlivepush.com

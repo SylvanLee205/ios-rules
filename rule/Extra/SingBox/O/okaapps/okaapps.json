@@ -3,7 +3,8 @@
  "rules": [
   {
    "domain_suffix": [
-    "okaapps.com"
+    "okaapps.com",
+    "zh.okaapps.com"
    ]
   }
  ]

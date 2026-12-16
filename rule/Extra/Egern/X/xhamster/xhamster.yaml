@@ -4,6 +4,7 @@ no_resolve: true
 domain_set:
   - widgets.stripst.com
 domain_suffix_set:
+  - collector.xhamster.com
   - freexh.blog
   - freexh.live
   - netxh.blog

@@ -12,6 +12,7 @@ name = meta
 2, advancediddetection.com
 2, ai.meta.com
 2, aidemos.meta.com
+2, analytics.facebook.com
 2, askfacebook.net
 2, askfacebook.org
 2, atdmt2.com
@@ -386,6 +387,8 @@ name = meta
 2, gacebook.com
 2, gameroom.com
 2, gfacecbook.com
+2, graph-fallback.instagram.com
+2, graph.instagram.com
 2, groups.com
 2, hackerfacebook.com
 2, hackfacebook.com
@@ -505,6 +508,7 @@ name = meta
 2, opengraphprotocol.com
 2, opengraphprotocol.org
 2, parse.com
+2, pixel.facebook.com
 2, powersunitedvr.com
 2, pyrobot.org
 2, reachtheworldonfacebook.com

@@ -3,6 +3,8 @@
  "rules": [
   {
    "domain_suffix": [
+    "acjs.aliyun.com",
+    "adash-emas.cn-hangzhou.aliyuncs.com",
     "adash.man.aliyuncs.com",
     "alibabadns.com",
     "alicdn.com",
@@ -13,6 +15,7 @@
     "aligfwaf.com",
     "alikunlun.com",
     "alikunlun.net",
+    "alimama.alicdn.com",
     "aliyun-inc.com",
     "aliyun-iot-share.com",
     "aliyun.com",
@@ -22,6 +25,9 @@
     "aliyunidaas.com",
     "aliyunpds.com",
     "ap-southeast-1.aliyuncs.com",
+    "atanx.alicdn.com",
+    "atanx2.alicdn.com",
+    "baichuan-sdk.alicdn.com",
     "cdngslb.com",
     "cn-beijing.aliyuncs.com",
     "cn-chengdu.aliyuncs.com",
@@ -56,6 +62,7 @@
     "log-global.aliyuncs.com",
     "mxhichina.com",
     "myalicdn.com",
+    "nbsdk-baichuan.alicdn.com",
     "oss-ap-northeast-1.aliyuncs.com",
     "oss-ap-northeast-2.aliyuncs.com",
     "oss-ap-south-1.aliyuncs.com",
@@ -84,7 +91,8 @@
     "oss-me-east-1.aliyuncs.com",
     "oss-us-east-1.aliyuncs.com",
     "oss-us-west-1.aliyuncs.com",
-    "registry.aliyuncs.com"
+    "registry.aliyuncs.com",
+    "tce.alicdn.com"
    ]
   }
  ]

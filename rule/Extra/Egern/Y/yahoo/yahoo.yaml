@@ -4,11 +4,13 @@ no_resolve: true
 domain_set:
   - cdn.js7k.com
 domain_suffix_set:
+  - ads.yahoo.com
   - aolcdn.com
   - flic.kr
   - flickr
   - flickr.com
   - flickr.net
+  - gemini.yahoo.com
   - maktoob.com
   - myguide.hk
   - ouryahoo.com
@@ -177,4 +179,5 @@ domain_suffix_set:
   - yimg.com
   - yimg.jp
   - ymail.com
+  - ysm.yahoo.com
   - yusercontent.com

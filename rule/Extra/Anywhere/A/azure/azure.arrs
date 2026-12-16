@@ -115,9 +115,12 @@ name = azure
 2, chinacloudsites.cn
 2, cosmosdb.info
 2, cosmosdb.net
+2, dc.applicationinsights.azure.com
 2, devopsms.com
 2, gotcosmos.com
 2, hdinsightservices.cn
+2, in.applicationinsights.azure.com
+2, live.applicationinsights.azure.com
 2, management-azure-devices-int.net
 2, management-azure-devices-provisioning.cn
 2, management-azure-devices.cn

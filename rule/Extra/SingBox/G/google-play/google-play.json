@@ -2,6 +2,9 @@
  "version": 2,
  "rules": [
   {
+   "domain": [
+    "redirector.c.play.google.com"
+   ],
    "domain_suffix": [
     "googleplay.com",
     "play-fe.googleapis.com",

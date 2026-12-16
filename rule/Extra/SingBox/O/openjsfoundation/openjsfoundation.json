@@ -3,7 +3,8 @@
  "rules": [
   {
    "domain": [
-    "amp.akamaized.net"
+    "amp.akamaized.net",
+    "cdn.ampproject.org"
    ],
    "domain_suffix": [
     "amp.dev",

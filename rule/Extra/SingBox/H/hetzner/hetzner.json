@@ -2,6 +2,9 @@
  "version": 2,
  "rules": [
   {
+   "domain": [
+    "sentry.hetzner.company"
+   ],
    "domain_suffix": [
     "first-ns.de",
     "hetzner-cloud.de",

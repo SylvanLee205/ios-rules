@@ -3,7 +3,12 @@
  "rules": [
   {
    "domain": [
-    "sberpro.vedomosti.ru"
+    "error-tracking.megamarket.tech",
+    "metrics.21-school.ru",
+    "sberpro.vedomosti.ru",
+    "sentry.sberauto.com",
+    "tracing-http.megamarket.tech",
+    "visor.sberbank.ru"
    ],
    "domain_suffix": [
     "21-school.ru",
@@ -22,9 +27,11 @@
     "2gis.tj",
     "2gis.uz",
     "accesspoint.uz",
+    "ads.sber.ru",
     "afisha.ru",
     "bps-sberbank.by",
     "citydrive.ru",
+    "clickstream.sberbank.ru",
     "cloud.ru",
     "cloudru.cn",
     "cplsb.ru",

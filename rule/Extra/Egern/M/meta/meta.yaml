@@ -17,6 +17,7 @@ domain_suffix_set:
   - advancediddetection.com
   - ai.meta.com
   - aidemos.meta.com
+  - analytics.facebook.com
   - askfacebook.net
   - askfacebook.org
   - atdmt2.com
@@ -389,6 +390,8 @@ domain_suffix_set:
   - gacebook.com
   - gameroom.com
   - gfacecbook.com
+  - graph-fallback.instagram.com
+  - graph.instagram.com
   - groups.com
   - hackerfacebook.com
   - hackfacebook.com
@@ -508,6 +511,7 @@ domain_suffix_set:
   - opengraphprotocol.com
   - opengraphprotocol.org
   - parse.com
+  - pixel.facebook.com
   - powersunitedvr.com
   - pyrobot.org
   - reachtheworldonfacebook.com

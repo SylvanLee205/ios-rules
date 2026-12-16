@@ -14,9 +14,12 @@ domain_suffix_set:
   - 51epei.com
   - 51yipei.com
   - 7fresh.com
+  - ads-union.jd.com
+  - ads.union.jd.com
   - baitiao.com
   - blackdragon.com
   - buyjingxi.com
+  - c-nfa.jd.com
   - caiyu.com
   - chicalot.cn
   - chinabank.com.cn
@@ -95,13 +98,16 @@ domain_suffix_set:
   - cloudyuxi.com
   - cloudzhongshan.com
   - cloudzhuhai.com
+  - cps.360buy.com
   - dao123.com
   - dd-advisor.com
   - duiou.com.cn
   - duolabao.com
+  - gia.jd.com
   - goselling.com
   - healthjd.com
   - imdada.cn
+  - img-x.jd.com
   - isvjcloud.com
   - isvjd.com
   - jcloud-cache.com
@@ -217,6 +223,7 @@ domain_suffix_set:
   - joyai.com
   - joybuy.com
   - joybuy.es
+  - jzt.jd.com
   - linglonglife.com
   - logiseasy.com
   - mayshijia.com
@@ -230,6 +237,7 @@ domain_suffix_set:
   - qianxun.com
   - qingzhouip.com
   - sgsic.com
+  - stat.m.jd.com
   - toplife.com
   - vg.com
   - vipmro.com

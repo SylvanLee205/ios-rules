@@ -3,7 +3,8 @@
  "rules": [
   {
    "domain": [
-    "cdn.globalsigncdn.com.cdn.cloudflare.net"
+    "cdn.globalsigncdn.com.cdn.cloudflare.net",
+    "crl.globalsign.net"
    ],
    "domain_suffix": [
     "1-account.com",
@@ -49,6 +50,7 @@
     "globalsign.cloud",
     "globalsign.cn",
     "globalsign.co.uk",
+    "globalsign.com",
     "globalsign.com.au",
     "globalsign.com.br",
     "globalsign.com.hk",

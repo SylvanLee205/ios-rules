@@ -3,6 +3,7 @@
 no_resolve: true
 domain_set:
   - amp.akamaized.net
+  - cdn.ampproject.org
 domain_suffix_set:
   - amp.dev
   - ampproject.com

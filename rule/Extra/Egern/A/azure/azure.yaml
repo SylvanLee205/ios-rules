@@ -4,6 +4,8 @@ no_resolve: true
 domain_set:
   - azure.microsoft.com
   - azuremarketplace.microsoft.com
+  - dc.applicationinsights.azure.com
+  - live.applicationinsights.azure.com
 domain_suffix_set:
   - 21vbc.com
   - 21vbluecloud.com
@@ -121,6 +123,7 @@ domain_suffix_set:
   - devopsms.com
   - gotcosmos.com
   - hdinsightservices.cn
+  - in.applicationinsights.azure.com
   - management-azure-devices-int.net
   - management-azure-devices-provisioning.cn
   - management-azure-devices.cn

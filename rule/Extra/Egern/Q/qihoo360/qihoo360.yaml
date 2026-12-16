@@ -43,8 +43,10 @@ domain_suffix_set:
   - appjiagu.com
   - baomitu.com
   - beifangsl.cn
+  - c.sayhi.360.cn
   - dhrest.com
   - dhsvc.cn
+  - fenxi.360.cn
   - fenxi.com
   - gamepack.cn
   - haoso.com
@@ -52,6 +54,7 @@ domain_suffix_set:
   - haosou.com.cn
   - haosou.net
   - i360mall.com
+  - lianmeng.360.cn
   - ludashi.com
   - mediav.com
   - mvad.com
@@ -84,6 +87,9 @@ domain_suffix_set:
   - qikoo.com
   - qiku.com
   - qikucdn.com
+  - s.360.cn
+  - s.so.360.cn
+  - s.union.360.cn
   - shouji
   - so.com
   - sou.cn
