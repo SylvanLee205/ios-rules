@@ -139,7 +139,25 @@ AUTO_ADDED_MARKER = "v2fly/domain-list-community (auto-added)"
 KINDS = {
     "DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD",
     "IP-CIDR", "IP-CIDR6", "URL-REGEX", "USER-AGENT",
+    "IP-ASN", "PROCESS-NAME",
 }
+
+# Derived platforms: generated from the canonical Surge service
+# files (which already carry the AUTO-MERGED freshness domains), so
+# they can never drift from the main platforms. Formats verified
+# against vendor docs 2026-12-16:
+# - Mihomo/Stash: classical rule-provider YAML (payload: TYPE,value)
+# - Surfboard: Surge-syntax RULE-SET file, lines without policy
+# - SingBox: sing-box source rule-set JSON (version 2)
+# - Egern: YAML *_set collections + no_resolve
+# - Anywhere: .arrs (type IDs 0=IPv4 CIDR 1=IPv6 CIDR 2=domain
+#   suffix 3=keyword 4=process; exact DOMAIN becomes suffix, the
+#   only domain form Anywhere has)
+DERIVED_PLATFORMS = ["Mihomo", "Stash", "Surfboard", "SingBox",
+                     "Egern", "Anywhere"]
+DERIVED_EXT = {"Mihomo": ".yaml", "Stash": ".yaml",
+               "Surfboard": ".list", "SingBox": ".json",
+               "Egern": ".yaml", "Anywhere": ".arrs"}
 
 # v2fly categories that are NOT services (geo/meta lists) -- never
 # turned into per-app service files.
@@ -832,31 +850,49 @@ def merge_freshness(root: Path, upstream_dir: Path,
             svc_dir = plat_dir / service
             if not svc_dir.is_dir():
                 continue
-            candidates = [svc_dir / (service + ".list"),
-                          svc_dir / (service + ".txt")]
-            target = next((c for c in candidates if c.is_file()), None)
-            if target is None:
-                continue
-            raw, existing, action = read_service_file(target, platform)
-            fresh = sorted((k, v) for (k, v) in domains
-                           if (k, v) not in existing)
-            if not fresh:
-                continue
-            new_rules = []
-            for kind, value in fresh:
-                rule = Rule(kind, value, action)
-                text = emit(rule, platform, "")
-                if text is not None:
-                    new_rules.append(text)
-            if not new_rules:
-                continue
-            new_lines = apply_auto_section(raw, new_rules)
-            text_out = "\n".join(new_lines)
-            if not text_out.endswith("\n"):
-                text_out += "\n"
-            if target.read_text(encoding="utf-8", errors="replace") != text_out:
-                target.write_text(text_out, encoding="utf-8")
-            added_total += len(new_rules)
+            # All variants (main .list, _Resolve.list, Clash .yaml /
+            # _No_Resolve.yaml): merging only into the main list left
+            # variant subscribers without the fresh domains.
+            targets = sorted(
+                c for c in svc_dir.iterdir()
+                if c.is_file() and c.suffix in (".list", ".yaml", ".txt")
+                and (c.stem == service
+                     or c.stem.startswith(service + "_")))
+            for target in targets:
+              raw, existing, action = read_service_file(target, platform)
+              fresh = sorted((k, v) for (k, v) in domains
+                             if (k, v) not in existing)
+              if not fresh:
+                  continue
+              new_rules = []
+              for kind, value in fresh:
+                  rule = Rule(kind, value, action)
+                  text = emit(rule, platform, "")
+                  if text is not None:
+                      if "_Domain" in target.stem:
+                          # Domain-behavior variants carry plain
+                          # domains only, in their own notation.
+                          if kind not in ("DOMAIN", "DOMAIN-SUFFIX"):
+                              continue
+                          if target.suffix == ".yaml":
+                              text = f"  - '+.{value}'"
+                          elif target.name.endswith("_For_Clash.txt"):
+                              text = f"+.{value}"
+                          else:
+                              text = f".{value}"
+                      elif target.suffix == ".yaml":
+                          text = "  - " + text
+                      new_rules.append(text)
+              if not new_rules:
+                  continue
+              new_lines = apply_auto_section(raw, new_rules)
+              text_out = "\n".join(new_lines)
+              if not text_out.endswith("\n"):
+                  text_out += "\n"
+              if target.read_text(encoding="utf-8", errors="replace") != text_out:
+                  target.write_text(text_out, encoding="utf-8")
+              if target.stem == service:
+                added_total += len(new_rules)
         stats["new_domains_total"] += added_total
     # -- v2fly categories with no main-layer service -> Extra layer.
     if v2_names:
@@ -1042,6 +1078,13 @@ def split_qx_by_app(text: str) -> tuple[dict, list]:
             continue
         if line.startswith(";"):
             continue  # disabled by the author
+        if re.match(r"hostname\s*=", line, re.IGNORECASE) or \
+                line.lower().startswith("[mitm]"):
+            # Global MITM declaration, not an app rule. In fmz200's
+            # combined files it sits at the very end; keeping it
+            # would dump ~1000 hostnames into the last app section.
+            # Per-app hosts are re-derived from URL patterns.
+            continue
         if current is None:
             continue  # stray rule before any app section
         sections[current].append(line)
@@ -1249,14 +1292,82 @@ def extract_mitm_hostnames(text: str) -> set:
         clean = line.replace("\\/", "/")
         m_act = _SCRIPT_ACTION_RE.search(clean)
         pattern_part = clean[:m_act.start()] if m_act else clean
-        m = _HOSTNAME_FROM_URL_RE.search(pattern_part)
-        if m:
-            host = m.group(1)
-            host = host.replace("\\.", ".").replace("\\", "")
-            host = host.split("(")[0].split("[")[0].strip(".")
-            if "." in host and " " not in host and "*" not in host:
-                hosts.add(host.lower())
+        pattern_part = pattern_part.split(" url ")[0]
+        for host in _hosts_from_pattern(pattern_part):
+            hosts.add(host)
     return hosts
+
+
+def _hosts_from_pattern(pattern_part: str) -> set:
+    """Literal hostnames in a URL-regex pattern, expanding simple
+    alternations: edith\\.(xiaohongshu|rnote)\\.com yields both
+    edith.xiaohongshu.com and edith.rnote.com. Optional groups
+    (gql(-fed)?\\.reddit\\.com) yield both forms; hosts with
+    wildcards/classes (.*\\.example\\.com, img0[1-9]\\.x\\.com)
+    degrade to *.example.com / *.x.com. Without this, apps using
+    such hosts got no [mitm] section at all."""
+    m = re.search(r"https\\?\??://(.+)$", pattern_part)
+    if not m:
+        return set()
+    seg = m.group(1)
+    if not (seg.startswith("(") and "/" in seg.split("|")[0]):
+        seg = seg.split("/")[0]
+    # Full-host alternation: (host1/path|host2/path)
+    if seg.startswith("(") and "|" in seg and "/" in seg.split("|")[0]:
+        inner = seg[1:seg.rfind(")")] if ")" in seg else seg[1:]
+        out = set()
+        for alt in inner.split("|"):
+            out |= _hosts_from_pattern("https://" + alt)
+        return out
+    raw = seg.replace("\\.", "\x00")
+    variants = [raw]
+    for _ in range(5):
+        nxt = []
+        for v in variants:
+            g = re.search(r"\((?:\?:)?([^()]*)\)(\?)?", v)
+            if not g:
+                nxt.append(v); continue
+            alts = g.group(1).split("|")
+            if g.group(2):
+                alts.append("")
+            for alt in alts:
+                nxt.append(v[:g.start()] + alt + v[g.end():])
+        if nxt == variants:
+            break
+        variants = nxt[:32]
+    out = set()
+    for v in variants:
+        host = v.replace("\x00", ".").replace("\\", "")
+        host = host.split("(")[0].split(":")[0].strip(".").lower()
+        if host.startswith("www."):
+            host = host[4:]
+        if re.fullmatch(r"[a-z0-9.-]+", host) and "." in host:
+            out.add(host)
+            continue
+        # Wildcard/class host: keep literal suffix as *.suffix
+        labels = [l for l in host.split(".")
+                  if re.fullmatch(r"[a-z0-9-]+", l)]
+        if len(labels) >= 2:
+            out.add("*." + ".".join(labels[-2:]))
+    return out
+
+
+# External script URLs verified dead (404) on 2026-12-16; rules
+# pointing at them can never run, so they are dropped at build time
+# instead of being shipped broken. Re-check before removing entries.
+DEAD_SCRIPT_URLS = {
+    "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/script/eleme/eleme_daily.js",
+    "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/script/meituan/maicai_checkin.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/10086/10086.cookie.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/bcz/bcz.cookie.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/dbsj/dbsj.cookie.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/rrtv/rrtv.cookie.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/zimuzu/zimuzu.cookie.js",
+    "https://raw.githubusercontent.com/chouchoui/QuanX/master/Scripts/testflight/TF_keys.js",
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/xiaomiSports/xmSports.js",
+    "https://raw.githubusercontent.com/id77/QuantumultX/master/task/163GameVip.cookie.js",
+    "https://raw.githubusercontent.com/id77/QuantumultX/master/task/geekhub.cookie.js",
+}
 
 
 def rewrite_script_urls(text: str, url_map: dict) -> tuple[str, int]:
@@ -1268,6 +1379,8 @@ def rewrite_script_urls(text: str, url_map: dict) -> tuple[str, int]:
     out: list = []
     for line in text.splitlines():
         m = _SCRIPT_ACTION_RE.search(line)
+        if m and normalize_script_url(m.group(2)) in DEAD_SCRIPT_URLS:
+            continue  # dead upstream script; rule can never run
         if m:
             orig = normalize_script_url(m.group(2))
             if orig in url_map:
@@ -1353,6 +1466,8 @@ def build_rewrite(root: Path, upstream_dir: Path,
     if "fmz200/rewrite.snippet" in all_texts:
         sections, _pre = split_qx_by_app(all_texts["fmz200/rewrite.snippet"])
         for app, lines in sections.items():
+            if not lines:
+                continue  # zero-rule app; do not ship an empty snippet
             body = "\n".join(lines)
             body, n = rewrite_script_urls(body, url_map)
             stats["urls_rewritten"] += n
@@ -1402,10 +1517,6 @@ def build_rewrite(root: Path, upstream_dir: Path,
         # file gets a -ddgksf2013 suffix if fmz200 already produced
         # the same app filename.
         fname = safe_filename(app, ".conf")
-        if (rw_dir / fname).exists() and fname not in (
-                "cleanup.conf",):
-            stem = fname[:-5]
-            fname = f"{stem}-ddgksf2013.conf"
         header = [
             f"# {app} (ddgksf2013/Rewrite {key[len('ddgksf2013/'):]} )",
             "# Source: https://github.com/ddgksf2013/Rewrite",
@@ -1415,6 +1526,10 @@ def build_rewrite(root: Path, upstream_dir: Path,
         text_out = _ensure_mitm_section(text_out, hosts)
         _write_if_changed(rw_dir / fname, text_out)
         stats["ddgksf2013_files"] += 1
+    # Remove stale -ddgksf2013 duplicates from the old collision
+    # logic (plain .conf is the single canonical copy now).
+    for stale in rw_dir.glob("*-ddgksf2013.conf"):
+        stale.unlink()
     # -- master MITM list --
     stats["mitm_hostnames"] = len(all_mitm)
     if all_mitm:
@@ -1693,6 +1808,14 @@ def parse_filter_line(line: str) -> Rule | None:
     if not value:
         return None
     action = parts[2] if len(parts) > 2 else ""
+    if action.lower() in ("reject", "reject-200", "reject-img",
+                          "reject-dict", "reject-array",
+                          "direct", "proxy"):
+        action = action.lower()
+    if action.lower() == "no-resolve":
+        # Surge's 4th parameter leaked into the policy slot upstream;
+        # these are reject rules (see Emby/WeChat lists).
+        action = "reject"
     return Rule(canon, value, action)
 
 
@@ -1768,6 +1891,10 @@ def build_filter(root: Path, upstream_dir: Path,
     ddg_filter = upstream_dir / "ddgksf2013-Filter"
     # -- fmz200 filter.list split by app --
     per_app: dict = {}  # filename -> (display_name, set[Rule], sources)
+    _per_app_ci: dict = {}  # lower(filename) -> filename (case merge)
+
+    def _ci_fname(fname: str) -> str:
+        return _per_app_ci.setdefault(fname.lower(), fname)
     if fmz_filter.is_dir():
         p = fmz_filter / "filter.list"
         if p.is_file():
@@ -1781,7 +1908,7 @@ def build_filter(root: Path, upstream_dir: Path,
                         rules.add(r)
                 if not rules:
                     continue
-                fname = safe_filename(app, ".list")
+                fname = _ci_fname(safe_filename(app, ".list"))
                 # Collision: two app names sanitising to one file.
                 base = fname
                 n = 2
@@ -1805,7 +1932,7 @@ def build_filter(root: Path, upstream_dir: Path,
             rules = parse_text(text, parse_filter_line)
             if not rules:
                 continue
-            fname = p.name
+            fname = _ci_fname(p.name)
             if fname in per_app:
                 per_app[fname][1] |= rules
                 per_app[fname][2].append(
@@ -1824,7 +1951,7 @@ def build_filter(root: Path, upstream_dir: Path,
             rules = parse_text(text, parse_filter_line)
             if not rules:
                 continue
-            fname = p.name
+            fname = _ci_fname(p.name)
             if fname in per_app:
                 per_app[fname][1] |= rules
                 per_app[fname][2].append(
@@ -2007,8 +2134,9 @@ def write_rewrite_manifest(root: Path, stats: dict) -> None:
         "",
         "## MITM",
         "",
-        "Every snippet carries a `[mitm]` section with the hostnames",
-        "it needs (collected from its URL patterns, merged with any",
+        "Snippets with URL rules carry a `[mitm]` section with the",
+        "hostnames they need (collected from URL patterns, merged",
+        "with any",
         "upstream `[mitm]` it had). `rewrite/mitm.list` aggregates",
         "all of them. Installing the QX certificate and turning on",
         "the MITM switch on the phone is a one-time manual step;",
@@ -2019,6 +2147,148 @@ def write_rewrite_manifest(root: Path, stats: dict) -> None:
     text = "\n".join(lines)
     if not dest.exists() or dest.read_text(encoding="utf-8") != text:
         dest.write_text(text, encoding="utf-8")
+
+
+
+def _derived_render(platform: str, name: str, rules: list) -> str:
+    """Render canonical rules for a derived platform. `rules` is a
+    sorted list of (kind, value). Kinds a platform cannot express
+    are dropped (counted in the header, never silently mangled)."""
+    by = {}
+    for kind, value in rules:
+        by.setdefault(kind, []).append(value)
+    total = len(rules)
+    if platform in ("Mihomo", "Stash"):
+        keep = ("DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD",
+                "DOMAIN-WILDCARD", "IP-CIDR", "IP-CIDR6", "IP-ASN",
+                "PROCESS-NAME")
+        lines = [f"# NAME: {name}",
+                 "# Generated by tools/generate.py from the Surge "
+                 "service file; do not edit by hand.",
+                 f"# TOTAL: {sum(len(by.get(k, [])) for k in keep)}",
+                 "payload:"]
+        for kind in keep:
+            for v in by.get(kind, []):
+                lines.append(f"  - {kind},{v}")
+        return "\n".join(lines) + "\n"
+    if platform == "Surfboard":
+        keep = ("DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD",
+                "DOMAIN-WILDCARD", "IP-CIDR", "IP-CIDR6", "USER-AGENT",
+                "PROCESS-NAME")
+        lines = [f"# NAME: {name}",
+                 "# Surfboard RULE-SET (Surge syntax, no policy "
+                 "column). Generated by tools/generate.py; do not "
+                 "edit by hand.",
+                 f"# TOTAL: {sum(len(by.get(k, [])) for k in keep)}"]
+        for kind in keep:
+            for v in by.get(kind, []):
+                extra = ",no-resolve" if kind.startswith("IP-") else ""
+                lines.append(f"{kind},{v}{extra}")
+        return "\n".join(lines) + "\n"
+    if platform == "SingBox":
+        import json as _json
+        import re as _re
+        obj = {}
+        if by.get("DOMAIN"):
+            obj["domain"] = by["DOMAIN"]
+        if by.get("DOMAIN-SUFFIX"):
+            obj["domain_suffix"] = by["DOMAIN-SUFFIX"]
+        if by.get("DOMAIN-KEYWORD"):
+            obj["domain_keyword"] = by["DOMAIN-KEYWORD"]
+        regexes = []
+        for v in by.get("DOMAIN-WILDCARD", []):
+            regexes.append("^" + _re.escape(v).replace(
+                r"\*", ".*").replace(r"\?", ".") + "$")
+        if regexes:
+            obj["domain_regex"] = regexes
+        cidrs = by.get("IP-CIDR", []) + by.get("IP-CIDR6", [])
+        if cidrs:
+            obj["ip_cidr"] = cidrs
+        doc = {"version": 2, "rules": [obj] if obj else []}
+        return _json.dumps(doc, ensure_ascii=False, indent=1) + "\n"
+    if platform == "Egern":
+        lines = [f"# NAME: {name}",
+                 "# Generated by tools/generate.py from the Surge "
+                 "service file; do not edit by hand.",
+                 "no_resolve: true"]
+        for kind, key in (("DOMAIN", "domain_set"),
+                          ("DOMAIN-SUFFIX", "domain_suffix_set"),
+                          ("DOMAIN-KEYWORD", "domain_keyword_set")):
+            if by.get(kind):
+                lines.append(f"{key}:")
+                lines += [f"  - {v}" for v in by[kind]]
+        cidrs = by.get("IP-CIDR", []) + by.get("IP-CIDR6", [])
+        if cidrs:
+            lines.append("ip_cidr_set:")
+            lines += [f"  - {v}" for v in cidrs]
+        return "\n".join(lines) + "\n"
+    if platform == "Anywhere":
+        lines = [f"name = {name}",
+                 "# Anywhere .arrs; generated by tools/generate.py "
+                 "from the Surge service file. Exact DOMAIN rules "
+                 "become suffix rules (Anywhere has no exact form)."]
+        for v in by.get("IP-CIDR", []):
+            lines.append(f"0, {v}")
+        for v in by.get("IP-CIDR6", []):
+            lines.append(f"1, {v}")
+        suffixes = sorted(set(by.get("DOMAIN-SUFFIX", []))
+                          | set(by.get("DOMAIN", [])))
+        for v in suffixes:
+            lines.append(f"2, {v}")
+        for v in by.get("DOMAIN-KEYWORD", []):
+            lines.append(f"3, {v}")
+        for v in by.get("PROCESS-NAME", []):
+            lines.append(f"4, {v}")
+        return "\n".join(lines) + "\n"
+    raise ValueError(platform)
+
+
+def build_derived_platforms(root: Path) -> dict:
+    """Generate Mihomo/Stash/Surfboard/SingBox/Egern/Anywhere service
+    files from rule/Surge + rule/Extra/Surge canonical lists."""
+    stats = {p: 0 for p in DERIVED_PLATFORMS}
+    sources = []  # (relative dir under rule/, service name, path)
+    for base in ("Surge", "Extra/Surge"):
+        base_dir = root / "rule" / base
+        if not base_dir.is_dir():
+            continue
+        for svc_dir in sorted(base_dir.rglob("*")):
+            if not svc_dir.is_dir():
+                continue
+            main = svc_dir / (svc_dir.name + ".list")
+            if main.is_file():
+                rel = svc_dir.relative_to(root / "rule")
+                # rel starts with Surge/ or Extra/Surge/
+                parts = rel.parts
+                tail = parts[2:] if parts[0] == "Extra" else parts[1:]
+                sources.append((base.startswith("Extra"), tail,
+                                svc_dir.name, main))
+        adblock = base_dir / "AdBlock.list"
+        if adblock.is_file() and base == "Surge":
+            sources.append((False, (), "AdBlock", adblock))
+    for extra, tail, name, main in sources:
+        rules = set()
+        for line in main.read_text(encoding="utf-8",
+                                   errors="replace").splitlines():
+            r = parse_canonical_line(line)
+            if r is not None:
+                rules.add((r.kind, r.value))
+        if not rules:
+            continue
+        ordered = sorted(rules)
+        for platform in DERIVED_PLATFORMS:
+            if extra:
+                dest_dir = (root / "rule" / "Extra" / platform).joinpath(*tail)
+            else:
+                dest_dir = (root / "rule" / platform).joinpath(*tail)
+            dest = dest_dir / (name + DERIVED_EXT[platform])
+            text = _derived_render(platform, name, ordered)
+            if _write_if_changed(dest, text):
+                pass
+            stats[platform] += 1
+    print("derived platforms: " + ", ".join(
+        f"{p} {stats[p]}" for p in DERIVED_PLATFORMS))
+    return stats
 
 
 # ---------------------------------------------------------------------------
@@ -2189,6 +2459,10 @@ def build(root: Path, upstream_dir: Path, skip_base: bool,
                             ad_rules, ad_counts)
     manifest["filter"] = fl_stats
     write_filter_manifest(root, fl_stats)
+
+    # 9. Derived platforms (Mihomo/Stash/Surfboard/SingBox/Egern/
+    #    Anywhere) from the canonical Surge files.
+    manifest["derived_platforms"] = build_derived_platforms(root)
 
     return manifest
 

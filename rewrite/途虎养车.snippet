@@ -14,3 +14,6 @@ host, ta.tuhu.cn, reject
 ^https?:\/\/(cl-)?gateway\.tuhu\.cn(\/cl)?\/cl-common-api\/api\/personalCenter\/getCmsModuleList url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/AntiAd/tuhu.js
 ^https?:\/\/(cl-)?gateway\.tuhu\.cn(\/cl)?\/[a-z-]+\/homePage\/getHomePageInfo url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/AntiAd/tuhu.js
 ^https?:\/\/(cl-)?gateway\.tuhu\.cn(\/cl)?\/cl-shop-api\/shopTab\/getModuleForC url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/AntiAd/tuhu.js
+
+[mitm]
+hostname = *.cl-gateway.tuhu, *.gateway.tuhu, *.mkt-gateway.tuhu

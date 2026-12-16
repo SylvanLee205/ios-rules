@@ -34,8 +34,9 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-PLATFORMS = ["QuantumultX", "Surge", "Clash", "Loon", "Shadowrocket",
-             "AdGuard"]
+PLATFORMS = ["QuantumultX", "Surge", "Clash", "Mihomo", "Loon",
+             "Shadowrocket", "Stash", "Surfboard", "Egern",
+             "Anywhere", "SingBox", "AdGuard"]
 PLATFORM_LABELS = {"QuantumultX": "Quantumult X"}
 RAW_BASE = "https://raw.githubusercontent.com/mingforge/ios-rules/main"
 CDN_BASE = "https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main"
@@ -53,6 +54,8 @@ ICON_ALIASES = {
     "MangoTV": "芒果TV", "Kuaishou": "快手", "Genshin": "原神",
     "HonorOfKings": "王者荣耀",
     "QuantumultX": "Quantumult X", "Clash": "Clash - Rule Based Proxy",
+    "Mihomo": "Clash Mi", "Stash": "Stash", "Surfboard": "Surfboard",
+    "Egern": "Egern", "Anywhere": "Anywhere", "SingBox": "sing-box",
     "Surge": "Surge 6", "AdGuard": "AdGuard Ad Blocker for Safari",
     "Spotify": "Spotify", "YouTube": "YouTube", "Netflix": "Netflix",
     "Disney": "Disney+", "HBO": "Max", "Twitter": "X",
@@ -359,6 +362,8 @@ def scan_flat(root: Path, sub: str, suffixes: tuple,
     if folder.is_dir():
         for f in sorted(folder.iterdir()):
             if f.is_file() and f.suffix in suffixes:
+                if count_rules(f) == 0:
+                    continue  # zero-rule file: no empty card on site
                 entry = {
                     "name": f.stem,
                     "path": f.relative_to(root).as_posix(),
@@ -747,9 +752,14 @@ function render(reset){
  $("meta").textContent=results.length.toLocaleString()+" 个"+
   (tab==="rule"?"服务":tab==="rewrite"?"片段":"文件");}
 function renderTabs(){
+ // Rule count follows the selected platform (a few services have no
+ // file for a given platform), so sidebar and list length agree.
+ const ruleN=DATA.rule.filter(i=>i.files[platform]).length;
+ const counts={rule:ruleN,rewrite:DATA.rewrite.length,
+  filter:DATA.filter.length};
  $("tabs").innerHTML='<div class="seg">'+Object.keys(LABEL).map(k=>
   '<button data-tab="'+k+'" class="'+(k===tab?"on":"")+'">'+LABEL[k]+
-  '<span class="n">'+DATA.counts[k].toLocaleString()+'</span></button>'
+  '<span class="n">'+counts[k].toLocaleString()+'</span></button>'
  ).join("")+'</div>';}
 function renderPlatforms(){
  $("platforms").style.visibility=tab==="rule"?"visible":"hidden";
@@ -795,7 +805,7 @@ $("platforms").addEventListener("click",e=>{
  const b=e.target.closest("[data-platform]");if(!b)return;
  platform=b.dataset.platform;
  try{localStorage.setItem("ios-rules-platform",platform);}catch(err){}
- renderPlatforms();render(true);});
+ renderTabs();renderPlatforms();render(true);});
 $("line").addEventListener("click",e=>{
  const b=e.target.closest("[data-line]");if(!b)return;
  line=b.dataset.line;
@@ -861,6 +871,11 @@ function decode(d){
    const o={name,path:(mitm?"rewrite/":k+"/")+name+"."+ext,rules};
    if(desc)o.desc=desc;if(icon)o.icon=icon;if(mitm)o.mitm=1;
    if(zh&&zh!==name)o.zh=zh;if(types&&types.length)o.types=types;return o;});
+ // Counts always derived from the arrays themselves, so the sidebar
+ // can never disagree with the list length (stale index.json files
+ // carried a counts field that no longer matched their arrays).
+ d.counts={rule:d.rule.length,rewrite:d.rewrite.length,
+  filter:d.filter.length};
  return d;}
 function refresh(){
  // Best-effort freshness: embedded index already rendered, so a
@@ -875,7 +890,10 @@ function refresh(){
    .then(r=>r.ok?r.json():Promise.reject())
    .then(j=>{
     const d=decode(j);
-    if(JSON.stringify(d.counts)!==JSON.stringify(DATA.counts)){
+    // Only ever upgrade: the two refresh URLs race, and CDN/Pages
+    // caches can serve an older index (no type tags, stale counts).
+    // Accepting it made tags flash then vanish and counts jump.
+    if((d.updated||0)>(DATA.updated||0)){
      DATA=d;renderTabs();renderPlatforms();render(true);}})
    .catch(()=>{});});}
 window.addEventListener("error",function(ev){

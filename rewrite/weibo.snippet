@@ -145,9 +145,6 @@ host, bootpreload.uve.weibo.com, reject
 # 奥运奖牌榜横幅广告
 # ^https:\/\/datumogs\.sports\.weibo\.c(n|om)\/wb\/api\/medal\/all\? url response-body "Banner":\[.+\] response-body "Banner":[]
 
-
-hostname = *.weibo.cn, *.weibo.com, weibo.com
-
 [mitm]
-hostname = *.weibo.cn, *.weibo.com, api.weibo.c, api.weibo.cn, bootpreload.uve.weibo.com, bootrealtime.uve.weibo.com, new.vip.weibo.c, sdkapp.uve.weibo.com
-hostname = weibo.com, weibointl.api.weibo.cn
+hostname = *.weibo.cn, *.weibo.com, api.weibo.c, api.weibo.cn, api.weibo.com, bootpreload.uve.weibo.com, bootrealtime.uve.weibo.com, new.vip.weibo.c
+hostname = new.vip.weibo.cn, new.vip.weibo.com, sdkapp.uve.weibo.com, wbapp.uve.weibo.com, weibo.com, weibointl.api.weibo.cn

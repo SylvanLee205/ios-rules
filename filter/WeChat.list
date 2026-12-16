@@ -11,8 +11,8 @@ host,weixin110.qq.com,reject
 host,wup.imtt.qq.com,reject
 host,wx.tenpay.com,reject
 host,wxapp.tc.qq.com,reject
-ip-cidr,111.30.160.0/20,no-resolve
-ip-cidr,112.53.11.0/24,no-resolve
-ip-cidr,112.53.20.0/24,no-resolve
+ip-cidr,111.30.160.0/20,reject
+ip-cidr,112.53.11.0/24,reject
+ip-cidr,112.53.20.0/24,reject
 user-agent,MicroMessenger*,reject
 user-agent,WeChat*,reject

@@ -56,5 +56,5 @@ host,pub3back.emby.wtf,reject
 host,ru.odysseyplus.site,reject
 host,servers.xeton.dev,reject
 host,sg.jmsooo.com,reject
-ip-cidr,202.61.255.248/32,no-resolve
-ip-cidr,212.90.120.164/32,no-resolve
+ip-cidr,202.61.255.248/32,reject
+ip-cidr,212.90.120.164/32,reject
