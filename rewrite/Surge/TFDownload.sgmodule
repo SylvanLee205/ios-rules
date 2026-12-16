@@ -1,8 +1,0 @@
-#!name=TFDownload
-#!desc=Converted from rewrite/TFDownload.conf by tools/convert_clients.py
-
-[Body Rewrite]
-http-request ^https?:\/\/testflight\.apple\.com\/v2\/accounts\/.*\/apps\/\d*/builds/\d*/install storefrontId" : ".*" storefrontId" : "143441-1,29"
-
-[MITM]
-hostname = %APPEND% testflight.apple.com
