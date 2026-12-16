@@ -646,12 +646,28 @@ def build(root: Path, upstream_dir: Path) -> dict:
                 stats[dest.relative_to(root).as_posix()] = 0
                 counts["native"] += 1
                 continue
-            text, dropped = convert_rewrite(
-                entry, name, parsed, f"rewrite/{src_file.name}")
-            _write(dest, text)
-            stats[dest.relative_to(root).as_posix()] = dropped
+            # 定版: no upstream-native file -> QX only. Never emit
+            # a self-converted rewrite for other clients.
             counts["converted"] += 1
+            continue
 
+    # Prune stale self-converted rewrite files (and whole dirs for
+    # clients with no upstream-native rewrite: Egern/Anywhere and
+    # the no-MITM four). Guard: without an upstream clone native is
+    # empty; pruning then would wipe everything, so skip.
+    if any(native.values()):
+        keep = set()
+        for src_file in sources:
+            for entry, ext in REWRITE_EXT.items():
+                if native.get(entry, {}).get(_norm_name(src_file.stem)):
+                    keep.add(root / "rewrite" / entry /
+                              (src_file.stem + ext))
+        for entry in REWRITE_EXT:
+            folder = root / "rewrite" / entry
+            if folder.is_dir():
+                for f in folder.iterdir():
+                    if f.is_file() and f not in keep:
+                        f.unlink()
     stats_path = root / "tools" / "client-convert-stats.json"
     stats_path.write_text(json.dumps(
         {k: stats[k] for k in sorted(stats) if stats[k]},

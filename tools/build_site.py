@@ -669,6 +669,17 @@ def flat_platform_files(root: Path, sub: str, src: Path) -> dict:
                     "rules": count_rules(cand[0]), "dropped": 0}
             continue
         dest = root / sub / entry / (src.stem + ext)
+        if sub == "rewrite" and dest.is_file():
+            # 定版: non-QX rewrite only when upstream has a native
+            # file for that client (fmz200 split). Self-converted
+            # files must not masquerade; QX-only otherwise.
+            try:
+                head = dest.read_text(encoding="utf-8",
+                                      errors="replace")[:200]
+            except OSError:
+                head = ""
+            if "upstream-native" not in head:
+                continue
         if dest.is_file():
             rel = dest.relative_to(root).as_posix()
             files[entry] = {"path": rel,
@@ -1025,8 +1036,9 @@ function cardHTML(item){
   path=f.path;
   info='<span class="tag">'+esc(platformLabel())+'</span>'+
    '<span class="tag">共 '+f.rules.toLocaleString()+' 条</span>'+
-   '<span class="tag">'+esc(f.path.split(".").pop())+'</span>'+
-   (item.mitm&&["QuantumultX","Surge","Loon","Shadowrocket","Stash","Egern","Anywhere"].includes(platform)
+   (platform==="QuantumultX"||!["snippet","conf"].includes(f.path.split(".").pop())
+     ?'<span class="tag">'+esc(f.path.split(".").pop())+'</span>':"")+
+   (item.mitm&&["QuantumultX","Surge","Loon","Shadowrocket","Stash"].includes(platform)
      ?'<span class="tag mitm">MITM · 需开重写</span>':"")+
    (f.dropped?'<span class="tag">部分转换 · '+f.dropped+' 条不可表达</span>':"")+
    (!f.rules?'<span class="tag">该客户端无可转换规则</span>':"");
@@ -1056,7 +1068,7 @@ function platformLabel(){
  const p=DATA.platforms.find(p=>p.id===platform);return p?p.label:platform;}
 function currentItems(){
  let items=DATA[tab];
- if(tab==="rule")items=items.filter(i=>i.files[platform]);
+ items=items.filter(i=>i.files[platform]);
  const q=norm(queries[tab]);
  if(!q)return items;
  const scored=[];
@@ -1077,7 +1089,7 @@ function render(reset){
  shown+=next.length;
  $("meta").textContent=results.length.toLocaleString()+" 个"+
   (tab==="rule"?"服务":"文件")+"（"+platformLabel()+"）";}
-const NO_MITM=["Mihomo","SingBox","Surfboard","AdGuard"];
+const NO_MITM=["Mihomo","SingBox","Surfboard","AdGuard","Egern","Anywhere"];
 function renderTabs(){
  // No-MITM clients cannot run rewrites: hide the tab entirely
  // (host lists must not masquerade as rewrites). Filter stays.
@@ -1086,8 +1098,9 @@ function renderTabs(){
   $("q").placeholder=PLACEHOLDER[tab];}
  // Sidebar shows totals; the meta line shows the platform-filtered
  // count with its platform name (1733 total vs 1730 on QX).
- const counts={rule:DATA.rule.length,rewrite:DATA.rewrite.length,
-  filter:DATA.filter.length};
+ const counts={rule:DATA.rule.filter(i=>i.files[platform]).length,
+  rewrite:DATA.rewrite.filter(i=>i.files[platform]).length,
+  filter:DATA.filter.filter(i=>i.files[platform]).length};
  $("tabs").innerHTML='<div class="seg">'+Object.keys(LABEL).filter(k=>k!=="rewrite"||!NO_MITM.includes(platform)).map(k=>
   '<button data-tab="'+k+'" class="'+(k===tab?"on":"")+'">'+LABEL[k]+
   '<span class="n">'+counts[k].toLocaleString()+'</span></button>'
