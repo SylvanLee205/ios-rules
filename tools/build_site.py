@@ -34,9 +34,10 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-PLATFORMS = ["QuantumultX", "Surge", "Clash", "Mihomo", "Loon",
-             "Shadowrocket", "Stash", "Surfboard", "Egern",
-             "Anywhere", "SingBox", "AdGuard"]
+# Alphabetical, matching MagicRule's client order (+ Clash).
+PLATFORMS = ["AdGuard", "Anywhere", "Clash", "Egern", "Loon",
+             "Mihomo", "QuantumultX", "Shadowrocket", "SingBox",
+             "Stash", "Surfboard", "Surge"]
 PLATFORM_LABELS = {"QuantumultX": "Quantumult X"}
 RAW_BASE = "https://raw.githubusercontent.com/mingforge/ios-rules/main"
 CDN_BASE = "https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main"
@@ -118,6 +119,11 @@ ICON_OVERRIDES = {
     "lark-global": "https://www.larksuite.com/favicon.ico",
     "debian": "https://www.debian.org/favicon.ico",
     "oschina": "https://www.oschina.net/favicon.ico",
+    # 2kgames.com/favicon.ico redirects to homepage HTML (letter
+    # fallback); official 2k.com homepage icon instead.
+    "2KGames": "https://assets.2k.com/1a6ngf98576c/6kwxRrfZJukhNb1IVQQ1ej/6cadad09ca1cb84e5c2e138851387cc7/favicon-96x96.png",
+    "SingBox": "https://sing-box.sagernet.org/favicon.ico",
+    "Stash": "https://stash.ws/favicon.ico",
 }
 
 _TYPE_MAP = {"DOMAIN": "HOST", "DOMAIN-SUFFIX": "HOST-SUFFIX",
@@ -707,9 +713,12 @@ function cardHTML(item){
   info='<span class="tag">'+esc(platformLabel())+'</span><span class="tag">共 '+f.rules.toLocaleString()+' 条</span>'+
    (DATA.updated?'<span class="upd">'+relTime(DATA.updated)+'</span>':"");
   const extra=(item.files[platform]||[]).filter(x=>x!==f);
-  for(const x of extra)
+  for(const x of extra){
+   const base=x.path.split("/").pop();
+   const label=base.startsWith(item.name+"_")
+    ?base.slice(item.name.length+1):base.split(".").pop();
    info+='<button class="chip" data-path="'+esc(x.path)+'">'+
-    esc(x.path.split(".").pop())+'</button>';
+    esc(label)+'</button>';}
   if(item.extra)info+='<span class="tag">Extra</span>';
  }else{
   path=item.path;
@@ -750,12 +759,12 @@ function render(reset){
   (shown?"":'<div class="empty">没有匹配的规则</div>'));
  shown+=next.length;
  $("meta").textContent=results.length.toLocaleString()+" 个"+
-  (tab==="rule"?"服务":tab==="rewrite"?"片段":"文件");}
+  (tab==="rule"?"服务（"+platformLabel()+"）":
+   tab==="rewrite"?"片段":"文件");}
 function renderTabs(){
- // Rule count follows the selected platform (a few services have no
- // file for a given platform), so sidebar and list length agree.
- const ruleN=DATA.rule.filter(i=>i.files[platform]).length;
- const counts={rule:ruleN,rewrite:DATA.rewrite.length,
+ // Sidebar shows totals; the meta line shows the platform-filtered
+ // count with its platform name (1733 total vs 1730 on QX).
+ const counts={rule:DATA.rule.length,rewrite:DATA.rewrite.length,
   filter:DATA.filter.length};
  $("tabs").innerHTML='<div class="seg">'+Object.keys(LABEL).map(k=>
   '<button data-tab="'+k+'" class="'+(k===tab?"on":"")+'">'+LABEL[k]+
@@ -765,7 +774,7 @@ function renderPlatforms(){
  $("platforms").style.visibility=tab==="rule"?"visible":"hidden";
  $("platforms").innerHTML=DATA.platforms.map(p=>
   '<button data-platform="'+p.id+'" class="'+(p.id===platform?"on":"")+'">'+
-  (p.icon?'<img alt="" src="'+esc(p.icon)+'">':
+  (p.icon?'<img alt="" onerror="this.style.display=\\\'none\\\'" src="'+esc(p.icon)+'">':
    '<span class="pletter">'+esc(p.label[0])+'</span>')+
   esc(p.label)+'</button>').join("");}
 function renderLine(){

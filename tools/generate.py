@@ -323,6 +323,8 @@ def emit(rule: Rule, platform: str, default_action: str) -> str | None:
     list), and AdGuard is domain-only. This function follows bm7's
     actual files, not a guessed format."""
     action = rule.action or default_action
+    if action == "no-resolve" and not rule.kind.startswith("IP-"):
+        action = ""  # no-resolve is only valid on IP rules
     if platform == "Surge":
         if action:
             return f"{rule.kind},{rule.value},{action}"
@@ -2417,7 +2419,11 @@ def build(root: Path, upstream_dir: Path, skip_base: bool,
             plat_dir = rule_dir / platform
             plat_dir.mkdir(parents=True, exist_ok=True)
             fname = "AdBlock.txt" if platform == "AdGuard" else "AdBlock.list"
-            text = render_rules(ad_rules, platform, "REJECT", header)
+            # Surge RULE-SET lines carry no policy (REJECT would be
+            # an unknown parameter); QX/Loon/SR keep it.
+            text = render_rules(ad_rules, platform,
+                                "" if platform in ("Surge", "Clash")
+                                else "REJECT", header)
             dest = plat_dir / fname
             if not dest.exists() or dest.read_text(encoding="utf-8") != text:
                 dest.write_text(text, encoding="utf-8")
