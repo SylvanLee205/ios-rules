@@ -666,6 +666,13 @@ def flat_platform_files(root: Path, sub: str, src: Path) -> dict:
     files = {"QuantumultX": {
         "path": src.relative_to(root).as_posix(),
         "rules": count_rules(src), "dropped": 0}}
+    if sub == "filter" and src.stem != "adblock":
+        # 定版: 去广告非 QX 只留上游原版. filter/*.list is QX-only
+        # upstream (ddgksf2013); self-converted per-client copies
+        # (incl. partial/不可表达 ones) must not be shown. Entries
+        # with upstream-native files arrive via rewrite/ (mitm ad
+        # entries, fmz200 split); adblock maps to rule/AdBlock.*.
+        return files
     for entry, ext in ext_map.items():
         if sub == "filter" and src.stem == "adblock":
             disk = {"Mihomo": "Mihomo"}.get(entry, entry)
@@ -1056,7 +1063,7 @@ function cardHTML(item){
      ?'<span class="tag">'+esc(f.path.split(".").pop())+'</span>':"")+
    (item.mitm&&["QuantumultX","Surge","Loon","Shadowrocket","Stash"].includes(platform)
      ?'<span class="tag mitm">MITM · 需开重写</span>':"")+
-   (f.dropped?'<span class="tag">部分转换 · '+f.dropped+' 条不可表达</span>':"")+
+
    (!f.rules?'<span class="tag">该客户端无可转换规则</span>':"");
  }
  const desc='<span class="desc" title="'+esc(item.desc||"")+'">'+
