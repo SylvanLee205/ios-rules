@@ -1292,6 +1292,17 @@ def extract_mitm_hostnames(text: str) -> set:
         # can contribute a MITM hostname. Normalise escaped slashes
         # (patterns use `\/`) so the pattern URL matches.
         clean = line.replace("\\/", "/")
+        # http(s://tiebac|://c.tieba)\.baidu.com alternation:
+        # both hosts share the suffix after the group.
+        m_alt = re.search(
+            r"http\(s://([A-Za-z0-9-]+)\|://"
+            r"([A-Za-z0-9.-]+(?:\\\.[A-Za-z0-9.-]+)*)\)"
+            r"\\\.([A-Za-z0-9.-]+(?:\\\.[A-Za-z0-9.-]+)*)", clean)
+        if m_alt:
+            suffix = m_alt.group(3).replace("\\.", ".")
+            hosts.add(f"{m_alt.group(1)}.{suffix}".lower())
+            host2 = m_alt.group(2).replace("\\.", ".")
+            hosts.add(f"{host2}.{suffix}".lower())
         m_act = _SCRIPT_ACTION_RE.search(clean)
         pattern_part = clean[:m_act.start()] if m_act else clean
         pattern_part = pattern_part.split(" url ")[0]
@@ -1308,7 +1319,9 @@ def _hosts_from_pattern(pattern_part: str) -> set:
     wildcards/classes (.*\\.example\\.com, img0[1-9]\\.x\\.com)
     degrade to *.example.com / *.x.com. Without this, apps using
     such hosts got no [mitm] section at all."""
-    m = re.search(r"https\\?\??://(.+)$", pattern_part)
+    # https://, https?:// and fmz200's http?:\/\/ spellings;
+    # plain http:// needs no MITM hostname.
+    m = re.search(r"http(?:s\\?(?:\?)?|\?)://(.+)$", pattern_part)
     if not m:
         return set()
     seg = m.group(1)

@@ -539,6 +539,17 @@ def scan_rules(root: Path) -> list:
 _DESC_KEYWORDS = ("广告", "净化", "去除", "移除", "解锁", "重定向",
                   "增强", "简化", "开屏", "弹窗", "会员", "水印")
 
+# Descriptions the header inference gets wrong (enhancement entries
+# whose script mechanism reads as purification, an app whose name
+# contains 水印 but whose rule blocks an ad endpoint).
+_DESC_OVERRIDES = {
+    "cookies": "获取cookie&token合集",
+    "微信解除链接限制": "解除微信链接限制",
+    "UnblockURLinWeChat": "解除微信链接限制",
+    "今日水印相机": "拦截广告请求",
+    "TFDownload": "解决国区TF无法下载某些应用",
+}
+
 
 def _short_desc(text: str, limit: int = 30) -> str:
     text = re.sub(r"\s+", " ", text).strip(" 。")
@@ -558,6 +569,8 @@ def rewrite_desc(path: Path) -> str:
     from its header comments (@Function / #!desc / @ScriptName);
     when the header says nothing, inferred from section comments,
     the file name and the rule actions inside."""
+    if path.stem in _DESC_OVERRIDES:
+        return _DESC_OVERRIDES[path.stem]
     try:
         text = path.read_text(encoding="utf-8", errors="replace")
     except OSError:
@@ -595,7 +608,11 @@ def rewrite_desc(path: Path) -> str:
         tags.append("去水印")
     if "净化" in comments or "Simplify" in path.stem:
         tags.append("界面净化")
-    if re.search(r"url (?:302|307) ", text) or "重定向" in comments:
+    # A 302 alongside reject/script rules is ad blocking by
+    # redirect (横店电影小程序/知乎), not a redirect feature.
+    if (re.search(r"url (?:302|307) ", text)
+            and "reject" not in text and "script-" not in text) \
+            or "重定向" in comments:
         tags.append("重定向")
     if "Ads" in path.stem or "广告" in comments:
         tags.append("去广告")
@@ -612,7 +629,8 @@ def rewrite_desc(path: Path) -> str:
                      for k in kinds)
     if has_script and "reject" in text:
         return "脚本净化"
-    if re.search(r"^host(?:-suffix|-keyword)?,.*reject", text, re.M):
+    if re.search(r"^(?:host(?:-suffix|-keyword)?|IP6?-CIDR),.*reject",
+                 text, re.M | re.I):
         return "拦截广告域名"
     if "url reject" in text:
         return "拦截广告请求"
@@ -705,107 +723,66 @@ def flat_platform_files(root: Path, sub: str, src: Path) -> dict:
     return files
 
 
-_SCRIPT_KINDS = ("script-", "jsonjq-", "response-body",
-                 "echo-response", "request-body", "request-header")
+# 分类定版 (2026-12-16, by function, unified across clients):
+# 去广告/净化类 -> 去广告 tab, whether it blocks by host/url
+# reject or purifies by script/body rewrite. 重写 tab keeps only
+# non-ad enhancement: redirects, subtitle conversion, feature
+# unlocks. The same entry sits in the same tab for every client;
+# per-client mechanism differences never split an entry.
+#
+# Signals, in order:
+# - ddgksf2013 source folder in the generated header: AdBlock/
+#   is ad purification, Function/ and Html/ are enhancement.
+# - Named fmz200 enhancement snippets (the fmz200 rewrite.snippet
+#   collection is otherwise an ad-purification collection, so its
+#   split apps default to 去广告).
+# - A pure 302/307 redirect with no reject/script rule is a
+#   redirect feature, not ad blocking.
+_ENHANCEMENT_NAMES = {"cookies", "微信解除链接限制"}
 
 
-def is_ad_rewrite(root: Path, entry: dict) -> bool:
-    """分类定版: 脚本净化 -> 重写, 域名拦截 -> 去广告.
-    An entry containing script/body-modification rules is a
-    rewrite; host-only and url-reject-only entries are domain
-    blocking and belong in 去广告 (card marked MITM). A 302/307
-    redirect rewrites the request, so it is a rewrite too even
-    with no script (General/Q-Search/UposRedirect)."""
+def is_ad_entry(root: Path, entry: dict) -> bool:
+    """True when the entry's function is ad removal/purification
+    (去广告 tab), False for non-ad enhancement (重写 tab)."""
+    if entry["name"] in _ENHANCEMENT_NAMES:
+        return False
+    try:
+        text = (root / entry["path"]).read_text(
+            encoding="utf-8", errors="replace")
+    except OSError:
+        return True
+    m = re.search(r"ddgksf2013/Rewrite (\w+)/", text[:300])
+    if m:
+        return m.group(1) == "AdBlock"
+    kinds = re.findall(r"\burl(?:-and-header)?\s+([a-z0-9-]+)", text)
+    if kinds and all(k in ("302", "307") for k in kinds):
+        return False
+    return True
+
+
+def needs_mitm(root: Path, entry: dict) -> bool:
+    """True when using the entry needs MITM decryption: the QX
+    file has URL rules, or a native module declares a MITM
+    section. Host/IP-reject-only entries need no MITM and must
+    not carry the MITM tag."""
     try:
         text = (root / entry["path"]).read_text(
             encoding="utf-8", errors="replace")
     except OSError:
         return False
-    kinds = re.findall(r"\burl(?:-and-header)?\s+([a-z0-9-]+)", text)
-    return not any(k.startswith(_SCRIPT_KINDS) or k in ("302", "307")
-                   for k in kinds)
-
-
-def _native_is_rewrite(path: Path) -> bool:
-    """Mechanism of an upstream-native non-QX module: True when it
-    modifies traffic (script / body or header rewrite / jq /
-    redirect), False when it only blocks (REJECT rules, url
-    reject, Map Local, mock/echo responses)."""
-    try:
-        text = path.read_text(encoding="utf-8", errors="replace")
-    except OSError:
-        return False
-    text = "\n".join(
-        line for line in text.splitlines()
-        if not line.strip().startswith(("#", "//", ";")))
-    if re.search(r"then script\(|redirect\(\s*30[27]\b", text):
+    if re.search(r"\burl(?:-and-header)?\s+[a-z0-9-]+", text):
         return True
-    # Loon response/request body/json/header replacement; a
-    # .mock(...) is a canned-response block, not a rewrite.
-    if re.search(r"(?:response|request)\.(?:body|json|headers?)\."
-                 r"(?!mock\b)", text):
-        return True
-    if re.search(r"\[(?:Body|Header) Rewrite\]", text):
-        return True
-    if re.search(r"^\s+(?:body|header)-rewrite:", text, re.M):
-        return True
-    if "http-response-jq" in text or "http-request-jq" in text:
-        return True
-    # Surge/Shadowrocket [Script] section with a real script;
-    # Stash script: providers, excluding echoResponse mocks.
-    if re.search(r"\[Script\]", text) and re.search(
-            r"script-path|http-(?:request|response)", text):
-        return True
-    if re.search(r"^\s+script:\s*$", text, re.M) and \
-            "script-providers" in text:
-        providers = re.findall(
-            r'^\s+(?:"([^"]+)"|([\w.-]+)):\s*\n\s+url:', text, re.M)
-        providers = [a or b for a, b in providers]
-        if any("echoresponse" not in p.lower() for p in providers):
+    for platform, f in entry.get("files", {}).items():
+        if platform == "QuantumultX":
+            continue
+        try:
+            native = (root / f["path"]).read_text(
+                encoding="utf-8", errors="replace")
+        except OSError:
+            continue
+        if re.search(r"\[MITM\]|^\s*mitm:", native, re.M | re.I):
             return True
-    # Surge/Shadowrocket/Stash url-rewrite redirect line.
-    if re.search(r"\s30[27]\s*$", text, re.M):
-        return True
     return False
-
-
-def split_cross_client(root: Path, rewrite: list, filter_: list):
-    """Classification is judged on the QX file, but a native
-    module's mechanism can differ per client (QX script vs
-    native pure-block, or QX pure-reject vs native body
-    rewrite). Clone such an entry into the other tab carrying
-    only the mismatched clients; the original keeps the clients
-    whose mechanism matches its tab. QX stays on the original."""
-    import copy
-    for src_tab, dst_tab, want_rewrite in (
-            (rewrite, filter_, True), (filter_, rewrite, False)):
-        clones = []
-        for entry in src_tab:
-            mismatched = {}
-            for platform, f in list(entry.get("files", {}).items()):
-                if platform == "QuantumultX":
-                    continue
-                if _native_is_rewrite(root / f["path"]) != want_rewrite:
-                    mismatched[platform] = f
-            if not mismatched:
-                continue
-            for platform in mismatched:
-                del entry["files"][platform]
-            clone = copy.deepcopy(entry)
-            clone["files"] = mismatched
-            if want_rewrite:
-                # Rewrite-tab entry whose native files only block:
-                # clone lives in 去广告, files under rewrite/.
-                clone["mitm"] = True
-            else:
-                # 去广告 entry whose native files modify traffic:
-                # clone lives in 重写, no MITM-ad marker.
-                clone.pop("mitm", None)
-                if clone.get("desc", "").startswith("拦截"):
-                    clone["desc"] = "脚本净化"
-            clones.append(clone)
-        dst_tab.extend(clones)
-        dst_tab.sort(key=lambda s: s["name"].lower())
 
 
 # --- Official App Store artwork -------------------------------------------
@@ -1160,7 +1137,7 @@ function cardHTML(item){
    '<span class="tag">共 '+f.rules.toLocaleString()+' 条</span>'+
    (platform==="QuantumultX"||!["snippet","conf"].includes(f.path.split(".").pop())
      ?'<span class="tag">'+esc(f.path.split(".").pop())+'</span>':"")+
-   (item.mitm&&["QuantumultX","Surge","Loon","Shadowrocket","Stash"].includes(platform)
+   (item.mitm===1&&["QuantumultX","Surge","Loon","Shadowrocket","Stash"].includes(platform)
      ?'<span class="tag mitm">MITM · 需开重写</span>':"")+
 
    (!f.rules?'<span class="tag">该客户端无可转换规则</span>':"");
@@ -1353,7 +1330,7 @@ function decode(d){
      path="rule/"+disk+"/AdBlock."+e;}
     else path=src+"/"+pid+"/"+name+"."+(src==="rewrite"?REXT:FEXT)[pid];
     o.files[pid]={path,rules:v[0],dropped:v[1]};});
-   if(desc)o.desc=desc;if(icon)o.icon=icon;if(mitm)o.mitm=1;
+   if(desc)o.desc=desc;if(icon)o.icon=icon;if(mitm)o.mitm=mitm;
    if(zh)o.zh=zh;if(types&&types.length)o.types=types;return o;});
  // Counts always derived from the arrays themselves, so the sidebar
  // can never disagree with the list length (stale index.json files
@@ -1451,7 +1428,7 @@ def _compact(index: dict) -> dict:
                            if f else None)
             out.append([it["name"], ext, it["rules"],
                         it.get("desc", ""), it.get("icon", ""),
-                        1 if it.get("mitm") else 0,
+                        int(it.get("mitm") or 0),
                         it.get("zh", ""), it.get("types", []), per])
         return out
 
@@ -1468,13 +1445,22 @@ def build_site(root: Path, icons_cap: int = 120) -> dict:
     rewrite = scan_flat(root, "rewrite", (".snippet", ".conf"),
                         desc=True)
     filter_ = scan_flat(root, "filter", (".list",))
-    ad_rewrite = [e for e in rewrite if is_ad_rewrite(root, e)]
-    rewrite = [e for e in rewrite if not is_ad_rewrite(root, e)]
+    # By function: ad removal/purification (blocking or script)
+    # goes to 去广告, unified across clients; 重写 keeps only
+    # non-ad enhancement. mitm=1 marks entries that need MITM
+    # decryption (card tag); mitm=2 marks rewrite/-sourced
+    # entries that do not (host/IP reject only) -- the compact
+    # decoder uses either value to resolve paths under rewrite/.
+    ad_rewrite = [e for e in rewrite if is_ad_entry(root, e)]
+    rewrite = [e for e in rewrite if not is_ad_entry(root, e)]
     for e in ad_rewrite:
-        e["mitm"] = True
+        e["mitm"] = 1 if needs_mitm(root, e) else 2
+    for e in filter_:
+        if not e.get("desc"):
+            e["desc"] = ("去广告域名集" if e["name"] == "adblock"
+                         else "拦截广告域名")
     filter_ = sorted(filter_ + ad_rewrite,
                      key=lambda s: s["name"].lower())
-    split_cross_client(root, rewrite, filter_)
     _main = sorted({s["name"] for s in rule if not s["extra"]})
     _flat = sorted({_clean(s["name"]) for s in rewrite + filter_})
     _extra = sorted({s["name"] for s in rule if s["extra"]})
