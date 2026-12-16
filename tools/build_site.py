@@ -602,6 +602,16 @@ def rewrite_desc(path: Path) -> str:
     tags = list(dict.fromkeys(tags))[:3]
     if tags:
         return " · ".join(tags)
+    # Script wins over reject: a mixed script+reject entry is a
+    # purification rewrite, not plain ad blocking (it sits in the
+    # rewrite tab for exactly that reason).
+    kinds = re.findall(r"\burl(?:-and-header)?\s+([a-z0-9-]+)", text)
+    has_script = any(k.startswith(("script-", "jsonjq-",
+                                    "response-body", "echo-response",
+                                    "request-body", "request-header"))
+                     for k in kinds)
+    if has_script and "reject" in text:
+        return "脚本净化"
     if re.search(r"^host(?:-suffix|-keyword)?,.*reject", text, re.M):
         return "拦截广告域名"
     if "url reject" in text:
