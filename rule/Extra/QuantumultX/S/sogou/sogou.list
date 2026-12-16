@@ -6,6 +6,11 @@ HOST-SUFFIX,binglianhuajianzhan.com,Proxy
 HOST-SUFFIX,ggoplay.com,Proxy
 HOST-SUFFIX,ggowan.com,Proxy
 HOST-SUFFIX,go2map.com,Proxy
+HOST-SUFFIX,inte.sogou.com,Proxy
+HOST-SUFFIX,inte.sogoucdn.com,Proxy
+HOST-SUFFIX,lu.sogou.com,Proxy
+HOST-SUFFIX,lu.sogoucdn.com,Proxy
+HOST-SUFFIX,pb.i.sogou.com,Proxy
 HOST-SUFFIX,pinyin.cn,Proxy
 HOST-SUFFIX,qd.ink,Proxy
 HOST-SUFFIX,sg.cn,Proxy
@@ -26,7 +31,10 @@ HOST-SUFFIX,soso.com,Proxy
 HOST-SUFFIX,soso.com.cn,Proxy
 HOST-SUFFIX,sososnap.com,Proxy
 HOST-SUFFIX,teemo.cn,Proxy
+HOST-SUFFIX,theta.sogoucdn.com,Proxy
+HOST-SUFFIX,uranus.sogou.com,Proxy
 HOST-SUFFIX,wannianqingjianzhan.com,Proxy
+HOST-SUFFIX,wuliao.epro.sogou.com,Proxy
 HOST-SUFFIX,xiangrikuijianzhan.com,Proxy
 HOST-SUFFIX,xiangrikuisite.com,Proxy
 HOST-SUFFIX,xinyan.cn,Proxy

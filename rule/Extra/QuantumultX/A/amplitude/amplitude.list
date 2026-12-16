@@ -3,3 +3,24 @@
 # REPO: https://github.com/v2fly/domain-list-community
 # NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
 HOST-SUFFIX,amplitude.com,Proxy
+HOST-SUFFIX,api-secure.amplitude.com,Proxy
+HOST-SUFFIX,api-secure.eu.amplitude.com,Proxy
+HOST-SUFFIX,api-sr.amplitude.com,Proxy
+HOST-SUFFIX,api-sr.eu.amplitude.com,Proxy
+HOST-SUFFIX,api.amplitude.com,Proxy
+HOST-SUFFIX,api.eu.amplitude.com,Proxy
+HOST-SUFFIX,api2.amplitude.com,Proxy
+HOST-SUFFIX,assistant-api.amplitude.com,Proxy
+HOST-SUFFIX,assistant-api.eu.amplitude.com,Proxy
+HOST-SUFFIX,cdn.amplitude.com,Proxy
+HOST-SUFFIX,cdn.eu.amplitude.com,Proxy
+HOST-SUFFIX,engagement-static.amplitude.com,Proxy
+HOST-SUFFIX,engagement-static.eu.amplitude.com,Proxy
+HOST-SUFFIX,gs.amplitude.com,Proxy
+HOST-SUFFIX,gs.eu.amplitude.com,Proxy
+HOST-SUFFIX,lab.amplitude.com,Proxy
+HOST-SUFFIX,lab.eu.amplitude.com,Proxy
+HOST-SUFFIX,regionconfig.amplitude.com,Proxy
+HOST-SUFFIX,regionconfig.eu.amplitude.com,Proxy
+HOST-SUFFIX,sr-client-cfg.amplitude.com,Proxy
+HOST-SUFFIX,sr-client-cfg.eu.amplitude.com,Proxy

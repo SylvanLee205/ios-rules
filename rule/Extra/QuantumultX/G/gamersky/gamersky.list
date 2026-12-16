@@ -2,4 +2,9 @@
 # AUTHOR: v2fly/domain-list-community (auto-added)
 # REPO: https://github.com/v2fly/domain-list-community
 # NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,click.gamersky.com,Proxy
 HOST-SUFFIX,gamersky.com,Proxy
+HOST-SUFFIX,ja.gamersky.com,Proxy
+HOST-SUFFIX,ja1.gamersky.com,Proxy
+HOST-SUFFIX,ja2.gamersky.com,Proxy
+HOST-SUFFIX,wmbd.gamersky.com,Proxy

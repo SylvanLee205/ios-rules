@@ -1,0 +1,17 @@
+# NAME: alibabacloud
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,account-cn.alibabacloud.com,Proxy
+HOST,api.alibabacloud.com,Proxy
+HOST,cn.alibabacloud.com,Proxy
+HOST,status.alibabacloud.com,Proxy
+HOST-SUFFIX,alibabacloud.co.in,Proxy
+HOST-SUFFIX,alibabacloud.com,Proxy
+HOST-SUFFIX,alibabacloud.com.au,Proxy
+HOST-SUFFIX,alibabacloud.com.hk,Proxy
+HOST-SUFFIX,alibabacloud.com.my,Proxy
+HOST-SUFFIX,alibabacloud.com.sg,Proxy
+HOST-SUFFIX,alibabacloud.com.tw,Proxy
+HOST-SUFFIX,alibabacloudsso.com,Proxy
+HOST-SUFFIX,alicloud.com,Proxy

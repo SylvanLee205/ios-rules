@@ -1,0 +1,30 @@
+# NAME: aws-cn
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,a2z.org.cn,Proxy
+HOST-SUFFIX,amazonaws.cn,Proxy
+HOST-SUFFIX,amazonaws.com.cn,Proxy
+HOST-SUFFIX,amazonwebservices.cn,Proxy
+HOST-SUFFIX,amazonwebservices.com.cn,Proxy
+HOST-SUFFIX,amazonworkdocs.cn,Proxy
+HOST-SUFFIX,amazonworkdocs.com.cn,Proxy
+HOST-SUFFIX,amzndns-cn.biz,Proxy
+HOST-SUFFIX,amzndns-cn.cn,Proxy
+HOST-SUFFIX,amzndns-cn.com,Proxy
+HOST-SUFFIX,amzndns-cn.net,Proxy
+HOST-SUFFIX,asfiovnxocqpcry.com.cn,Proxy
+HOST-SUFFIX,aws-border.cn,Proxy
+HOST-SUFFIX,aws-icp-domain-manager.cn,Proxy
+HOST-SUFFIX,awsapps.cn,Proxy
+HOST-SUFFIX,awsapps.com.cn,Proxy
+HOST-SUFFIX,awsstatic.cn,Proxy
+HOST-SUFFIX,cloudfront-cn.net,Proxy
+HOST-SUFFIX,cloudfront-test.cn,Proxy
+HOST-SUFFIX,cloudfront.cn,Proxy
+HOST-SUFFIX,nwcdcloud.cn,Proxy
+HOST-SUFFIX,nwcdcloud.com.cn,Proxy
+HOST-SUFFIX,nwcddns.cn,Proxy
+HOST-SUFFIX,nwcdinfosec.cn,Proxy
+HOST-SUFFIX,route53.cn,Proxy
+HOST-SUFFIX,sagemaker.com.cn,Proxy

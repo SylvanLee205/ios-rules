@@ -983,6 +983,7 @@ DOMAIN-SUFFIX,dclk
 DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,docs.new
 DOMAIN-SUFFIX,doubleclick.cn
+DOMAIN-SUFFIX,doubleclick.ne.jp
 DOMAIN-SUFFIX,fcmatch.google.com
 DOMAIN-SUFFIX,firebase.com
 DOMAIN-SUFFIX,firebase.dev
@@ -1234,5 +1235,4 @@ DOMAIN-SUFFIX,youtubekids.com
 DOMAIN-SUFFIX,youtubemobilesupport.com
 DOMAIN-SUFFIX,yt.be
 DOMAIN-SUFFIX,ytimg.com
-DOMAIN-SUFFIX,doubleclick.ne.jp
 # ===== END AUTO-MERGED =====

@@ -4,3 +4,5 @@
 # NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
 HOST-SUFFIX,dzen.ru,Proxy
 HOST-SUFFIX,dzeninfra.ru,Proxy
+HOST-SUFFIX,log.dzen.ru,Proxy
+HOST-SUFFIX,ms.dzen.ru,Proxy

@@ -2,6 +2,9 @@
 # AUTHOR: v2fly/domain-list-community (auto-added)
 # REPO: https://github.com/v2fly/domain-list-community
 # NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,ads.x5.ru,Proxy
+HOST,ads.x5media.ru,Proxy
+HOST,sentry.x5.ru,Proxy
 HOST-SUFFIX,5ka.ru,Proxy
 HOST-SUFFIX,5post.market,Proxy
 HOST-SUFFIX,abonementx5.ru,Proxy

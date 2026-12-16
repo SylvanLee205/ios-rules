@@ -2561,6 +2561,7 @@ HOST-SUFFIX,adsview.qq.com,Tencent
 HOST-SUFFIX,adsview2.qq.com,Tencent
 HOST-SUFFIX,adv.app.qq.com,Tencent
 HOST-SUFFIX,adver.qq.com,Tencent
+HOST-SUFFIX,aegis.qq.com,Tencent
 HOST-SUFFIX,aireads.cn,Tencent
 HOST-SUFFIX,ap-bangkok.myqcloud.com,Tencent
 HOST-SUFFIX,ap-bangkok.tencentcos.cn,Tencent
@@ -2595,9 +2596,11 @@ HOST-SUFFIX,beacon.cdn.qq.com,Tencent
 HOST-SUFFIX,beacon.qq.com,Tencent
 HOST-SUFFIX,beaconcdn.qq.com,Tencent
 HOST-SUFFIX,binglianhuajianzhan.com,Tencent
+HOST-SUFFIX,bj.file.myqcloud.com,Tencent
 HOST-SUFFIX,btrace.qq.com,Tencent
 HOST-SUFFIX,bugly.qq.com,Tencent
 HOST-SUFFIX,ca.file.myqcloud.com,Tencent
+HOST-SUFFIX,cd.file.myqcloud.com,Tencent
 HOST-SUFFIX,chatdrama.cn,Tencent
 HOST-SUFFIX,chatdrama.net,Tencent
 HOST-SUFFIX,chatqidian.cn,Tencent
@@ -2606,10 +2609,15 @@ HOST-SUFFIX,chattext.cn,Tencent
 HOST-SUFFIX,chatwrite.net,Tencent
 HOST-SUFFIX,chatxiaoxiang.com,Tencent
 HOST-SUFFIX,chatyuewen.cn,Tencent
+HOST-SUFFIX,cosbj.myqcloud.com,Tencent
 HOST-SUFFIX,cosca.myqcloud.com,Tencent
+HOST-SUFFIX,coscd.myqcloud.com,Tencent
 HOST-SUFFIX,cosger.myqcloud.com,Tencent
+HOST-SUFFIX,cosgz.myqcloud.com,Tencent
 HOST-SUFFIX,coshk.myqcloud.com,Tencent
 HOST-SUFFIX,cossgp.myqcloud.com,Tencent
+HOST-SUFFIX,cossh.myqcloud.com,Tencent
+HOST-SUFFIX,costj.myqcloud.com,Tencent
 HOST-SUFFIX,dishu3.com,Tencent
 HOST-SUFFIX,dot.pub,Tencent
 HOST-SUFFIX,e.qq.com,Tencent
@@ -2628,6 +2636,7 @@ HOST-SUFFIX,ggoplay.com,Tencent
 HOST-SUFFIX,ggowan.com,Tencent
 HOST-SUFFIX,go2map.com,Tencent
 HOST-SUFFIX,gouhuo.qq.com,Tencent
+HOST-SUFFIX,gz.file.myqcloud.com,Tencent
 HOST-SUFFIX,happyhlddz.com,Tencent
 HOST-SUFFIX,hdyxgame.com,Tencent
 HOST-SUFFIX,hk.file.myqcloud.com,Tencent
@@ -2711,6 +2720,7 @@ HOST-SUFFIX,sgp.file.myqcloud.com,Tencent
 HOST-SUFFIX,sgtmos.com,Tencent
 HOST-SUFFIX,sgyeyou.com,Tencent
 HOST-SUFFIX,sgyouxi.com,Tencent
+HOST-SUFFIX,sh.file.myqcloud.com,Tencent
 HOST-SUFFIX,skydweller.cn,Tencent
 HOST-SUFFIX,sngmta.qq.com,Tencent
 HOST-SUFFIX,sogo.com,Tencent
@@ -2736,6 +2746,7 @@ HOST-SUFFIX,tencentmiying.com,Tencent
 HOST-SUFFIX,tenpayglobal.com,Tencent
 HOST-SUFFIX,theta.sogoucdn.com,Tencent
 HOST-SUFFIX,tingmall.com,Tencent
+HOST-SUFFIX,tj.file.myqcloud.com,Tencent
 HOST-SUFFIX,tjstats.com,Tencent
 HOST-SUFFIX,tmead.y.qq.com,Tencent
 HOST-SUFFIX,tmeadcomm.y.qq.com,Tencent

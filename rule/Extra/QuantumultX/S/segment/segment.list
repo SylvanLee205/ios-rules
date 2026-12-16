@@ -1,0 +1,8 @@
+# NAME: segment
+# AUTHOR: v2fly/domain-list-community (auto-added)
+# REPO: https://github.com/v2fly/domain-list-community
+# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,segment.com,Proxy
+HOST-SUFFIX,segment.io,Proxy
+HOST-SUFFIX,segmenthub.com,Proxy
+HOST-SUFFIX,segmentify.com,Proxy

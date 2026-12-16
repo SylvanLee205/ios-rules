@@ -12,7 +12,6 @@
 *.51fanli.net
 *.acfun.cn
 *.ad.expose
-*.alicdn.com
 *.amap.com
 *.amemv.com
 *.api-access.com
@@ -34,10 +33,10 @@
 *.ddly666.top
 *.ddpai.com
 *.didapinche.com
-*.elemecdn.com
 *.emby.wtf
 *.feng.com
 *.fuliapps.com
+*.gamersky.com
 *.gateway.tuhu
 *.goofish.ads
 *.googleapis.com
@@ -52,15 +51,11 @@
 *.item.recommend
 *.kakamobi.cn
 *.kingsoft-office-service.com
-*.kuwo.cn
-*.laichon.com
-*.lakala.com
 *.local.home
 *.log.com
 *.luckincoffeecdn.com
 *.m.163
 *.m.163.com
-*.meituan.net
 *.mgtv.com
 *.miguvideo.com
 *.mkt-gateway.tuhu
@@ -98,7 +93,6 @@
 *.townmalls.cn
 *.tslt.xyz
 *.uve.weibo.com
-*.v.com
 *.v2ex.com
 *.video.qq.com
 *.weibo.cn
@@ -115,7 +109,6 @@
 *.ydstatic.com
 *.you.163.com
 *.youth.cn
-*.youtube.com
 *.yuxueyuan.cn
 *.zdmimg.com
 *.zhuishushenqi.com
@@ -129,7 +122,6 @@
 118.178.214.118
 118.31.123.175
 118.31.125.171
-119.29.29
 124.70.194.16
 1314zhilv.com
 182.92.244.70
@@ -153,6 +145,7 @@ a.sinopecsales.com
 aag.enmonster.com
 abcapi.lenovoimage.com
 access.if.iqiyi.com
+access.mypikpak.com
 access.video.qq.com
 account.huami.com
 acs-m.freshippo.com
@@ -186,7 +179,6 @@ ads.iconntech.com
 ads.ishansong.com
 ads.ysepay.com
 ads.zhinengxiyifang.cn
-adse.wsa
 adservice.sigmob.cn
 adsoss.zhinengxiyifang.cn
 adstatic.peopleapp.com
@@ -212,7 +204,6 @@ android.sogou.com
 ap.dongqiudi.com
 api-a.soulapp.cn
 api-ac.liepin.com
-api-access.pangolin-sdk-toutiao
 api-access.pangolin-sdk-toutiao-b.com
 api-access.pangolin-sdk-toutiao.com
 api-access.pangolin-sdk-toutiao1.com
@@ -275,7 +266,6 @@ api.hellobike.com
 api.hellobike.coming
 api.hengdianfilm.com
 api.hongyibo.com.cn
-api.htp.ad-scope.com.cn
 api.huachenjie.com
 api.huomao.com
 api.indeedpower.com
@@ -322,7 +312,6 @@ api.vistopia.com.cn
 api.wallstreetcn.com
 api.weather.com
 api.weibo.*
-api.weibo.c
 api.weibo.cn
 api.weibo.com
 api.wfdata.club
@@ -352,6 +341,7 @@ apio.zhengqi100.com
 apiproxy.zuche.com
 apis.alenable.com
 apis.folidaymall.com
+apis.lifeweek.com.cn
 apissl.gifshow.com
 apissl.ksapisrv.com
 apiwz.midukanshu.com
@@ -374,6 +364,7 @@ app.bilibili.com
 app.ceair.com
 app.chinahxzq.com.cn
 app.dewu.com
+app.dsx.ac
 app.flymodem.com.cn
 app.hbooker.com
 app.homeinns.com
@@ -393,7 +384,6 @@ app02.vgtime.com
 app2.autoimg.cn
 app3.qdaily.com
 appactive.1234567.com.cn
-appapi.51job
 appapi.51job.com
 appapi.51jobapp.com
 appapi.caiyicloud.com
@@ -401,7 +391,6 @@ appapi.huazhu.com
 appcloud2.zhihu.com
 appconf.mail.163.com
 appdmkj.5idream.net
-appgw.ddpai.com
 apph5.manmanbuy.com
 apphw.ddpai.com
 applets.jtexpress.com.cn
@@ -514,7 +503,6 @@ ci.rnote.com
 ci.xiaohongshu.com
 cix.line-apps.com
 client-api-v2.oray.com
-client.app.coc
 client.app.coc.10086.cn
 client.mail.163.com
 client.qunar.com
@@ -542,10 +530,8 @@ conf.diditaxi.com.cn
 config-service.seeyouyima.com
 consumer.fcbox.com
 cover.baidu.com
-creditcard.bankcomm
 creditcard.bankcomm.cn
 creditcard.bankcomm.com
-creditcardapp.bankcomm
 creditcardapp.bankcomm.cn
 creditcardapp.bankcomm.com
 credits.bz.mgtv.com
@@ -553,7 +539,6 @@ crs-event.line.me
 cstore-en-public-tx.seewo.com
 ct.xiaojukeji.com
 cube.elemecdn.com
-cupid.51job
 cupid.51job.com
 cupid.51jobapp.com
 customer-app.sto.cn
@@ -650,7 +635,6 @@ fm.fenqile.com
 fmapp.chinafamilymart.com.cn
 freeheikeji.cn
 freight.xiaojukeji.com
-fro.douban.com
 frodo.douban.com
 fscdn.zto.com
 fuss10.elemecdn.com
@@ -673,7 +657,6 @@ gateway-mobile-gray.soulapp.cn
 gateway.benewtech.cn
 gateway.shouqiev.com
 gcores.com
-geekhub.com
 geetest.htsc.com
 getconfig-globalapi.zymk.cn
 gfp.veta.naver.com
@@ -687,10 +670,8 @@ goblin.hupu.com
 god.gameyw.netease.com
 gongdu.youshu.cc
 google.cn
-google.com
 gql-fed.reddit.com
 gql.reddit.com
-group.baicizhan.com
 gsp.gacmotor.com
 gss0.bdstatic.com
 guanyu.longfor.com
@@ -723,6 +704,7 @@ hcz-member.pingan.com.cn
 hd.xiaojukeji.com
 hdgateway.zto.com
 heic.alicdn.com
+helper.2bulu.com
 hfapp-service.qweather.net
 hifini.com
 hkj178.com
@@ -734,7 +716,6 @@ homepage-api.smzdm.com
 hongbao.youzikuaibao.com
 htwkop.xiaojukeji.com
 hui.sohu.com
-huiyuan.163.com
 hweb-hotel.huazhu.com
 hweb-manager.huazhu.com
 hwimg.beingfine.cn
@@ -782,7 +763,6 @@ imgcache.qq.com
 imgd.doubanio.com
 imgx.jampp.com
 impservice.dictapp.youdao.com
-info.mina.xiaoaisound
 info.mina.xiaoaisound.com
 init.sms.mob.com
 intellicc.bas.cmbchina.com
@@ -798,11 +778,13 @@ ios-fenqu11.lxsjgo.com
 ios.baertt.com
 ios.lantouzi.com
 ios.sogou.com
+ios.sspai.com
 ios.wps.cn
 ios.zmzapi.com
 iosoi.cn
 iphone.ac.qq.com
 iphone.myzaker.com
+ipv4.music.163.com
 iqushangwang.8quan.com
 issuecdn.baidupcs.com
 iyingdi.cn
@@ -893,7 +875,6 @@ mapi.weibo.*
 mapi.xiaotucc.com
 mapiweb.babytree.com
 marketappapi.biyao.com
-marketing-aibox.v.mitvos
 marketing-aibox.v.mitvos.com
 marketing.cmschina.com
 mb3admin.com
@@ -977,7 +958,6 @@ ndstatic.cdn.bcebos.com
 nebula.kuaishou.com
 nelo2-col.linecorp.com
 new-app-api.ylyk.com
-new.vip.weibo.c
 new.vip.weibo.cn
 new.vip.weibo.com
 newclient.map.baidu.com
@@ -1101,7 +1081,6 @@ recite.perfectlingo.com
 recommend-dy.miguvideo.com
 res-release.wuta-cam.com
 res.hongyibo.com.cn
-res.kfc.com
 res.kfc.com.cn
 res.mall.10010.cn
 res.mi.baidu.com
@@ -1243,7 +1222,6 @@ un-acs.youku.com
 update.pan.baidu.com
 upload-bbs.mihoyo.com
 upos-hz-mirrorakam.akamaized.net
-upos-sz-mirrorcos.bilivideo.com
 uranus.sharedaka.com
 us.l.qq.com
 user-api-prd-mx.wandafilm.com
@@ -1284,7 +1262,6 @@ webchatapp.fcbox.com
 wechat-api.i-xiaoma.com.cn
 wechat.tf.cn
 weibo.com
-weibointl.api.weibo.c
 weibointl.api.weibo.cn
 weibointl.api.weibo.com
 weixin110.qq.com
@@ -1295,49 +1272,25 @@ wp3.lobdol.cn
 wq.02gk.com
 wq.jd.com
 wrapper.cyapi.cn
-www.1314zhilv.com
 www.2xtj7.cn
 www.52pojie.cn
-www.ahzs10000.com
 www.baimaa.com
-www.banyuetanapp.com
 www.bbkj.work
 www.benbenfx.xyz
-www.cmbc.com.cn
-www.cntv.cn
 www.deppon.com
-www.didapinche.com
-www.dpfile.com
 www.duokan.com
-www.flyert.com
 www.flyert.com.cn
 www.freeheikeji.cn
-www.gcores.com
-www.google
 www.google.*
 www.google.cn
-www.haixue.com
 www.hifini.com
 www.hnmiaosu.cc
 www.i3zh.com
-www.icourse163.org
-www.iyingdi.cn
 www.laoguikeji.cn
 www.maomicd.com
 www.mydigit.cn
-www.myusmile.online
-www.nfmovies.com
-www.onstar.com.cn
-www.oschina.net
-www.pushplus.plus
-www.tailgdd.com
-www.tsytv.com.cn
-www.v2ex.com
 www.xiaodouzhuan.cn
-www.xiaoxiongmeishu.com
-www.ymm56.com
 www.youtube.com
-www.zhihu.com
 www1.elecfans.com
 wx-mini.pagoda.com.cn
 wx.17u.cn

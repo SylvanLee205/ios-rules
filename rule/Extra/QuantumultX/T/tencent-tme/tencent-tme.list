@@ -3,6 +3,14 @@
 # REPO: https://github.com/v2fly/domain-list-community
 # NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
 HOST-SUFFIX,97ting.com,Proxy
+HOST-SUFFIX,ad.tencentmusic.com,Proxy
+HOST-SUFFIX,adbehavior.ximalaya.com,Proxy
+HOST-SUFFIX,ads.service.kugou.com,Proxy
+HOST-SUFFIX,adse.wsa.ximalaya.com,Proxy
+HOST-SUFFIX,adse.ximalaya.com,Proxy
+HOST-SUFFIX,adserviceretry.kglink.cn,Proxy
+HOST-SUFFIX,adserviceretry.kugou.com,Proxy
+HOST-SUFFIX,adstats.tencentmusic.com,Proxy
 HOST-SUFFIX,fanxingliveshow.com,Proxy
 HOST-SUFFIX,kg.qq.com,Proxy
 HOST-SUFFIX,kgimg.com,Proxy
@@ -24,11 +32,16 @@ HOST-SUFFIX,kugouvoice.com,Proxy
 HOST-SUFFIX,kugouyouth.com,Proxy
 HOST-SUFFIX,kuwo.cn,Proxy
 HOST-SUFFIX,lrts.me,Proxy
+HOST-SUFFIX,monitor.music.qq.com,Proxy
 HOST-SUFFIX,mting.info,Proxy
 HOST-SUFFIX,music.qq.com,Proxy
 HOST-SUFFIX,qqmusic.com,Proxy
+HOST-SUFFIX,report.tencentmusic.com,Proxy
+HOST-SUFFIX,stat.y.qq.com,Proxy
 HOST-SUFFIX,tencentmusic.com,Proxy
 HOST-SUFFIX,tingmall.com,Proxy
+HOST-SUFFIX,tmead.y.qq.com,Proxy
+HOST-SUFFIX,tmeadcomm.y.qq.com,Proxy
 HOST-SUFFIX,ultimatemusic.cn,Proxy
 HOST-SUFFIX,wting.info,Proxy
 HOST-SUFFIX,ximalaya.com,Proxy

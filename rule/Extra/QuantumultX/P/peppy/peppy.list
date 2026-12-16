@@ -9,5 +9,6 @@ HOST,lazer.ppy.sh,Proxy
 HOST,m1.ppy.sh,Proxy
 HOST,notify.ppy.sh,Proxy
 HOST,osu.ppy.sh,Proxy
+HOST,sentry.ppy.sh,Proxy
 HOST,spectator.ppy.sh,Proxy
 HOST-SUFFIX,ppy.sh,Proxy

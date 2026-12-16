@@ -2,7 +2,12 @@
 # AUTHOR: v2fly/domain-list-community (auto-added)
 # REPO: https://github.com/v2fly/domain-list-community
 # NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,ads.unitychina.cn,Proxy
+HOST-SUFFIX,splash-ads.cdn.unity.cn,Proxy
+HOST-SUFFIX,splash-ads.unitychina.cn,Proxy
 HOST-SUFFIX,u3d.cn,Proxy
 HOST-SUFFIX,unity.cn,Proxy
 HOST-SUFFIX,unity3dcloud.cn,Proxy
+HOST-SUFFIX,unityads.unity.cn,Proxy
+HOST-SUFFIX,unityads.unitychina.cn,Proxy
 HOST-SUFFIX,unitychina.cn,Proxy

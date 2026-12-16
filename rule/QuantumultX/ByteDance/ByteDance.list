@@ -390,6 +390,7 @@ HOST,log3-applog.fqnovel.com,ByteDance
 HOST,log5-applog-hl.fqnovel.com,ByteDance
 HOST,log5-applog.fqnovel.com,ByteDance
 HOST,p1-juejin.byteimg.com,ByteDance
+HOST,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com,ByteDance
 HOST,p16-tiktokcdn-com.akamaized.net,ByteDance
 HOST,p2-juejin.byteimg.com,ByteDance
 HOST,p3-ad-sign.byteimg.com,ByteDance
@@ -679,6 +680,7 @@ HOST-SUFFIX,feishuvc.com,ByteDance
 HOST-SUFFIX,findskill.com,ByteDance
 HOST-SUFFIX,flgff.cn,ByteDance
 HOST-SUFFIX,fqopenplatform.com,ByteDance
+HOST-SUFFIX,frontier-lark-lb-v3.lf.bytelb.net,ByteDance
 HOST-SUFFIX,gcloudcache.com,ByteDance
 HOST-SUFFIX,getfeishu.cn,ByteDance
 HOST-SUFFIX,getfeishu.com,ByteDance
@@ -737,6 +739,7 @@ HOST-SUFFIX,larkfn.com,ByteDance
 HOST-SUFFIX,larkmeetings.cn,ByteDance
 HOST-SUFFIX,larkmeetings.com,ByteDance
 HOST-SUFFIX,larkoffice.com,ByteDance
+HOST-SUFFIX,larkoffice.com.bytedns1.com,ByteDance
 HOST-SUFFIX,larkofficeapp-boe.com,ByteDance
 HOST-SUFFIX,larkofficeapp-pre.com,ByteDance
 HOST-SUFFIX,larkofficeapp.com,ByteDance

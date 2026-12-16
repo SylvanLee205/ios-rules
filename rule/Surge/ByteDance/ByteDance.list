@@ -392,6 +392,7 @@ DOMAIN,log3-applog.fqnovel.com
 DOMAIN,log5-applog-hl.fqnovel.com
 DOMAIN,log5-applog.fqnovel.com
 DOMAIN,p1-juejin.byteimg.com
+DOMAIN,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
 DOMAIN,p16-tiktokcdn-com.akamaized.net
 DOMAIN,p2-juejin.byteimg.com
 DOMAIN,p3-ad-sign.byteimg.com
@@ -681,6 +682,7 @@ DOMAIN-SUFFIX,feishuvc.com
 DOMAIN-SUFFIX,findskill.com
 DOMAIN-SUFFIX,flgff.cn
 DOMAIN-SUFFIX,fqopenplatform.com
+DOMAIN-SUFFIX,frontier-lark-lb-v3.lf.bytelb.net
 DOMAIN-SUFFIX,gcloudcache.com
 DOMAIN-SUFFIX,getfeishu.cn
 DOMAIN-SUFFIX,getfeishu.com
@@ -739,6 +741,7 @@ DOMAIN-SUFFIX,larkfn.com
 DOMAIN-SUFFIX,larkmeetings.cn
 DOMAIN-SUFFIX,larkmeetings.com
 DOMAIN-SUFFIX,larkoffice.com
+DOMAIN-SUFFIX,larkoffice.com.bytedns1.com
 DOMAIN-SUFFIX,larkofficeapp-boe.com
 DOMAIN-SUFFIX,larkofficeapp-pre.com
 DOMAIN-SUFFIX,larkofficeapp.com

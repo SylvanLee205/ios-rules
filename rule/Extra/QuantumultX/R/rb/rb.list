@@ -4,6 +4,7 @@
 # NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
 HOST,nurofensk-prod-env.eu-west-1.elasticbeanstalk.com,Proxy
 HOST-SUFFIX,aerogard.com.au,Proxy
+HOST-SUFFIX,aerogard.com.cn,Proxy
 HOST-SUFFIX,aerogardcn.com,Proxy
 HOST-SUFFIX,airwick.at,Proxy
 HOST-SUFFIX,airwick.be,Proxy
@@ -17,6 +18,7 @@ HOST-SUFFIX,airwick.co.za,Proxy
 HOST-SUFFIX,airwick.com,Proxy
 HOST-SUFFIX,airwick.com.au,Proxy
 HOST-SUFFIX,airwick.com.br,Proxy
+HOST-SUFFIX,airwick.com.cn,Proxy
 HOST-SUFFIX,airwick.com.mx,Proxy
 HOST-SUFFIX,airwick.com.tr,Proxy
 HOST-SUFFIX,airwick.cz,Proxy
@@ -47,6 +49,7 @@ HOST-SUFFIX,bebepremium3.com.bo,Proxy
 HOST-SUFFIX,calgon.at,Proxy
 HOST-SUFFIX,calgon.be,Proxy
 HOST-SUFFIX,calgon.ch,Proxy
+HOST-SUFFIX,calgon.cn,Proxy
 HOST-SUFFIX,calgon.co.uk,Proxy
 HOST-SUFFIX,calgon.com,Proxy
 HOST-SUFFIX,calgon.com.tr,Proxy
@@ -64,6 +67,8 @@ HOST-SUFFIX,calgoncarbon.com,Proxy
 HOST-SUFFIX,calgonit.com,Proxy
 HOST-SUFFIX,cepacol.ca,Proxy
 HOST-SUFFIX,cepacol.com,Proxy
+HOST-SUFFIX,clearasil.cn,Proxy
+HOST-SUFFIX,clearasil.com.cn,Proxy
 HOST-SUFFIX,clearasil.us,Proxy
 HOST-SUFFIX,dettol-prize.com,Proxy
 HOST-SUFFIX,dettol.at,Proxy
@@ -79,6 +84,7 @@ HOST-SUFFIX,dettol.com,Proxy
 HOST-SUFFIX,dettol.com.au,Proxy
 HOST-SUFFIX,dettol.com.bd,Proxy
 HOST-SUFFIX,dettol.com.br,Proxy
+HOST-SUFFIX,dettol.com.cn,Proxy
 HOST-SUFFIX,dettol.com.eg,Proxy
 HOST-SUFFIX,dettol.com.hk,Proxy
 HOST-SUFFIX,dettol.com.my,Proxy
@@ -100,6 +106,7 @@ HOST-SUFFIX,dettolsitishield.co.in,Proxy
 HOST-SUFFIX,dettolthailand.com,Proxy
 HOST-SUFFIX,dewitwithdurex.com,Proxy
 HOST-SUFFIX,digital-rb.com,Proxy
+HOST-SUFFIX,dishwashingexpert.com.cn,Proxy
 HOST-SUFFIX,dobendan.de,Proxy
 HOST-SUFFIX,dotherex.com,Proxy
 HOST-SUFFIX,durex-shop.ch,Proxy
@@ -117,6 +124,7 @@ HOST-SUFFIX,durex.co.za,Proxy
 HOST-SUFFIX,durex.com,Proxy
 HOST-SUFFIX,durex.com.au,Proxy
 HOST-SUFFIX,durex.com.bd,Proxy
+HOST-SUFFIX,durex.com.cn,Proxy
 HOST-SUFFIX,durex.com.co,Proxy
 HOST-SUFFIX,durex.com.hr,Proxy
 HOST-SUFFIX,durex.com.my,Proxy
@@ -150,6 +158,7 @@ HOST-SUFFIX,durex.us,Proxy
 HOST-SUFFIX,durexcam.com,Proxy
 HOST-SUFFIX,durexcanada.com,Proxy
 HOST-SUFFIX,durexchina.com,Proxy
+HOST-SUFFIX,durexchina.com.cn,Proxy
 HOST-SUFFIX,durexindia.com,Proxy
 HOST-SUFFIX,durexloveclub.com,Proxy
 HOST-SUFFIX,durexukraine.com,Proxy
@@ -181,6 +190,7 @@ HOST-SUFFIX,enfamil.es,Proxy
 HOST-SUFFIX,enfamil.pl,Proxy
 HOST-SUFFIX,enfamil.pt,Proxy
 HOST-SUFFIX,enfasmart.com,Proxy
+HOST-SUFFIX,enfinitas.com.cn,Proxy
 HOST-SUFFIX,enspireformula.com,Proxy
 HOST-SUFFIX,espadoldettol.com.ar,Proxy
 HOST-SUFFIX,finish.at,Proxy
@@ -189,6 +199,7 @@ HOST-SUFFIX,finish.co.kr,Proxy
 HOST-SUFFIX,finish.co.nz,Proxy
 HOST-SUFFIX,finish.co.uk,Proxy
 HOST-SUFFIX,finish.co.za,Proxy
+HOST-SUFFIX,finish.com.cn,Proxy
 HOST-SUFFIX,finish.com.hr,Proxy
 HOST-SUFFIX,finish.com.tr,Proxy
 HOST-SUFFIX,finish.de,Proxy
@@ -224,17 +235,22 @@ HOST-SUFFIX,finishwin.be,Proxy
 HOST-SUFFIX,graneodin.com.mx,Proxy
 HOST-SUFFIX,keepmovingwithmovefree.com,Proxy
 HOST-SUFFIX,lizol.co.in,Proxy
+HOST-SUFFIX,lovesexdurex.cn,Proxy
 HOST-SUFFIX,lovesexdurex.com,Proxy
 HOST-SUFFIX,lysol.ca,Proxy
 HOST-SUFFIX,lysol.cl,Proxy
+HOST-SUFFIX,lysol.cn,Proxy
 HOST-SUFFIX,lysol.co.cr,Proxy
 HOST-SUFFIX,lysol.com,Proxy
+HOST-SUFFIX,lysol.com.cn,Proxy
 HOST-SUFFIX,lysol.com.mx,Proxy
 HOST-SUFFIX,lysol.net,Proxy
 HOST-SUFFIX,meadjohnson.com,Proxy
+HOST-SUFFIX,meadjohnson.com.cn,Proxy
 HOST-SUFFIX,meadjohnson.com.hk,Proxy
 HOST-SUFFIX,meadjohnson.com.tw,Proxy
 HOST-SUFFIX,meadjohnson.net,Proxy
+HOST-SUFFIX,mortein.cn,Proxy
 HOST-SUFFIX,mortein.co.in,Proxy
 HOST-SUFFIX,mortein.co.nz,Proxy
 HOST-SUFFIX,mortein.co.za,Proxy
@@ -245,6 +261,7 @@ HOST-SUFFIX,mortein.com.ng,Proxy
 HOST-SUFFIX,mortein.com.pk,Proxy
 HOST-SUFFIX,morteincam.com,Proxy
 HOST-SUFFIX,move-free.net,Proxy
+HOST-SUFFIX,movefree.cn,Proxy
 HOST-SUFFIX,movefreeoffers.com,Proxy
 HOST-SUFFIX,movefreerewards.com,Proxy
 HOST-SUFFIX,movefrees.com,Proxy
@@ -258,12 +275,14 @@ HOST-SUFFIX,mucinex.tv,Proxy
 HOST-SUFFIX,mucinexprofessional.com,Proxy
 HOST-SUFFIX,nurofen.at,Proxy
 HOST-SUFFIX,nurofen.bg,Proxy
+HOST-SUFFIX,nurofen.cn,Proxy
 HOST-SUFFIX,nurofen.co.il,Proxy
 HOST-SUFFIX,nurofen.co.nz,Proxy
 HOST-SUFFIX,nurofen.co.uk,Proxy
 HOST-SUFFIX,nurofen.co.za,Proxy
 HOST-SUFFIX,nurofen.com,Proxy
 HOST-SUFFIX,nurofen.com.au,Proxy
+HOST-SUFFIX,nurofen.com.cn,Proxy
 HOST-SUFFIX,nurofen.com.sg,Proxy
 HOST-SUFFIX,nurofen.cz,Proxy
 HOST-SUFFIX,nurofen.de,Proxy
@@ -303,7 +322,9 @@ HOST-SUFFIX,rbplc.com,Proxy
 HOST-SUFFIX,rbrandlibrary.com,Proxy
 HOST-SUFFIX,rbspeakup.com,Proxy
 HOST-SUFFIX,reckitt.net,Proxy
+HOST-SUFFIX,reckittbenckiser.cn,Proxy
 HOST-SUFFIX,reckittbenckiser.com,Proxy
+HOST-SUFFIX,reckittbenckiser.com.cn,Proxy
 HOST-SUFFIX,reckittbenckiser.net,Proxy
 HOST-SUFFIX,reckittbenckiser.tv,Proxy
 HOST-SUFFIX,reckittprofessional.com,Proxy
@@ -313,12 +334,14 @@ HOST-SUFFIX,shopdurex.com,Proxy
 HOST-SUFFIX,spraynwash.com,Proxy
 HOST-SUFFIX,strepsils.at,Proxy
 HOST-SUFFIX,strepsils.ch,Proxy
+HOST-SUFFIX,strepsils.cn,Proxy
 HOST-SUFFIX,strepsils.co.kr,Proxy
 HOST-SUFFIX,strepsils.co.nz,Proxy
 HOST-SUFFIX,strepsils.co.za,Proxy
 HOST-SUFFIX,strepsils.com.ar,Proxy
 HOST-SUFFIX,strepsils.com.au,Proxy
 HOST-SUFFIX,strepsils.com.br,Proxy
+HOST-SUFFIX,strepsils.com.cn,Proxy
 HOST-SUFFIX,strepsils.com.co,Proxy
 HOST-SUFFIX,strepsils.com.hk,Proxy
 HOST-SUFFIX,strepsils.com.ph,Proxy
@@ -343,6 +366,7 @@ HOST-SUFFIX,vanish.at,Proxy
 HOST-SUFFIX,vanish.be,Proxy
 HOST-SUFFIX,vanish.ch,Proxy
 HOST-SUFFIX,vanish.cl,Proxy
+HOST-SUFFIX,vanish.cn,Proxy
 HOST-SUFFIX,vanish.co.id,Proxy
 HOST-SUFFIX,vanish.co.il,Proxy
 HOST-SUFFIX,vanish.co.in,Proxy
@@ -386,6 +410,7 @@ HOST-SUFFIX,veet.be,Proxy
 HOST-SUFFIX,veet.ca,Proxy
 HOST-SUFFIX,veet.ch,Proxy
 HOST-SUFFIX,veet.cl,Proxy
+HOST-SUFFIX,veet.cn,Proxy
 HOST-SUFFIX,veet.co.id,Proxy
 HOST-SUFFIX,veet.co.in,Proxy
 HOST-SUFFIX,veet.co.kr,Proxy
@@ -397,6 +422,7 @@ HOST-SUFFIX,veet.com.ar,Proxy
 HOST-SUFFIX,veet.com.au,Proxy
 HOST-SUFFIX,veet.com.bd,Proxy
 HOST-SUFFIX,veet.com.br,Proxy
+HOST-SUFFIX,veet.com.cn,Proxy
 HOST-SUFFIX,veet.com.co,Proxy
 HOST-SUFFIX,veet.com.hk,Proxy
 HOST-SUFFIX,veet.com.mx,Proxy
@@ -426,39 +452,10 @@ HOST-SUFFIX,veetcentroamerica.com,Proxy
 HOST-SUFFIX,veetclub.it,Proxy
 HOST-SUFFIX,vipoo.es,Proxy
 HOST-SUFFIX,woolite.ca,Proxy
+HOST-SUFFIX,woolite.cn,Proxy
 HOST-SUFFIX,woolite.com,Proxy
+HOST-SUFFIX,woolite.com.cn,Proxy
 HOST-SUFFIX,woolite.pl,Proxy
 HOST-SUFFIX,woolite.us,Proxy
 HOST-SUFFIX,woolitecarpet.com,Proxy
 HOST-SUFFIX,yarininsuyu.com,Proxy
-
-# ===== AUTO-MERGED (generated by tools/generate.py) =====
-HOST-SUFFIX,aerogard.com.cn,Proxy
-HOST-SUFFIX,airwick.com.cn,Proxy
-HOST-SUFFIX,calgon.cn,Proxy
-HOST-SUFFIX,clearasil.cn,Proxy
-HOST-SUFFIX,clearasil.com.cn,Proxy
-HOST-SUFFIX,dettol.com.cn,Proxy
-HOST-SUFFIX,dishwashingexpert.com.cn,Proxy
-HOST-SUFFIX,durex.com.cn,Proxy
-HOST-SUFFIX,durexchina.com.cn,Proxy
-HOST-SUFFIX,enfinitas.com.cn,Proxy
-HOST-SUFFIX,finish.com.cn,Proxy
-HOST-SUFFIX,lovesexdurex.cn,Proxy
-HOST-SUFFIX,lysol.cn,Proxy
-HOST-SUFFIX,lysol.com.cn,Proxy
-HOST-SUFFIX,meadjohnson.com.cn,Proxy
-HOST-SUFFIX,mortein.cn,Proxy
-HOST-SUFFIX,movefree.cn,Proxy
-HOST-SUFFIX,nurofen.cn,Proxy
-HOST-SUFFIX,nurofen.com.cn,Proxy
-HOST-SUFFIX,reckittbenckiser.cn,Proxy
-HOST-SUFFIX,reckittbenckiser.com.cn,Proxy
-HOST-SUFFIX,strepsils.cn,Proxy
-HOST-SUFFIX,strepsils.com.cn,Proxy
-HOST-SUFFIX,vanish.cn,Proxy
-HOST-SUFFIX,veet.cn,Proxy
-HOST-SUFFIX,veet.com.cn,Proxy
-HOST-SUFFIX,woolite.cn,Proxy
-HOST-SUFFIX,woolite.com.cn,Proxy
-# ===== END AUTO-MERGED =====

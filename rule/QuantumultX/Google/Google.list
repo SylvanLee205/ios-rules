@@ -981,6 +981,7 @@ HOST-SUFFIX,dclk,Google
 HOST-SUFFIX,deepmind.google,Google
 HOST-SUFFIX,docs.new,Google
 HOST-SUFFIX,doubleclick.cn,Google
+HOST-SUFFIX,doubleclick.ne.jp,Google
 HOST-SUFFIX,fcmatch.google.com,Google
 HOST-SUFFIX,firebase.com,Google
 HOST-SUFFIX,firebase.dev,Google
@@ -1232,5 +1233,4 @@ HOST-SUFFIX,youtubekids.com,Google
 HOST-SUFFIX,youtubemobilesupport.com,Google
 HOST-SUFFIX,yt.be,Google
 HOST-SUFFIX,ytimg.com,Google
-HOST-SUFFIX,doubleclick.ne.jp,Google
 # ===== END AUTO-MERGED =====

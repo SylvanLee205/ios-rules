@@ -6,3 +6,6 @@ host-suffix, ja1.gamersky.com, reject
 ^http:\/\/.+\.gamersky\.com\/.+\/adSystem\/ad\/.+ url reject-dict
 https://.+\.gamersky.com/v1/statisticAd url reject-dict
 http:\/\/.+\.gamersky.com/.+/lists/getListElements url jsonjq-response-body '.listElements |= map(select(has("adCategory") | not))'
+
+[mitm]
+hostname = *.gamersky.com

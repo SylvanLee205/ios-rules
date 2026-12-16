@@ -7,9 +7,14 @@ HOST-SUFFIX,a-map.co,Proxy
 HOST-SUFFIX,a-map.link,Proxy
 HOST-SUFFIX,a-map.vip,Proxy
 HOST-SUFFIX,acloudrender.com,Proxy
+HOST-SUFFIX,adashx.ut.amap.com,Proxy
 HOST-SUFFIX,amap.com,Proxy
 HOST-SUFFIX,amap.net,Proxy
 HOST-SUFFIX,amapauto.com,Proxy
 HOST-SUFFIX,anav.com,Proxy
 HOST-SUFFIX,autonavi.com,Proxy
+HOST-SUFFIX,dualstack-logs.amap.com,Proxy
 HOST-SUFFIX,gaode.com,Proxy
+HOST-SUFFIX,logs.amap.com,Proxy
+HOST-SUFFIX,optimus-ads.amap.com,Proxy
+HOST-SUFFIX,v6-adashx.ut.amap.com,Proxy
