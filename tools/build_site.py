@@ -122,6 +122,243 @@ ZH_NAMES = {
     "eBay": "eBay", "Yandex": "Yandex", "Akamai": "Akamai",
 }
 
+
+# Subtitle annotations: every card carries one (MagicRule-style).
+# Chinese/common name where known, otherwise a proper display name.
+SUBTITLES = {
+ "115":"115网盘","1337x":"1337x 资源站","17173":"17173游戏网","178":"178游戏网",
+ "2KGames":"2K Games 游戏","360Cloud":"360云服务","3dm":"3DM游戏网","4399":"4399小游戏",
+ "4chan":"4chan 论坛","4Paradigm":"第四范式","51nod":"51Nod 编程","8btc":"巴比特",
+ "9News":"9News 新闻","9to5":"9to5Mac 科技新闻","Abema":"ABEMA 视频","AbemaTV":"ABEMA 电视",
+ "Accuweather":"AccuWeather 天气","Acer":"宏碁","AcFun":"AcFun 弹幕视频","AdBlock":"广告拦截",
+ "AdColony":"AdColony 广告","AdGuardSDNSFilter":"AdGuard DNS 过滤","Adidas":"阿迪达斯",
+ "Adobe":"Adobe 软件","AdobeActivation":"Adobe 激活","Afdian":"爱发电","AFP":"法新社",
+ "AkamaiCloud":"Akamai 云服务","ALJazeera":"半岛电视台","All4":"Channel 4 视频",
+ "AmazonCloud":"亚马逊云服务","AmazonCN":"亚马逊中国","AmazonIP":"亚马逊 IP",
+ "AmazonPrimeVideo":"Prime Video 视频","AmazonTrust":"Amazon Trust 证书","AMD":"AMD 芯片",
+ "Anaconda":"Anaconda Python","AnandTech":"AnandTech 科技","Android":"安卓",
+ "Anime":"动漫","Anthropic":"Anthropic AI","AOL":"AOL 美国在线","Apifox":"Apifox 接口工具",
+ "APKCombo":"APKCombo 应用下载","Apkpure":"APKPure 应用下载","AppleDaily":"苹果日报",
+ "AppleDev":"Apple 开发者","AppleFirmware":"Apple 固件","AppleHardware":"Apple 硬件",
+ "AppleID":"Apple ID 账号","AppleMail":"Apple 邮箱","AppleMedia":"Apple 媒体服务",
+ "AppleMusic":"Apple Music 音乐","AppleNews":"Apple News 新闻","AppleProxy":"Apple 代理",
+ "AppleTV":"Apple TV 电视","AppStore":"App Store 应用商店","Asahi":"朝日新闻",
+ "AsianMedia":"亚洲媒体","Atlassian":"Atlassian 软件","Bahamut":"巴哈姆特",
+ "BaiduCloud":"百度云","BardAI":"Bard AI","BBC":"BBC 英国广播","Beats":"Beats 耳机",
+ "Bestbuy":"百思买","BesTV":"百视通","BiliBiliIntl":"哔哩哔哩国际版","BlockHttpDNS":"拦截 HTTPDNS",
+ "Bloomberg":"彭博社","Blued":"Blued 社交","BMW":"宝马","Bootcss":"Bootstrap 中文网",
+ "BrightCove":"Brightcove 视频云","CableTV":"有线电视","Camera360":"Camera360 相机",
+ "Canon":"佳能","CBS":"CBS 电视台","CCTV":"央视","ChinaASN":"中国 ASN","ChinaDNS":"中国 DNS",
+ "ChinaIPsBGP":"中国 IP BGP","ChinaMaxNoMedia":"中国大陆（无媒体）","ChinaNoMedia":"中国（无媒体）",
+ "Chromecast":"Chromecast 投屏","Cisco":"思科","Civitai":"Civitai AI 模型","Claude":"Claude AI",
+ "CloudCN":"国内云服务","Cloudflare":"Cloudflare CDN","CloudGlobal":"全球云服务",
+ "Clubhouse":"Clubhouse 语音社交","Cnet":"CNET 科技新闻","CNN":"CNN 新闻","Coolapk":"酷安",
+ "Crypto":"加密货币","Cryptocurrency":"加密货币","CSDN":"CSDN 开发者社区","Dailymail":"每日邮报",
+ "Dailymotion":"Dailymotion 视频","DAZN":"DAZN 体育直播","Deezer":"Deezer 音乐","Dell":"戴尔",
+ "Developer":"开发者服务","DiabloIII":"暗黑破坏神3","DigiCert":"DigiCert 证书",
+ "DigitalOcean":"DigitalOcean 云服务器","Discord":"Discord 社交","DiscoveryPlus":"Discovery+ 视频",
+ "Disney":"迪士尼","Disqus":"Disqus 评论","Docker":"Docker 容器","Download":"下载服务",
+ "Dropbox":"Dropbox 云盘","Duckduckgo":"DuckDuckGo 搜索","Duolingo":"多邻国",
+ "DynDNS":"DynDNS 动态域名","EA":"EA 游戏","EasyPrivacy":"EasyPrivacy 隐私过滤",
+ "Emby":"Emby 媒体服务器","Emojipedia":"Emojipedia 表情百科","Epic":"Epic Games 游戏",
+ "Espn":"ESPN 体育","Facebook":"Facebook 社交","Figma":"Figma 设计","FitnessPlus":"Apple Fitness+ 健身",
+ "FlipBoard":"Flipboard 新闻","Fox":"Fox 福克斯","FreeCodeCamp":"freeCodeCamp 编程",
+ "FuboTV":"FuboTV 电视","GameDownload":"游戏下载","GameDownloadCN":"国内游戏下载",
+ "Garena":"Garena 游戏","Gemini":"Google Gemini AI","Gettyimages":"Getty Images 图片",
+ "Gigabyte":"技嘉","GitBook":"GitBook 文档","Gitee":"Gitee 码云","GitHub":"GitHub 代码托管",
+ "GitLab":"GitLab 代码托管","GlobalMedia":"全球媒体","GlobalScholar":"全球学术",
+ "GlobalSign":"GlobalSign 证书","Gog":"GOG 游戏","GoogleDrive":"Google 云端硬盘",
+ "GoogleEarth":"Google 地球","GoogleSearch":"Google 搜索","GoogleVoice":"Google Voice 电话",
+ "GovCN":"中国政府网站","Gucci":"古驰","HashiCorp":"HashiCorp 工具","HBO":"HBO 电视",
+ "HBOAsia":"HBO 亚洲","Hearthstone":"炉石传说","HeroesoftheStorm":"风暴英雄","Heroku":"Heroku 云平台",
+ "HiNet":"中华电信 HiNet","HKBN":"香港宽频","Hkgolden":"香港高登论坛","HP":"惠普",
+ "HuaweiCloud":"华为云","Huffpost":"赫芬顿邮报","Hulu":"Hulu 视频","IBM":"IBM",
+ "iCloud":"iCloud 云服务","iCloudPrivateRelay":"iCloud 私密中继","IMDB":"IMDb 电影数据库",
+ "Imgur":"Imgur 图片","Instagram":"Instagram 社交","Intel":"英特尔","iQIYIIntl":"爱奇艺国际版",
+ "ITV":"ITV 电视台","Jetbrains":"JetBrains 开发工具","JOOX":"JOOX 音乐","Jquery":"jQuery 库",
+ "Jsdelivr":"jsDelivr CDN","KakaoTalk":"KakaoTalk 聊天","Keep":"Keep 健身",
+ "KingsoftCloud":"金山云","KKBOX":"KKBOX 音乐","LastFM":"Last.fm 音乐","LastPass":"LastPass 密码管理",
+ "LG":"LG 电子","Line":"LINE 聊天","LineTV":"LINE TV 视频","LinkedIn":"LinkedIn 领英",
+ "Linux":"Linux 系统","Logitech":"罗技","Mail":"邮箱服务","Mailru":"Mail.ru 邮箱",
+ "McDonalds":"麦当劳","MEGA":"MEGA 网盘","MicrosoftEdge":"Microsoft Edge 浏览器",
+ "MIUIPrivacy":"MIUI 隐私","Mozilla":"Mozilla 基金会","My5":"My5 视频","Naver":"Naver 韩国门户",
+ "NBC":"NBC 电视台","NeteaseCloud":"网易云","Netflix":"Netflix 流媒体","NGA":"NGA 玩家社区",
+ "Niconico":"Niconico 弹幕视频","Nike":"耐克","Nikkei":"日经新闻","Nintendo":"任天堂",
+ "Notion":"Notion 笔记","Npmjs":"npm 包仓库","NTPService":"NTP 时间服务","Nvidia":"英伟达",
+ "NYPost":"纽约邮报","NYTimes":"纽约时报","OKX":"OKX 交易所","OneDrive":"OneDrive 云盘",
+ "OnePlus":"一加","OpenAI":"OpenAI","Opera":"Opera 浏览器","OPPO":"OPPO 手机","Oracle":"甲骨文",
+ "Oreilly":"O'Reilly 出版","Origin":"Origin 游戏平台","Overcast":"Overcast 播客",
+ "Overwatch":"守望先锋","Pandora":"Pandora 音乐","ParamountPlus":"Paramount+ 视频",
+ "Patreon":"Patreon 创作者平台","PayPal":"PayPal 支付","PBS":"PBS 电视台","PChome":"PChome 台湾电商",
+ "Peacock":"Peacock 视频","Picacg":"哔咔漫画","PikPak":"PikPak 网盘","Pinterest":"Pinterest 图片社交",
+ "Pixiv":"Pixiv 插画","PlayStation":"PlayStation 游戏","PPTV":"PPTV 视频","PrimeVideo":"Prime Video 视频",
+ "Protonmail":"Proton Mail 邮箱","Python":"Python 编程","Qobuz":"Qobuz 音乐","Qualcomm":"高通",
+ "Rakuten":"乐天","Razer":"雷蛇","Reddit":"Reddit 论坛","RemoteDesktop":"远程桌面",
+ "Riot":"Riot Games 游戏","Roblox":"Roblox 游戏","Rockstar":"Rockstar Games 游戏",
+ "RTHK":"香港电台","Salesforce":"Salesforce CRM","Samsung":"三星","Scholar":"学术搜索",
+ "Sectigo":"Sectigo 证书","Shopee":"Shopee 虾皮电商","Shopify":"Shopify 电商","Siri":"Siri 语音助手",
+ "Slack":"Slack 协作","SlideShare":"SlideShare 幻灯片","Snap":"Snapchat","Sony":"索尼",
+ "SoundCloud":"SoundCloud 音乐","SourceForge":"SourceForge 开源托管","Speedtest":"Speedtest 测速",
+ "Spotify":"Spotify 音乐","Stackexchange":"Stack Exchange 问答","Starbucks":"星巴克",
+ "StarCraftII":"星际争霸2","Steam":"Steam 游戏平台","SteamCN":"Steam 中国","Stripe":"Stripe 支付",
+ "STUN":"STUN 穿透服务","SublimeText":"Sublime Text 编辑器","Supercell":"Supercell 游戏",
+ "Synology":"群晖","TapTap":"TapTap 游戏","TCL":"TCL","Teambition":"Teambition 协作",
+ "Teams":"Microsoft Teams","TeamViewer":"TeamViewer 远程","Telegram":"Telegram 聊天",
+ "TencentCloud":"腾讯云","TeraBox":"TeraBox 网盘","Tesla":"特斯拉","TestFlight":"TestFlight 测试",
+ "ThomsonReuters":"汤森路透","Threads":"Threads 社交","TIDAL":"TIDAL 音乐","TikTok":"TikTok 短视频",
+ "Tmdb":"TMDB 影视数据库","TruthSocial":"Truth Social 社交","Tumblr":"Tumblr 博客","TVB":"TVB 电视台",
+ "Twitch":"Twitch 直播","Twitter":"Twitter / X","UBI":"育碧","Ubisoft":"育碧","Ubuntu":"Ubuntu 系统",
+ "UC":"UC 浏览器","Udacity":"Udacity 课程","UKMedia":"英国媒体","Unity":"Unity 游戏引擎",
+ "USMedia":"美国媒体","Vercel":"Vercel 云平台","Verisign":"Verisign 证书","Verizon":"Verizon 电信",
+ "Vimeo":"Vimeo 视频","VISA":"Visa 支付","Vivo":"vivo 手机","VK":"VK 社交","VOA":"美国之音",
+ "W3schools":"W3Schools 教程","Wanfang":"万方数据","Westerndigital":"西部数据","WeTV":"WeTV 视频",
+ "Whatsapp":"WhatsApp 聊天","Wikimedia":"维基媒体","WildRift":"英雄联盟手游","WIX":"Wix 建站",
+ "Wordpress":"WordPress 建站","WorldofWarcraft":"魔兽世界","Xbox":"Xbox 游戏","YouTube":"YouTube 视频",
+ "YouTubeMusic":"YouTube Music 音乐","Zalo":"Zalo 聊天","Zendesk":"Zendesk 客服","Zoho":"Zoho 办公",
+ "Advertising":"去广告","AdvertisingLite":"去广告精简版","Game":"游戏","ChinaIPs":"中国IP",
+ "Copilot":"Microsoft Copilot","eBay":"eBay 电商","Yandex":"Yandex","Akamai":"Akamai CDN",
+ "airbnb":"Airbnb 爱彼迎","aliyun":"阿里云","aliyun-drive":"阿里云盘","alphabet":"Alphabet 谷歌母公司",
+ "amap":"高德地图","anker":"安克","archive":"Internet Archive 档案馆","asus":"华硕",
+ "autodesk":"欧特克","aws":"AWS 亚马逊云","azure":"Microsoft Azure 云","bandcamp":"Bandcamp 音乐",
+ "bangumi":"Bangumi 番组计划","bilibili-cdn":"哔哩哔哩 CDN","bilibili-game":"哔哩哔哩游戏",
+ "bitwarden":"Bitwarden 密码管理","blender":"Blender 三维软件","blogspot":"Blogspot 博客",
+ "booking":"Booking.com 订房","canva":"Canva 设计","chaoxing":"超星学习通","chegg":"Chegg 学习",
+ "chesscom":"Chess.com 国际象棋","chinapost":"中国邮政","chinaz":"站长之家","cisco":"思科",
+ "cnbeta":"cnBeta 科技新闻","cnblogs":"博客园","codeberg":"Codeberg 代码托管","codecademy":"Codecademy 编程",
+ "codeforces":"Codeforces 编程竞赛","colorfulclouds":"彩云天气","comfy":"ComfyUI",
+ "coursera":"Coursera 课程","cowtransfer":"奶牛快传","craigslist":"Craigslist 分类信息",
+ "creative commons":"知识共享","creative-commons":"知识共享","ctrip":"携程","ctyun":"天翼云",
+ "curseforge":"CurseForge 模组","cursor":"Cursor 编辑器","dcard":"Dcard 台湾论坛",
+ "debian":"Debian 系统","deepseek":"DeepSeek AI","deppon":"德邦快递","deviantart":"DeviantArt 艺术社区",
+ "dewu":"得物","discourse":"Discourse 论坛","discuz":"Discuz! 论坛","dji":"大疆","dnspod":"DNSPod",
+ "dongchedi":"懂车帝","doubao":"豆包 AI","dribbble":"Dribbble 设计","duckduckgo":"DuckDuckGo 搜索",
+ "dw":"德国之声","economist":"经济学人","edx":"edX 课程","elsevier":"爱思唯尔","envato":"Envato 素材",
+ "epicgames":"Epic Games 游戏","eset":"ESET 安全","evernote":"印象笔记","f-droid":"F-Droid 应用商店",
+ "facebook-dev":"Facebook 开发者","fandom":"Fandom 粉丝维基","fastly":"Fastly CDN","fedora":"Fedora 系统",
+ "feedly":"Feedly 阅读器","feishu":"飞书","figma":"Figma 设计","firebase":"Firebase 云服务",
+ "firefox":"Firefox 火狐浏览器","flickr":"Flickr 图片","flutter":"Flutter 开发框架",
+ "fontawesome":"Font Awesome 图标","forbes":"福布斯","formula1":"F1 赛车","fqnovel":"番茄小说",
+ "framer":"Framer 设计","ft":"金融时报","futu":"富途证券","gamersky":"游民星空","gandi":"Gandi 域名",
+ "ganji":"赶集网","geetest":"极验验证","gfycat":"Gfycat 动图","github-copilot":"GitHub Copilot",
+ "gitlab":"GitLab 代码托管","godaddy":"GoDaddy 域名","goodreads":"Goodreads 图书","golang":"Go 语言",
+ "google-play":"Google Play 商店","google-scholar":"Google 学术","groq":"Groq AI","guokr":"果壳",
+ "habr":"Habr 科技社区","haier":"海尔","haskell":"Haskell 编程","hcaptcha":"hCaptcha 验证",
+ "headhunter":"猎聘","hetzner":"Hetzner 云服务器","hikvision":"海康威视","hisense":"海信",
+ "hm":"H&M","homebrew":"Homebrew 包管理","homedepot":"家得宝","honor":"荣耀","hotstar":"Hotstar 视频",
+ "hsbc":"汇丰银行","huawei-dev":"华为开发者","huaweicloud":"华为云","huggingface":"Hugging Face AI",
+ "hujiang":"沪江网校","humblebundle":"Humble Bundle 游戏包","huobi":"火币","hypergryph":"鹰角网络",
+ "ieee":"IEEE","iina":"IINA 播放器","imagebam":"ImageBam 图床","imgbb":"ImgBB 图床",
+ "inoreader":"Inoreader 阅读器","insider":"Insider 新闻","intel-dev":"英特尔开发者",
+ "internet-archive":"Internet Archive 档案馆","intuit":"Intuit 财务软件","ipip":"IPIP 定位",
+ "itchio":"itch.io 游戏","itunes":"iTunes","java":"Java 编程","jd":"京东","jetbrains-ai":"JetBrains AI",
+ "jiemian":"界面新闻","jinshuju":"金数据","jlc":"嘉立创","jtexpress":"极兔速递","jushuitan":"聚水潭",
+ "kaggle":"Kaggle 数据竞赛","kakao":"Kakao","kaspersky":"卡巴斯基","kernel":"Linux 内核",
+ "khanacademy":"可汗学院","kick":"Kick 直播","kindle":"Kindle 阅读","kingkonglive":"金刚直播",
+ "kodi":"Kodi 媒体中心","konami":"科乐美","koolearn":"新东方在线","kraken":"Kraken 交易所",
+ "kuaikan":"快看漫画","kucoin":"KuCoin 交易所","kugou":"酷狗音乐","kurogames":"库洛游戏",
+ "kuwo":"酷我音乐","lagou":"拉勾招聘","landian":"蓝点网","lanzou":"蓝奏云","lark":"飞书",
+ "lark-global":"Lark 飞书国际版","letsencrypt":"Let's Encrypt 证书","lianjia":"链家",
+ "libgen":"Library Genesis 图书","liepin":"猎聘","linuxdo":"LINUX DO 社区","lizhi":"荔枝播客",
+ "localbitcoins":"LocalBitcoins 交易","louisvuitton":"路易威登","ltn":"自由时报","mafengwo":"马蜂窝",
+ "manhuagui":"漫画柜","manhuaren":"漫画人","manus":"Manus AI","mapbox":"Mapbox 地图",
+ "marvel":"漫威","mastercard":"万事达卡","masterclass":"MasterClass 课程","matrix":"Matrix 通讯",
+ "mdn":"MDN 开发文档","medium":"Medium 博客","midea":"美的","mihoyo":"米哈游","mihoyo-cn":"米哈游",
+ "miniso":"名创优品","misskey":"Misskey 社交","mit":"麻省理工学院","mixi":"mixi 社交",
+ "mobile01":"Mobile01 论坛","mongodb":"MongoDB 数据库","momo":"陌陌","msn":"MSN 门户",
+ "mubi":"MUBI 电影","muji":"无印良品","musixmatch":"Musixmatch 歌词","nationalgeographic":"国家地理",
+ "neowin":"Neowin 科技新闻","netcup":"netcup 云服务器","netlify":"Netlify 云平台","neuralink":"Neuralink 脑机",
+ "newegg":"新蛋","newgrounds":"Newgrounds 创作社区","nginx":"Nginx 服务器","ngrok":"ngrok 内网穿透",
+ "nhk":"NHK 日本放送","nixos":"NixOS 系统","nodejs":"Node.js","nodeseek":"NodeSeek 社区",
+ "nordvpn":"NordVPN","nowcoder":"牛客网","nyaa":"Nyaa 资源站","oculus":"Oculus VR",
+ "okjike":"即刻","ookla-speedtest":"Speedtest 测速","openstreetmap":"OpenStreetMap 地图",
+ "openweather":"OpenWeather 天气","openwrt":"OpenWrt 路由系统","oschina":"开源中国",
+ "osu":"osu! 音游","ozon":"Ozon 电商","panasonic":"松下","pastebin":"Pastebin 文本分享",
+ "pearson":"培生教育","perl":"Perl 编程","perplexity":"Perplexity AI","petrochina":"中国石油",
+ "pgyer":"蒲公英分发","pingcap":"PingCAP 数据库","pixhost":"Pixhost 图床","playboy":"花花公子",
+ "plex":"Plex 媒体服务器","plutotv":"Pluto TV 电视","pocketcasts":"Pocket Casts 播客","poe":"Poe AI",
+ "postimages":"Postimages 图床","proquest":"ProQuest 学术","ptt":"PTT 台湾论坛","pubg":"PUBG 游戏",
+ "qcc":"企查查","qcloud":"腾讯云","qianxin":"奇安信","qihoo360":"360","qimao":"七猫小说",
+ "qingtingfm":"蜻蜓FM","qiniu":"七牛云","qnap":"威联通","quora":"Quora 问答","qwant":"Qwant 搜索",
+ "qweather":"和风天气","radiko":"radiko 广播","readthedocs":"Read the Docs 文档","redhat":"红帽",
+ "redis":"Redis 数据库","renren":"人人网","reuters":"路透社","rumble":"Rumble 视频","rust":"Rust 编程",
+ "rutracker":"RuTracker 资源站","safepal":"SafePal 钱包","sakurafrp":"SakuraFrp 内网穿透",
+ "sberbank":"俄罗斯联邦储蓄银行","scala":"Scala 编程","sci-hub":"Sci-Hub 学术","sciencedirect":"ScienceDirect 学术",
+ "scmp":"南华早报","segmentfault":"SegmentFault 思否","sentry":"Sentry 监控","setapp":"Setapp 应用订阅",
+ "shanbay":"扇贝单词","shuqi":"书旗小说","signal":"Signal 聊天","sinopec":"中国石化",
+ "skillshare":"Skillshare 课程","sky":"Sky 电视","skyworth":"创维","snapcraft":"Snapcraft 软件包",
+ "snk":"SNK 游戏","softbank":"软银","sogou":"搜狗","spacex":"SpaceX","spotify":"Spotify 音乐",
+ "springer":"施普林格学术","squareup":"Square 支付","sslcom":"SSL.com 证书","stackexchange":"Stack Exchange 问答",
+ "standardchartered":"渣打银行","steamunlocked":"SteamUnlocked 游戏","sto-express":"申通快递",
+ "streamable":"Streamable 视频","subscene":"Subscene 字幕","suishouji":"随手记","swift":"Swift 编程",
+ "taboola":"Taboola 广告","taihe":"太合音乐","tailscale":"Tailscale 组网","take-two":"Take-Two 游戏",
+ "target":"Target 塔吉特","taylorfrancis":"泰勒-弗朗西斯学术","teamspeak":"TeamSpeak 语音",
+ "tencent-dev":"腾讯开发者","tencent-games":"腾讯游戏","termux":"Termux 终端","tex":"TeX 排版",
+ "tgbus":"电玩巴士","theguardian":"卫报","theinitium":"端传媒","thesun":"太阳报","thetimes":"泰晤士报",
+ "tianyancha":"天眼查","tinyurl":"TinyURL 短链接","tor":"Tor 匿名网络","torproject":"Tor 项目",
+ "trae":"Trae 编辑器","trello":"Trello 看板","trustwallet":"Trust Wallet 钱包","tubi":"Tubi 视频",
+ "tutanota":"Tuta 邮箱","twilio":"Twilio 通讯","uber":"Uber 优步","ubiquiti":"Ubiquiti 网络设备",
+ "udemy":"Udemy 课程","udn":"联合新闻网","umeng":"友盟","unitychina":"Unity 中国","upai":"又拍云",
+ "v2ray":"V2Ray","vaptcha":"VAPTCHA 验证","vercel":"Vercel 云平台","vgtime":"VGtime 游戏时光",
+ "viber":"Viber 聊天","viu":"Viu 视频","vmware":"VMware 虚拟化","vodafone":"沃达丰",
+ "volcengine":"火山引擎","volvo":"沃尔沃","vpngate":"VPN Gate","vrchat":"VRChat","vultr":"Vultr 云服务器",
+ "wallhaven":"Wallhaven 壁纸","walmart":"沃尔玛","wangsu":"网宿科技","wanmei":"完美世界",
+ "wargaming":"Wargaming 游戏","wasu":"华数传媒","webex":"Webex 会议","webflow":"Webflow 建站",
+ "weiphone":"威锋网","wenshushu":"文叔叔文件传输","wholefoodsmarket":"全食超市","wikidot":"Wikidot 维基",
+ "wikihow":"wikiHow 指南","wildberries":"Wildberries 电商","windsurf":"Windsurf 编辑器",
+ "windy":"Windy 天气","wink":"Wink 智能家居","winline":"Winline 博彩","wise":"Wise 汇款",
+ "wjx":"问卷星","wps":"WPS 办公","wsj":"华尔街日报","wwe":"WWE 摔角","x":"X 社交","xai":"xAI",
+ "xda":"XDA 开发者论坛","xhamster":"xHamster","xiaoheihe":"小黑盒","xiaomi-ai":"小米 AI",
+ "xiaomi-iot":"小米 IoT","xiaoyuzhou":"小宇宙播客","ximalaya":"喜马拉雅","xnxx":"XNXX",
+ "xvideos":"XVideos","yahoo":"雅虎","ycombinator":"Y Combinator","ynet":"Ynet 新闻",
+ "yostar":"悠星","youporn":"YouPorn","yuewen":"阅文集团","yuketang":"雨课堂","yundaex":"韵达快递",
+ "yy":"YY 直播","z-library":"Z-Library 图书","zaobao":"联合早报","zeplin":"Zeplin 设计协作",
+ "zhihu":"知乎","zhubajie":"猪八戒网","ziroom":"自如租房","zoom":"Zoom 会议","zotero":"Zotero 文献管理",
+ "zscaler":"Zscaler 安全","zte":"中兴","zto-express":"中通快递","zuoyebang":"作业帮","zynga":"Zynga 游戏",
+}
+
+_SUFFIX_ZH = [("Cloud","云服务"),("Music","音乐"),("Video","视频"),("TV","电视"),
+ ("Game","游戏"),("Games","游戏"),("News","新闻"),("Mail","邮箱"),("Drive","云盘"),
+ ("Pay","支付"),("Bank","银行"),("Chat","聊天"),("Live","直播"),("Reader","阅读"),
+ ("Player","播放器"),("Browser","浏览器"),("Search","搜索"),("Maps","地图"),
+ ("Map","地图"),("Wallet","钱包"),("Store","商店"),("Shop","购物"),("Home","家居"),
+ ("Health","健康"),("Finance","金融"),("Travel","旅行"),("Food","美食"),
+ ("Education","教育"),("Media","媒体"),("Social","社交"),("AI","AI")]
+
+def _humanize(name: str) -> str:
+    s = name.replace("_", " ").replace("-", " ").strip()
+    s = re.sub(r"(?<=[a-z0-9])(?=[A-Z])", " ", s)
+    s = re.sub(r"(?<=[A-Z])(?=[A-Z][a-z])", " ", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    if s == s.lower():
+        s = " ".join(w if w.isdigit() else w[:1].upper()+w[1:]
+                     for w in s.split(" "))
+    return s or name
+
+def subtitle(name: str) -> str:
+    """Annotation shown under every card name."""
+    clean = _clean(name)
+    if clean in SUBTITLES:
+        return SUBTITLES[clean]
+    if clean in ZH_NAMES:
+        return ZH_NAMES[clean]
+    if name in SUBTITLES:
+        return SUBTITLES[name]
+    if re.search(r"[\u4e00-\u9fff]", clean):
+        return clean
+    low = clean.lower()
+    for suf, zh in (("ads", "去广告"), ("simplify", "净化"),
+                    ("filter", "过滤"), ("block", "拦截")):
+        if low.endswith(suf) and len(clean) > len(suf):
+            base = clean[:len(clean)-len(suf)].strip("_- ")
+            return subtitle(base) + " " + zh
+    for suf, zh in _SUFFIX_ZH:
+        if clean.endswith(suf) and len(clean) > len(suf) + 1:
+            base = clean[:-len(suf)]
+            b = SUBTITLES.get(base) or ZH_NAMES.get(base)
+            if b:
+                return b.rstrip("云服务") + zh if zh == "云服务" else b + zh
+    return _humanize(clean)
+
 # Icon overrides: cached matches that are the wrong product
 # (Yandex matched Yandex Mail) or generic names that matched a
 # random app (Proxy/Direct/China/Global) -> letter instead.
@@ -172,6 +409,8 @@ def rule_types(path: Path) -> list:
 
 
 def zh_name(root: Path, name: str) -> str:
+    if name in SUBTITLES:
+        return SUBTITLES[name]
     if name in ZH_NAMES:
         return ZH_NAMES[name]
     for platform in DISK_PLATFORMS:
@@ -188,7 +427,7 @@ def zh_name(root: Path, name: str) -> str:
                                m.group(1)).strip()
                 if re.search(r"[\u4e00-\u9fff]", title):
                     return title
-    return ""
+    return subtitle(name)
 
 _GENERIC_SUFFIX = {"messenger", "mobile", "app", "music", "shopping",
                    "video", "videos", "tv", "plus", "official", "lite",
@@ -396,7 +635,7 @@ def scan_flat(root: Path, sub: str, suffixes: tuple,
                 if desc:
                     entry["desc"] = rewrite_desc(f)
                 entry["types"] = rule_types(f)
-                entry["zh"] = ZH_NAMES.get(_clean(f.stem), "")
+                entry["zh"] = subtitle(f.stem)
                 out.append(entry)
     out.sort(key=lambda s: s["name"].lower())
     return out
@@ -597,10 +836,10 @@ background:color-mix(in srgb,var(--text) 6%,transparent);border-radius:999px;pad
 border-color:color-mix(in srgb,var(--accent) 26%,transparent);box-shadow:var(--shadow)}
 .tabs button.on .n{color:var(--accent);background:var(--soft)}
 .plat-wrap{display:flex;flex-direction:column;flex:1 1 auto;min-height:0}
-#platforms{display:flex;flex-direction:column;gap:1px;overflow-y:auto;min-height:0;flex:1 1 auto;scrollbar-width:thin}
+#platforms{display:flex;flex-direction:column;gap:2px;overflow-y:auto;min-height:0;flex:1 1 auto;scrollbar-width:thin;justify-content:space-between}
 #platforms::-webkit-scrollbar{display:none}
 #platforms button{display:flex;align-items:center;gap:11px;background:none;border:none;cursor:pointer;color:var(--muted);
-font-size:14px;font-weight:550;padding:6px 12px;flex:none;border-radius:12px;white-space:nowrap;opacity:.78;transition:.16s;text-align:left}
+font-size:14px;font-weight:550;padding:6px 12px;flex:1 1 auto;min-height:36px;border-radius:12px;white-space:nowrap;opacity:.78;transition:.16s;text-align:left}
 #platforms button img{width:24px;height:24px;flex:none;border-radius:22%;object-fit:contain;background:color-mix(in srgb,var(--text) 6%,transparent)}
 #platforms button .pletter{width:23px;height:23px;flex:none;color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:750;font-size:16px}
 #platforms button:hover{opacity:1;color:var(--text);background:color-mix(in srgb,var(--text) 4%,transparent)}
@@ -689,7 +928,7 @@ aside{position:static;height:auto;overflow:visible;padding:22px 18px 14px;gap:14
 .content .hero{display:none}
 .brand{display:flex;align-items:center;gap:16px}.brand h1{margin:0;font-size:30px}.brand .sub{margin-top:4px}
 .tabs .seg{flex-direction:row}.tabs button{justify-content:center}.tabs button .n{margin-left:2px}
-#platforms{flex-direction:row;overflow-x:auto;overflow-y:hidden;flex:none}.plat-wrap{flex:none}.side-foot{flex-direction:row}.side-foot>*{flex:1}
+#platforms{flex-direction:row;overflow-x:auto;overflow-y:hidden;flex:none;justify-content:flex-start}#platforms button{flex:none;min-height:0}.plat-wrap{flex:none}.side-foot{flex-direction:row}.side-foot>*{flex:1}
 .side-label{display:none}
 .content{padding:26px 20px 64px}.sticky{top:12px}}
 @media(max-width:560px){#list{grid-template-columns:minmax(0,1fr);gap:12px}.card{padding:17px;min-height:0}
@@ -950,7 +1189,7 @@ function decode(d){
    files[p]=fs.map(([suf,rules])=>({
     path:suf[0]==="!"?suf.slice(1):base+suf,rules}));});
   const o={name,extra:!!extra,files};if(icon)o.icon=icon;
-  if(zh&&zh!==name)o.zh=zh;if(types&&types.length)o.types=types;return o;});
+  if(zh)o.zh=zh;if(types&&types.length)o.types=types;return o;});
  const FEXT={AdGuard:"txt",Anywhere:"arrs",Mihomo:"yaml",Egern:"yaml",
   Loon:"list",Shadowrocket:"list",SingBox:"json",Stash:"yaml",
   Surfboard:"list",Surge:"list"};
@@ -973,7 +1212,7 @@ function decode(d){
     else path=src+"/"+pid+"/"+name+"."+(src==="rewrite"?REXT:FEXT)[pid];
     o.files[pid]={path,rules:v[0],dropped:v[1]};});
    if(desc)o.desc=desc;if(icon)o.icon=icon;if(mitm)o.mitm=1;
-   if(zh&&zh!==name)o.zh=zh;if(types&&types.length)o.types=types;return o;});
+   if(zh)o.zh=zh;if(types&&types.length)o.types=types;return o;});
  // Counts always derived from the arrays themselves, so the sidebar
  // can never disagree with the list length (stale index.json files
  // carried a counts field that no longer matched their arrays).
