@@ -122,8 +122,8 @@ ICON_OVERRIDES = {
     # 2kgames.com/favicon.ico redirects to homepage HTML (letter
     # fallback); official 2k.com homepage icon instead.
     "2KGames": "https://assets.2k.com/1a6ngf98576c/6kwxRrfZJukhNb1IVQQ1ej/6cadad09ca1cb84e5c2e138851387cc7/favicon-96x96.png",
-    "SingBox": "https://sing-box.sagernet.org/favicon.ico",
-    "Stash": "https://stash.ws/favicon.ico",
+    "SingBox": "https://sing-box.sagernet.org/assets/icon.svg",
+    "Stash": "https://stash.ws/icon.png",
 }
 
 _TYPE_MAP = {"DOMAIN": "HOST", "DOMAIN-SUFFIX": "HOST-SUFFIX",
@@ -547,7 +547,7 @@ border-color:color-mix(in srgb,var(--accent) 26%,transparent);box-shadow:var(--s
 #platforms::-webkit-scrollbar{display:none}
 #platforms button{display:flex;align-items:center;gap:11px;background:none;border:none;cursor:pointer;color:var(--muted);
 font-size:14px;font-weight:550;padding:6px 12px;flex:none;border-radius:12px;white-space:nowrap;opacity:.78;transition:.16s;text-align:left}
-#platforms button img{width:23px;height:23px;flex:none;border-radius:22%;object-fit:contain}
+#platforms button img{width:24px;height:24px;flex:none;border-radius:22%;object-fit:contain;background:color-mix(in srgb,var(--text) 6%,transparent)}
 #platforms button .pletter{width:23px;height:23px;flex:none;color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:750;font-size:16px}
 #platforms button:hover{opacity:1;color:var(--text);background:color-mix(in srgb,var(--text) 4%,transparent)}
 #platforms button.on{color:var(--text);font-weight:680;opacity:1;background:color-mix(in srgb,var(--text) 5%,transparent)}
