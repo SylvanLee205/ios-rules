@@ -1,0 +1,6 @@
+name = 京喜
+# Converted from rewrite/京喜.snippet by tools/convert_clients.py
+# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = api.m.jd.com
+1, 4, ^https?://api\.m\.jd\.com/client\.action\?functionId=lite_advertising, jdLiteAdvertisingVO, fmz200
+1, 4, ^https?://api\.m\.jd\.com/client\.action\?functionId=lite_SmartPush, pushData, fmz200

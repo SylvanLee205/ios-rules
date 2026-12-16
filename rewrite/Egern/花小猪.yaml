@@ -1,0 +1,8 @@
+name: "花小猪"
+description: "Converted from rewrite/花小猪.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/res\\.hongyibo\\.com\\.cn\\/os\\/gs\\/resapi\\/activity\\/mget\\?_t"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "res.hongyibo.com.cn"

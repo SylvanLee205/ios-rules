@@ -1,0 +1,17 @@
+name: "中国移动"
+description: "Converted from rewrite/中国移动.snippet"
+rules:
+  - ip_cidr:
+      match: "120.240.95.37/32"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/client\\.app\\.coc\\.10086\\.cn\\/biz-orange\\/DN\\/init\\/startInit"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/client\\.app\\.coc\\.10086\\.cn\\/biz-orange\\/DN\\/explorePage\\/getAdverList"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/(client\\.app\\.coc|app)\\.10086\\.cn\\/biz-orange\\/DN\\/emotionMarket"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "app.10086.cn"
+    - "client.app.coc.10086.cn"

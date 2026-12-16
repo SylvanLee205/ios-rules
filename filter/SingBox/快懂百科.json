@@ -1,0 +1,11 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "ehd.baike.com",
+    "hdad.baike.com"
+   ]
+  }
+ ]
+}

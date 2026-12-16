@@ -1,0 +1,8 @@
+name: "一起考教师"
+description: "Converted from rewrite/一起考教师.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.17kjs\\.com\\/meta\\/ads_targets"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "api.17kjs.com"

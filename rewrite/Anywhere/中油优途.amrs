@@ -1,0 +1,4 @@
+name = 中油优途
+# Converted from rewrite/中油优途.snippet by tools/convert_clients.py
+hostname = sichuan.95504.net
+0, 0, ^https?://sichuan\.95504\.net/v\d/gd/index/get, 2

@@ -1,0 +1,4 @@
+name = 中国天气网小程序
+# Converted from rewrite/中国天气网小程序.snippet by tools/convert_clients.py
+hostname = e.weather.com.cn
+0, 0, ^https?://e\.weather\.com\.cn/weChat/typhoonNull\.json, 4, e30=

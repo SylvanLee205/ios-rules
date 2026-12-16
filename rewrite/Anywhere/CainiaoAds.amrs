@@ -1,0 +1,12 @@
+name = CainiaoAds
+# Converted from rewrite/CainiaoAds.conf by tools/convert_clients.py
+# DROPPED: 5 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = acs4miniapp-inner.m.taobao.com, cainiao.com, guide-acs.m.taobao.com, taobao.com
+0, 0, ^https?://[a-zA-Z0-9_.-]+\.cainiao\.com/gw/mtop\.cainiao\.guoguo\.nbnetflow\.ads\.(?!.*_home), 2
+0, 0, ^https?://[a-zA-Z0-9_.-]+\.cainiao\.com/gw/mtop\.cainiao\.guoguo\.nbnetflow\.ads\.mshow\.cn, 2
+0, 0, ^https?://[a-zA-Z0-9_.-]+\.cainiao\.com/gw/mtop\.cainiao\.nbcps\.presentation\.fetch\.cn, 2
+0, 0, ^https?://[a-zA-Z0-9_.-]+\.cainiao\.com/gw/mtop\.cainiao\.app\.home\.v\d+\.bottom\.area, 2
+0, 0, ^https?://[a-zA-Z0-9_.-]+\.taobao\.com/gw/mtop\.cainiao\.guoguo\.nbnetflow\.ads\., 2
+0, 0, ^https?://[a-zA-Z0-9_.-]+\.taobao\.com/gw/mtop\.alimama\.abyss\.unionpage\.get, 2
+0, 0, ^https?://[a-zA-Z0-9_.-]+\.taobao\.com/gw/mtop\.cainiao\.adx\.flyad\.getad, 2
+0, 0, ^https?://[a-zA-Z0-9_.-]+\.taobao\.com/gw/mtop\.cainiao\.nbmensa\.research\.researchservice\.consultmerge, 2

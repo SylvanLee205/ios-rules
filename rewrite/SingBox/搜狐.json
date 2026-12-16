@@ -1,0 +1,34 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "hui.sohu.com"
+   ],
+   "domain_suffix": [
+    "ad.sohu.com",
+    "ads.sohu.com",
+    "aty.sohu.com",
+    "adnet.sohu.com",
+    "corp.sohu.com",
+    "cpc.sohu.com",
+    "go.sohu.com",
+    "hui.sohu.com",
+    "images.sohu.com",
+    "suvset.sohu.com",
+    "track.sohu.com",
+    "doc.go.sohu.com",
+    "i.go.sohu.com",
+    "imp.go.sohu.com",
+    "s.go.sohu.com",
+    "t.go.sohu.com",
+    "txt.go.sohu.com",
+    "x1.go.sohu.com",
+    "xls.go.sohu.com",
+    "ad.mail.sohu.com",
+    "3rd.t.sohu.com",
+    "888.tv.sohu.com"
+   ]
+  }
+ ]
+}

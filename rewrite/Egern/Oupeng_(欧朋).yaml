@@ -1,0 +1,21 @@
+name: "Oupeng_(欧朋)"
+description: "Converted from rewrite/Oupeng_(欧朋).snippet"
+rules:
+  - domain_suffix:
+      match: "ezine.oupeng.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "img-ad.oupeng.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "notify.oupeng.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "startup.oupeng.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "c.bxb.oupeng.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "r.bxb.oupeng.com"
+      policy: REJECT

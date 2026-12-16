@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "cm.ad.gifshow.com",
+    "cm.downloader.commercial.kuaishou.com",
+    "cm.kwad.com",
+    "e.kuaishou.com"
+   ]
+  }
+ ]
+}

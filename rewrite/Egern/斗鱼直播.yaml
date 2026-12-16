@@ -1,0 +1,40 @@
+name: "斗鱼直播"
+description: "Converted from rewrite/斗鱼直播.snippet"
+rules:
+  - domain_suffix:
+      match: "wan.douyu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "g.wan.douyu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "dotcounter.douyutv.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/daoyu\\.sdo\\.com\\/api\\/userCommon\\/getAppStartAd"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/rtbapi\\.douyucdn\\.cn\\/japi\\/sign\\/app\\/getinfo"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/staticlive\\.douyucdn\\.cn\\/upload\\/signs\\/"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/staticlive\\.douyucdn\\.cn\\/.+\\/getStartSend"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/staticlive\\.douyucdn\\.cn\\/.+?\\/getStartSend"
+    location: "http://reject-img/"
+  - match: "^https?:\\/\\/capi\\.douyucdn\\.cn\\/lapi\\/sign\\/app(api)?\\/getinfo\\?client_sys=ios"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/capi\\.douyucdn\\.cn\\/api\\/ios_app\\/check_update"
+    location: "http://reject-img/"
+  - match: "^https?:\\/\\/capi\\.douyucdn\\.cn\\/api\\/v1\\/getStartSend?client_sys=ios"
+    location: "http://reject-img/"
+  - match: "^https?:\\/\\/douyucdn\\.cn\\/.+\\/appapi\\/getinfo"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/douyucdn\\.cn\\/.+?\\/appapi\\/getinfo"
+    location: "http://reject-img/"
+mitm:
+  hostnames:
+    - "capi.douyucdn.cn"
+    - "daoyu.sdo.com"
+    - "douyucdn.cn"
+    - "rtbapi.douyucdn.cn"
+    - "staticlive.douyucdn.cn"

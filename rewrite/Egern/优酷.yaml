@@ -1,0 +1,96 @@
+name: "优酷"
+description: "Converted from rewrite/优酷.snippet"
+# DROPPED: 6 rule(s); Egern script API is incompatible with QX $done scripts
+rules:
+  - domain_suffix:
+      match: "partner.uc.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "ubixioe.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "uczzd.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "ranfenghd.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "zconfig.alibabausercontent.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "bgg.baidu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "adx-core.youku.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "adx-open-service.youku.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "rhdc-acs.youku.com"
+      policy: REJECT
+  - domain:
+      match: "httpdns.alicdn.com"
+      policy: REJECT
+  - domain:
+      match: "adsmind.ugdtimg.com"
+      policy: REJECT
+  - domain:
+      match: "amdc.m.youku.com"
+      policy: REJECT
+  - domain:
+      match: "apiv4-iyes.youku.com"
+      policy: REJECT
+  - domain:
+      match: "yk-ssp.ad.youku.com"
+      policy: REJECT
+  - domain:
+      match: "ykad-data.youku.com"
+      policy: REJECT
+  - domain:
+      match: "ad.mobile.youku.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ad.api.3g.tudou.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ad.api.3g.youku.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ad.api.mobile.youku.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "gamex.mobile.youku.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "p.l.youku.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "r.l.youku.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "v.l.youku.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "l.ykimg.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "p-log.ykimg.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "s.p.youku.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "tdrec.youku.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "test.ott.youku.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/acs\\.youku\\.com\\/gw\\/mtop\\.youku\\.(pisp\\.scripts\\.get|xspace\\.play\\.position\\.preload\\.query|xspace\\.poplayer\\.position\\.query)"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "acs.youku.com"
+    - "push.m.youku.com"
+    - "un-acs.youku.com"

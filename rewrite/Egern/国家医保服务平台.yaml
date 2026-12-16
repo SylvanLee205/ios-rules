@@ -1,0 +1,8 @@
+name: "国家医保服务平台"
+description: "Converted from rewrite/国家医保服务平台.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/fuwu\\.nhsa\\.gov\\.cn\\/ebus\\/fuwu\\/api\\/base\\/cms\\/iep\\/web\\/cms\\/hmpgcfg\\/queryAppHmpgCfgByApp"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "fuwu.nhsa.gov.cn"

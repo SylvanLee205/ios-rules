@@ -1,0 +1,22 @@
+name: "盒马"
+description: "Converted from rewrite/盒马.snippet"
+# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
+url_rewrites:
+  - match: "^https?:\\/\\/acs(\\.|-)m\\.(taobao|freshippo)\\.com\\/gw\\/mtop\\.wdk\\.hippotown\\.tabbar\\.info"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/acs(\\.|-)m\\.(taobao|freshippo)\\.com\\/gw\\/mtop\\.wdk\\.sg\\.querysinglescene"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/acs(\\.|-)m\\.(taobao|freshippo)\\.com\\/gw\\/mtop\\.wdk\\.render\\.querysinglepage"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/acs(\\.|-)m\\.(taobao|freshippo)\\.com\\/gw\\/mtop\\.wdk\\.fc\\.recommend\\.feedscommondservice"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/acs(\\.|-)m\\.(taobao|freshippo)\\.com\\/gw\\/mtop\\.wdk\\.crm\\.platform\\.ma\\.recommend"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/acs(\\.|-)m\\.(taobao|freshippo)\\.com\\/gw\\/mtop\\.wdk\\.mimir\\.recommend\\.after\\.purchase\\.activity"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "acs-m.freshippo.com"
+    - "acs-m.taobao.com"
+    - "acs.m.freshippo.com"
+    - "acs.m.taobao.com"

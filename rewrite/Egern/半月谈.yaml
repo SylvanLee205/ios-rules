@@ -1,0 +1,8 @@
+name: "半月谈"
+description: "Converted from rewrite/半月谈.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/www\\.banyuetanapp\\.com\\/byt-api\\/ad\\/getAdvertList\\?adSpaceId=100000002"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "banyuetanapp.com"

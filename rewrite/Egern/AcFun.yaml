@@ -1,0 +1,11 @@
+name: "AcFun"
+description: "Converted from rewrite/AcFun.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/aes\\.acfun\\.cn\\/s\\?adzones"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/api-new\\.app\\.acfun\\.cn\\/rest\\/app\\/flash\\/screen\\/"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "aes.acfun.cn"
+    - "api-new.app.acfun.cn"

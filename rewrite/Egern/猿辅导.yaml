@@ -1,0 +1,8 @@
+name: "猿辅导"
+description: "Converted from rewrite/猿辅导.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/xyst\\.yuanfudao\\.com\\/iphone\\/splashesV\\d"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "xyst.yuanfudao.com"

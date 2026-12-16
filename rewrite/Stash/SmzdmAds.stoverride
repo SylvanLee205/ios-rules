@@ -1,0 +1,88 @@
+name: "SmzdmAds"
+desc: "Converted from rewrite/SmzdmAds.conf"
+http:
+  mitm:
+    - "app-api.smzdm.com"
+    - "baike-api.smzdm.com"
+    - "haojia-api.smzdm.com"
+    - "haojia.m.smzdm.com"
+    - "homepage-api.smzdm.com"
+    - "s-api.smzdm.com"
+    - "zdmimg.com"
+    - "zhiyou.m.smzdm.com"
+  url-rewrite:
+    - "^https?:\\/\\/haojia\\.m\\.smzdm\\.com\\/detail_modul\\/other_modul - reject-200"
+    - "^https?:\\/\\/haojia\\.m\\.smzdm\\.com\\/detail_modul\\/user_related_modul - reject-200"
+    - "^https?:\\/\\/haojia\\.m\\.smzdm\\.com\\/detail_modul\\/wiki_related_modul - reject-200"
+  script:
+    - name: "SmzdmAds_0"
+      match: "^https?:\\/\\/s-api.smzdm\\.com\\/sou\\/search_default_keyword"
+      type: response
+      require-body: true
+    - name: "SmzdmAds_4"
+      match: "^https?:\\/\\/app-api\\.smzdm\\.com\\/util\\/loading"
+      type: response
+      require-body: true
+    - name: "SmzdmAds_5"
+      match: "^https?:\\/\\/.*zdmimg\\.com\\/cpm\\/api\\/v\\d\\/advert_distribution\\/get_all_advertise"
+      type: response
+      require-body: true
+    - name: "SmzdmAds_6"
+      match: "^https?:\\/\\/homepage-api\\.smzdm\\.com\\/v3\\/home"
+      type: response
+      require-body: true
+    - name: "SmzdmAds_7"
+      match: "^https?:\\/\\/haojia-api\\.smzdm\\.com\\/home\\/list"
+      type: response
+      require-body: true
+    - name: "SmzdmAds_8"
+      match: "^https?:\\/\\/haojia\\.m\\.smzdm\\.com\\/detail_modul\\/article_releated_modul"
+      type: response
+      require-body: true
+    - name: "SmzdmAds_9"
+      match: "^https?:\\/\\/baike-api\\.smzdm\\.com\\/home_v3\\/list"
+      type: response
+      require-body: true
+    - name: "SmzdmAds_10"
+      match: "^https?:\\/\\/s-api\\.smzdm\\.com\\/sou\\/list_v10"
+      type: response
+      require-body: true
+    - name: "SmzdmAds_11"
+      match: "^https?:\\/\\/s-api\\.smzdm\\.com\\/sou\\/filter\\/tags\\/hot_tags"
+      type: response
+      require-body: true
+    - name: "SmzdmAds_12"
+      match: "^https?:\\/\\/zhiyou\\.m\\.smzdm\\.com\\/user\\/vip\\/ajax_get_banner"
+      type: response
+      require-body: true
+script-providers:
+  "SmzdmAds_0":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/smzdm_json.js"
+    interval: 86400
+  "SmzdmAds_4":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/smzdm_json.js"
+    interval: 86400
+  "SmzdmAds_5":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/smzdm_json.js"
+    interval: 86400
+  "SmzdmAds_6":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/smzdm_json.js"
+    interval: 86400
+  "SmzdmAds_7":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/smzdm_json.js"
+    interval: 86400
+  "SmzdmAds_8":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/smzdm_json.js"
+    interval: 86400
+  "SmzdmAds_9":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/smzdm_json.js"
+    interval: 86400
+  "SmzdmAds_10":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/smzdm_json.js"
+    interval: 86400
+  "SmzdmAds_11":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/smzdm_json.js"
+    interval: 86400
+  "SmzdmAds_12":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/smzdm_json.js"
+    interval: 86400

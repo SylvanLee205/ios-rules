@@ -1,0 +1,14 @@
+name: "艺龙旅行网"
+description: "Converted from rewrite/艺龙旅行网.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/mobile-api2011\\.elong\\.com\\/ad(?>v|gateway)"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/webboot\\.zhangyue\\.com\\/zycl\\/api\\/ad\\/"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/saad\\.ms\\.zhangyue\\.net\\/ad"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "mobile-api2011.elong.com"
+    - "saad.ms.zhangyue.net"
+    - "webboot.zhangyue.com"

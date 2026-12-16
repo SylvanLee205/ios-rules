@@ -1,0 +1,39 @@
+name: "ChinaUnicomAds"
+description: "Converted from rewrite/ChinaUnicomAds.conf"
+rules:
+  - domain_suffix:
+      match: "ad.10010.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/m\\.client\\.10010\\.com\\/mobileserviceimportant\\/customer\\/querySmartServicekhd.htm"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/m\\.client\\.10010\\.com\\/clientIndex\\/api\\/v1\\/index\\/queryIndexExclusiveOffers"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/img\\.client\\.10010\\.com\\/homejingxuan12\\/js\\/(pubuliu|1homeView)"
+    location: "http://reject/"
+body_rewrites:
+  - response_jq:
+      match: "^https?:\\/\\/m\\.client\\.10010\\.com\\/search_service\\/search\\/searchScrollWord"
+      filter: ".[\"113000004\"]=[]"
+  - response_jq:
+      match: "^https?:\\/\\/m\\.client\\.10010\\.com\\/clientIndex\\/homefusion\\/fuInter"
+      filter: "del(.[\"HomeFusion.backGroundQuery\"], .[\"HomeFusion.bottomLabel\"].bottomMallKey)"
+  - response_jq:
+      match: "^https?:\\/\\/m\\.client\\.10010\\.com\\/clientMyPage\\/v\\d\\/api\\/myWallet"
+      filter: ".data={}"
+  - response_jq:
+      match: "^https?:\\/\\/m\\.client\\.10010\\.com\\/clientMyPage\\/v\\d\\/api\\/myPoints"
+      filter: ".data={}"
+  - response_jq:
+      match: "^https?:\\/\\/m\\.client\\.10010\\.com\\/clientMyPage\\/v\\d\\/api\\/myColorfulRingtone"
+      filter: ".data={}"
+  - response_jq:
+      match: "^https?:\\/\\/m\\.client\\.10010\\.com\\/clientMyPage\\/v\\d\\/api\\/newUserInfo"
+      filter: ".data={}"
+  - response_jq:
+      match: "^https?:\\/\\/m\\.client\\.10010\\.com\\/clientMyPage\\/v\\d\\/api\\/getDeviceInfo"
+      filter: ".data={}"
+mitm:
+  hostnames:
+    - "img.client.10010.com"
+    - "m.client.10010.com"

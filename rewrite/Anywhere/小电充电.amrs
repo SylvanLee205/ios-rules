@@ -1,0 +1,5 @@
+name = 小电充电
+# Converted from rewrite/小电充电.snippet by tools/convert_clients.py
+hostname = file.dian.so, smarket.dian.so
+0, 0, ^https?://smarket\.dian\.so, 4, e30=
+0, 0, ^https?://file\.dian\.so/c/leto, 4, e30=

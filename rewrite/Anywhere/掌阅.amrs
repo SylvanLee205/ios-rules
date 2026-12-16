@@ -1,0 +1,7 @@
+name = 掌阅
+# Converted from rewrite/掌阅.snippet by tools/convert_clients.py
+hostname = book.img.ireader.com, ih2.ireader.com
+0, 0, ^https?://ih2\.ireader\.com/zyapi/bookstore/ad/, 2
+0, 0, ^https?://ih2\.ireader\.com/zyapi/self/screen/ad, 2
+0, 0, ^https?://ih2\.ireader\.com/zycl/api/ad/, 2
+0, 0, ^https?://book\.img\.ireader\.com/group6/M00, 3

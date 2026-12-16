@@ -1,0 +1,14 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "imagelx.yidianzixun.com",
+    "l.yidianzixun.com",
+    "lx-upload-log.yidianzixun.com",
+    "oppo.yidianzixun.com",
+    "s.yidianzixun.com"
+   ]
+  }
+ ]
+}

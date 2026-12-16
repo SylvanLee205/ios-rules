@@ -1,0 +1,8 @@
+name: "小牛"
+description: "Converted from rewrite/小牛.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/app-api\\.niu\\.com\\/v\\d\\/advertisement\\/"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "app-api.niu.com"

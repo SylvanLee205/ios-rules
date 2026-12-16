@@ -1,0 +1,14 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "adm.10jqka.com.cn",
+    "stat.10jqka.com.cn"
+   ],
+   "domain_suffix": [
+    "ad.thsi.cn"
+   ]
+  }
+ ]
+}

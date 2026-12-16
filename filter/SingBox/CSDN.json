@@ -1,0 +1,14 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "ad.csdn.net",
+    "counter.csdn.net",
+    "dc.csdn.net",
+    "dc2.csdn.net",
+    "medal.blog.csdn.net"
+   ]
+  }
+ ]
+}

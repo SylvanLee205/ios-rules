@@ -1,0 +1,3 @@
+name = Naver
+# Converted from rewrite/Naver.snippet by tools/convert_clients.py
+# DROPPED: 4 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere

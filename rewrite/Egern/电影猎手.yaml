@@ -1,0 +1,6 @@
+name: "电影猎手"
+description: "Converted from rewrite/电影猎手.snippet"
+# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
+mitm:
+  hostnames:
+    - "app-v1.ecoliving168.com"

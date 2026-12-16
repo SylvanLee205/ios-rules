@@ -1,0 +1,4 @@
+name = 天星金融
+# Converted from rewrite/天星金融.snippet by tools/convert_clients.py
+hostname = t1.market.xiaomi.com
+0, 0, ^https?://t1\.market\.xiaomi\.com/thumbnail/webp/w1170q100/, 2

@@ -1,0 +1,5 @@
+name = 华盛通
+# Converted from rewrite/华盛通.snippet by tools/convert_clients.py
+hostname = interface.hstong.com
+0, 0, ^https://interface\.hstong\.com/pdp/ad/images/v2, 2
+0, 0, ^https://interface\.hstong\.com/ad/images/v2, 2

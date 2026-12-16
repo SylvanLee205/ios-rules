@@ -1,0 +1,8 @@
+#!name=ForceInstallTF
+#!desc=Converted from rewrite/ForceInstallTF.conf by tools/convert_clients.py
+
+[Script]
+http-response ^https:\/\/testflight\.apple\.com((\/v3\/accounts\/.+?\/apps$)|(\/v2\/accounts\/.+?\/apps\/.+?\/builds\/.+)) script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/ForceInstall.js, requires-body=true, tag=ForceInstallTF_0
+
+[Mitm]
+hostname = testflight.apple.com

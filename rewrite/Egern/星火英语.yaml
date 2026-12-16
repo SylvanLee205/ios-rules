@@ -1,0 +1,8 @@
+name: "星火英语"
+description: "Converted from rewrite/星火英语.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/api\\d\\.sparke\\.cn\\/admodel\\/list\\?adspace=spgg&flag=\\d$"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "apid.sparke.cn"

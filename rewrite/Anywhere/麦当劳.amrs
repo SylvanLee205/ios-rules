@@ -1,0 +1,4 @@
+name = 麦当劳
+# Converted from rewrite/麦当劳.snippet by tools/convert_clients.py
+hostname = api.mcd.cn
+0, 0, ^https?://api\.mcd\.cn/bff/portal/home/splash, 2

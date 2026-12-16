@@ -1,0 +1,24 @@
+name: "建行生活"
+description: "Converted from rewrite/建行生活.snippet"
+# DROPPED: 2 rule(s); Egern script API is incompatible with QX $done scripts
+rules:
+  - domain:
+      match: "o2o-ad-log-gateway.alibaba.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/waimai-guide\\.ele\\.me\\/\\w+\\/mtop\\.alsc\\.eleme\\.\\w+\\.trigger\\.respond"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/waimai-guide\\.ele\\.me\\/\\w+\\/mtop\\.alsc\\.wamai\\.store\\.detail\\.miniapp\\.popup"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/waimai-guide\\.ele\\.me\\/\\w+\\/mtop\\.venus\\.shopcouponpopupservice\\.getshopcouponspopup"
+    location: "http://reject/"
+body_rewrites:
+  - response_regex:
+      match: "^https?:\\/\\/waimai-guide\\.ele\\.me\\/\\w+\\/mtop\\.venus\\.shopresourceservice\\.getshopresource"
+      find: "posterList"
+      replace: "random_body"
+mitm:
+  hostnames:
+    - "g.alicdn.com"
+    - "waimai-guide.ele.me"
+    - "yunbusiness.ccb.com"

@@ -1,0 +1,4 @@
+name = 猪八戒
+# Converted from rewrite/猪八戒.snippet by tools/convert_clients.py
+hostname = fastbuyer.zbj.com
+0, 0, ^https?://fastbuyer\.zbj\.com/configure/screenAdConfig/, 2

@@ -1,0 +1,9 @@
+name: "香蕉是一种水果"
+description: "Converted from rewrite/香蕉是一种水果.snippet"
+# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
+mitm:
+  hostnames:
+    - "fuliapps.com"
+    - "pipiapps.com"
+    - "xiangjiaoapps.com"
+    - "xiangxiangapps.com"

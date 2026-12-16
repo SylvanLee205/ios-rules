@@ -1,0 +1,15 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "admx.baixing.com",
+    "tu.baixing.com",
+    "d.admx.baixing.com",
+    "bd-js.baixing.net",
+    "bd-s.baixing.net",
+    "script-bd.baixing.net"
+   ]
+  }
+ ]
+}

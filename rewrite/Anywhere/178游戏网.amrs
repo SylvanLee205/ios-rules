@@ -1,0 +1,3 @@
+name = 178游戏网
+# Converted from rewrite/178游戏网.snippet by tools/convert_clients.py
+# DROPPED: 2 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere

@@ -1,0 +1,4 @@
+name = 大智慧
+# Converted from rewrite/大智慧.snippet by tools/convert_clients.py
+hostname = ssp.dzh.com.cn
+0, 0, ^https?://ssp\.dzh\.com\.cn/v2api/adgroupjson, 2

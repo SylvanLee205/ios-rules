@@ -1,0 +1,8 @@
+name: "星财富"
+description: "Converted from rewrite/星财富.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/operationapi\\.fosunhanig\\.com\\/ad\\/v\\d\\/(PopupAdList|ScreenAdList|BannerList)"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "operationapi.fosunhanig.com"

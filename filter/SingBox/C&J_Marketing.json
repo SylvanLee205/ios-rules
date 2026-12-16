@@ -1,0 +1,23 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "alienskins.cn",
+    "anydeskchina.cn",
+    "betterzipcn.com",
+    "dongmansoft.com",
+    "earmasterchina.cn",
+    "folxchina.cn",
+    "hypeapp.cn",
+    "idmchina.net",
+    "imazingchina.com",
+    "luping.net.cn",
+    "mindmanager.cn",
+    "officesoftcn.com",
+    "photozoomchina.com",
+    "xitongqingli.com"
+   ]
+  }
+ ]
+}

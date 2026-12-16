@@ -1,0 +1,9 @@
+name: "Bing"
+description: "Converted from rewrite/Bing.snippet"
+rules:
+  - domain_suffix:
+      match: "bat.bing.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "c.bing.com"
+      policy: REJECT

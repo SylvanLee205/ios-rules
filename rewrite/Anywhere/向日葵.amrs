@@ -1,0 +1,6 @@
+name = 向日葵
+# Converted from rewrite/向日葵.snippet by tools/convert_clients.py
+hostname = client-api-v2.oray.com
+0, 0, ^https?://client-api-v2\.oray\.com/materials/SLCC_IOS_STARTUP, 4, e30=
+0, 0, ^https?://client-api-v2\.oray\.com/materials/SLCC_IOS_DEVICE, 4, e30=
+0, 0, ^https?://client-api-v2\.oray\.com/materials/SUNLOGIN_CLIENT_IOS_PROMOTION, 4, e30=

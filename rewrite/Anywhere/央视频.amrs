@@ -1,0 +1,5 @@
+name = 央视频
+# Converted from rewrite/央视频.snippet by tools/convert_clients.py
+hostname = cdn.cmgadx.com
+0, 0, ^https?://cdn\.cmgadx\.com/sdk/pool/m8uTS50pt3DC0Xd6\.json, 2
+0, 0, ^https?://cdn\.cmgadx\.com/sdk/pool/\w+\.json, 2

@@ -1,0 +1,4 @@
+name = 追剧达人
+# Converted from rewrite/追剧达人.snippet by tools/convert_clients.py
+hostname = zjdr666.com
+0, 0, ^https?://zjdr666\.com/zjdr\.php/v\d/(version|top_notice\?|advert\?position=[^2]+), 2

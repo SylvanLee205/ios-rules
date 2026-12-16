@@ -1,0 +1,45 @@
+name: "PPTV"
+description: "Converted from rewrite/PPTV.snippet"
+rules:
+  - domain:
+      match: "ads.aplus.pptv.com"
+      policy: REJECT
+  - domain:
+      match: "ads.aplusapi.pptv.com"
+      policy: REJECT
+  - domain:
+      match: "asimgs.pplive.cn"
+      policy: REJECT
+  - domain:
+      match: "de.as.pptv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "afp.pplive.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "gas.data.pplive.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "plt.data.pplive.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "web.data.pplive.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "pp2.pptv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "stat.pptv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "app.aplus.pptv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "as.aplus.pptv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "jp.as.pptv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "static.g.pptv.com"
+      policy: REJECT

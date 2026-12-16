@@ -1,0 +1,18 @@
+name = KeepAds
+# Converted from rewrite/KeepAds.conf by tools/convert_clients.py
+# DROPPED: 3 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = 42.187.199.248, api.gotokeep.com, hc-ssp.sm.cn, kad.gotokeep.com
+0, 0, ^https?://api\.gotokeep\.com/guide-webapp/v\d/popup/getPopUp, 2
+0, 0, ^https?://api\.gotokeep\.com/running/v\d/home/dialog, 2
+0, 0, ^https?://api\.gotokeep\.com/kprime/v\d/popups/primeGuide, 2
+0, 0, ^https?://hc-ssp\.sm\.cn, 2
+0, 0, ^https?://kad\.gotokeep\.com/op-engine-webapp/v\d/ad, 2
+0, 0, ^https?://api.gotokeep.com/cauchy/growth/init, 2
+0, 0, ^https?://api\.gotokeep\.com/search/v\d/default/keyword/list, 2
+0, 0, ^https?://api\.gotokeep\.com/search/v\d/hotword/list, 2
+0, 0, ^https?://api\.gotokeep\.com/search/v\d/hotHashtag/list, 2
+0, 0, ^https?://api\.gotokeep\.com/search/v\d/hotCourse/list, 2
+0, 0, ^https?://api\.gotokeep\.com/op-engine-webapp/v\d/ad, 2
+0, 0, ^https?://api\.gotokeep\.com/ads/v\d/ads/preload, 2
+0, 0, ^https?://api\.gotokeep\.com/training/box/config, 2
+0, 0, ^https?://api\.gotokeep\.com/anno/v\d/upgrade/check, 2

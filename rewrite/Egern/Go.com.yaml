@@ -1,0 +1,30 @@
+name: "Go.com"
+description: "Converted from rewrite/Go.com.snippet"
+rules:
+  - domain_suffix:
+      match: "ad.go.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "adimages.go.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ngads.go.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "w88.go.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "verdict.abc.go.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "oascentral.abclocal.go.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "dcapps.disney.go.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "adsatt.espn.go.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "seavideo-ak.espn.go.com"
+      policy: REJECT

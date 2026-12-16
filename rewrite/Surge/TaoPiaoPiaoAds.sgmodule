@@ -1,0 +1,18 @@
+#!name=TaoPiaoPiaoAds
+#!desc=Converted from rewrite/TaoPiaoPiaoAds.conf by tools/convert_clients.py
+
+[Body Rewrite]
+http-response-jq https://acs.m.taobao.com/gw/mtop.film.mtopadvertiseapi.queryloadingbanner .data.returnValue={}
+http-response-jq https://acs.m.taobao.com/gw/mtop.film.independentadvertiseapi.querypreloadadvertise .data.returnValue=[]
+http-response-jq https://acs.m.taobao.com/gw/mtop.film.mtopsearchapi.getranklistbytypeforsearch .data.returnValue={}
+http-response-jq https://acs.m.taobao.com/gw/mtop.film.mtopintegrationapi.homeconfig .data.returnValue={}
+http-response-jq https://acs.m.taobao.com/gw/mtop.film.mtopindependentadvertiseapi.queryadvertise .data.returnValue=[]
+http-response-jq https://acs.m.taobao.com/gw/mtop.film.life.aristotle.get .data.nodes[]?.nodes |= map(select(.data.componentId | IN("tpp_banner_loop", "tpp_guess_like") | not))
+http-response-jq https://acs.m.taobao.com/gw/mtop.film.life.popup.get .data={}
+http-response-jq https://acs.m.taobao.com/gw/mtop.film.mtopitemadvertiseapi.queryadvertise del(.data.returnValue)
+
+[Script]
+TaoPiaoPiaoAds_0 = type=http-response,pattern=^http:\/\/amdc\.m\.taobao\.com,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/amdc-ddgksf2013.js
+
+[MITM]
+hostname = %APPEND% acs.m.taobao.com

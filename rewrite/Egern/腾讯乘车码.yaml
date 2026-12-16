@@ -1,0 +1,8 @@
+name: "腾讯乘车码"
+description: "Converted from rewrite/腾讯乘车码.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/ccmsupport-sz\\.tenpay\\.com\\/cgi-bin\\/common\\/ccm_page_element.cgi"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "ccmsupport-sz.tenpay.com"

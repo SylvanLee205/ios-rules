@@ -1,0 +1,8 @@
+name: "秒拍"
+description: "Converted from rewrite/秒拍.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/b-api\\.ins\\.miaopai\\.com\\/\\d\\/ad/"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "b-api.ins.miaopai.com"

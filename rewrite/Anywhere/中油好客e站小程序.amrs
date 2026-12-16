@@ -1,0 +1,5 @@
+name = 中油好客e站小程序
+# Converted from rewrite/中油好客e站小程序.snippet by tools/convert_clients.py
+hostname = minipro.95504.net
+0, 0, ^https?://minipro\.95504\.net/app/json/ad/getPopAdData, 4, e30=
+0, 0, ^https?://minipro\.95504\.net/app/json/ad/getIndexAdData, 4, e30=

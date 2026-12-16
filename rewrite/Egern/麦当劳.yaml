@@ -1,0 +1,8 @@
+name: "麦当劳"
+description: "Converted from rewrite/麦当劳.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.mcd\\.cn\\/bff\\/portal\\/home\\/splash"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "api.mcd.cn"

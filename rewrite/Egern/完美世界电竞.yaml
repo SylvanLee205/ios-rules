@@ -1,0 +1,8 @@
+name: "完美世界电竞"
+description: "Converted from rewrite/完美世界电竞.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.wmpvp\\.com\\/api\\/v\\d\\/config\\/promote"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "api.wmpvp.com"

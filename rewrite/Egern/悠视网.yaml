@@ -1,0 +1,12 @@
+name: "悠视网"
+description: "Converted from rewrite/悠视网.snippet"
+rules:
+  - domain_suffix:
+      match: "g.uusee.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "pop.uusee.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "traffic.uusee.com"
+      policy: REJECT

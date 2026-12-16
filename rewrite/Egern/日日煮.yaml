@@ -1,0 +1,11 @@
+name: "日日煮"
+description: "Converted from rewrite/日日煮.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/cms\\.daydaycook\\.com\\.cn\\/api\\/cms\\/advertisement\\/"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/api\\.daydaycook\\.com\\.cn\\/daydaycook\\/server\\/ad\\/"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "api.daydaycook.com.cn"
+    - "cms.daydaycook.com.cn"

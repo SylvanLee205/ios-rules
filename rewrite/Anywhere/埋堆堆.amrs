@@ -1,0 +1,11 @@
+name = 埋堆堆
+# Converted from rewrite/埋堆堆.snippet by tools/convert_clients.py
+hostname = conf-darwin.xycdn.com, mob.mddcloud.com.cn, mobads-pre-config.cdn.bcebos.com, sdk1xyajs.data.kuiniuca.com, sfo.mddcloud.com.cn, t-dsp.pinduoduo.com, toblog.ctobsnssdk.com, tower.ubixioe.com
+0, 0, ^https?://mob\.mddcloud\.com\.cn/adApi/advert/(first|third)part/advertList, 4, e30=
+0, 0, ^https?://t-dsp\.pinduoduo\.com, 2
+0, 0, ^https?://mobads-pre-config\.cdn\.bcebos\.com/preload\.php, 2
+0, 0, ^https?://sfo\.mddcloud\.com\.cn/api/v\d/sfo/popup_displays?, 4, e30=
+0, 0, ^https?://tower\.ubixioe\.com/mob/mediation, 2
+0, 0, ^https?://toblog\.ctobsnssdk\.com, 2
+0, 0, ^https?://conf-darwin\.xycdn\.com, 4, e30=
+0, 0, ^https?://sdk1xyajs\.data\.kuiniuca\.com, 2

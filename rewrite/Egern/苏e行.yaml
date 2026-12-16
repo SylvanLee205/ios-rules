@@ -1,0 +1,17 @@
+name: "苏e行"
+description: "Converted from rewrite/苏e行.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/ad\\.shunchangzhixing\\.com\\/getAd"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/api\\.bwton\\.com\\/bff\\/app\\/h5\\/v1\\/station\\/goods"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/api\\.bwton\\.com\\/bas\\/ad"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/api\\.bwton\\.com\\/bff\\/app\\/index\\/goods"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/api\\.bwton\\.com\\/bff\\/app\\/index\\/recommend"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "ad.shunchangzhixing.com"
+    - "api.bwton.com"

@@ -1,0 +1,8 @@
+name: "掌上道具城"
+description: "Converted from rewrite/掌上道具城.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/djcapp\\.game\\.qq\\.com\\/daoju\\/igw\\/main\\/\\?_service=welink\\.ad\\.list&_ret_key=result&site_set"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "djcapp.game.qq.com"

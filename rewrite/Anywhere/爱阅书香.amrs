@@ -1,0 +1,4 @@
+name = 爱阅书香
+# Converted from rewrite/爱阅书香.snippet by tools/convert_clients.py
+hostname = icc.one
+0, 0, ^https?://icc\.one/iFreeTime/xid32uxaoecnfv2/, 2

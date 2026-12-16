@@ -1,0 +1,15 @@
+name: "顺丰快递"
+description: "Converted from rewrite/顺丰快递.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/ucmp\\.sf-express\\.com\\/proxy\\/esgcempcore\\/memberGoods\\/pointMallService\\/goodsList"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/ccsp-egmas\\.sf-express\\.com\\/cx-app-video\\/video\\/app\\/video\\/labelClusterList"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/ccsp-egmas\\.sf-express\\.com\\/cx-app-base\\/base\\/app\\/ad\\/queryInfoFlow"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/ccsp-egmas\\.sf-express\\.com\\/cx-app-base\\/base\\/app\\/bms\\/queryRecommend"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "ccsp-egmas.sf-express.com"
+    - "ucmp.sf-express.com"

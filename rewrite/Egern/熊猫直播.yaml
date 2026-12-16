@@ -1,0 +1,8 @@
+name: "熊猫直播"
+description: "Converted from rewrite/熊猫直播.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/static\\.api\\.m\\.panda\\.tv\\/index\\.php\\?method=clientconf\\.firstscreen&__version=(play_cnmb|(\\d+\\.){0,3}\\d+)&__plat=ios&__channel=appstore"
+    location: "http://reject-img/"
+mitm:
+  hostnames:
+    - "static.api.m.panda.tv"

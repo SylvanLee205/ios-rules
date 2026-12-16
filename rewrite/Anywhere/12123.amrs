@@ -1,0 +1,5 @@
+name = 12123
+# Converted from rewrite/12123.snippet by tools/convert_clients.py
+# DROPPED: 5 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = gab.122.gov.cn
+0, 0, ^https?://gab\.122\.gov\.cn/eapp/m/sysquery/adver$, 2

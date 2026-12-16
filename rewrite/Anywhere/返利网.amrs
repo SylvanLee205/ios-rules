@@ -1,0 +1,6 @@
+name = 返利网
+# Converted from rewrite/返利网.snippet by tools/convert_clients.py
+hostname = 51fanli.net
+0, 0, ^https?://l[0-9]{1}\.51fanli\.net/app/images/splash/2022/0[4-9]{1}/.*.jpg, 2
+0, 0, ^https?://l[0-9]{1}\.51fanli\.net/app/images/splash/2022/1[0-2]{1}/.*.jpg, 2
+0, 0, ^https?://l[0-9]{1}\.51fanli\.net/app/images/splash/202\d{1}/\d{2}/.*.jpg, 2

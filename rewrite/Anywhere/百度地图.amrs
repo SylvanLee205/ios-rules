@@ -1,0 +1,10 @@
+name = 百度地图
+# Converted from rewrite/百度地图.snippet by tools/convert_clients.py
+# DROPPED: 5 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = dss0.bdstatic.com, gss0.bdstatic.com, newclient.map.baidu.com, ss0.bdstatic.com, tb1.bdstatic.com, tb2.bdstatic.com
+0, 0, ^https?://dss0\.bdstatic\.com/-0U0bnSm1A5BphGlnYG/, 2
+0, 0, ^https?://dss0\.bdstatic\.com/.+/tam-ogel/.+\.(jpg|mp4), 2
+0, 0, ^https?://tb1\.bdstatic\.com/tb/cms/ngmis/adsense/*.jpg, 2
+0, 0, ^https?://tb2\.bdstatic\.com/tb/mobile/spb/widget/jump, 3
+0, 0, ^https?://ss0\.bdstatic\.com/.+?_\d{3}_\d{4}\.jpg, 2
+0, 0, ^https?://gss0\.bdstatic\.com/.+?/static/wiseindex/img/bd_red_packet\.png, 3

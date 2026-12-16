@@ -1,0 +1,7 @@
+name = 万词王
+# Converted from rewrite/万词王.snippet by tools/convert_clients.py
+hostname = recite.perfectlingo.com, wanciwangdata.oss-cn-beijing.aliyuncs.com
+0, 0, ^https?://wanciwangdata\.oss-cn-beijing\.aliyuncs\.com/startup/resource/content.+, 2
+0, 0, ^https?://recite\.perfectlingo\.com/api/recite/app-act/act-list.+, 4, e30=
+0, 0, ^https?://recite\.perfectlingo\.com/api/recite/content-recommend/v\d/get-by-uid.+, 4, e30=
+0, 0, ^https?://recite\.perfectlingo\.com/api/recite/floating-window/v\d/get-show.+, 4, e30=

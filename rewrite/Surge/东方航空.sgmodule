@@ -1,0 +1,9 @@
+#!name=东方航空
+#!desc=Converted from rewrite/东方航空.snippet by tools/convert_clients.py
+
+[URL Rewrite]
+^https?:\/\/app\.ceair\.com\/customize\/security\/update - reject-200
+^https?:\/\/app\.ceair\.com\/customize\/main\/adScreen - reject-dict
+
+[MITM]
+hostname = %APPEND% app.ceair.com

@@ -1,0 +1,6 @@
+name = 达达骑士版
+# Converted from rewrite/达达骑士版.snippet by tools/convert_clients.py
+hostname = delivery-api.imdada.cn
+0, 0, ^https?://delivery-api\.imdada\.cn/v2_0/dada/promote/imax\?privacyParam, 4, e30=
+0, 0, ^https?://delivery-api\.imdada\.cn/v1_0/transporter/screen/ads_list, 4, e30=
+0, 0, ^https?://delivery-api\.imdada\.cn/v1_0/transporter/ad, 4, e30=

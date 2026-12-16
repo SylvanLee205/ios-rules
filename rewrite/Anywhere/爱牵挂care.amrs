@@ -1,0 +1,4 @@
+name = 爱牵挂care
+# Converted from rewrite/爱牵挂care.snippet by tools/convert_clients.py
+hostname = manager.aiqiangua.com
+0, 0, ^https?://manager\.aiqiangua\.com:8080/AqgNews/api/start_ad\.do, 4, e30=

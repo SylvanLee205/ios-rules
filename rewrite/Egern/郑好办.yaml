@@ -1,0 +1,10 @@
+name: "郑好办"
+description: "Converted from rewrite/郑好办.snippet"
+body_rewrites:
+  - response_regex:
+      match: "^https?:\\/\\/app-izz\\.zhengzhou\\.gov\\.cn:10019\\/bizgw\\/gateway\\.do"
+      find: "\"imgUrl19_5x9\":\".+?\""
+      replace: "\"imgUrl19_5x9\":\"\""
+mitm:
+  hostnames:
+    - "app-izz.zhengzhou.gov.cn"

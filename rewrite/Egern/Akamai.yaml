@@ -1,0 +1,12 @@
+name: "Akamai"
+description: "Converted from rewrite/Akamai.snippet"
+rules:
+  - domain_suffix:
+      match: "appnext-a.akamaihd.net"
+      policy: REJECT
+  - domain_suffix:
+      match: "lbstatic-a.akamaihd.net"
+      policy: REJECT
+  - domain_suffix:
+      match: "toots-a.akamaihd.net"
+      policy: REJECT

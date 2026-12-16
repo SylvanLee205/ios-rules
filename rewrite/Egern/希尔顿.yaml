@@ -1,0 +1,8 @@
+name: "希尔顿"
+description: "Converted from rewrite/希尔顿.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/wcprd\\.hilton\\.com\\.cn\\/app-middleware\\/graphql\\?type=splashAd"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "wcprd.hilton.com.cn"

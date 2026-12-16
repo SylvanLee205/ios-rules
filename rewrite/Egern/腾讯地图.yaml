@@ -1,0 +1,8 @@
+name: "腾讯地图"
+description: "Converted from rewrite/腾讯地图.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/4gimg\\.map\\.qq\\.com\\/mwaSplash\\/"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "4gimg.map.qq.com"

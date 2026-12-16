@@ -1,0 +1,26 @@
+name: "豆瓣"
+description: "Converted from rewrite/豆瓣.snippet"
+rules:
+  - domain_suffix:
+      match: "erebor.douban.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ad.doubanio.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.douban\\.com\\/v\\d\\/app_ads\\/"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/api\\.douban\\.com\\/b.*\\/common_ads\\?.*"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/img\\d\\.doubanio\\.com\\/view\\/dale-online\\/dale_ad\\/"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/frodo\\.douban\\.com\\/api\\/v2\\/movie\\/banner"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/erebor\\.douban\\.com\\/count\\/\\?ad="
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "api.douban.com"
+    - "erebor.douban.com"
+    - "frodo.douban.com"
+    - "imgd.doubanio.com"

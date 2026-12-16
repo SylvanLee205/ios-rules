@@ -1,0 +1,7 @@
+name = 低端影视
+# Converted from rewrite/低端影视.snippet by tools/convert_clients.py
+hostname = ddrk.me, img.ddrk.me
+0, 0, ^https?://img\.ddrk\.me/ad190824, 3
+0, 0, ^https?://img\.ddrk\.me/cover\.png, 3
+0, 0, ^https?://ddrk\.me/image/logo_footer\.png, 3
+0, 0, ^https?://ddrk\.me/wp-content/plugins/advanced-floating-content-lite/public/images/close\.png, 3

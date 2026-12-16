@@ -1,0 +1,27 @@
+name: "一汽大众"
+description: "Converted from rewrite/一汽大众.snippet"
+body_rewrites:
+  - response_jq:
+      match: "^https?:\\/\\/oneapp-api\\.faw-vw\\.com\\/search\\/firstPage\\/getPromptList\\/v1\\?.*"
+      filter: ". = { returnStatus: \"SUCCEED\", hasMore: false, data: [] }"
+  - response_jq:
+      match: "^https?:\\/\\/oneapp-api\\.faw-vw\\.com\\/benefits\\/benefitsCard\\/getInfo\\/v1\\?.*"
+      filter: ". = { returnStatus: \"SUCCEED\", hasMore: false, data: [] }"
+  - response_jq:
+      match: "^https?:\\/\\/oneapp-api\\.faw-vw\\.com\\/content\\/booth\\/getBoothList\\/v1\\?.*showPositionCode=VWAPP_HOME_BUOY"
+      filter: ". = { returnStatus: \"SUCCEED\", hasMore: false, data: [] }"
+  - response_jq:
+      match: "^https?:\\/\\/oneapp-api\\.faw-vw\\.com\\/content\\/booth\\/getBoothList\\/v1\\?.*showPositionCode=VWAPP_(ICE|MEB)_(OPEN_SCREEN_ADS|CAR_ZHIHU_COLLEGE)"
+      filter: ". = { returnStatus: \"SUCCEED\", hasMore: false, data: [] }"
+  - response_jq:
+      match: "^https?:\\/\\/oneapp-api\\.faw-vw\\.com\\/content\\/booth\\/getBoothList\\/v1\\?.*showPositionCode=VWAPP_(ICE|MEB)_HOME_(OWNER_BANNER|PROSPECTS_BANNER|CUSTOM_BANNER|KONGO|CUSTOM_KONGO)"
+      filter: ". = { returnStatus: \"SUCCEED\", hasMore: false, data: [] }"
+  - response_jq:
+      match: "^https?:\\/\\/oneapp-api\\.faw-vw\\.com\\/content\\/(customize\\/getCustomizePageName|recommend\\/getRecommendInfoFlows|activity\\/getSquareActivityList|theme\\/getThemeList|post\\/getPostsByTags|evaluate\\/getEvaluateCards)\\/v1\\?.*"
+      filter: ". = { returnStatus: \"SUCCEED\", hasMore: false, data: [] }"
+  - response_jq:
+      match: "^https?:\\/\\/oneapp-api\\.faw-vw\\.com\\/content\\/(collection\\/getCollectionList)\\/v1\\?.*"
+      filter: ". = { returnStatus: \"SUCCEED\", hasMore: false, data: {} }"
+mitm:
+  hostnames:
+    - "oneapp-api.faw-vw.com"

@@ -1,0 +1,15 @@
+name: "UnblockURLinWeChat"
+desc: "Converted from rewrite/UnblockURLinWeChat.conf"
+http:
+  mitm:
+    - "security.wechat.com"
+    - "weixin110.qq.com"
+  script:
+    - name: "UnblockURLinWeChat_0"
+      match: "^https\\:\\/\\/(weixin110\\.qq|security.wechat)\\.com\\/cgi-bin\\/mmspamsupport-bin\\/newredirectconfirmcgi\\?"
+      type: response
+      require-body: true
+script-providers:
+  "UnblockURLinWeChat_0":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weixin110.js"
+    interval: 86400

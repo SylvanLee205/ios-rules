@@ -1,0 +1,14 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "data-hoisin.coocaa.com"
+   ],
+   "domain_suffix": [
+    "hoisin.coocaa.com",
+    "hoisin.coocaatv.com"
+   ]
+  }
+ ]
+}

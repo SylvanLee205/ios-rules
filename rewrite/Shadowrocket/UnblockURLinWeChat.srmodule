@@ -1,0 +1,8 @@
+#!name=UnblockURLinWeChat
+#!desc=Converted from rewrite/UnblockURLinWeChat.conf by tools/convert_clients.py
+
+[Script]
+UnblockURLinWeChat_0 = type=http-response,pattern=^https\:\/\/(weixin110\.qq|security.wechat)\.com\/cgi-bin\/mmspamsupport-bin\/newredirectconfirmcgi\?,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weixin110.js
+
+[MITM]
+hostname = %APPEND% security.wechat.com,weixin110.qq.com

@@ -1,0 +1,6 @@
+name: "金立_(Gionee)"
+description: "Converted from rewrite/金立_(Gionee).snippet"
+rules:
+  - domain_suffix:
+      match: "pdl.gionee.com"
+      policy: REJECT

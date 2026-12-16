@@ -1,0 +1,8 @@
+name: "乐堡潮玩馆小程序"
+description: "Converted from rewrite/乐堡潮玩馆小程序.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/tbgapplet\\.carlsberg\\.asia\\/tuborg\\/banner\\/(loading|index)"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "tbgapplet.carlsberg.asia"

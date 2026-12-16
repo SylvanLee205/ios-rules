@@ -1,0 +1,16 @@
+name: "邮储银行"
+description: "Converted from rewrite/邮储银行.snippet"
+# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
+url_rewrites:
+  - match: "^https?:\\/\\/mcc.psbc.com:9090\\/mcc\\/resources\\/[0-9]+\\.(jpg|png)"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/d\\.psbc\\.com:9091\\/mcc\\/resources\\/[0-9]+\\.(jpg|png|jpeg)"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/static\\.mobile-bank\\.psbc\\.com\\/mgs"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "d.psbc.com"
+    - "mcc.psbc.com"
+    - "static.mobile-bank.psbc.com"
+    - "static.psbc.com"

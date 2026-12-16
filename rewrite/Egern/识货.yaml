@@ -1,0 +1,13 @@
+name: "识货"
+description: "Converted from rewrite/识货.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/sh-gateway\\.shihuo\\.cn\\/v\\d\\/services\\/sh-adapi\\/home\\/(screen|ad)"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/static\\.shihuocdn\\.cn\\/admin\\/imgs/202[0-9]{5}\\/[a-z0-9]{32}_513x777\\.png"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/static\\.shihuocdn\\.cn\\/admin\\/imgs/202[0-9]{5}\\/[a-z0-9]{32}_750x1624\\.png"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "sh-gateway.shihuo.cn"
+    - "static.shihuocdn.cn"

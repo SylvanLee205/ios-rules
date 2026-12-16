@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "app-g.39.net",
+    "d.39.net",
+    "dpvc.39.net",
+    "thetestpage.39.net"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+name: "掌上鹿城"
+description: "Converted from rewrite/掌上鹿城.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/vapp\\.tmuyun\\.com\\/api\\/app_start_page\\/list\\/new"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "vapp.tmuyun.com"

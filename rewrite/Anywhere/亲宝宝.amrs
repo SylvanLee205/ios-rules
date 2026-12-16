@@ -1,0 +1,4 @@
+name = 亲宝宝
+# Converted from rewrite/亲宝宝.snippet by tools/convert_clients.py
+hostname = api.qbb6.com
+0, 0, ^https?://api\.qbb6\.com/ad/, 2

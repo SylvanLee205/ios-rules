@@ -1,0 +1,17 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "adx.yiche.com",
+    "log.ycapp.yiche.com"
+   ],
+   "domain_suffix": [
+    "bglog.bitauto.com",
+    "g.bitauto.com",
+    "gimg.bitauto.com",
+    "gstat.bitauto.com"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+name = 快速问医生
+# Converted from rewrite/快速问医生.snippet by tools/convert_clients.py
+# DROPPED: 5 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere

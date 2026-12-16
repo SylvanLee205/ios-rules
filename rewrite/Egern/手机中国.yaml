@@ -1,0 +1,12 @@
+name: "手机中国"
+description: "Converted from rewrite/手机中国.snippet"
+rules:
+  - domain_suffix:
+      match: "pic.cnmo-img.com.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "icon.cnmo.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "js.cnmo.com"
+      policy: REJECT

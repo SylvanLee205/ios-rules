@@ -1,0 +1,12 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "g.uusee.com",
+    "pop.uusee.com",
+    "traffic.uusee.com"
+   ]
+  }
+ ]
+}

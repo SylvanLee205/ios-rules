@@ -1,0 +1,11 @@
+name: "得物"
+description: "Converted from rewrite/得物.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/app\\.dewu\\.com\\/api\\/v1\\/app\\/advertisement"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/cdn\\.poizon\\.com\\/node-common\\/.*.jpg"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "app.dewu.com"
+    - "cdn.poizon.com"

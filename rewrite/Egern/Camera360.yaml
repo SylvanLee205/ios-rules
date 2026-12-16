@@ -1,0 +1,12 @@
+name: "Camera360"
+description: "Converted from rewrite/Camera360.snippet"
+rules:
+  - domain:
+      match: "dispatcher.360in.com"
+      policy: REJECT
+  - domain:
+      match: "ad.360in.com"
+      policy: REJECT
+  - domain:
+      match: "exp.360in.com"
+      policy: REJECT

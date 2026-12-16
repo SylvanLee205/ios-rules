@@ -1,0 +1,49 @@
+name: "七猫小说"
+description: "Converted from rewrite/七猫小说.snippet"
+rules:
+  - domain:
+      match: "cdn-new-ad.wtzw.com"
+      policy: REJECT
+  - domain:
+      match: "a-remad.qm989.com"
+      policy: REJECT
+  - domain:
+      match: "mobads.baidu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "gdt.qq.com"
+      policy: REJECT
+  - domain:
+      match: "qzs.gdtimg.com"
+      policy: REJECT
+  - domain:
+      match: "mobads-pre-config.cdn.bcebos.com"
+      policy: REJECT
+  - domain:
+      match: "pgdt.ugdtimg.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/open\\.e\\.kuaishou\\.cn\\/rest\\/e\\/v3\\/open\\/univ"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/api-access\\.pangolin-sdk-toutiao-b\\.com\\/api\\/ad\\/union\\/sdk\\/get_ads"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/api-access\\.(pangolin-sdk-toutiao|pangolin-sdk-toutiao1)\\.com\\/api\\/ad"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/dsp\\-x\\.jd\\.com\\/adx\\/sdk"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/api\\-cfg\\.wtzw\\.com\\/v1\\/(adv|reward|operation)"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/p1\\-lm\\.adukwai\\.com\\/bs2\\/adUnionVideo"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/lf\\-cdn\\-tos\\.bytescm\\.com\\/obj\\/static\\/ad"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "api-access.pangolin-sdk-toutiao-b.com"
+    - "api-access.pangolin-sdk-toutiao.com"
+    - "api-access.pangolin-sdk-toutiao1.com"
+    - "api-cfg.wtzw.com"
+    - "dsp-x.jd.com"
+    - "lf-cdn-tos.bytescm.com"
+    - "open.e.kuaishou.cn"
+    - "p1-lm.adukwai.com"

@@ -1,0 +1,5 @@
+name = 牛听听
+# Converted from rewrite/牛听听.snippet by tools/convert_clients.py
+hostname = gateway.benewtech.cn, ntt-app.benewtech.cn
+0, 0, ^https://gateway\.benewtech\.cn/resources-app/app/startup/prepage, 4, e30=
+0, 0, ^https://ntt-app\.benewtech\.cn/v6/user/\d+/messages/event, 4, e30=

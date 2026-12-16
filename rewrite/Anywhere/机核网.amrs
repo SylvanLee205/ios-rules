@@ -1,0 +1,4 @@
+name = 机核网
+# Converted from rewrite/机核网.snippet by tools/convert_clients.py
+hostname = gcores.com
+0, 0, ^https?://www\.gcores\.com/gapi/v1/app-start-pages\?page, 4, e30=

@@ -1,0 +1,4 @@
+name = UposRedirect
+# Converted from rewrite/UposRedirect.conf by tools/convert_clients.py
+hostname = upos-hz-mirrorakam.akamaized.net
+0, 0, ^https?://upos-hz-mirrorakam\.akamaized\.net/(.*), 1, https://upos-sz-mirrorcos.bilivideo.com/$1

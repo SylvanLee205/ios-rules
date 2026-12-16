@@ -1,0 +1,18 @@
+name: "财新网"
+desc: "Converted from rewrite/财新网.snippet"
+rules:
+  - "DOMAIN-SUFFIX,apollo.caixin.com,REJECT"
+  - "DOMAIN-SUFFIX,logstat.caixin.com,REJECT"
+  - "DOMAIN-SUFFIX,promote.caixin.com,REJECT"
+http:
+  mitm:
+    - "gg.caixin.com"
+  script:
+    - name: "财新网_0"
+      match: "^https?:\\/\\/gg\\.caixin\\.com\\/s\\?z=caixin&op=1&c=3362"
+      type: response
+      require-body: true
+script-providers:
+  "财新网_0":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caixin/caixinAd.js"
+    interval: 86400

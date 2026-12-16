@@ -1,0 +1,10 @@
+name: "星途_starway"
+description: "Converted from rewrite/星途_starway.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/app\\.chinahxzq\\.com\\.cn:9302\\/starway-api\\/ad"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/app\\.chinahxzq\\.com\\.cn\\/starway\\/adShow"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "app.chinahxzq.com.cn"

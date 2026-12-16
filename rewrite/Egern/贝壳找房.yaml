@@ -1,0 +1,8 @@
+name: "贝壳找房"
+description: "Converted from rewrite/贝壳找房.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/apps\\.api\\.ke\\.com\\/config\\/config\\/(bootpage|getactivityconfig)"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "apps.api.ke.com"

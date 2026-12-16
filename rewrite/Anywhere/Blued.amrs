@@ -1,0 +1,6 @@
+name = Blued
+# Converted from rewrite/Blued.snippet by tools/convert_clients.py
+# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = social.blued.cn
+0, 0, ^https?://social\.blued\.cn/users/recommend, 4, e30=
+0, 0, ^https?://social\.blued\.cn/users/no_auth/benefit, 4, e30=

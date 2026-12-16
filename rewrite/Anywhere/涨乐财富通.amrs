@@ -1,0 +1,7 @@
+name = 涨乐财富通
+# Converted from rewrite/涨乐财富通.snippet by tools/convert_clients.py
+hostname = 29.29, c.zhangle.com, geetest.htsc.com, live.inst-service.htsc.com
+0, 0, ^https?://c\.zhangle\.com/pic/mktg/diversity/.+\.jpg$, 4, e30=
+0, 0, ^https?://live\.inst-service\.htsc\.com/live, 4, e30=
+0, 0, ^https?://geetest\.htsc\.com:8888/pre_get_token, 2
+0, 0, ^https?://119\.29\.29\.\d+/d, 2

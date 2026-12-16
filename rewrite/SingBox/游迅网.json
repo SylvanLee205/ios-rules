@@ -1,0 +1,12 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "ccr.yxdown.com",
+    "gg.yxdown.com",
+    "ggr.yxdown.com"
+   ]
+  }
+ ]
+}

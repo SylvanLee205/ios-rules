@@ -1,0 +1,8 @@
+name: "超星学习通"
+description: "Converted from rewrite/超星学习通.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/learn\\.chaoxing\\.com\\/apis\\/service\\/appConfig\\?"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "learn.chaoxing.com"

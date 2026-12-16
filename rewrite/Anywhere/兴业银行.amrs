@@ -1,0 +1,5 @@
+name = 兴业银行
+# Converted from rewrite/兴业银行.snippet by tools/convert_clients.py
+hostname = images.cib.com.cn
+0, 0, ^https?://images\.cib\.com\.cn/commons/uploads/commons/[a-zA-Z0-9]{32}\.jpg\?ver=20221[1-2]{1}, 2
+0, 0, ^https?://images\.cib\.com\.cn/commons/uploads/commons/[a-zA-Z0-9]{32}\.jpg\?ver=20230[1-9]{1}, 2

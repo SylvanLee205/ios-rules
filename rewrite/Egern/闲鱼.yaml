@@ -1,0 +1,51 @@
+name: "闲鱼"
+description: "Converted from rewrite/闲鱼.snippet"
+# DROPPED: 7 rule(s); Egern script API is incompatible with QX $done scripts
+url_rewrites:
+  - match: "^http:\\/\\/.+\\/amdc\\/mobileDispatch"
+    location: "http://reject/"
+  - match: "^https:\\/\\/acs\\.m\\.goofish\\.com\\/gw\\/mtop\\.taobao\\.idlemtopsearch\\.item\\.search\\.activate\\/2\\.0"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/acs\\.m\\.goofish\\.com\\/gw\\/mtop\\.taobao\\.idlemtopsearch\\.search\\.discover\\/1\\.0"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/acs\\.m\\.goofish\\.com\\/gw\\/mtop\\.taobao\\.idle\\.item\\.resell\\.recommendorhotcate\\/1\\.0"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/acs\\.m\\.goofish\\.com\\/gw\\/mtop\\.taobao\\.idlehome\\.idle\\.coin\\.nextfresh\\/1\\.0"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/acs\\.m\\.goofish\\.com\\/gw\\/mtop\\.taobao\\.idle\\.item\\.buy\\.feeds"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/acs\\.m\\.goofish\\.com\\/gw\\/mtop\\.taobao\\.idle\\.playboy\\.recommend\\/1\\.0"
+    location: "http://reject/"
+  - match: "^https:\\/\\/acs\\.m\\.goofish\\.com\\/gw\\/mtop\\.taobao\\.idlecommerce\\.splash\\.ads"
+    location: "http://reject-dict/"
+body_rewrites:
+  - response_jq:
+      match: "^https:\\/\\/acs\\.m\\.goofish\\.com\\/gw\\/mtop\\.taobao\\.idlemtopsearch\\.search\\.shade\\/"
+      filter: "del(.data)"
+  - response_jq:
+      match: "^https:\\/\\/acs\\.m\\.goofish\\.com\\/gw\\/mtop\\.taobao\\.idle\\.user\\.strategy\\.list\\/"
+      filter: "del(.data)"
+  - response_jq:
+      match: "^https:\\/\\/acs\\.m\\.goofish\\.com\\/gw\\/mtop\\.taobao\\.idle\\.group\\.myself\\.banner\\/"
+      filter: ".data.bannerList = []"
+  - response_jq:
+      match: "^https:\\/\\/acs\\.m\\.goofish\\.com\\/gw\\/mtop\\.taobao\\.idle\\.playboy\\.recommend\\/2\\.0"
+      filter: ".data.recommends = [] | .data.items = [] | .data.next = false"
+  - response_jq:
+      match: "^https:\\/\\/acs\\.m\\.goofish\\.com\\/gw\\/mtop\\.taobao\\.idle\\.item\\.recommend\\.list\\/"
+      filter: ".data.cardList = []"
+  - response_jq:
+      match: "^https:\\/\\/acs\\.m\\.goofish\\.com\\/gw\\/mtop\\.taobao\\.idle\\.fun\\.follow\\.often\\.visit"
+      filter: ".data.sections = []"
+  - response_jq:
+      match: "^https:\\/\\/acs\\.m\\.goofish\\.com\\/gw\\/mtop\\.taobao\\.idle\\.circle\\.myself\\.banner\\/1\\.0"
+      filter: ".data.bannerList = []"
+  - response_jq:
+      match: "^https:\\/\\/acs\\.m\\.goofish\\.com\\/gw\\/mtop\\.taobao\\.idle\\.circle\\.visited\\/1\\.0"
+      filter: ".data.visitedCircleList = []"
+mitm:
+  hostnames:
+    - "acs.m.goofish.com"
+    - "g-acs.m.goofish.com"
+    - "idle.local"
+    - "idlehome.home"

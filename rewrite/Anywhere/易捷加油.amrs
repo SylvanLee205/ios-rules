@@ -1,0 +1,5 @@
+name = 易捷加油
+# Converted from rewrite/易捷加油.snippet by tools/convert_clients.py
+hostname = a.sinopecsales.com, ocrifs.ejoy.sinopec.com
+0, 0, ^https?://a\.sinopecsales\.com/app/cms, 4, e30=
+0, 0, ^https?://ocrifs\.ejoy\.sinopec\.com/advertitfs/advert/findAdvertInfo, 4, e30=

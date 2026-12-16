@@ -1,0 +1,11 @@
+name: "Spotify"
+description: "Converted from rewrite/Spotify.snippet"
+# DROPPED: 3 rule(s); Egern script API is incompatible with QX $done scripts
+url_rewrites:
+  - match: "^https:\\/\\/gae2-spclient\\.spotify\\.com:443\\/ad"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "gae2-spclient.spotify.com"
+    - "spclient.wg.spotify.com"
+    - "spotify.com"

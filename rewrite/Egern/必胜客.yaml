@@ -1,0 +1,10 @@
+name: "必胜客"
+description: "Converted from rewrite/必胜客.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/res\\.pizzahut\\.com\\.cn\\/CRM\\/phad\\/member\\/app\\/member"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/res\\.pizzahut\\.com\\.cn\\/CRM\\/phad\\/apphome\\/apphome"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "res.pizzahut.com.cn"

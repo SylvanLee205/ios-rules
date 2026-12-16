@@ -1,0 +1,15 @@
+name: "1905电影网"
+description: "Converted from rewrite/1905电影网.snippet"
+rules:
+  - domain_suffix:
+      match: "mlog.m1905.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "vodlog.m1905.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "afp.m1905.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "counter.m1905.com"
+      policy: REJECT

@@ -1,0 +1,4 @@
+name = 途牛
+# Converted from rewrite/途牛.snippet by tools/convert_clients.py
+hostname = m.tuniu.com
+0, 0, ^https?://m\.tuniu\.com/api/operation/splash/, 2

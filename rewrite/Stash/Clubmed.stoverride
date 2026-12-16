@@ -1,0 +1,7 @@
+name: "Clubmed"
+desc: "Converted from rewrite/Clubmed.snippet"
+http:
+  mitm:
+    - "clubmed.bd.clubmedmnp.com"
+  url-rewrite:
+    - "^https?:\\/\\/clubmed\\.bd\\.clubmedmnp\\.com\\/miniorder\\/api\\/basic\\/common - reject-dict"

@@ -1,0 +1,9 @@
+name: "超级课程表"
+description: "Converted from rewrite/超级课程表.snippet"
+# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
+url_rewrites:
+  - match: "^https?:\\/\\/182\\.92\\.244\\.70\\/d\\/json"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "182.92.244.70"

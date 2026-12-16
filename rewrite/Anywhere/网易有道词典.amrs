@@ -1,0 +1,16 @@
+name = 网易有道词典
+# Converted from rewrite/网易有道词典.snippet by tools/convert_clients.py
+# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = api-overmind.youdao.com, cdke.youdao.com, dict.youdao.com, dictvip-business.youdao.com, dsp-impr2.youdao.com, impservice.dictapp.youdao.com, oimagewd.ydstatic.com, oral.youdao.com, ydstatic.com
+0, 0, ^https?://dict\.youdao\.com/course/tab/translateTab, 4, e30=
+0, 0, ^https?://api-overmind\.youdao\.com/openapi/get/luna/dict/dict-mobile/prod/dictCommonConfig, 4, e30=
+0, 0, ^https?://cdke\.youdao\.com/course3/recommend/dict/startup, 4, e30=
+0, 0, ^https?://dict\.youdao\.com/commonsearch, 4, e30=
+0, 0, ^https?://dict\.youdao\.com/vip/activity/couponinfo, 4, e30=
+0, 0, ^https?://dict\.youdao\.com/dictusertask/system, 4, e30=
+0, 0, ^https?://dictvip-business\.youdao\.com/home/ad, 4, e30=
+0, 0, ^https?://oimage([a-z])([0-9])\.ydstatic\.com/.+adpublish, 2
+0, 0, ^https?://oimage\w\d\.ydstatic\.com/image\?.+?=adpublish, 3
+0, 0, ^https?://dsp-impr2\.youdao\.com/adload, 2
+0, 0, ^https?://impservice\.dictapp\.youdao\.com/imp/request, 3
+0, 0, ^https?://oral\.youdao\.com/oral/adInfo, 3

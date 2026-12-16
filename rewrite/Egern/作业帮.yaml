@@ -1,0 +1,16 @@
+name: "作业帮"
+description: "Converted from rewrite/作业帮.snippet"
+rules:
+  - domain_suffix:
+      match: "bu01.zybang.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "bu02.zybang.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/(syh|www)\\.zybang\\.com\\/adx\\/"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "syh.zybang.com"
+    - "zybang.com"

@@ -1,0 +1,10 @@
+name: "广汽传祺"
+description: "Converted from rewrite/广汽传祺.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/gsp\\.gacmotor\\.com\\/gateway\\/webapi\\/baseinfo\\/advertise\\/getAdvertiseByPositionCode\\?positionCode=1"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/gsp\\.gacmotor\\.com\\/gateway\\/app-api\\/app\\/version\\/latestupdate\\?flatform=2&innerVersion="
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "gsp.gacmotor.com"

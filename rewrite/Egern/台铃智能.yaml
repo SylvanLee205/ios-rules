@@ -1,0 +1,10 @@
+name: "台铃智能"
+description: "Converted from rewrite/台铃智能.snippet"
+body_rewrites:
+  - response_regex:
+      match: "^https://www\\.tailgdd\\.com/v8/smart/app/config/get$"
+      find: "\"data\":\\{.+\\}"
+      replace: "\"data\":{}"
+mitm:
+  hostnames:
+    - "tailgdd.com"

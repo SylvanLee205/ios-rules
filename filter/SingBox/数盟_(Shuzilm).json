@@ -1,0 +1,14 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "api.shuzilm.cn",
+    "daa.shuzilm.cn",
+    "dai.shuzilm.cn",
+    "shuzilm.cn",
+    "stream.shuzilm.cn"
+   ]
+  }
+ ]
+}

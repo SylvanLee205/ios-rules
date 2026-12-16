@@ -1,0 +1,8 @@
+name: "澳觅"
+description: "Converted from rewrite/澳觅.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/interface\\.aomiapp\\.com\\/aomi-ads"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "interface.aomiapp.com"

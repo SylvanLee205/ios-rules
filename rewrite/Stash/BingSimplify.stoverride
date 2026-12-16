@@ -1,0 +1,20 @@
+name: "BingSimplify"
+desc: "Converted from rewrite/BingSimplify.conf"
+http:
+  mitm:
+    - "api.msn.com"
+    - "assets.msn.com"
+    - "sapphire.api.microsoftapp.net"
+  url-rewrite:
+    - "^https?:\\/\\/assets\\.msn\\.com\\/service\\/weather\\/locations\\/search - reject-dict"
+    - "^https:\\/\\/assets\\.msn\\.com\\/service\\/news\\/feed\\/pages\\/startmhp - reject-dict"
+    - "^https?:\\/\\/api\\.msn\\.com\\/weather - reject-dict"
+  script:
+    - name: "BingSimplify_0"
+      match: "^https?:\\/\\/sapphire\\.api\\.microsoftapp\\.net\\/config\\/api\\/v1\\/get"
+      type: response
+      require-body: true
+script-providers:
+  "BingSimplify_0":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/bing.js"
+    interval: 86400

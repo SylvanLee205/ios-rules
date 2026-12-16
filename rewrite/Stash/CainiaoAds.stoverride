@@ -1,0 +1,54 @@
+name: "CainiaoAds"
+desc: "Converted from rewrite/CainiaoAds.conf"
+http:
+  mitm:
+    - "acs4miniapp-inner.m.taobao.com"
+    - "cainiao.com"
+    - "guide-acs.m.taobao.com"
+    - "taobao.com"
+  url-rewrite:
+    - "^https?:\\/\\/[a-zA-Z0-9_.-]+\\.cainiao\\.com\\/gw\\/mtop\\.cainiao\\.guoguo\\.nbnetflow\\.ads\\.(?!.*_home) - reject-200"
+    - "^https?:\\/\\/[a-zA-Z0-9_.-]+\\.cainiao\\.com\\/gw\\/mtop\\.cainiao\\.guoguo\\.nbnetflow\\.ads\\.mshow\\.cn - reject-200"
+    - "^https?:\\/\\/[a-zA-Z0-9_.-]+\\.cainiao\\.com\\/gw\\/mtop\\.cainiao\\.nbcps\\.presentation\\.fetch\\.cn - reject-200"
+    - "^https?:\\/\\/[a-zA-Z0-9_.-]+\\.cainiao\\.com\\/gw\\/mtop\\.cainiao\\.app\\.home\\.v\\d+\\.bottom\\.area - reject-200"
+    - "^https?:\\/\\/[a-zA-Z0-9_.-]+\\.taobao\\.com\\/gw\\/mtop\\.cainiao\\.guoguo\\.nbnetflow\\.ads\\. - reject-200"
+    - "^https?:\\/\\/[a-zA-Z0-9_.-]+\\.taobao\\.com\\/gw\\/mtop\\.alimama\\.abyss\\.unionpage\\.get - reject-200"
+    - "^https?:\\/\\/[a-zA-Z0-9_.-]+\\.taobao\\.com\\/gw\\/mtop\\.cainiao\\.adx\\.flyad\\.getad - reject-200"
+    - "^https?:\\/\\/[a-zA-Z0-9_.-]+\\.taobao\\.com\\/gw\\/mtop\\.cainiao\\.nbmensa\\.research\\.researchservice\\.consultmerge - reject-200"
+  script:
+    - name: "CainiaoAds_0"
+      match: "^http:\\/\\/amdc\\.m\\.taobao\\.com"
+      type: response
+      require-body: true
+    - name: "CainiaoAds_1"
+      match: "^https?:\\/\\/[a-zA-Z0-9_.-]+\\.cainiao\\.com\\/gw\\/mtop\\.cainiao\\.app\\.e2e\\.engine\\.page\\.fetch"
+      type: response
+      require-body: true
+    - name: "CainiaoAds_2"
+      match: "^https?:\\/\\/[a-zA-Z0-9_.-]+\\.cainiao\\.com\\/gw\\/mtop\\.cainiao\\.nbpresentation\\.homepage\\.merge\\.get\\.cn"
+      type: response
+      require-body: true
+    - name: "CainiaoAds_3"
+      match: "^https?:\\/\\/[a-zA-Z0-9_.-]+\\.cainiao\\.com\\/gw\\/mtop\\.cainiao\\.nbpresentation\\.protocol\\.homepage\\.get\\.cn"
+      type: response
+      require-body: true
+    - name: "CainiaoAds_4"
+      match: "^https?:\\/\\/[a-zA-Z0-9_.-]+\\.cainiao\\.com\\/gw\\/mtop\\.cainiao\\.adkeyword"
+      type: response
+      require-body: true
+script-providers:
+  "CainiaoAds_0":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/amdc-ddgksf2013.js"
+    interval: 86400
+  "CainiaoAds_1":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cainiao_json.js"
+    interval: 86400
+  "CainiaoAds_2":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cainiao_json.js"
+    interval: 86400
+  "CainiaoAds_3":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cainiao_json.js"
+    interval: 86400
+  "CainiaoAds_4":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cainiao_json.js"
+    interval: 86400

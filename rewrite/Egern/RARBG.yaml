@@ -1,0 +1,13 @@
+name: "RARBG"
+description: "Converted from rewrite/RARBG.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/dyncdn\\.me\\/static\\/\\d{0,2}\\/js\\/expla\\d{0,4}\\.js$"
+    location: "http://reject-200/"
+body_rewrites:
+  - response_regex:
+      match: "^https?:\\/\\/dyncdn\\.me\\/static\\/\\d{0,2}\\/js\\/showads\\.js$"
+      find: "true"
+      replace: "false"
+mitm:
+  hostnames:
+    - "dyncdn.me"

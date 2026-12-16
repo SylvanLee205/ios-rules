@@ -1,0 +1,11 @@
+name: "Blued"
+description: "Converted from rewrite/Blued.snippet"
+# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
+url_rewrites:
+  - match: "^https?:\\/\\/social\\.blued\\.cn\\/users\\/recommend"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/social\\.blued\\.cn\\/users\\/no_auth\\/benefit"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "social.blued.cn"

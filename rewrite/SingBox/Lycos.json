@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "adbuyer3.lycos.com",
+    "cm8.lycos.com",
+    "oascentral.lycos.com",
+    "ratings.lycos.com",
+    "client.sidesearch.lycos.com",
+    "install.sidesearch.lycos.com",
+    "guestworld.tripod.lycos.com",
+    "titan.guestworld.tripod.lycos.com",
+    "fe.lea.lycos.co.uk",
+    "hit.webcentre.lycos.co.uk"
+   ]
+  }
+ ]
+}

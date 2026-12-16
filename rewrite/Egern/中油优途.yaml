@@ -1,0 +1,8 @@
+name: "中油优途"
+description: "Converted from rewrite/中油优途.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/sichuan\\.95504\\.net\\/v\\d\\/gd\\/index\\/get"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "sichuan.95504.net"

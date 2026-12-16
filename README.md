@@ -6,7 +6,7 @@
 
 分流、重写与去广告规则集，多源合并，每日自动更新。
 
-支持 Quantumult X、Surge、Clash、Loon、Shadowrocket、AdGuard。
+支持 Quantumult X、AdGuard、Anywhere、Mihomo、Egern、Loon、Shadowrocket、SingBox、Stash、Surfboard、Surge。
 
 **搜索订阅**：https://mingforge.github.io
 

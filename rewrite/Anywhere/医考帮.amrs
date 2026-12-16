@@ -1,0 +1,6 @@
+name = 医考帮
+# Converted from rewrite/医考帮.snippet by tools/convert_clients.py
+hostname = api.yikaobang.com.cn
+0, 0, ^https?://api\.yikaobang\.com\.cn/client/main/homePageSmallAd, 2
+0, 0, ^https?://api\.yikaobang\.com\.cn/index\.php/Client/main/startPage, 2
+0, 0, ^https?://api\.yikaobang\.com\.cn/index\.php/version/version/check, 2

@@ -1,0 +1,4 @@
+name = 金十数据
+# Converted from rewrite/金十数据.snippet by tools/convert_clients.py
+hostname = jad-api.jin10.com
+0, 0, ^https?://jad-api\.jin10\.com/ad, 2

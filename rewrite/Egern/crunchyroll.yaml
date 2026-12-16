@@ -1,0 +1,10 @@
+name: "crunchyroll"
+description: "Converted from rewrite/crunchyroll.snippet"
+body_rewrites:
+  - response_regex:
+      match: "^https?:\\/\\/beta-api\\.crunchyroll\\.com\\/cms"
+      find: "offset_ms\":\\d+"
+      replace: "offset_ms\":99999999999999"
+mitm:
+  hostnames:
+    - "beta-api.crunchyroll.com"

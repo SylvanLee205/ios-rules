@@ -1,0 +1,30 @@
+#!name=AmapAds
+#!desc=Converted from rewrite/AmapAds.conf by tools/convert_clients.py
+
+[Rule]
+DOMAIN-SUFFIX,optimus-ads.amap.com,DIRECT
+
+[URL Rewrite]
+^https?:\/\/.*\.amap\.com\/ws\/aos\/alimama\/splash_screen - reject-200
+^https?:\/\/.*\.amap\.com\/v\d\/ai_rec\/ - reject-dict
+^https?:\/\/.*\.amap\.com\/ws\/faas\/amap-navigation\/card-service-route-plan\? - reject-dict
+^https?:\/\/.*\.amap\.com\/ws\/boss\/order_web\/\w{8}_information - reject-200
+^https?:\/\/.*\.amap\.com\/ws\/asa\/ads_attribution - reject
+^https?:\/\/.*\.amap\.com\/ws\/shield\/scene\/recommend - reject-dict
+^https?:\/\/.*\.amap\.com\/uploadimg\/\w+\.gif - reject-img
+^https?:\/\/.*\.amap\.com\/ws\/valueadded\/weather - reject-dict
+
+[Script]
+AmapAds_2 = type=http-response,pattern=^http:\/\/amdc\.m\.taobao\.com,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/amdc-ddgksf2013.js
+AmapAds_3 = type=http-response,pattern=^https?:\/\/.*\.amap\.com\/ws\/message\/notice\/list,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/amap.js
+AmapAds_5 = type=http-response,pattern=^https?:\/\/.*\.amap\.com\/ws\/shield\/frogserver\/aocs\/updatable,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/amap.js
+AmapAds_6 = type=http-response,pattern=^https?:\/\/.*\.amap\.com\/ws\/shield\/search\/nearbyrec_smart,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/amap.js
+AmapAds_7 = type=http-response,pattern=^https?:\/\/.*\.amap\.com\/ws\/promotion-web\/resource,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/amap.js
+AmapAds_9 = type=http-response,pattern=^https?:\/\/.*\.amap\.com\/ws\/faas\/amap-navigation\/main-page,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/amap.js
+AmapAds_11 = type=http-response,pattern=^https?:\/\/.*\.amap\.com\/ws\/valueadded\/alimama\/splash_screen,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/amap.js
+AmapAds_12 = type=http-response,pattern=^https?:\/\/.*\.amap\.com\/ws\/msgbox\/pull,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/amap.js
+AmapAds_13 = type=http-response,pattern=^https?:\/\/.*\.amap\.com\/ws\/shield\/dsp\/profile\/index\/nodefaas,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/amap.js
+AmapAds_14 = type=http-response,pattern=^https?:\/\/.*\.amap\.com\/ws\/shield\/search\/new_hotword,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/amap.js
+
+[MITM]
+hostname = %APPEND% ai.amap.com,amap-aos-info-nogw.amap.com,amap.com,center.amap.com,m5-zb.amap.com,m5.amap.com

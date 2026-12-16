@@ -1,0 +1,11 @@
+name: "牛听听"
+description: "Converted from rewrite/牛听听.snippet"
+url_rewrites:
+  - match: "^https:\\/\\/gateway\\.benewtech\\.cn\\/resources-app\\/app\\/startup\\/prepage"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/ntt-app\\.benewtech\\.cn\\/v6\\/user\\/\\d+\\/messages\\/event"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "gateway.benewtech.cn"
+    - "ntt-app.benewtech.cn"

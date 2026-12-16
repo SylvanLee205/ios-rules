@@ -1,0 +1,38 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "ad-delivery.net",
+    "spot.im",
+    "revjet.com",
+    "dotomi.com",
+    "intentiq.com",
+    "temu.com",
+    "adsafeprotected.com",
+    "optable.co",
+    "stackadapt.com",
+    "gumgum.com",
+    "kargo.com",
+    "a-mo.net",
+    "3lift.com",
+    "bidswitch.net",
+    "ninthdecimal.com",
+    "turn.com",
+    "33across.com",
+    "aidemsrv.com",
+    "js7k.com",
+    "sharethrough.com",
+    "1rx.io",
+    "tynt.com",
+    "a47b.com",
+    "teads.tv",
+    "logger.adthrive.com",
+    "ads.stickyadstv.com",
+    "adnxs.com",
+    "presage.io",
+    "mradx.net"
+   ]
+  }
+ ]
+}

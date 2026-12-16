@@ -1,0 +1,30 @@
+name: "苏宁易购"
+description: "Converted from rewrite/苏宁易购.snippet"
+rules:
+  - domain_suffix:
+      match: "show.suning.beer"
+      policy: REJECT
+  - domain_suffix:
+      match: "apm.suning.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "mads.suning.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ssac.suning.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "tad.suning.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/mpcs\\.suning\\.com\\/mpcs\\/dm\\/getDmInfo"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/image\\.suning\\.cn\\/uimg\\/ma\\/ad\\/"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/luckman\\.suning\\.com\\/luck-web\\/policy\\/v\\d\\/msf\\/index\\.do"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "image.suning.cn"
+    - "luckman.suning.com"
+    - "mpcs.suning.com"

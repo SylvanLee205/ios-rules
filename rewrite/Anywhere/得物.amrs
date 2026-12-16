@@ -1,0 +1,5 @@
+name = 得物
+# Converted from rewrite/得物.snippet by tools/convert_clients.py
+hostname = app.dewu.com, cdn.poizon.com
+0, 0, ^https?://app\.dewu\.com/api/v1/app/advertisement, 2
+0, 0, ^https?://cdn\.poizon\.com/node-common/.*.jpg, 2

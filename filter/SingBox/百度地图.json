@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "afd.baidu.com",
+    "afdconf.baidu.com",
+    "httpdns.baidubce.com",
+    "lc.map.baidu.com"
+   ]
+  }
+ ]
+}

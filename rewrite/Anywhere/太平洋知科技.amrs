@@ -1,0 +1,4 @@
+name = 太平洋知科技
+# Converted from rewrite/太平洋知科技.snippet by tools/convert_clients.py
+hostname = mrobot.pconline.com.cn
+0, 0, ^https?://mrobot\.pconline\.com\.cn/s-900/onlineinfo/cms/launch, 2

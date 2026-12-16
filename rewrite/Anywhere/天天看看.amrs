@@ -1,0 +1,3 @@
+name = 天天看看
+# Converted from rewrite/天天看看.snippet by tools/convert_clients.py
+# DROPPED: 7 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere

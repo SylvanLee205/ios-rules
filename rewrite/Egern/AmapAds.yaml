@@ -1,0 +1,32 @@
+name: "AmapAds"
+description: "Converted from rewrite/AmapAds.conf"
+# DROPPED: 10 rule(s); Egern script API is incompatible with QX $done scripts
+rules:
+  - domain_suffix:
+      match: "optimus-ads.amap.com"
+      policy: DIRECT
+url_rewrites:
+  - match: "^https?:\\/\\/.*\\.amap\\.com\\/ws\\/aos\\/alimama\\/splash_screen"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/.*\\.amap\\.com\\/v\\d\\/ai_rec\\/"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/.*\\.amap\\.com\\/ws\\/faas\\/amap-navigation\\/card-service-route-plan\\?"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/.*\\.amap\\.com\\/ws\\/boss\\/order_web\\/\\w{8}_information"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/.*\\.amap\\.com\\/ws\\/asa\\/ads_attribution"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/.*\\.amap\\.com\\/ws\\/shield\\/scene\\/recommend"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/.*\\.amap\\.com\\/uploadimg\\/\\w+\\.gif"
+    location: "http://reject-img/"
+  - match: "^https?:\\/\\/.*\\.amap\\.com\\/ws\\/valueadded\\/weather"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "ai.amap.com"
+    - "amap-aos-info-nogw.amap.com"
+    - "amap.com"
+    - "center.amap.com"
+    - "m5-zb.amap.com"
+    - "m5.amap.com"

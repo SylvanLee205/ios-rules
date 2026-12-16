@@ -1,0 +1,8 @@
+name: "优书"
+description: "Converted from rewrite/优书.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/gongdu\\.youshu\\.cc\\/m\\/open_screen\\/list_by_udid"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "gongdu.youshu.cc"

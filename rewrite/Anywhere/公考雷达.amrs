@@ -1,0 +1,4 @@
+name = 公考雷达
+# Converted from rewrite/公考雷达.snippet by tools/convert_clients.py
+hostname = api.gongkaoleida.com
+0, 0, ^https?://api\.gongkaoleida\.com/api/v2/ad/info, 4, e30=

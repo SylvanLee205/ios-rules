@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "hxsame.hexun.com",
+    "itv.hexun.com",
+    "utrack.hexun.com",
+    "hxjs.tool.hexun.com"
+   ]
+  }
+ ]
+}

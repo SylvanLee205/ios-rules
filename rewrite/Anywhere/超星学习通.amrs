@@ -1,0 +1,4 @@
+name = 超星学习通
+# Converted from rewrite/超星学习通.snippet by tools/convert_clients.py
+hostname = learn.chaoxing.com
+0, 0, ^https?://learn\.chaoxing\.com/apis/service/appConfig\?, 2

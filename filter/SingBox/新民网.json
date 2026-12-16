@@ -1,0 +1,12 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "iads.xinmin.cn",
+    "total.xinmin.cn",
+    "www2.xinmin.cn"
+   ]
+  }
+ ]
+}

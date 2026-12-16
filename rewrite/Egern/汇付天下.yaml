@@ -1,0 +1,7 @@
+name: "汇付天下"
+description: "Converted from rewrite/汇付天下.snippet"
+# DROPPED: 2 rule(s); Egern script API is incompatible with QX $done scripts
+mitm:
+  hostnames:
+    - "mcsp.cloudpnr.com"
+    - "saas-ad.cloudpnr.com"

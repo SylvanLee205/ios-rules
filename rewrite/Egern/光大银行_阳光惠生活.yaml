@@ -1,0 +1,12 @@
+name: "光大银行_阳光惠生活"
+description: "Converted from rewrite/光大银行_阳光惠生活.snippet"
+rules:
+  - domain_keyword:
+      match: "talk.bz.getui.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/yghsh\\.cebbank\\.com\\/static\\/picture\\/.*.jpg"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "yghsh.cebbank.com"

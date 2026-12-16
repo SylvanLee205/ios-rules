@@ -1,0 +1,6 @@
+name = 工时记录
+# Converted from rewrite/工时记录.snippet by tools/convert_clients.py
+hostname = mi.gdt.qq.com, open.e.kuaishou.com, yun.tuitiger.com
+0, 0, ^https?://yun\.tuitiger\.com/mami-media, 2
+0, 0, ^https?://mi\.gdt\.qq\.com/gdt_mview\.fcg, 2
+0, 0, ^https?://open\.e\.kuaishou\.com/rest/e/v3/open/univ, 2

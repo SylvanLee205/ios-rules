@@ -1,0 +1,6 @@
+name: "去哒"
+description: "Converted from rewrite/去哒.snippet"
+# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
+mitm:
+  hostnames:
+    - "iqushangwang.8quan.com"

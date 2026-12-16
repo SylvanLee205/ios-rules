@@ -1,0 +1,10 @@
+name = 飞客茶馆
+# Converted from rewrite/飞客茶馆.snippet by tools/convert_clients.py
+# DROPPED: 2 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = 47.100.65.202, api.flydigi.com, flyert.com, flyert.com.cn, ptf.flyertrip.com
+0, 0, ^https?://ptf\.flyertrip\.com/common/cf/.*.jpg, 2
+0, 0, ^https?://47\.100\.65\.202/source/plugin/mobile/mobile\.php\?module=advis, 2
+1, 4, ^https?://47\.100\.65\.202/api/mobile/index\.php\?version=\d&mobile=yes&module=basicdata&type=forumlist, adv, fmz200
+0, 0, ^https?://www\.flyert\.com/.*\.php\?module=advis, 4, e30=
+0, 0, ^https?://www\.flyert\.com(\.cn)?/.*\.php\?module=advis, 4, e30=
+0, 0, ^https://api\.flydigi\.com/android/v2/ad, 4, e30=

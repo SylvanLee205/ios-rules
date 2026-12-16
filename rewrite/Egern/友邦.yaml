@@ -1,0 +1,8 @@
+name: "友邦"
+description: "Converted from rewrite/友邦.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/e-static\\.aia\\.com\\.cn\\/kyh\\/resourcefolder\\/ads"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "e-static.aia.com.cn"

@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "ggadoffline.miguvideo.com",
+    "ggc.cmvideo.cn",
+    "ggic03.miguvideo.com",
+    "ggmk.miguvideo.com",
+    "ggv.cmvideo.cn",
+    "ggx.cmvideo.cn",
+    "ggx03.miguvideo.com"
+   ],
+   "domain_suffix": [
+    "ad.cmvideo.cn"
+   ]
+  }
+ ]
+}

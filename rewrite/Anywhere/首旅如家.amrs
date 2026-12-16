@@ -1,0 +1,4 @@
+name = 首旅如家
+# Converted from rewrite/首旅如家.snippet by tools/convert_clients.py
+hostname = app.homeinns.com
+0, 0, ^https?://app\.homeinns\.com/api/landing, 2

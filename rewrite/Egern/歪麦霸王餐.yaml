@@ -1,0 +1,9 @@
+name: "歪麦霸王餐"
+description: "Converted from rewrite/歪麦霸王餐.snippet"
+rules:
+  - domain_suffix:
+      match: "ad.gameley.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "zlsdk.1rtb.net"
+      policy: REJECT

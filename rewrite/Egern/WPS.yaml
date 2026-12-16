@@ -1,0 +1,11 @@
+name: "WPS"
+description: "Converted from rewrite/WPS.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/ios\\.wps\\.cn\\/ad-statistics-service"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/mobile-pic\\.cache\\.iciba\\.com\\/feeds_ad\\/"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "ios.wps.cn"
+    - "mobile-pic.cache.iciba.com"

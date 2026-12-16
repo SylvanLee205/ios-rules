@@ -1,0 +1,4 @@
+name = 哈富证券
+# Converted from rewrite/哈富证券.snippet by tools/convert_clients.py
+hostname = emisdatacenteraws.hafoo.com
+0, 0, ^https://emisdatacenteraws\.hafoo\.com/ad/api/v2/appMarket, 4, e30=

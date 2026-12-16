@@ -1,0 +1,112 @@
+name: "搜狐"
+description: "Converted from rewrite/搜狐.snippet"
+rules:
+  - domain_suffix:
+      match: "ad.sohu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ads.sohu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "aty.sohu.com"
+      policy: REJECT
+  - domain:
+      match: "hui.sohu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "adnet.sohu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "corp.sohu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "cpc.sohu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "go.sohu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "hui.sohu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "images.sohu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "suvset.sohu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "track.sohu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "doc.go.sohu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "i.go.sohu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "imp.go.sohu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "s.go.sohu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "t.go.sohu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "txt.go.sohu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "x1.go.sohu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "xls.go.sohu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ad.mail.sohu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "3rd.t.sohu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "888.tv.sohu.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.k\\.sohu\\.com\\/api\\/news\\/adsense"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/pic\\.k\\.sohu\\.com\\/img8\\/wb\\/tj\\/"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/s1\\.api\\.tv\\.itc\\.cn\\/v4\\/mobile\\/control\\/switch\\.json"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/(api|api-bk\\d+)\\.tv\\.sohu\\.com\\/agg\\/api\\/app\\/config\\/bootstrap"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/agn\\.aty\\.sohu\\.com\\/m?"
+    location: "http://reject-img/"
+  - match: "^https?:\\/\\/api\\.k\\.sohu\\.com\\/api\\/channel\\/ad\\/"
+    location: "http://reject-img/"
+  - match: "^https?:\\/\\/hui\\.sohu\\.com\\/predownload2\\/?"
+    location: "http://reject-img/"
+  - match: "^https?:\\/\\/m\\.aty\\.sohu\\.com\\/openload?"
+    location: "http://reject-img/"
+  - match: "^https?:\\/\\/mmg\\.aty\\.sohu\\.com\\/mqs?"
+    location: "http://reject-img/"
+  - match: "^https?:\\/\\/mmg\\.aty\\.sohu\\.com\\/pvlog?"
+    location: "http://reject-img/"
+  - match: "^https?:\\/\\/photocdn\\.sohu\\.com\\/tvmobilemvms"
+    location: "http://reject-img/"
+  - match: "^https?:\\/\\/pic\\.k\\.sohu\\.com\\/img\\d\\/wb\\/tj\\/"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/s\\.go\\.sohu\\.com\\/adgtr\\/\\?gbcode="
+    location: "http://reject-img/"
+mitm:
+  hostnames:
+    - "agn.aty.sohu.com"
+    - "api.k.sohu.com"
+    - "api.tv.sohu.com"
+    - "hui.sohu.com"
+    - "m.aty.sohu.com"
+    - "mmg.aty.sohu.com"
+    - "photocdn.sohu.com"
+    - "pic.k.sohu.com"
+    - "s.go.sohu.com"
+    - "s1.api.tv.itc.cn"
+    - "sohu.com"

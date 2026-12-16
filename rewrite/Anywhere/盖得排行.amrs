@@ -1,0 +1,4 @@
+name = 盖得排行
+# Converted from rewrite/盖得排行.snippet by tools/convert_clients.py
+hostname = zone.guiderank-app.com
+0, 0, ^https?://zone\.guiderank-app\.com/guiderank-web/app/ad/listLaunchADByCity\.do, 2

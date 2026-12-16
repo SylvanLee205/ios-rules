@@ -1,0 +1,5 @@
+name = 来疯
+# Converted from rewrite/来疯.snippet by tools/convert_clients.py
+hostname = api.jxedt.com, api.laifeng.com
+0, 0, ^https?://api\.laifeng\.com/v\d/start/ads, 2
+0, 0, ^https?://api\.jxedt\.com/ad/, 2

@@ -1,0 +1,6 @@
+name: "闪萌"
+description: "Converted from rewrite/闪萌.snippet"
+rules:
+  - domain_suffix:
+      match: "ad.weshineapp.com"
+      policy: REJECT

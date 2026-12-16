@@ -1,0 +1,8 @@
+name: "加油广东"
+description: "Converted from rewrite/加油广东.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/img\\.gdoil\\.cn\\/upload\\/ad\\/.*.(jpg|png)"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "img.gdoil.cn"

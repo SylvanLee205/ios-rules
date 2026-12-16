@@ -1,0 +1,4 @@
+name = 电E宝
+# Converted from rewrite/电E宝.snippet by tools/convert_clients.py
+hostname = app.95598pay.com
+0, 0, ^https?://app\.95598pay\.com/debapi/adsite/, 2

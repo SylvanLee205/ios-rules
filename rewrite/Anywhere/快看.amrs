@@ -1,0 +1,5 @@
+name = 快看
+# Converted from rewrite/快看.snippet by tools/convert_clients.py
+hostname = api.kkmh.com
+0, 0, ^https?://api\.kkmh\.com/v\d/ad/show, 2
+0, 0, ^https?://api\.kkmh\.com/v\d/advertisement/, 2

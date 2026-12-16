@@ -1,0 +1,4 @@
+name = 创客贴设计
+# Converted from rewrite/创客贴设计.snippet by tools/convert_clients.py
+hostname = gw.chuangkit.com
+0, 0, ^https://gw\.chuangkit\.com/team/app/common/ad/, 4, e30=

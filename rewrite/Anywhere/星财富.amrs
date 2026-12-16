@@ -1,0 +1,4 @@
+name = 星财富
+# Converted from rewrite/星财富.snippet by tools/convert_clients.py
+hostname = operationapi.fosunhanig.com
+0, 0, ^https?://operationapi\.fosunhanig\.com/ad/v\d/(PopupAdList|ScreenAdList|BannerList), 2

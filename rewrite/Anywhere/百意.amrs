@@ -1,0 +1,3 @@
+name = 百意
+# Converted from rewrite/百意.snippet by tools/convert_clients.py
+# DROPPED: 3 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere

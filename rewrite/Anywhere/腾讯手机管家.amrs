@@ -1,0 +1,4 @@
+name = 腾讯手机管家
+# Converted from rewrite/腾讯手机管家.snippet by tools/convert_clients.py
+hostname = otheve.beacon.qq.com
+0, 0, ^https?://otheve.beacon.qq.com/analytics/upload\?sid=.*, 2

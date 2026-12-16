@@ -1,0 +1,8 @@
+name: "极简汇率"
+description: "Converted from rewrite/极简汇率.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/explorer\\.tratao\\.com\\/api\\/client\\/v4\\/xtransfer\\/ad\\/"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "explorer.tratao.com"

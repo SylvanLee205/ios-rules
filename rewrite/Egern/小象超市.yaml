@@ -1,0 +1,13 @@
+name: "小象超市"
+description: "Converted from rewrite/小象超市.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/portal-portm\\.meituan\\.com\\/horn_ios\\/mergeRequest"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/mall\\.meituan\\.com\\/api\\/c\\/homepage\\/splash"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/mall\\.meituan\\.com\\/api\\/c\\/homepage\\/bubble\\/operate\\/info"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "mall.meituan.com"
+    - "portal-portm.meituan.com"

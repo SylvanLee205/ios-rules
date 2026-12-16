@@ -1,0 +1,11 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "adfile.wifi8.com",
+    "adnew.wifi8.com"
+   ]
+  }
+ ]
+}

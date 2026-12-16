@@ -1,0 +1,22 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "soul-ad.soulapp.cn",
+    "ad-r.soulapp.cn",
+    "ad-reward.soulapp.cn"
+   ],
+   "domain_suffix": [
+    "cdn.soulapp.cn"
+   ],
+   "ip_cidr": [
+    "47.56.131.76/32",
+    "47.97.215.55/32",
+    "47.99.42.29/32",
+    "120.27.235.201/32",
+    "121.196.197.147/32"
+   ]
+  }
+ ]
+}

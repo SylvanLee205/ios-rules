@@ -1,0 +1,12 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "acdn.adnxs.com",
+    "mediation.adnxs.com",
+    "sin3-ib.adnxs.com"
+   ]
+  }
+ ]
+}

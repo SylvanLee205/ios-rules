@@ -1,0 +1,4 @@
+name = 币安
+# Converted from rewrite/币安.snippet by tools/convert_clients.py
+hostname = binance.com, binance.info, binance.net, yingwangtech.com, yingwangtech.info, yingwangtech.net
+0, 0, ^https?://www\.(binance|yingwangtech)\.(com|info|net)/bapi/composite/v1/public/market/holiday-atmosphere, 4, e30=

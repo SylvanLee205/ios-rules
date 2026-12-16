@@ -1,0 +1,5 @@
+name = 酷我音乐
+# Converted from rewrite/酷我音乐.snippet by tools/convert_clients.py
+# DROPPED: 22 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = audiobookpay.kuwo.cn, mgxhtj.kuwo.cn, musicpay.kuwo.cn, nmobi.kuwo.cn, searchrecterm.kuwo.cn, vip1.kuwo.cn
+0, 0, ^https?://audiobookpay\.kuwo\.cn/a\.p\?op=get_advertright_endtime, 4, e30=

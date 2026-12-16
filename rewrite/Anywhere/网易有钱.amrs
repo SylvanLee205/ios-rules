@@ -1,0 +1,4 @@
+name = 网易有钱
+# Converted from rewrite/网易有钱.snippet by tools/convert_clients.py
+hostname = client.mail.163.com
+0, 0, ^https?://client\.mail\.163\.com/apptrack/confinfo/searchMultiAds, 2

@@ -1,0 +1,7 @@
+name = 飞猪
+# Converted from rewrite/飞猪.snippet by tools/convert_clients.py
+hostname = acs.m.taobao.com, gw.alicdn.com
+0, 0, ^https?://acs\.m\.taobao\.com/gw/mtop\.fliggy\.crm\.screen\.(allresource|predict), 4, e30=
+0, 0, ^https?://acs\.m\.taobao\.com/gw/mtop\.trip\.activity\.querytmsresources/1\.0\?type=originaljson, 3
+0, 0, ^https?://gw\.alicdn\.com/mt/, 2
+0, 0, ^https?://gw\.alicdn\.com/imgextra/\w{2}/[\w!]+-\d-tps-\d{3}-\d{4}\.(jpg|png)$, 2

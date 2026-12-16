@@ -1,0 +1,8 @@
+name: "广州农商银行"
+description: "Converted from rewrite/广州农商银行.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/mbank\\.grcbank\\.com\\/ydyh\\/resources\\/startpage\\/.*.(jpg|png)"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "mbank.grcbank.com"

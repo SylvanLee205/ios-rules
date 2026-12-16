@@ -1,0 +1,9 @@
+name = 豆瓣
+# Converted from rewrite/豆瓣.snippet by tools/convert_clients.py
+# DROPPED: 2 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = api.douban.com, erebor.douban.com, frodo.douban.com, imgd.doubanio.com
+0, 0, ^https?://api\.douban\.com/v\d/app_ads/, 4, e30=
+0, 0, ^https?://api\.douban\.com/b.*/common_ads\?.*, 4, e30=
+0, 0, ^https?://img\d\.doubanio\.com/view/dale-online/dale_ad/, 2
+0, 0, ^https?://frodo\.douban\.com/api/v2/movie/banner, 2
+0, 0, ^https?://erebor\.douban\.com/count/\?ad=, 2

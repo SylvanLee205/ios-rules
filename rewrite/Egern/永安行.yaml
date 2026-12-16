@@ -1,0 +1,8 @@
+name: "永安行"
+description: "Converted from rewrite/永安行.snippet"
+url_rewrites:
+  - match: "^https:\\/\\/api5\\.youonbike\\.com\\/ibike-rest-service\\/user\\/fun_IBF_GetAdvert"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "api5.youonbike.com"

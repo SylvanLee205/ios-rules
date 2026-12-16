@@ -1,0 +1,12 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "richmanapi.jxedt.com",
+    "richmanmain.jxedt.com",
+    "richmanrules.jxedt.com"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+name: "亲宝宝"
+description: "Converted from rewrite/亲宝宝.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.qbb6\\.com\\/ad\\/"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "api.qbb6.com"

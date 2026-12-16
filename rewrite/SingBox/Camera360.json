@@ -1,0 +1,12 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "dispatcher.360in.com",
+    "ad.360in.com",
+    "exp.360in.com"
+   ]
+  }
+ ]
+}

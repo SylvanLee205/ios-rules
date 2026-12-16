@@ -1,0 +1,36 @@
+name: "湖南卫视"
+description: "Converted from rewrite/湖南卫视.snippet"
+rules:
+  - domain_suffix:
+      match: "da.hunantv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "log.hunantv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "v2.hunantv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "click.hunantv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "mp4.res.hunantv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "res.hunantv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "x.da.hunantv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "x1.da.hunantv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "y.da.hunantv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "log.v2.hunantv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "v2.log.hunantv.com"
+      policy: REJECT

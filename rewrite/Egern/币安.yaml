@@ -1,0 +1,13 @@
+name: "币安"
+description: "Converted from rewrite/币安.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/www\\.(binance|yingwangtech)\\.(com|info|net)\\/bapi\\/composite\\/v1\\/public\\/market\\/holiday-atmosphere"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "binance.com"
+    - "binance.info"
+    - "binance.net"
+    - "yingwangtech.com"
+    - "yingwangtech.info"
+    - "yingwangtech.net"

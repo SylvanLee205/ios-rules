@@ -1,0 +1,10 @@
+name = NeteaseAds
+# Converted from rewrite/NeteaseAds.conf by tools/convert_clients.py
+# DROPPED: 23 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = interface*.music.163.com, interface.music.163.com, interfaced.music.163.com
+0, 0, ^https?://interface(\d)?\.music\.163\.com/e?api/content/activity/music/jar/template/list, 2
+0, 0, ^https?://interface(\d)?\.music\.163\.com/e?api/sp/flow/popup/query, 2
+0, 0, ^https?://interface(\d)?\.music\.163\.com/e?api/vipmall/couponcfg/get, 2
+0, 0, ^https?://interface(\d)?\.music\.163\.com/w?eapi/(resource-exposure/)?activity, 2
+0, 0, ^https?://interface(\d)?\.music\.163\.com/e?api/comment/feed/inserted/resources, 2
+0, 0, ^https?://interface(\d)?\.music\.163\.com/e?api/resource-exposure/config, 2

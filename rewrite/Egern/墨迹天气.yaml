@@ -1,0 +1,45 @@
+name: "墨迹天气"
+description: "Converted from rewrite/墨迹天气.snippet"
+rules:
+  - domain_keyword:
+      match: "me.api.moji.com"
+      policy: REJECT
+  - domain_keyword:
+      match: "android.bugly.qq.com"
+      policy: REJECT
+  - domain_keyword:
+      match: "av1.xdrig.com"
+      policy: REJECT
+  - domain_keyword:
+      match: "adash.man.aliyuncs.com"
+      policy: REJECT
+  - domain:
+      match: "ad.api.moji.com"
+      policy: REJECT
+  - domain:
+      match: "adlaunch.moji.com"
+      policy: REJECT
+  - domain:
+      match: "ads.mojicdn.com"
+      policy: REJECT
+  - domain:
+      match: "v1.log.moji.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "cdn.moji.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "fds.api.moji.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "app.moji001.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ugc.moji001.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "cdn.moji002.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "cdn2.moji002.com"
+      policy: REJECT

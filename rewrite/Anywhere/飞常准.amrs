@@ -1,0 +1,6 @@
+name = 飞常准
+# Converted from rewrite/飞常准.snippet by tools/convert_clients.py
+# DROPPED: 3 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = app.variflight.com
+0, 0, ^https?://app\.variflight\.com/ad/, 2
+0, 0, ^https?://app\.variflight\.com/v\d/advert/, 2

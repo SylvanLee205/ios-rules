@@ -1,0 +1,6 @@
+name = 搜狗输入法
+# Converted from rewrite/搜狗输入法.snippet by tools/convert_clients.py
+# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = android.sogou.com, h5api.sginput.qq.com, ios.sogou.com
+0, 0, ^https?://(ios|android)\.sogou\.com/[^/]+/sogou_input_[^/]+/[^/]+/index\.html, 2
+0, 0, ^https?://h5api\.sginput\.qq\.com/v1/gcenter/ios/homepage, 4, e30=

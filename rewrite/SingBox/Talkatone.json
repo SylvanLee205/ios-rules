@@ -1,0 +1,40 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "tappx.com",
+    "impression.link",
+    "jampp.com",
+    "adrta.com",
+    "googlesyndication-cn.com",
+    "doubleclick-cn.net",
+    "fonts.gstatic.cn",
+    "pomodoromedia.com",
+    "zemanta.com",
+    "mobilefuse.com",
+    "outbrainimg.com",
+    "trustarc.com",
+    "truste.com",
+    "adsrvr.org",
+    "outbrain.com",
+    "inhousedsp.com",
+    "i.sng.link",
+    "inner-active.mobi",
+    "richmob.cn",
+    "amazon-adsystem.com",
+    "ads.pubmatic.com",
+    "bidder.criteo.com",
+    "gum.criteo.com",
+    "smaato.net",
+    "spadsync.com",
+    "ads.inmobi.com",
+    "tpc.googlesyndication.com",
+    "googleadsserving.cn",
+    "googleads.g.doubleclick.net",
+    "4dvertible.com",
+    "smadex.com"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+name: "小特_-_首选特斯拉中文社区"
+description: "Converted from rewrite/小特_-_首选特斯拉中文社区.snippet"
+body_rewrites:
+  - response_regex:
+      match: "^https?:\\/\\/lcen\\.xiaote\\.net\\/api\\/graphql"
+      find: "screenSplashAd"
+      replace: "random-response"
+mitm:
+  hostnames:
+    - "lcen.xiaote.net"

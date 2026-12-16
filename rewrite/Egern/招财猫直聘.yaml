@@ -1,0 +1,8 @@
+name: "招财猫直聘"
+description: "Converted from rewrite/招财猫直聘.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/beehiveapi\\.58\\.com\\/adplace\\/zcm"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "beehiveapi.58.com"

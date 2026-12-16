@@ -1,0 +1,4 @@
+name = 中关村在线
+# Converted from rewrite/中关村在线.snippet by tools/convert_clients.py
+hostname = apicloud.zol.com.cn
+0, 0, ^https?://apicloud\.zol\.com\.cn/Article/WapLaunchLogo, 4, e30=

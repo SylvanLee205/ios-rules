@@ -1,0 +1,8 @@
+name: "盖得排行"
+description: "Converted from rewrite/盖得排行.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/zone\\.guiderank-app\\.com\\/guiderank-web\\/app\\/ad\\/listLaunchADByCity\\.do"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "zone.guiderank-app.com"

@@ -1,0 +1,9 @@
+name: "懂车帝"
+description: "Converted from rewrite/懂车帝.snippet"
+rules:
+  - domain_keyword:
+      match: "p3-pack.byteimg.com"
+      policy: REJECT
+  - domain_keyword:
+      match: "p6-pack.byteimg.com"
+      policy: REJECT

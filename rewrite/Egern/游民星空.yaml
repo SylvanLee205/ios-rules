@@ -1,0 +1,18 @@
+name: "游民星空"
+description: "Converted from rewrite/游民星空.snippet"
+# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
+rules:
+  - domain_suffix:
+      match: "ja.gamersky.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ja1.gamersky.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^http:\\/\\/.+\\.gamersky\\.com\\/.+\\/adSystem\\/ad\\/.+"
+    location: "http://reject-dict/"
+  - match: "https://.+\\.gamersky.com/v1/statisticAd"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "gamersky.com"

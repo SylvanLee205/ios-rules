@@ -1,0 +1,8 @@
+name: "追书神器"
+description: "Converted from rewrite/追书神器.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/adx-cn\\.anythinktech\\.com\\/bid"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "adx-cn.anythinktech.com"

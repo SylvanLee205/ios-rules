@@ -1,0 +1,3 @@
+name = 广告联盟
+# Converted from rewrite/广告联盟.snippet by tools/convert_clients.py
+# DROPPED: 390 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere

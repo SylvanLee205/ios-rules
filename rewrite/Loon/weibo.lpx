@@ -1,0 +1,74 @@
+#!name=weibo
+#!desc=Converted from rewrite/weibo.snippet by tools/convert_clients.py
+
+[Rule]
+DOMAIN-SUFFIX,fastimage.uve.weibo.com,REJECT
+DOMAIN-SUFFIX,adimg.vue.weibo.com,REJECT
+DOMAIN-SUFFIX,zymo.mps.weibo.com,REJECT
+DOMAIN-SUFFIX,weibomingzi.com,REJECT
+DOMAIN-SUFFIX,sdkapp.uve.weibo.com,REJECT
+DOMAIN-SUFFIX,promote.biz.weibo.cn,REJECT
+DOMAIN-SUFFIX,gw5.push.mcp.weibo.cn,REJECT
+DOMAIN-SUFFIX,gw6.push.mcp.weibo.cn,REJECT
+DOMAIN-SUFFIX,game.weibo.cn,REJECT
+DOMAIN-SUFFIX,adimg.uve.weibo.com,REJECT
+DOMAIN-SUFFIX,game.weibo.com,REJECT
+DOMAIN-SUFFIX,ads.viber.com,REJECT
+DOMAIN-SUFFIX,ads-d.viber.com,REJECT
+DOMAIN-SUFFIX,ads.aws.viber.com,REJECT
+DOMAIN-SUFFIX,alitui.weibo.com,REJECT
+DOMAIN-SUFFIX,dp.im.weibo.cn,REJECT
+DOMAIN-SUFFIX,biz.weibo.com.cn,REJECT
+DOMAIN-SUFFIX,biz.weibo.com,REJECT
+DOMAIN-SUFFIX,click.uve.weibo.com,REJECT
+DOMAIN-SUFFIX,wax.weibo.com,REJECT
+DOMAIN-SUFFIX,wbapp.uve.weibo.com,REJECT
+DOMAIN-SUFFIX,widget.weibo.com,REJECT
+DOMAIN-SUFFIX,dsp.edm.weibo.cn,REJECT
+DOMAIN-SUFFIX,alitui.weibo.com.cn,REJECT
+DOMAIN-SUFFIX,tui.weibo.com,REJECT
+DOMAIN-SUFFIX,wax.weibo.com.cn,REJECT
+DOMAIN-SUFFIX,ad.weibo.com,REJECT
+DOMAIN,bootpreload.uve.weibo.com,REJECT
+
+[Rewrite]
+^https?:\/\/weibointl\.api\.weibo\.cn\/portal\.php\?a=get_searching_info reject-dict
+^https?:\/\/weibointl\.api\.weibo\.cn\/portal\.php\?a=trends& jsonjq-response-body 'del(.data.banner)'
+^https:\/\/weibointl\.api\.weibo\.cn\/portal\.php\?a=treehole&auth= reject-dict
+^https:\/\/m?api\.weibo\.c(n|om)\/2\/!\/huati\/discovery_home_bottom_channels reject-dict
+^https:\/\/m?api\.weibo\.c(n|om)\/2\/!\/chaohua\/discovery\/home_bottom\/switch reject-dict
+^https:\/\/m?api\.weibo\.c(n|om)\/2\/!\/was\/finder\/searchbarchange\? reject-dict
+^https:\/\/m?api\.weibo\.c(n|om)\/2\/push\/info\? reject-dict
+^https?:\/\/m?api\.weibo\.c(n|om)\/\d/push/daily reject-dict
+^https?:\/\/m?api\.weibo\.c(n|om)\/2\/!\/huati\/discovery_home_bottom_getdotinfo reject
+^https?:\/\/bootrealtime\.uve\.weibo\.com\/v\d\/ad\/realtime reject-dict
+^https?:\/\/bootpreload\.uve\.weibo\.com\/v\d\/ad\/preload reject-dict
+^https?:\/\/sdkapp\.uve\.weibo\.com\/interface\/sdk\/(get-lbs-cell-info\.php|sdkconfig\.php) reject-dict
+
+[Script]
+http-request ^https?:\/\/api\.weibo\.cn\/\d\/(cardlist\?v_f=\d|ad\/weibointl\?) script-path=text/html, requires-body=true, tag=weibo_0
+http-request ^https?:\/\/weibointl\.api\.weibo\.cn\/portal\.php\?a=hot_search_users script-path=text/html, requires-body=true, tag=weibo_1
+http-request ^https?:\/\/weibointl\.api\.weibo\.cn\/portal\.php\?a=get_coopen_ads script-path=text/html, requires-body=true, tag=weibo_2
+http-response ^https?:\/\/weibointl\.api\.weibo\.cn\/portal\.php\?(ct=(feed&a=trends|user&a=get_searching_info)|a=(get_coopen_ads|user_center|search_topic|open_app&auth|icon_center)) script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_lite.js, requires-body=true, tag=weibo_5
+http-response ^https?:\/\/api\.weibo\.cn\/\d\/statuses\/.*timeline script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_lite.js, requires-body=true, tag=weibo_6
+http-response ^https?:\/\/sdkapp\.uve\.weibo\.com\/interface\/sdk\/sdkad\.php script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_lite.js, requires-body=true, tag=weibo_7
+http-request ^https?:\/\/m?api\.weibo\.c(n|om)\/2\/(push\/active|client\/addlog_batch|ad\/preload) script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/template/req_replace_body.js, requires-body=true, tag=weibo_13
+http-response ^https?:\/\/m?api\.weibo\.c(n|om)\/2\/search\/(finder|container_timeline|container_discover)\? script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_ads.js, requires-body=true, tag=weibo_16
+http-response ^https?:\/\/m?api\.weibo\.c(n|om)\/2\/(page|flowpage)\? script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_ads.js, requires-body=true, tag=weibo_17
+http-response ^https?:\/\/m?api\.weibo\.c(n|om)\/2\/searchall\? script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_ads.js, requires-body=true, tag=weibo_18
+http-response ^https?:\/\/m?api\.weibo\.c(n|om)\/2\/statuses\/container_timeline_topicpage\? script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_ads.js, requires-body=true, tag=weibo_19
+http-response ^https?:\/\/m?api\.weibo\.c(n|om)\/2\/statuses\/container_timeline_topic\? script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_ads.js, requires-body=true, tag=weibo_20
+http-response ^https?:\/\/m?api\.weibo\.c(n|om)\/2\/statuses\/extend\? script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_ads.js, requires-body=true, tag=weibo_21
+http-response ^https?:\/\/m?api\.weibo\.c(n|om)\/2\/statuses\/container_detail\? script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_ads.js, requires-body=true, tag=weibo_22
+http-response ^https?:\/\/m?api\.weibo\.c(n|om)\/2\/groups\/allgroups\/v2 script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_ads.js, requires-body=true, tag=weibo_23
+http-response ^https?:\/\/m?api\.weibo\.c(n|om)\/2\/comments\/mix_comments\? script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_ads.js, requires-body=true, tag=weibo_24
+http-response ^https?:\/\/m?api\.weibo\.c(n|om)\/2\/statuses\/(container_detail_comment|container_detail_mix)\? script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_ads.js, requires-body=true, tag=weibo_25
+http-response ^https?:\/\/m?api\.weibo\.c(n|om)\/2\/statuses\/container_detail_forward\? script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_ads.js, requires-body=true, tag=weibo_26
+http-response ^https?:\/\/m?api\.weibo\.c(n|om)/2/(cardlist|searchall|page|messageflow|statuses/(unread_)?friends(/|_)timeline|groups/timeline|statuses/(container_timeline|container_timeline_hot|unread_hot_timeline|extend|video_mixtimeline|repost_timeline)|profile/(me|container_timeline)|video/(community_tab|remind_info|tiny_stream_video_list)|checkin/show|(\!/)?live/media_homelist|comments/build_comments|container/get_item) script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_main.js, requires-body=true, tag=weibo_27
+http-response ^https?:\/\/(sdk|wb)app\.uve\.weibo\.com(/interface/sdk/sdkad.php|/wbapplua/wbpullad.lua) script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo_launch.js, requires-body=true, tag=weibo_31
+http-response ^https?:\/\/api\.weibo\.c(n|om)\/2\/!\/client\/light_skin script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo_main.js, requires-body=true, tag=weibo_32
+http-response ^https?:\/\/new\.vip\.weibo\.c(n|om)\/littleskin\/preview script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo_main.js, requires-body=true, tag=weibo_33
+http-response ^https?:\/\/new\.vip\.weibo\.c(n|om)/aj/appicon/list script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_vip.js, requires-body=true, tag=weibo_34
+
+[Mitm]
+hostname = api.weibo.c,api.weibo.cn,api.weibo.com,bootpreload.uve.weibo.com,bootrealtime.uve.weibo.com,new.vip.weibo.c,new.vip.weibo.cn,new.vip.weibo.com,sdkapp.uve.weibo.com,wbapp.uve.weibo.com,weibo.cn,weibo.com,weibointl.api.weibo.cn

@@ -1,0 +1,5 @@
+name = 东方航空
+# Converted from rewrite/东方航空.snippet by tools/convert_clients.py
+hostname = app.ceair.com
+0, 0, ^https?://app\.ceair\.com/customize/security/update, 2
+0, 0, ^https?://app\.ceair\.com/customize/main/adScreen, 4, e30=

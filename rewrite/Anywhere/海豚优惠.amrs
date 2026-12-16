@@ -1,0 +1,4 @@
+name = 海豚优惠
+# Converted from rewrite/海豚优惠.snippet by tools/convert_clients.py
+hostname = townmalls.cn
+0, 0, ^https?://.*\.townmalls\.cn:1890/mossapi/mossp\.BannerManager/activityList.*, 2

@@ -1,0 +1,4 @@
+name = 吉林银行
+# Converted from rewrite/吉林银行.snippet by tools/convert_clients.py
+hostname = cdn.jlbank.com.cn
+0, 0, ^https?://cdn\.jlbank\.com\.cn/jlstaticresource/APPSTART, 2

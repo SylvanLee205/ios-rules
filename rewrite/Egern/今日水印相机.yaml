@@ -1,0 +1,8 @@
+name: "今日水印相机"
+description: "Converted from rewrite/今日水印相机.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.sogaha\\.cn\\/ssp\\/ad\\/get\\?ip"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "api.sogaha.cn"

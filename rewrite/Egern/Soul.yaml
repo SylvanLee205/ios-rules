@@ -1,0 +1,55 @@
+name: "Soul"
+description: "Converted from rewrite/Soul.snippet"
+# DROPPED: 13 rule(s); Egern script API is incompatible with QX $done scripts
+rules:
+  - domain:
+      match: "soul-ad.soulapp.cn"
+      policy: REJECT
+  - domain:
+      match: "ad-r.soulapp.cn"
+      policy: REJECT
+  - domain:
+      match: "ad-reward.soulapp.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "cdn.soulapp.cn"
+      policy: REJECT
+  - ip_cidr:
+      match: "47.56.131.76/32"
+      policy: REJECT
+  - ip_cidr:
+      match: "47.97.215.55/32"
+      policy: REJECT
+  - ip_cidr:
+      match: "47.99.42.29/32"
+      policy: REJECT
+  - ip_cidr:
+      match: "120.27.235.201/32"
+      policy: REJECT
+  - ip_cidr:
+      match: "121.196.197.147/32"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/ssp\\.soulapp\\.cn\\/api\\/q"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/ssp\\.soulapp\\.cn\\/api\\/ad\\/config"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/chat-live\\.soulapp\\.cn\\/live\\/planet\\/recListV2"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/api-chat\\.soulapp\\.cn\\/chat\\/entrance\\/first"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/api-global\\.soulapp\\.me\\/app\\/open\\/get"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "47.110.187.87"
+    - "api-a.soulapp.cn"
+    - "api-account.soulapp.cn"
+    - "api-chat.soulapp.cn"
+    - "api-global.soulapp.me"
+    - "api-user.soulapp.cn"
+    - "chat-live.soulapp.cn"
+    - "data-collector.soulapp.cn"
+    - "gateway-mobile-gray.soulapp.cn"
+    - "post.soulapp.cn"
+    - "ssp.soulapp.cn"

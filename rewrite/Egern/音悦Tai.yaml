@@ -1,0 +1,18 @@
+name: "音悦Tai"
+description: "Converted from rewrite/音悦Tai.snippet"
+rules:
+  - domain_suffix:
+      match: "shop.yinyuetai.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "statisticsv2.yinyuetai.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "shop.admin.yinyuetai.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "t.collect.yinyuetai.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "client.stats.yinyuetai.com"
+      policy: REJECT

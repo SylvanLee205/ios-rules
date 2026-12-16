@@ -35,10 +35,25 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 # Quantumult X first (primary client), rest alphabetical.
-PLATFORMS = ["QuantumultX", "AdGuard", "Anywhere", "Clash", "Egern",
-             "Loon", "Mihomo", "Shadowrocket", "SingBox", "Stash",
+# Site entries: Clash+Mihomo merged into one entry (variants kept).
+PLATFORMS = ["QuantumultX", "AdGuard", "Anywhere", "Mihomo",
+             "Egern", "Loon", "Shadowrocket", "SingBox", "Stash",
              "Surfboard", "Surge"]
-PLATFORM_LABELS = {"QuantumultX": "Quantumult X"}
+DISK_PLATFORMS = ["QuantumultX", "AdGuard", "Anywhere", "Clash",
+                  "Egern", "Loon", "Mihomo", "Shadowrocket",
+                  "SingBox", "Stash", "Surfboard", "Surge"]
+PLATFORM_LABELS = {"QuantumultX": "Quantumult X",
+                   "Mihomo": "Mihomo"}
+FILTER_EXT = {"AdGuard": ".txt", "Anywhere": ".arrs",
+              "Mihomo": ".yaml", "Egern": ".yaml",
+              "Loon": ".list", "Shadowrocket": ".list",
+              "SingBox": ".json", "Stash": ".yaml",
+              "Surfboard": ".list", "Surge": ".list"}
+REWRITE_EXT = {"AdGuard": ".txt", "Anywhere": ".amrs",
+               "Mihomo": ".yaml", "Egern": ".yaml",
+               "Loon": ".lpx", "Shadowrocket": ".srmodule",
+               "SingBox": ".json", "Stash": ".stoverride",
+               "Surfboard": ".list", "Surge": ".sgmodule"}
 RAW_BASE = "https://raw.githubusercontent.com/mingforge/ios-rules/main"
 CDN_BASE = "https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main"
 
@@ -159,7 +174,7 @@ def rule_types(path: Path) -> list:
 def zh_name(root: Path, name: str) -> str:
     if name in ZH_NAMES:
         return ZH_NAMES[name]
-    for platform in PLATFORMS:
+    for platform in DISK_PLATFORMS:
         readme = root / "rule" / platform / name / "README.md"
         if readme.is_file():
             try:
@@ -220,9 +235,11 @@ def scan_rules(root: Path) -> list:
         entry = by_name.setdefault(name, {"name": name, "extra": extra,
                                           "files": {}})
         entry["extra"] = entry["extra"] and extra
-        entry["files"].setdefault(platform, []).extend(files)
+        entry_platform = "Mihomo" if platform in (
+            "Clash", "Mihomo") else platform
+        entry["files"].setdefault(entry_platform, []).extend(files)
 
-    for platform in PLATFORMS:
+    for platform in DISK_PLATFORMS:
         plat_dir = rule_dir / platform
         if plat_dir.is_dir():
             for f in sorted(plat_dir.iterdir()):
@@ -374,6 +391,7 @@ def scan_flat(root: Path, sub: str, suffixes: tuple,
                     "name": f.stem,
                     "path": f.relative_to(root).as_posix(),
                     "rules": count_rules(f),
+                    "files": flat_platform_files(root, sub, f),
                 }
                 if desc:
                     entry["desc"] = rewrite_desc(f)
@@ -382,6 +400,42 @@ def scan_flat(root: Path, sub: str, suffixes: tuple,
                 out.append(entry)
     out.sort(key=lambda s: s["name"].lower())
     return out
+
+
+def flat_platform_files(root: Path, sub: str, src: Path) -> dict:
+    """Per-client files for a rewrite/filter entry. QX is the
+    canonical flat file; other clients live in <sub>/<Entry>/.
+    filter/adblock maps to the existing rule/<Platform>/AdBlock.*
+    instead of a duplicated generated copy."""
+    try:
+        dropped_map = json.loads(
+            (root / "tools" / "client-convert-stats.json")
+            .read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        dropped_map = {}
+    ext_map = REWRITE_EXT if sub == "rewrite" else FILTER_EXT
+    files = {"QuantumultX": {
+        "path": src.relative_to(root).as_posix(),
+        "rules": count_rules(src), "dropped": 0}}
+    for entry, ext in ext_map.items():
+        if sub == "filter" and src.stem == "adblock":
+            disk = {"Mihomo": "Mihomo"}.get(entry, entry)
+            cand = [root / "rule" / disk / f"AdBlock{e}"
+                    for e in (".list", ".yaml", ".json", ".txt",
+                              ".arrs")]
+            cand = [c for c in cand if c.is_file()]
+            if cand:
+                files[entry] = {
+                    "path": cand[0].relative_to(root).as_posix(),
+                    "rules": count_rules(cand[0]), "dropped": 0}
+            continue
+        dest = root / sub / entry / (src.stem + ext)
+        if dest.is_file():
+            rel = dest.relative_to(root).as_posix()
+            files[entry] = {"path": rel,
+                            "rules": count_rules(dest),
+                            "dropped": dropped_map.get(rel, 0)}
+    return files
 
 
 _AD_DESC = ("广告", "净化", "开屏", "弹窗", "信息流", "拦截",
@@ -719,26 +773,45 @@ function cardHTML(item){
   const extra=(item.files[platform]||[]).filter(x=>x!==f);
   for(const x of extra){
    const base=x.path.split("/").pop();
-   const label=base.startsWith(item.name+"_")
+   let label=base.startsWith(item.name+"_")
     ?base.slice(item.name.length+1):base.split(".").pop();
+   if(platform==="Mihomo")
+    label=(x.path.includes("/Mihomo/")?"Mihomo·":"Clash·")+label;
    info+='<button class="chip" data-path="'+esc(x.path)+'">'+
     esc(label)+'</button>';}
   if(item.extra)info+='<span class="tag">Extra</span>';
  }else{
-  path=item.path;
-  info='<span class="tag">共 '+item.rules.toLocaleString()+' 条</span><span class="tag">'+
-   esc(item.path.split(".").pop())+'</span>'+
-   (item.mitm?'<span class="tag mitm">MITM · 需开重写</span>':"");
+  const f=item.files[platform]||{path:item.path,rules:item.rules,dropped:0};
+  path=f.path;
+  info='<span class="tag">'+esc(platformLabel())+'</span>'+
+   '<span class="tag">共 '+f.rules.toLocaleString()+' 条</span>'+
+   '<span class="tag">'+esc(f.path.split(".").pop())+'</span>'+
+   (item.mitm&&["QuantumultX","Surge","Loon","Shadowrocket","Stash","Egern","Anywhere"].includes(platform)
+     ?'<span class="tag mitm">MITM · 需开重写</span>':"")+
+   (f.dropped?'<span class="tag">部分转换 · '+f.dropped+' 条不可表达</span>':"")+
+   (!f.rules?'<span class="tag">该客户端无可转换规则</span>':"");
  }
  const desc='<span class="desc" title="'+esc(item.desc||"")+'">'+
   esc(item.desc||"")+'</span>';
  const zh=item.zh?'<span class="zh">'+esc(item.zh)+'</span>':"";
  const types=(item.types&&item.types.length)?
-  '<span class="types">'+item.types.map(t=>'<span class="tt">'+esc(t)+'</span>').join("")+'</span>':"";
+  '<span class="types">'+item.types.map(t=>'<span class="tt">'+esc(typeLabel(t))+'</span>').join("")+'</span>':"";
  return '<article class="card" tabindex="0" role="button" data-path="'+esc(path)+'" title="'+esc(item.name)+'">'+
   '<span class="row">'+iconHTML(item)+'<span class="name">'+esc(item.name)+
   '</span><span class="copy">'+COPY+'</span></span>'+zh+desc+types+
   '<span class="info">'+info+'</span></article>';}
+function typeLabel(t){
+ if(platform==="QuantumultX")return t;
+ const m={"HOST":"DOMAIN","HOST-SUFFIX":"DOMAIN-SUFFIX",
+  "HOST-KEYWORD":"DOMAIN-KEYWORD","IP6-CIDR":"IP-CIDR6"};
+ if(platform==="SingBox")return {"HOST":"domain","HOST-SUFFIX":"domain_suffix",
+  "HOST-KEYWORD":"domain_keyword","IP-CIDR":"ip_cidr","IP6-CIDR":"ip_cidr"}[t]||t;
+ if(platform==="Egern")return {"HOST":"domain_set","HOST-SUFFIX":"domain_suffix_set",
+  "HOST-KEYWORD":"domain_keyword_set","IP-CIDR":"ip_cidr_set","IP6-CIDR":"ip_cidr_set"}[t]||t;
+ if(platform==="Anywhere")return {"HOST":"suffix","HOST-SUFFIX":"suffix",
+  "HOST-KEYWORD":"keyword","IP-CIDR":"IPv4 CIDR","IP6-CIDR":"IPv6 CIDR"}[t]||t;
+ if(platform==="AdGuard")return "||domain^";
+ return m[t]||t;}
 function platformLabel(){
  const p=DATA.platforms.find(p=>p.id===platform);return p?p.label:platform;}
 function currentItems(){
@@ -763,8 +836,7 @@ function render(reset){
   (shown?"":'<div class="empty">没有匹配的规则</div>'));
  shown+=next.length;
  $("meta").textContent=results.length.toLocaleString()+" 个"+
-  (tab==="rule"?"服务（"+platformLabel()+"）":
-   tab==="rewrite"?"片段":"文件");}
+  (tab==="rule"?"服务":"文件")+"（"+platformLabel()+"）";}
 function renderTabs(){
  // Sidebar shows totals; the meta line shows the platform-filtered
  // count with its platform name (1733 total vs 1730 on QX).
@@ -866,7 +938,7 @@ function decode(d){
  d.rewrite=d.rewrite||[];d.filter=d.filter||[];
  if(!Array.isArray(d.platforms)||!d.platforms.length)
   d.platforms=[{id:"QuantumultX",label:"Quantumult X"}];
- if(d.v!==2)throw new Error("索引格式旧");
+ if(d.v!==3)throw new Error("索引格式旧");
  const bucket=n=>/[a-z]/i.test(n[0])?n[0].toUpperCase():"0-9";
  d.rule=d.rule.map(([name,extra,icon,per,zh,types])=>{
   const files={};
@@ -879,9 +951,27 @@ function decode(d){
     path:suf[0]==="!"?suf.slice(1):base+suf,rules}));});
   const o={name,extra:!!extra,files};if(icon)o.icon=icon;
   if(zh&&zh!==name)o.zh=zh;if(types&&types.length)o.types=types;return o;});
+ const FEXT={AdGuard:"txt",Anywhere:"arrs",Mihomo:"yaml",Egern:"yaml",
+  Loon:"list",Shadowrocket:"list",SingBox:"json",Stash:"yaml",
+  Surfboard:"list",Surge:"list"};
+ const REXT={AdGuard:"txt",Anywhere:"amrs",Mihomo:"yaml",Egern:"yaml",
+  Loon:"lpx",Shadowrocket:"srmodule",SingBox:"json",Stash:"stoverride",
+  Surfboard:"list",Surge:"sgmodule"};
  for(const k of["rewrite","filter"])
-  d[k]=d[k].map(([name,ext,rules,desc,icon,mitm,zh,types])=>{
-   const o={name,path:(mitm?"rewrite/":k+"/")+name+"."+ext,rules};
+  d[k]=d[k].map(([name,ext,rules,desc,icon,mitm,zh,types,per])=>{
+   const src=mitm?"rewrite":k;
+   const o={name,path:src+"/"+name+"."+ext,rules,files:{}};
+   (per||[]).forEach((v,i)=>{
+    if(!v)return;const pid=d.platforms[i].id;
+    let path;
+    if(pid==="QuantumultX")path=o.path;
+    else if(k==="filter"&&name==="adblock"&&!mitm){
+     const disk=pid==="Mihomo"?"Mihomo":pid;
+     const e={AdGuard:"txt",Anywhere:"arrs",Mihomo:"yaml",
+      Egern:"yaml",SingBox:"json",Stash:"yaml"}[pid]||"list";
+     path="rule/"+disk+"/AdBlock."+e;}
+    else path=src+"/"+pid+"/"+name+"."+(src==="rewrite"?REXT:FEXT)[pid];
+    o.files[pid]={path,rules:v[0],dropped:v[1]};});
    if(desc)o.desc=desc;if(icon)o.icon=icon;if(mitm)o.mitm=1;
    if(zh&&zh!==name)o.zh=zh;if(types&&types.length)o.types=types;return o;});
  // Counts always derived from the arrays themselves, so the sidebar
@@ -916,6 +1006,7 @@ setTimeout(function(){if(!DATA&&$("meta").textContent.indexOf("加载中")===0)
  $("meta").innerHTML="加载超时。<button onclick='location.reload(true)'>重新加载</button>";},4000);
 function boot(){
   DATA=decode(__INDEX_JSON__);
+  if(platform==="Clash")platform="Mihomo";
   if(!DATA.platforms.some(p=>p.id===platform))platform="QuantumultX";
   renderTabs();renderPlatforms();renderLine();render(true);
   refresh();}
@@ -971,13 +1062,18 @@ def _compact(index: dict) -> dict:
             ext = it["path"].rsplit(".", 1)[-1]
             src = "rewrite" if it.get("mitm") else sub
             assert it["path"] == f"{src}/{it['name']}.{ext}", it
+            per = []
+            for entry in PLATFORMS:
+                f = it.get("files", {}).get(entry)
+                per.append([f["rules"], f.get("dropped", 0)]
+                           if f else None)
             out.append([it["name"], ext, it["rules"],
                         it.get("desc", ""), it.get("icon", ""),
                         1 if it.get("mitm") else 0,
-                        it.get("zh", ""), it.get("types", [])])
+                        it.get("zh", ""), it.get("types", []), per])
         return out
 
-    return {"v": 2, "updated": index.get("updated", 0),
+    return {"v": 3, "updated": index.get("updated", 0),
             "repo": index["repo"],
             "raw_base": index["raw_base"], "cdn_base": index["cdn_base"],
             "platforms": index["platforms"], "counts": index["counts"],
@@ -1002,7 +1098,7 @@ def build_site(root: Path, icons_cap: int = 120) -> dict:
     _famous = [n for n in ICON_ALIASES
                if n in set(_main + _flat + _extra)]
     names = list(dict.fromkeys(
-        PLATFORMS + _famous + _main + _flat + _extra))
+        DISK_PLATFORMS + _famous + _main + _flat + _extra))
     icons = resolve_icons(root, names, icons_cap)
     icons.update(ICON_OVERRIDES)
     for entry in rule:
@@ -1021,7 +1117,7 @@ def build_site(root: Path, icons_cap: int = 120) -> dict:
         "platforms": [{
             "id": p,
             "label": PLATFORM_LABELS.get(p, p),
-            "icon": icons.get(p, ""),
+            "icon": icons.get("Mihomo" if p == "Mihomo" else p, ""),
         } for p in PLATFORMS],
         "counts": {"rule": len(rule), "rewrite": len(rewrite),
                    "filter": len(filter_)},

@@ -1,0 +1,5 @@
+name = 腾讯体育
+# Converted from rewrite/腾讯体育.snippet by tools/convert_clients.py
+hostname = news.ssp.qq.com, sports3.gtimg.com
+0, 0, ^https?://news\.ssp\.qq\.com/app, 2
+0, 0, ^https?://sports3\.gtimg\.com/community/20cf93884470434eaf38b2e77ab7796a\.png, 2

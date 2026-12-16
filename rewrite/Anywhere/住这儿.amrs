@@ -1,0 +1,4 @@
+name = 住这儿
+# Converted from rewrite/住这儿.snippet by tools/convert_clients.py
+hostname = z.onewo.com
+0, 0, ^https?://z\.onewo\.com/passer/api/ads/v1/8/list, 2

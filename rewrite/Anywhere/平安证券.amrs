@@ -1,0 +1,4 @@
+name = 平安证券
+# Converted from rewrite/平安证券.snippet by tools/convert_clients.py
+hostname = pacdn.m.stock.pingan.com
+0, 0, ^https?://pacdn\.m\.stock\.pingan\.com/images/, 4, e30=

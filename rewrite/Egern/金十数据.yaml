@@ -1,0 +1,8 @@
+name: "金十数据"
+description: "Converted from rewrite/金十数据.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/jad-api\\.jin10\\.com\\/ad"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "jad-api.jin10.com"

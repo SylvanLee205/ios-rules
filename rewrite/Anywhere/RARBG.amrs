@@ -1,0 +1,5 @@
+name = RARBG
+# Converted from rewrite/RARBG.snippet by tools/convert_clients.py
+hostname = dyncdn.me
+0, 0, "^https?://dyncdn\.me/static/\d{0,2}/js/expla\d{0,4}\.js$", 2
+1, 4, "^https?://dyncdn\.me/static/\d{0,2}/js/showads\.js$", true, false

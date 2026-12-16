@@ -1,0 +1,38 @@
+#!name=NeteaseAds
+#!desc=Converted from rewrite/NeteaseAds.conf by tools/convert_clients.py
+
+[Rewrite]
+^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/content\/activity\/music\/jar\/template\/list reject-200
+^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/sp\/flow\/popup\/query reject-200
+^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/vipmall\/couponcfg\/get reject-200
+^https?:\/\/interface(\d)?\.music\.163\.com\/w?eapi\/(resource-exposure\/)?activity reject-200
+^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/comment\/feed\/inserted\/resources reject-200
+^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/resource-exposure\/config reject-200
+
+[Script]
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/link\/home\/framework\/tab script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_0
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/link\/page\/discovery\/resource\/show script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_1
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/link\/page\/rcmd\/resource\/show script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_2
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/ios\/upgrade\/get script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_3
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/search\/default\/keyword\/list script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_4
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/search\/rcmd\/keyword\/get script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_5
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/search\/chart\/list script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_6
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/search\/chart\/detail script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_7
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/search\/suggest\/keyword\/get script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_8
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/search\/specialkeyword\/get script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_9
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/ad\/loading\/get script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_10
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/ad\/loading\/current script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_11
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/ad\/get script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_12
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/link\/position\/show\/resource script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_13
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/link\/scene\/show\/resource script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_14
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/vip\/cashier\/tspopup\/get script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_16
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/vipnewcenter\/app\/resource\/newaccountpage script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_18
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/side-bar\/mini-program\/music-service\/account script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_19
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/delivery\/deliver script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_20
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/delivery\/batch-deliver script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_21
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/yunbei\/account\/entrance\/get script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_23
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/creator\/musician\/reminder\/message\/get script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_24
+http-response ^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/batch script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/netease.adblock.js, requires-body=true, tag=NeteaseAds_25
+
+[Mitm]
+hostname = interface*.music.163.com,interface.music.163.com,interfaced.music.163.com

@@ -1,0 +1,14 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "ads-img-qc.xhscdn.com",
+    "ads-img-al.xhscdn.com",
+    "ads-video-al.xhscdn.com",
+    "ads-video-qc.xhscdn.com",
+    "t-ads.xiaohongshu.com"
+   ]
+  }
+ ]
+}

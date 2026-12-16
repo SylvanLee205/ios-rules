@@ -1,0 +1,8 @@
+name: "财联社"
+description: "Converted from rewrite/财联社.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/api3\\.cls\\.cn\\/v1\\/boot\\/ad"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "api3.cls.cn"

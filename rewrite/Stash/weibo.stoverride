@@ -1,0 +1,222 @@
+name: "weibo"
+desc: "Converted from rewrite/weibo.snippet"
+# DROPPED: 1 rule(s) Stash cannot express
+rules:
+  - "DOMAIN-SUFFIX,fastimage.uve.weibo.com,REJECT"
+  - "DOMAIN-SUFFIX,adimg.vue.weibo.com,REJECT"
+  - "DOMAIN-SUFFIX,zymo.mps.weibo.com,REJECT"
+  - "DOMAIN-SUFFIX,weibomingzi.com,REJECT"
+  - "DOMAIN-SUFFIX,sdkapp.uve.weibo.com,REJECT"
+  - "DOMAIN-SUFFIX,promote.biz.weibo.cn,REJECT"
+  - "DOMAIN-SUFFIX,gw5.push.mcp.weibo.cn,REJECT"
+  - "DOMAIN-SUFFIX,gw6.push.mcp.weibo.cn,REJECT"
+  - "DOMAIN-SUFFIX,game.weibo.cn,REJECT"
+  - "DOMAIN-SUFFIX,adimg.uve.weibo.com,REJECT"
+  - "DOMAIN-SUFFIX,game.weibo.com,REJECT"
+  - "DOMAIN-SUFFIX,ads.viber.com,REJECT"
+  - "DOMAIN-SUFFIX,ads-d.viber.com,REJECT"
+  - "DOMAIN-SUFFIX,ads.aws.viber.com,REJECT"
+  - "DOMAIN-SUFFIX,alitui.weibo.com,REJECT"
+  - "DOMAIN-SUFFIX,dp.im.weibo.cn,REJECT"
+  - "DOMAIN-SUFFIX,biz.weibo.com.cn,REJECT"
+  - "DOMAIN-SUFFIX,biz.weibo.com,REJECT"
+  - "DOMAIN-SUFFIX,click.uve.weibo.com,REJECT"
+  - "DOMAIN-SUFFIX,wax.weibo.com,REJECT"
+  - "DOMAIN-SUFFIX,wbapp.uve.weibo.com,REJECT"
+  - "DOMAIN-SUFFIX,widget.weibo.com,REJECT"
+  - "DOMAIN-SUFFIX,dsp.edm.weibo.cn,REJECT"
+  - "DOMAIN-SUFFIX,alitui.weibo.com.cn,REJECT"
+  - "DOMAIN-SUFFIX,tui.weibo.com,REJECT"
+  - "DOMAIN-SUFFIX,wax.weibo.com.cn,REJECT"
+  - "DOMAIN-SUFFIX,ad.weibo.com,REJECT"
+  - "DOMAIN,bootpreload.uve.weibo.com,REJECT"
+http:
+  mitm:
+    - "api.weibo.c"
+    - "api.weibo.cn"
+    - "api.weibo.com"
+    - "bootpreload.uve.weibo.com"
+    - "bootrealtime.uve.weibo.com"
+    - "new.vip.weibo.c"
+    - "new.vip.weibo.cn"
+    - "new.vip.weibo.com"
+    - "sdkapp.uve.weibo.com"
+    - "wbapp.uve.weibo.com"
+    - "weibo.cn"
+    - "weibo.com"
+    - "weibointl.api.weibo.cn"
+  url-rewrite:
+    - "^https?:\\/\\/weibointl\\.api\\.weibo\\.cn\\/portal\\.php\\?a=get_searching_info - reject-dict"
+    - "^https:\\/\\/weibointl\\.api\\.weibo\\.cn\\/portal\\.php\\?a=treehole&auth= - reject-dict"
+    - "^https:\\/\\/m?api\\.weibo\\.c(n|om)\\/2\\/!\\/huati\\/discovery_home_bottom_channels - reject-dict"
+    - "^https:\\/\\/m?api\\.weibo\\.c(n|om)\\/2\\/!\\/chaohua\\/discovery\\/home_bottom\\/switch - reject-dict"
+    - "^https:\\/\\/m?api\\.weibo\\.c(n|om)\\/2\\/!\\/was\\/finder\\/searchbarchange\\? - reject-dict"
+    - "^https:\\/\\/m?api\\.weibo\\.c(n|om)\\/2\\/push\\/info\\? - reject-dict"
+    - "^https?:\\/\\/m?api\\.weibo\\.c(n|om)\\/\\d/push/daily - reject-dict"
+    - "^https?:\\/\\/m?api\\.weibo\\.c(n|om)\\/2\\/!\\/huati\\/discovery_home_bottom_getdotinfo - reject"
+    - "^https?:\\/\\/bootrealtime\\.uve\\.weibo\\.com\\/v\\d\\/ad\\/realtime - reject-dict"
+    - "^https?:\\/\\/bootpreload\\.uve\\.weibo\\.com\\/v\\d\\/ad\\/preload - reject-dict"
+    - "^https?:\\/\\/sdkapp\\.uve\\.weibo\\.com\\/interface\\/sdk\\/(get-lbs-cell-info\\.php|sdkconfig\\.php) - reject-dict"
+  script:
+    - name: "weibo_0"
+      match: "^https?:\\/\\/api\\.weibo\\.cn\\/\\d\\/(cardlist\\?v_f=\\d|ad\\/weibointl\\?)"
+      type: request
+      require-body: true
+    - name: "weibo_1"
+      match: "^https?:\\/\\/weibointl\\.api\\.weibo\\.cn\\/portal\\.php\\?a=hot_search_users"
+      type: request
+      require-body: true
+    - name: "weibo_2"
+      match: "^https?:\\/\\/weibointl\\.api\\.weibo\\.cn\\/portal\\.php\\?a=get_coopen_ads"
+      type: request
+      require-body: true
+    - name: "weibo_5"
+      match: "^https?:\\/\\/weibointl\\.api\\.weibo\\.cn\\/portal\\.php\\?(ct=(feed&a=trends|user&a=get_searching_info)|a=(get_coopen_ads|user_center|search_topic|open_app&auth|icon_center))"
+      type: response
+      require-body: true
+    - name: "weibo_6"
+      match: "^https?:\\/\\/api\\.weibo\\.cn\\/\\d\\/statuses\\/.*timeline"
+      type: response
+      require-body: true
+    - name: "weibo_7"
+      match: "^https?:\\/\\/sdkapp\\.uve\\.weibo\\.com\\/interface\\/sdk\\/sdkad\\.php"
+      type: response
+      require-body: true
+    - name: "weibo_13"
+      match: "^https?:\\/\\/m?api\\.weibo\\.c(n|om)\\/2\\/(push\\/active|client\\/addlog_batch|ad\\/preload)"
+      type: request
+      require-body: true
+    - name: "weibo_16"
+      match: "^https?:\\/\\/m?api\\.weibo\\.c(n|om)\\/2\\/search\\/(finder|container_timeline|container_discover)\\?"
+      type: response
+      require-body: true
+    - name: "weibo_17"
+      match: "^https?:\\/\\/m?api\\.weibo\\.c(n|om)\\/2\\/(page|flowpage)\\?"
+      type: response
+      require-body: true
+    - name: "weibo_18"
+      match: "^https?:\\/\\/m?api\\.weibo\\.c(n|om)\\/2\\/searchall\\?"
+      type: response
+      require-body: true
+    - name: "weibo_19"
+      match: "^https?:\\/\\/m?api\\.weibo\\.c(n|om)\\/2\\/statuses\\/container_timeline_topicpage\\?"
+      type: response
+      require-body: true
+    - name: "weibo_20"
+      match: "^https?:\\/\\/m?api\\.weibo\\.c(n|om)\\/2\\/statuses\\/container_timeline_topic\\?"
+      type: response
+      require-body: true
+    - name: "weibo_21"
+      match: "^https?:\\/\\/m?api\\.weibo\\.c(n|om)\\/2\\/statuses\\/extend\\?"
+      type: response
+      require-body: true
+    - name: "weibo_22"
+      match: "^https?:\\/\\/m?api\\.weibo\\.c(n|om)\\/2\\/statuses\\/container_detail\\?"
+      type: response
+      require-body: true
+    - name: "weibo_23"
+      match: "^https?:\\/\\/m?api\\.weibo\\.c(n|om)\\/2\\/groups\\/allgroups\\/v2"
+      type: response
+      require-body: true
+    - name: "weibo_24"
+      match: "^https?:\\/\\/m?api\\.weibo\\.c(n|om)\\/2\\/comments\\/mix_comments\\?"
+      type: response
+      require-body: true
+    - name: "weibo_25"
+      match: "^https?:\\/\\/m?api\\.weibo\\.c(n|om)\\/2\\/statuses\\/(container_detail_comment|container_detail_mix)\\?"
+      type: response
+      require-body: true
+    - name: "weibo_26"
+      match: "^https?:\\/\\/m?api\\.weibo\\.c(n|om)\\/2\\/statuses\\/container_detail_forward\\?"
+      type: response
+      require-body: true
+    - name: "weibo_27"
+      match: "^https?:\\/\\/m?api\\.weibo\\.c(n|om)/2/(cardlist|searchall|page|messageflow|statuses/(unread_)?friends(/|_)timeline|groups/timeline|statuses/(container_timeline|container_timeline_hot|unread_hot_timeline|extend|video_mixtimeline|repost_timeline)|profile/(me|container_timeline)|video/(community_tab|remind_info|tiny_stream_video_list)|checkin/show|(\\!/)?live/media_homelist|comments/build_comments|container/get_item)"
+      type: response
+      require-body: true
+    - name: "weibo_31"
+      match: "^https?:\\/\\/(sdk|wb)app\\.uve\\.weibo\\.com(/interface/sdk/sdkad.php|/wbapplua/wbpullad.lua)"
+      type: response
+      require-body: true
+    - name: "weibo_32"
+      match: "^https?:\\/\\/api\\.weibo\\.c(n|om)\\/2\\/!\\/client\\/light_skin"
+      type: response
+      require-body: true
+    - name: "weibo_33"
+      match: "^https?:\\/\\/new\\.vip\\.weibo\\.c(n|om)\\/littleskin\\/preview"
+      type: response
+      require-body: true
+    - name: "weibo_34"
+      match: "^https?:\\/\\/new\\.vip\\.weibo\\.c(n|om)/aj/appicon/list"
+      type: response
+      require-body: true
+script-providers:
+  "weibo_0":
+    url: "text/html"
+    interval: 86400
+  "weibo_1":
+    url: "text/html"
+    interval: 86400
+  "weibo_2":
+    url: "text/html"
+    interval: 86400
+  "weibo_5":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_lite.js"
+    interval: 86400
+  "weibo_6":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_lite.js"
+    interval: 86400
+  "weibo_7":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_lite.js"
+    interval: 86400
+  "weibo_13":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/template/req_replace_body.js"
+    interval: 86400
+  "weibo_16":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_ads.js"
+    interval: 86400
+  "weibo_17":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_ads.js"
+    interval: 86400
+  "weibo_18":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_ads.js"
+    interval: 86400
+  "weibo_19":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_ads.js"
+    interval: 86400
+  "weibo_20":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_ads.js"
+    interval: 86400
+  "weibo_21":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_ads.js"
+    interval: 86400
+  "weibo_22":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_ads.js"
+    interval: 86400
+  "weibo_23":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_ads.js"
+    interval: 86400
+  "weibo_24":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_ads.js"
+    interval: 86400
+  "weibo_25":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_ads.js"
+    interval: 86400
+  "weibo_26":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_ads.js"
+    interval: 86400
+  "weibo_27":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_main.js"
+    interval: 86400
+  "weibo_31":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo_launch.js"
+    interval: 86400
+  "weibo_32":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo_main.js"
+    interval: 86400
+  "weibo_33":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo_main.js"
+    interval: 86400
+  "weibo_34":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/weibo/weibo_vip.js"
+    interval: 86400

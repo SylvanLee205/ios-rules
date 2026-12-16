@@ -1,0 +1,11 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "advertise.baicizhan.com",
+    "advertise.baicizhan.org"
+   ]
+  }
+ ]
+}

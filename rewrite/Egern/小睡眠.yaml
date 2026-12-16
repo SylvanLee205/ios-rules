@@ -1,0 +1,8 @@
+name: "小睡眠"
+description: "Converted from rewrite/小睡眠.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.psy-1\\.com\\/cosleep\\/startup"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "api.psy-1.com"

@@ -1,0 +1,33 @@
+name: "人人视频"
+description: "Converted from rewrite/人人视频.snippet"
+# DROPPED: 9 rule(s); Egern script API is incompatible with QX $done scripts
+rules:
+  - domain_suffix:
+      match: "ad.rr.tv"
+      policy: REJECT
+  - domain_suffix:
+      match: "ebp.renren.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "jebe.renren.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "bolt.jebe.renren.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "cupid.jebe.renren.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "shaft.jebe.renren.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "xray.jebe.renren.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.rr\\.tv\\/.*?Version"
+    location: "http://reject/"
+  - match: "https://api.rr.tv/storage/business/rootName/app/homePage\\?dataType=JSON"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "api.rr.tv"

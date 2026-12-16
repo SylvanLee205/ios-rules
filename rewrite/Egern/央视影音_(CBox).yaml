@@ -1,0 +1,12 @@
+name: "央视影音_(CBox)"
+description: "Converted from rewrite/央视影音_(CBox).snippet"
+rules:
+  - domain_suffix:
+      match: "adxserver.ad.cmvideo.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "dspserver.ad.cmvideo.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "openstorage.ad.cmvideo.cn"
+      policy: REJECT

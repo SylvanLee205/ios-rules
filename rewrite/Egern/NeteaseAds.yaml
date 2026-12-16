@@ -1,0 +1,21 @@
+name: "NeteaseAds"
+description: "Converted from rewrite/NeteaseAds.conf"
+# DROPPED: 23 rule(s); Egern script API is incompatible with QX $done scripts
+url_rewrites:
+  - match: "^https?:\\/\\/interface(\\d)?\\.music\\.163\\.com\\/e?api\\/content\\/activity\\/music\\/jar\\/template\\/list"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/interface(\\d)?\\.music\\.163\\.com\\/e?api\\/sp\\/flow\\/popup\\/query"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/interface(\\d)?\\.music\\.163\\.com\\/e?api\\/vipmall\\/couponcfg\\/get"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/interface(\\d)?\\.music\\.163\\.com\\/w?eapi\\/(resource-exposure\\/)?activity"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/interface(\\d)?\\.music\\.163\\.com\\/e?api\\/comment\\/feed\\/inserted\\/resources"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/interface(\\d)?\\.music\\.163\\.com\\/e?api\\/resource-exposure\\/config"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "interface*.music.163.com"
+    - "interface.music.163.com"
+    - "interfaced.music.163.com"

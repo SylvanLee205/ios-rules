@@ -1,0 +1,12 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "facebookma.cn",
+    "atdmt.com",
+    "staticxx.facebook.com"
+   ]
+  }
+ ]
+}

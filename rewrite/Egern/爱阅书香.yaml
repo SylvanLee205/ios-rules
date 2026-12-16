@@ -1,0 +1,8 @@
+name: "爱阅书香"
+description: "Converted from rewrite/爱阅书香.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/icc\\.one\\/iFreeTime\\/xid32uxaoecnfv2\\/"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "icc.one"

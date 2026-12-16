@@ -1,0 +1,4 @@
+name = 盈宝证券
+# Converted from rewrite/盈宝证券.snippet by tools/convert_clients.py
+hostname = api.winbull8.com
+0, 0, ^https?://api\.winbull8\.com/v1/marketing/(advert|activity)/(list|page), 4, e30=

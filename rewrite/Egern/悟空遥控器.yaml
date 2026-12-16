@@ -1,0 +1,8 @@
+name: "悟空遥控器"
+description: "Converted from rewrite/悟空遥控器.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/img\\.wukongtv\\.com\\/wkremote\\/AD\\/iOS\\/.*.(jpg|png|jpeg)"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "img.wukongtv.com"

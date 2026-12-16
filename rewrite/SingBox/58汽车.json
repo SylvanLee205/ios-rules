@@ -1,0 +1,11 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "58.xgo.com.cn",
+    "imp.xgo.com.cn"
+   ]
+  }
+ ]
+}

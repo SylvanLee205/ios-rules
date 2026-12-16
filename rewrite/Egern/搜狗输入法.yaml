@@ -1,0 +1,16 @@
+name: "搜狗输入法"
+description: "Converted from rewrite/搜狗输入法.snippet"
+rules:
+  - domain_suffix:
+      match: "push-service-ios.sginput.qq.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?://(ios|android)\\.sogou\\.com/[^/]+/sogou_input_[^/]+/[^/]+/index\\.html"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/h5api\\.sginput\\.qq\\.com\\/v1\\/gcenter\\/ios\\/homepage"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "android.sogou.com"
+    - "h5api.sginput.qq.com"
+    - "ios.sogou.com"

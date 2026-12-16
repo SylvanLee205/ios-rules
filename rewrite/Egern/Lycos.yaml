@@ -1,0 +1,33 @@
+name: "Lycos"
+description: "Converted from rewrite/Lycos.snippet"
+rules:
+  - domain_suffix:
+      match: "adbuyer3.lycos.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "cm8.lycos.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "oascentral.lycos.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ratings.lycos.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "client.sidesearch.lycos.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "install.sidesearch.lycos.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "guestworld.tripod.lycos.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "titan.guestworld.tripod.lycos.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "fe.lea.lycos.co.uk"
+      policy: REJECT
+  - domain_suffix:
+      match: "hit.webcentre.lycos.co.uk"
+      policy: REJECT

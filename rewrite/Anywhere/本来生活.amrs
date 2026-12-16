@@ -1,0 +1,4 @@
+name = 本来生活
+# Converted from rewrite/本来生活.snippet by tools/convert_clients.py
+hostname = benlailife.com
+0, 0, ^https?://img0[1-9]{1}\.benlailife\.com/AppHomePageImage/upload/files/.*.jpg, 2

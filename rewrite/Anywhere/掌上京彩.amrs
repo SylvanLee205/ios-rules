@@ -1,0 +1,4 @@
+name = 掌上京彩
+# Converted from rewrite/掌上京彩.snippet by tools/convert_clients.py
+hostname = cdn-xyk-app.bankofbeijing.com.cn
+0, 0, ^https?://cdn-xyk-app\.bankofbeijing\.com\.cn/cdn/resource/image/advertise, 2

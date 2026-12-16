@@ -1,0 +1,4 @@
+name = 财经杂志
+# Converted from rewrite/财经杂志.snippet by tools/convert_clients.py
+hostname = api.caijingmobile.com
+0, 0, ^https?://api\.caijingmobile\.com/(ad|advert)/, 2

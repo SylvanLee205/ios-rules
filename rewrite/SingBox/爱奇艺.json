@@ -1,0 +1,57 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "api.iqiyi.com",
+    "cr-status.iqiyi.com",
+    "f74f7f7765f8a2f6.ngaa.net.cn",
+    "ef-dongfeng.tanx.com",
+    "iqiyim.adtrack.enlightent.cn",
+    "dig.bdurl.net",
+    "t7z.cupid.iqiyi.com",
+    "t7z.cupid.ptqy.gitv.tv"
+   ],
+   "domain_suffix": [
+    "cupid.iqiyi.com",
+    "t7z.cupid.iqiyi.com",
+    "static-s.iqiyi.com",
+    "a.ckm.iqiyi.com",
+    "ad.m.iqiyi.com",
+    "afp.iqiyi.com",
+    "api.cupid.iqiyi.com",
+    "api.cupid.qiyi.com",
+    "c.uaa.iqiyi.com",
+    "cloudpush.iqiyi.com",
+    "cm.passport.iqiyi.com",
+    "count.game.pps.tv",
+    "emoticon.sns.iqiyi.com",
+    "gamecenter.iqiyi.com",
+    "mbdlog.iqiyi.com",
+    "msg.iqiyi.com",
+    "msg.video.qiyi.com",
+    "msg2.video.qiyi.com",
+    "static.g.iqiyi.com",
+    "static.g.ppstream.com",
+    "store.iqiyi.com",
+    "tracker.sns.iqiyi.com",
+    "yuedu.iqiyi.com",
+    "msga.cupid.iqiyi.com",
+    "nl.notice.iqiyi.com",
+    "nl.rcd.iqiyi.com",
+    "notice.iqiyi.com",
+    "noxagile.duapp.com",
+    "paopao.iqiyi.com",
+    "policy.video.iqiyi.com",
+    "ifacelog.iqiyi.com"
+   ],
+   "ip_cidr": [
+    "203.107.63.154/32",
+    "101.227.97.240/32",
+    "101.227.200.11/32",
+    "101.227.200.28/32",
+    "124.192.153.42/32"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+name = 朴朴超市
+# Converted from rewrite/朴朴超市.snippet by tools/convert_clients.py
+# DROPPED: 12 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = j1.pupuapi.com
+0, 0, ^https://j1\.pupuapi\.com/client/marketing/advertisement/search_input_ranking, 4, e30=
+0, 0, ^https://j1\.pupuapi\.com/client/assets/discount/order, 4, e30=
+0, 0, ^https://j1\.pupuapi\.com/client/marketing/channel/global_redeem/top_tip/v2, 4, e30=
+0, 0, ^https://j1\.pupuapi\.com/client/recommendation/hub/interests/products/v2, 4, e30=
+0, 0, ^https://j1\.pupuapi\.com/client/member_card/premium/user_center, 4, e30=

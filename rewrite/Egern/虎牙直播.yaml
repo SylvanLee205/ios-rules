@@ -1,0 +1,39 @@
+name: "虎牙直播"
+description: "Converted from rewrite/虎牙直播.snippet"
+rules:
+  - domain:
+      match: "pp-cdnfile2pcdn.msstatic.com"
+      policy: REJECT
+  - domain:
+      match: "livewebbs2pcdn.msstatic.com"
+      policy: REJECT
+  - domain:
+      match: "huyafile.msstatic.com"
+      policy: REJECT
+  - domain:
+      match: "livewebbs2.msstatic.com"
+      policy: REJECT
+  - domain:
+      match: "business.msstatic.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "v1d.szbdyd.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "3dm.huya.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/cdn\\.wup\\.huya\\.com\\/launch\\/queryHttpDns$"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/business\\.msstatic\\.com\\/advertiser\\/material"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/cdnfile1\\.msstatic\\.com\\/cdnfile\\/appad\\/"
+    location: "http://reject-img/"
+  - match: "^https?://live-ads\\.huya\\.com/live/getAllEntrance.*$"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "business.msstatic.com"
+    - "cdn.wup.huya.com"
+    - "cdnfile1.msstatic.com"
+    - "live-ads.huya.com"

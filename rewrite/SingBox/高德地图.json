@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "aboard.apilocate.amap.com",
+    "apiinit.amap.com",
+    "icloud-amap.com",
+    "logs.amap.com",
+    "optimus-ads.amap.com",
+    "optimus-ads.amap.com.w.alikunlun.com",
+    "u51.me"
+   ],
+   "domain_suffix": [
+    "adiu.amap.com",
+    "dualstack-logs.amap.com",
+    "logs.amap.com",
+    "optimus-ads.amap.com",
+    "page.amap.com",
+    "shouji.sougou.com",
+    "u51.me"
+   ]
+  }
+ ]
+}

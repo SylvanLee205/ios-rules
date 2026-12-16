@@ -1,0 +1,6 @@
+name: "Adobe_Flash_China_Special_Edition"
+description: "Converted from rewrite/Adobe_Flash_China_Special_Edition.snippet"
+rules:
+  - domain:
+      match: "geo2.adobe.com"
+      policy: REJECT

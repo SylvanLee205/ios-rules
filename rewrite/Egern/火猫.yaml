@@ -1,0 +1,8 @@
+name: "火猫"
+description: "Converted from rewrite/火猫.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.huomao\\.com\\/channels\\/loginAd"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "api.huomao.com"

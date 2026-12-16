@@ -1,0 +1,5 @@
+name = 掌上公交
+# Converted from rewrite/掌上公交.snippet by tools/convert_clients.py
+# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = quanguo.mygolbs.com, wx.mygolbs.com
+0, 0, ^https?://quanguo\.mygolbs\.com:8081/MyBusServer/servlet/MyGoServer\.HttpPool\.HttpHandlerServlet, 2

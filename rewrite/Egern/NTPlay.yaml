@@ -1,0 +1,8 @@
+name: "NTPlay"
+description: "Converted from rewrite/NTPlay.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/blog\\.nilbt\\.com\\/static\\/api\\/update"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "blog.nilbt.com"

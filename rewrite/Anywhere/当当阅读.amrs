@@ -1,0 +1,7 @@
+name = 当当阅读
+# Converted from rewrite/当当阅读.snippet by tools/convert_clients.py
+hostname = api.dangdang.com, e.dangdang.com, mapi.dangdang.com
+0, 0, ^https?://e\.dangdang\.com/media/api.+\?action=getDeviceStartPage, 2
+0, 0, ^https?://e\.dangdang\.com/.+?getDeviceStartPage, 2
+0, 0, ^https?://api\.dangdang\.com/mapi\d/mobile/init, 2
+0, 0, ^https?://mapi\.dangdang\.com/index\.php\?action=init, 2

@@ -1,0 +1,12 @@
+name: "乐刻"
+description: "Converted from rewrite/乐刻.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/lens\\.leoao\\.com\\/lens\\/conduct\\/app\\/rpc\\/v2\\/com\\.lefit\\.dubbo\\.cms\\.api\\.front\\.AppAdvertisingFrontService\\/getAppAdvertisingNew"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/lens\\.leoao\\.com\\/lens\\/conduct\\/app\\/rpc\\/v2\\/com\\.lefit\\.dubbo\\.cms\\.api\\.bff\\.ClientFrontFacade\\/queryHomeMiddleInfo"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/lens\\.leoao\\.com\\/lens\\/conduct\\/app\\/rpc\\/v2\\/com\\.lefit\\.dubbo\\.cms\\.api\\.front\\.AdvertiseConfigFrontService\\/getAdvertiseConfigNew"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "lens.leoao.com"

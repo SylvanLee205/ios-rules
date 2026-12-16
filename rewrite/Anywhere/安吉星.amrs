@@ -1,0 +1,5 @@
+name = 安吉星
+# Converted from rewrite/安吉星.snippet by tools/convert_clients.py
+hostname = api.shanghaionstar.com, onstar.com.cn
+0, 0, ^https?://www\.onstar\.com\.cn/mssos/sos/social/v1/community/article/page, 4, e30=
+0, 0, ^https?://api\.shanghaionstar\.com/sos/contentinfo/v1/public/landingpage, 4, e30=

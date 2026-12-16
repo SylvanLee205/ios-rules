@@ -1,0 +1,13 @@
+name: "穷游"
+description: "Converted from rewrite/穷游.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/open\\.qyer\\.com\\/qyer\\/startpage\\/"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/open\\.qyer\\.com\\/qyer\\/config\\/get"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/media\\.qyer\\.com\\/ad\\/"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "media.qyer.com"
+    - "open.qyer.com"

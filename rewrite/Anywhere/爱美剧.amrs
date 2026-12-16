@@ -1,0 +1,6 @@
+name = 爱美剧
+# Converted from rewrite/爱美剧.snippet by tools/convert_clients.py
+hostname = api.bjxkhc.com
+0, 0, ^https?://api\.bjxkhc\.com/index\.php/app/ios/ver/index_ios$, 2
+0, 0, ^https?://api\.bjxkhc\.com/index\.php/app/ios/pay/ok$, 4, e30=
+0, 0, ^https?://api\.bjxkhc\.com/index\.php/app/ios/ads/, 2

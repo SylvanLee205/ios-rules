@@ -1,0 +1,12 @@
+name: "漫画人"
+description: "Converted from rewrite/漫画人.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/mangaapi\\.manhuaren\\.com\\/v\\d\\/public\\/getStartPageAds"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/.*mangaapi\\.manhuaren\\.\\w{2,4}\\/v\\d\\/public\\/(getStartUpMessage|getStartPageAds|getShelfActivity)"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/.*mangaapi\\.manhuaren\\.\\w{2,4}\\/v\\d\\/ad"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "mangaapi.manhuaren.com"

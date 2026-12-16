@@ -1,0 +1,4 @@
+name = 悟空遥控器
+# Converted from rewrite/悟空遥控器.snippet by tools/convert_clients.py
+hostname = img.wukongtv.com
+0, 0, ^https?://img\.wukongtv\.com/wkremote/AD/iOS/.*.(jpg|png|jpeg), 2

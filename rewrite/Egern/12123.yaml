@@ -1,0 +1,24 @@
+name: "12123"
+description: "Converted from rewrite/12123.snippet"
+rules:
+  - domain_suffix:
+      match: "v3.fstats.xyz"
+      policy: REJECT
+  - domain_suffix:
+      match: "wss.haoyundmn.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "new.xiongzhangad.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "alexametrics.com"
+      policy: REJECT
+  - domain_keyword:
+      match: "in-page-push"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/gab\\.122\\.gov\\.cn\\/eapp\\/m\\/sysquery\\/adver$"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "gab.122.gov.cn"

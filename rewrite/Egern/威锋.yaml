@@ -1,0 +1,8 @@
+name: "威锋"
+description: "Converted from rewrite/威锋.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.wfdata\\.club\\/v\\d\\/yesfeng\\/(infoCenterAd|yesList)"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "api.wfdata.club"

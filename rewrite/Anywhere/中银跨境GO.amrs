@@ -1,0 +1,4 @@
+name = 中银跨境GO
+# Converted from rewrite/中银跨境GO.snippet by tools/convert_clients.py
+hostname = openapi.boc.cn
+0, 0, ^https?://openapi\.boc\.cn/unlogin/app/cbsp/query_ad_list, 2

@@ -1,0 +1,5 @@
+name = 网易邮箱
+# Converted from rewrite/网易邮箱.snippet by tools/convert_clients.py
+hostname = appconf.mail.163.com, client.mail.163.com
+0, 0, ^https?://appconf\.mail\.163\.com/mmad/, 2
+0, 0, ^https?://client\.mail\.163\.com/apptrack/confinfo/(searchMultiAds|showAds), 2

@@ -1,0 +1,4 @@
+name = 心悦俱乐部
+# Converted from rewrite/心悦俱乐部.snippet by tools/convert_clients.py
+hostname = bgw.xinyue.qq.com
+0, 0, ^https?://bgw\.xinyue\.qq\.com/xyapi\.PageService/GetIndexPopFlash, 2

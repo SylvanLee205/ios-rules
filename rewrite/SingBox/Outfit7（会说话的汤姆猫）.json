@@ -1,0 +1,14 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "apps.outfit7.com",
+    "apps2.outfit7.com",
+    "cdn.outfit7.com",
+    "cdn-gcs.outfit7.com",
+    "events-api.outfit7.net"
+   ]
+  }
+ ]
+}

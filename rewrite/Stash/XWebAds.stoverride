@@ -1,0 +1,14 @@
+name: "XWebAds"
+desc: "Converted from rewrite/XWebAds.snippet"
+http:
+  mitm:
+    - "x.com"
+  script:
+    - name: "XWebAds_0"
+      match: "^https?:\\/\\/x\\.com\\/i\\/api\\/graphql\\/[^\\/]+\\/(HomeTimeline|HomeLatestTimeline|TweetDetail)"
+      type: response
+      require-body: true
+script-providers:
+  "XWebAds_0":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/X/X_ads.js"
+    interval: 86400

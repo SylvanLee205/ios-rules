@@ -1,0 +1,8 @@
+name: "指点天下"
+description: "Converted from rewrite/指点天下.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/zua\\.zhidiantianxia\\.cn\\/api\\/adverts"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "zua.zhidiantianxia.cn"

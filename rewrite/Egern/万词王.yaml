@@ -1,0 +1,15 @@
+name: "万词王"
+description: "Converted from rewrite/万词王.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/wanciwangdata\\.oss-cn-beijing\\.aliyuncs\\.com\\/startup\\/resource\\/content.+"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/recite\\.perfectlingo\\.com\\/api\\/recite\\/app-act\\/act-list.+"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/recite\\.perfectlingo\\.com\\/api\\/recite\\/content-recommend\\/v\\d\\/get-by-uid.+"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/recite\\.perfectlingo\\.com\\/api\\/recite\\/floating-window\\/v\\d\\/get-show.+"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "recite.perfectlingo.com"
+    - "wanciwangdata.oss-cn-beijing.aliyuncs.com"

@@ -1,0 +1,9 @@
+name = 唯品会
+# Converted from rewrite/唯品会.snippet by tools/convert_clients.py
+# DROPPED: 3 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = b.appsimg.com, mapi.appvipshop.com
+0, 0, ^https?://b\.appsimg\.com/upload/momin, 2
+0, 0, ^https?://mapi\.appvipshop\.com/vips-mobile/rest/activity/advertisement/get, 2
+0, 0, ^https?://mapi\.appvipshop\.com/vips-mobile/rest/iosAdInfo/report, 2
+0, 0, ^https?://mapi\.appvipshop\.com/vips-mobile/rest/layout/productList/eventData/v, 2
+0, 0, ^https?://mapi\.appvipshop\.com/vips-mobile/rest/activity/coupon/float_entrance/get\?api_key, 2

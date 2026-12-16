@@ -1,0 +1,26 @@
+name: "EMS微信小程序"
+desc: "Converted from rewrite/EMS微信小程序.snippet"
+http:
+  mitm:
+    - "ec.ems.com.cn"
+    - "ump.ems.com.cn"
+  url-rewrite:
+    - "^https?:\\/\\/ec\\.ems\\.com\\.cn\\/mailAd$ - reject"
+    - "^https?:\\/\\/ec\\.ems\\.com\\.cn\\/ecr-exp-web\\/advert - reject"
+    - "^https?:\\/\\/ump\\.ems\\.com\\.cn\\/mailAd$ - reject"
+  script:
+    - name: "EMS微信小程序_2"
+      match: "^https?:\\/\\/ec\\.ems\\.com\\.cn\\/ecr-qry-web\\/redis\\/pageInfoByChannel"
+      type: response
+      require-body: true
+    - name: "EMS微信小程序_4"
+      match: "^https?:\\/\\/ump\\.ems\\.com\\.cn\\/new-generation-extend\\/redis\\/pageInfoByChannel"
+      type: response
+      require-body: true
+script-providers:
+  "EMS微信小程序_2":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/AntiAd/wechatApplet.js"
+    interval: 86400
+  "EMS微信小程序_4":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/AntiAd/wechatApplet.js"
+    interval: 86400

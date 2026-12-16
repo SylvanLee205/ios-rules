@@ -1,0 +1,14 @@
+name: "lofter"
+description: "Converted from rewrite/lofter.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/ad\\.lofter.com\\/v1\\.1\\/yitou\\/madr"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/images\\.pinduoduo\\.com\\/marketing\\_api"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/lofter\\.lf127\\.net\\/ad\\-material"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "ad.lofter.com"
+    - "images.pinduoduo.com"
+    - "lofter.lf127.net"

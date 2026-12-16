@@ -1,0 +1,8 @@
+name: "天府通"
+description: "Converted from rewrite/天府通.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/ams-cdn\\.cdtft\\.cn\\/prod\\/tft-ams\\/"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "ams-cdn.cdtft.cn"

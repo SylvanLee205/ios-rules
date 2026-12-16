@@ -1,0 +1,12 @@
+name: "爆米花"
+description: "Converted from rewrite/爆米花.snippet"
+rules:
+  - domain_suffix:
+      match: "a.baomihua.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "djs.baomihua.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "resource.baomihua.com"
+      policy: REJECT

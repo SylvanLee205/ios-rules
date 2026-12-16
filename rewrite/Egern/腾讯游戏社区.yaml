@@ -1,0 +1,8 @@
+name: "腾讯游戏社区"
+description: "Converted from rewrite/腾讯游戏社区.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/static\\.gameplus\\.qq\\.com\\/img\\/\\d{10}-\\d{4}$"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "static.gameplus.qq.com"

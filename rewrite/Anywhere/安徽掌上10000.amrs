@@ -1,0 +1,4 @@
+name = 安徽掌上10000
+# Converted from rewrite/安徽掌上10000.snippet by tools/convert_clients.py
+hostname = ahzs10000.com
+0, 0, ^https?://www\.ahzs10000\.com/palmhall/client/base/newVerson_getStartUp\.action, 2

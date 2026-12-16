@@ -1,0 +1,20 @@
+name: "闪动校园"
+description: "Converted from rewrite/闪动校园.snippet"
+url_rewrites:
+  - match: "^https:\\/\\/api\\.huachenjie\\.com\\/run-front\\/ai\\/getAICategory"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/api\\.huachenjie\\.com\\/run-front\\/home\\/sports\\/getPopup"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/api\\.huachenjie\\.com\\/run-front\\/ad"
+    location: "http://reject-dict/"
+  - match: "^http:\\/\\/ad\\.shunchangzhixing\\.com\\/getAd"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/open\\.e\\.kuaishou\\.cn\\/rest\\/e\\/v3\\/open"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/zlsdk\\.1rtb\\.net\\/sdk\\/req_ad\\?sdk_version=\\d+\\.\\d+\\.\\d+\\.\\d+&device_os=iOS&accept_ad_type=\\d+&app_id=\\d+&pid=\\d+&sdk_version_code=\\d+"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "api.huachenjie.com"
+    - "open.e.kuaishou.cn"
+    - "zlsdk.1rtb.net"

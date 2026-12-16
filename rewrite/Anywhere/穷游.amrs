@@ -1,0 +1,6 @@
+name = 穷游
+# Converted from rewrite/穷游.snippet by tools/convert_clients.py
+hostname = media.qyer.com, open.qyer.com
+0, 0, ^https?://open\.qyer\.com/qyer/startpage/, 2
+0, 0, ^https?://open\.qyer\.com/qyer/config/get, 2
+0, 0, ^https?://media\.qyer\.com/ad/, 2

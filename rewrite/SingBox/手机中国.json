@@ -1,0 +1,12 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "pic.cnmo-img.com.cn",
+    "icon.cnmo.com",
+    "js.cnmo.com"
+   ]
+  }
+ ]
+}

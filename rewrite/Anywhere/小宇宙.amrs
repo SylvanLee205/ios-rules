@@ -1,0 +1,8 @@
+name = 小宇宙
+# Converted from rewrite/小宇宙.snippet by tools/convert_clients.py
+# DROPPED: 2 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = api.xiaoyuzhoufm.com
+0, 0, ^https?://api\.xiaoyuzhoufm\.com/v\d/flash, 4, e30=
+0, 0, ^https?://api\.xiaoyuzhoufm\.com/v\d/ai, 4, e30=
+0, 0, ^https?://api\.xiaoyuzhoufm\.com/v\d/search/get, 4, e30=
+0, 0, ^https?://api\.xiaoyuzhoufm\.com/v\d/category, 4, e30=

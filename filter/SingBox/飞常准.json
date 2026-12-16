@@ -1,0 +1,12 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "adv-adlog.variflight.com",
+    "adv-ads.variflight.com",
+    "app-ad.variflight.com"
+   ]
+  }
+ ]
+}

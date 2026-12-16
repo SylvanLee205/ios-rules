@@ -1,0 +1,11 @@
+name: "最右"
+description: "Converted from rewrite/最右.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.izuiyou\\.com\\/ad\\/"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/adapi\\.izuiyou\\.com\\/"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "adapi.izuiyou.com"
+    - "api.izuiyou.com"

@@ -1,0 +1,8 @@
+name = 58同城
+# Converted from rewrite/58同城.snippet by tools/convert_clients.py
+# DROPPED: 17 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = app.58.com, com.cn
+0, 0, ^https?://.+?\.58cdn\.com\.cn/brandads/, 2
+0, 0, ^https?://app\.58\.com/api/home/(advertising|appadv)/, 2
+0, 0, ^https?://app\.58\.com/api/home/invite/popupAdv, 2
+0, 0, ^https?://app\.58\.com/api/log/, 2

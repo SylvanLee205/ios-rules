@@ -1,0 +1,5 @@
+name = 宁聚
+# Converted from rewrite/宁聚.snippet by tools/convert_clients.py
+hostname = api.nj.nbtv.cn
+0, 0, ^https?://api\.nj\.nbtv\.cn/v2/advertise/advertise-r1/get-list\?data=u8obKDIrIWt2NR9wBuMwQ5O61eEsP, 2
+0, 0, ^https?://api\.nj\.nbtv\.cn/v\d/common/system-boot-inform/detail, 2

@@ -1,0 +1,10 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_keyword": [
+    "mpos-pic.helipay.com"
+   ]
+  }
+ ]
+}

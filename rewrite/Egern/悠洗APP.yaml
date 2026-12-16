@@ -1,0 +1,17 @@
+name: "悠洗APP"
+description: "Converted from rewrite/悠洗APP.snippet"
+# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.ulife\\.group\\/signintask\\/adServing"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/api\\.ulife\\.group\\/auth\\/account\\/getUpgradeStrategy"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/api\\.ulife\\.group\\/market\\/frontEntrance\\/getThirdAdvertising\\?displayPort=1&type=15"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/api\\.ulife\\.group\\/market\\/memberCard\\/listMemberCard\\?isShowSecondaryCard=1"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/api\\.ulife\\.group\\/auth\\/account\\/entrance"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "api.ulife.group"

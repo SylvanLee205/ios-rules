@@ -1,0 +1,10 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "o2o-ad-log-gateway.alibaba.com"
+   ]
+  }
+ ]
+}

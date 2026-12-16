@@ -1,0 +1,11 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "analytics.tuhu.com",
+    "ta.tuhu.cn"
+   ]
+  }
+ ]
+}

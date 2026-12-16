@@ -1,0 +1,6 @@
+name: "复游会微信小程序"
+description: "Converted from rewrite/复游会微信小程序.snippet"
+# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
+mitm:
+  hostnames:
+    - "apis.folidaymall.com"

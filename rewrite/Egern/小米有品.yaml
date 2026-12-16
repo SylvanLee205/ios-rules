@@ -1,0 +1,8 @@
+name: "小米有品"
+description: "Converted from rewrite/小米有品.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/shopapi\\.io\\.mi\\.com\\/mtop\\/mf\\/resource\\/homePage\\/pageConfig"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "shopapi.io.mi.com"

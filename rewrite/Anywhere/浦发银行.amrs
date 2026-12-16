@@ -1,0 +1,7 @@
+name = 浦发银行
+# Converted from rewrite/浦发银行.snippet by tools/convert_clients.py
+hostname = lban.spdb.com.cn, wap.spdb.com.cn
+0, 0, ^https?://lban\.spdb\.com\.cn/mspmk-web-component/getAdvList\.ah$, 2
+0, 0, ^https?://lban\.spdb\.com\.cn/mspmk-web-component/getAdvertisementList\.ah, 2
+0, 0, ^https?://lban\.spdb\.com\.cn/mspmk-web-component/prefetchAdvList\.ah, 2
+0, 0, ^https?://wap\.spdb\.com\.cn/mspmk-web-homeassist/OpenScreenAdv\.ah$, 2

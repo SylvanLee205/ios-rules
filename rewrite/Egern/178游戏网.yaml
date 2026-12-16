@@ -1,0 +1,9 @@
+name: "178游戏网"
+description: "Converted from rewrite/178游戏网.snippet"
+rules:
+  - domain_suffix:
+      match: "market.178.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "tuiguang.178.com"
+      policy: REJECT

@@ -1,0 +1,12 @@
+name: "云快充"
+description: "Converted from rewrite/云快充.snippet"
+url_rewrites:
+  - match: "^https:\\/\\/gw3\\.ykccn\\.com\\/api\\/omp\\/mt\\/enterpriseWeChatConfig\\/app\\/queryCityConfig"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/gw3\\.ykccn\\.com\\/api\\/omp\\/mt\\/appAdvertising\\/queryAdvertisingByParams"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/gw3\\.ykccn\\.com\\/api\\/omp\\/mt\\/charge\\/activity\\/package\\/newest"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "gw3.ykccn.com"

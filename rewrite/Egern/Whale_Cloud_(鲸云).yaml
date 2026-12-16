@@ -1,0 +1,9 @@
+name: "Whale_Cloud_(鲸云)"
+description: "Converted from rewrite/Whale_Cloud_(鲸云).snippet"
+rules:
+  - domain_suffix:
+      match: "whalecloud.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "feedback.whalecloud.com"
+      policy: REJECT

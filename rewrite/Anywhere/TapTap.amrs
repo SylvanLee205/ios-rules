@@ -1,0 +1,4 @@
+name = TapTap
+# Converted from rewrite/TapTap.snippet by tools/convert_clients.py
+hostname = api.taptapdada.com
+0, 0, ^https?://api\.taptapdada\.com/startup-logo/v\d/combo\?, 4, e30=

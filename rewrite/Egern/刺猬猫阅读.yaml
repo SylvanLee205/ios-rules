@@ -1,0 +1,8 @@
+name: "刺猬猫阅读"
+description: "Converted from rewrite/刺猬猫阅读.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/app\\.hbooker\\.com\\/setting\\/get_startpage_url_list"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "app.hbooker.com"

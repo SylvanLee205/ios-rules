@@ -1,0 +1,4 @@
+name = 小佩宠物
+# Converted from rewrite/小佩宠物.snippet by tools/convert_clients.py
+hostname = api.petkit.cn
+0, 0, ^https?://api\.petkit\.cn/6//device/relatedProductsInfo, 4, e30=

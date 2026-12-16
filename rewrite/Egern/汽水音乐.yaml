@@ -1,0 +1,20 @@
+name: "汽水音乐"
+description: "Converted from rewrite/汽水音乐.snippet"
+url_rewrites:
+  - match: "^https:\\/\\/webcast-open\\.douyin\\.com\\/webcast\\/openapi\\/feed\\/\\?"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/ether-pack\\.pangolin-sdk-toutiao\\.com\\/union\\/endcard\\/"
+    location: "http://reject/"
+  - match: "^https:\\/\\/api-access\\.pangolin-sdk-toutiao\\d?\\.com\\/api\\/ad\\/"
+    location: "http://reject/"
+  - match: "^https:\\/\\/sf\\d+-fe-tos\\.pglstatp-toutiao\\.com\\/obj\\/ad-pattern\\/"
+    location: "http://reject/"
+  - match: "^https:\\/\\/lf-cdn-tos\\.bytescm\\.com\\/obj\\/static\\/ad\\/"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "api-access.com"
+    - "ether-pack.pangolin-sdk-toutiao.com"
+    - "lf-cdn-tos.bytescm.com"
+    - "pglstatp-toutiao.com"
+    - "webcast-open.douyin.com"

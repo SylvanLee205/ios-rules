@@ -1,0 +1,10 @@
+name: "看天下"
+description: "Converted from rewrite/看天下.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/open3\\.vistastory\\.com\\/v\\d\\/api\\/index\\/loading_ad"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/open3\\.vistastory\\.com\\/v\\d\\/api.*get_popup"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "open3.vistastory.com"

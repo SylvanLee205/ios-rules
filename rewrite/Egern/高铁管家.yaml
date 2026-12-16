@@ -1,0 +1,11 @@
+name: "高铁管家"
+description: "Converted from rewrite/高铁管家.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/cdn\\.133\\.cn\\/md\\/gtgj\\/.+\\/.+720x1280"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/[a-z]*\\.rsscc\\.com\\/[a-z]*\\/adver"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "cdn.133.cn"
+    - "rsscc.com"

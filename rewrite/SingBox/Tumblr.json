@@ -1,0 +1,12 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "92x.tumblr.com",
+    "its-dori.tumblr.com",
+    "31.media.tumblr.com"
+   ]
+  }
+ ]
+}

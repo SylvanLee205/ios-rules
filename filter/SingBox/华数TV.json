@@ -1,0 +1,17 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "acsystem.wasu.cn",
+    "adsystem.wasu.tv",
+    "adwasu.tv",
+    "afp.wasu.cn",
+    "afpcreative.wasu.cn",
+    "collector.wasu.cn",
+    "delivery-pc.wasu.cn",
+    "delivery.wasu.cn"
+   ]
+  }
+ ]
+}

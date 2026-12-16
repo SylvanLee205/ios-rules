@@ -1,0 +1,14 @@
+name = 菜鸟裹裹
+# Converted from rewrite/菜鸟裹裹.snippet by tools/convert_clients.py
+# DROPPED: 3 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = cn-acs.m.cainiao.com
+0, 0, ^http://.+/amdc/mobileDispatch, 2
+0, 0, ^https?://cn-acs\.m\.cainiao\.com/gw/mtop\.cainiao\.adkeyword\.get\.cn, 4, e30=
+0, 0, ^https?://cn-acs\.m\.cainiao\.com/gw/mtop\.cainiao\.cncommunity\.my\.station\.query\.cn, 4, e30=
+0, 0, ^https?://cn-acs\.m\.cainiao\.com/gw/mtop\.cainiao\.guoguo\.nbnetflow\.ads\.(batch\.show\.v2|index)\.cn, 4, e30=
+0, 0, ^https?://cn-acs\.m\.cainiao\.com/gw/mtop\.cainiao\.nbopen\.miniapp\.recommend\.cpc\.cn, 4, e30=
+0, 0, ^https?://cn-acs\.m\.cainiao\.com/gw/mtop\.cainiao\.nbmensa\.research\.researchservice\.(acquire|event|close)\.cn, 4, e30=
+0, 0, ^https?://cn-acs\.m\.cainiao\.com/gw/mtop\.cainiao\.nbpresentation\.(homepage\.merge|tabbar\.marketing)\.get\.cn, 4, e30=
+0, 0, ^https?://cn-acs\.m\.cainiao\.com/gw/mtop\.com\.cainiao\.cnactivitycenter, 4, e30=
+0, 0, ^https?://cn-acs\.m\.cainiao\.com/gw/mtop\.com\.cainiao\.cncreditmarket\.hit\.getactivityhit\.cn, 4, e30=
+0, 0, ^https?://cn-acs\.m\.cainiao\.com/gw/mtop\.com\.cainiao\.longquan\.place\.getpageresourcecontent\.cn, 4, e30=

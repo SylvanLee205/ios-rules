@@ -1,0 +1,4 @@
+name = 长城炼金术
+# Converted from rewrite/长城炼金术.snippet by tools/convert_clients.py
+hostname = fintechappdr.cgws.com
+0, 0, ^https?://fintechappdr\.cgws\.com/api/business-operation/app/a/flash/window/get\?type=2, 4, e30=

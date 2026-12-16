@@ -1,0 +1,4 @@
+name = 口袋校园
+# Converted from rewrite/口袋校园.snippet by tools/convert_clients.py
+hostname = pocketuni.net
+0, 0, ^https?://pocketuni\.net/\?app=api&mod=Message&act=ad, 2

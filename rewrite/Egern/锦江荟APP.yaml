@@ -1,0 +1,8 @@
+name: "锦江荟APP"
+description: "Converted from rewrite/锦江荟APP.snippet"
+url_rewrites:
+  - match: "^https:\\/\\/booking\\.bestwehotel\\.com\\/proxy\\/trip-hotel-banner\\/activity\\/getActivityInfo"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "booking.bestwehotel.com"

@@ -1,0 +1,5 @@
+name = WiFi万能钥匙
+# Converted from rewrite/WiFi万能钥匙.snippet by tools/convert_clients.py
+# DROPPED: 20 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = cds.wifi188.com
+0, 0, ^https?://cds\.wifi188\.com/feeds\.sec, 4, e30=

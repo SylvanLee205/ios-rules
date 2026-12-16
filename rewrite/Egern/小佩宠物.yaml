@@ -1,0 +1,8 @@
+name: "小佩宠物"
+description: "Converted from rewrite/小佩宠物.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.petkit\\.cn\\/6\\/\\/device\\/relatedProductsInfo"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "api.petkit.cn"

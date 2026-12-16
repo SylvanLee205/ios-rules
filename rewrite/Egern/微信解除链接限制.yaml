@@ -1,0 +1,7 @@
+name: "微信解除链接限制"
+description: "Converted from rewrite/微信解除链接限制.snippet"
+# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
+mitm:
+  hostnames:
+    - "security.wechat.com"
+    - "weixin110.qq.com"

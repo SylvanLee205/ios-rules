@@ -1,0 +1,4 @@
+name = 郑好办
+# Converted from rewrite/郑好办.snippet by tools/convert_clients.py
+hostname = app-izz.zhengzhou.gov.cn
+1, 4, ^https?://app-izz\.zhengzhou\.gov\.cn:10019/bizgw/gateway\.do, "imgUrl19_5x9":".+?", "imgUrl19_5x9":""

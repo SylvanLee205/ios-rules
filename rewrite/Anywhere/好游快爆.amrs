@@ -1,0 +1,3 @@
+name = 好游快爆
+# Converted from rewrite/好游快爆.snippet by tools/convert_clients.py
+# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere

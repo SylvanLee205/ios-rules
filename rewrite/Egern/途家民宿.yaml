@@ -1,0 +1,15 @@
+name: "途家民宿"
+description: "Converted from rewrite/途家民宿.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/client\\.tujia\\.com\\/bnbapp-node"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/client\\.tujia\\.com\\/bnbapp-node\\/app\\/(promotion\\/popup\\/getpopupups\\/bnb|portal\\/getStartPictureAdvertising)"
+    location: "http://reject/"
+body_rewrites:
+  - response_regex:
+      match: "^https?:\\/\\/client\\.tujia\\.com\\/bnbapp-node\\/app\\/portal\\/getportalconfig\\/bnb\\/v2"
+      find: "\"banners\":\\[.+\\],"
+      replace: "\"banners\":[],"
+mitm:
+  hostnames:
+    - "client.tujia.com"

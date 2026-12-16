@@ -1,0 +1,11 @@
+name = 车来了
+# Converted from rewrite/车来了.snippet by tools/convert_clients.py
+# DROPPED: 3 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = api.chelaile.net.cn, atrace.chelaile.net.cn, chelaileapp.cn, pic1.chelaile.net.cn, web.chelaile.net.cn
+0, 0, ^https?://pic1\.chelaile\.net\.cn/adv/, 2
+0, 0, ^https?://(api|atrace)\.chelaile\.net\.cn/adpub/, 2
+0, 0, ^https?://api\.chelaile\.net\.cn/goocity/advert/, 2
+0, 0, ^https?://atrace\.chelaile\.net\.cn/adpub/, 3
+0, 0, ^https?://atrace\.chelaile\.net\.cn/exhibit\?&adv_image, 3
+0, 0, ^https?://web\.chelaile\.net\.cn/api/adpub/ad, 2
+0, 0, ^https?://cdn\.\w{3}\.chelaileapp\.cn/(api/)?adpub, 2

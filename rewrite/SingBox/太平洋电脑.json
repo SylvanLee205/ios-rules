@@ -1,0 +1,21 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "iad0ssl.pcauto.com.cn",
+    "imgad0.pcauto.com.cn",
+    "ivy.pcauto.com.cn",
+    "ivy.pcbaby.com.cn",
+    "ivy.pchouse.com.cn",
+    "ivy.pclady.com.cn",
+    "ad-analysis.pconline.com.cn",
+    "count5.pconline.com.cn",
+    "count6.pconline.com.cn",
+    "iad0ssl.pconline.com.cn",
+    "imgad0.pconline.com.cn",
+    "ivy.pconline.com.cn"
+   ]
+  }
+ ]
+}

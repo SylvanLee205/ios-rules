@@ -1,0 +1,12 @@
+name: "ZAKER新闻"
+description: "Converted from rewrite/ZAKER新闻.snippet"
+rules:
+  - domain_suffix:
+      match: "adm.myzaker.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ggs.myzaker.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "push-android.myzaker.com"
+      policy: REJECT

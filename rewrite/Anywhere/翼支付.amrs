@@ -1,0 +1,5 @@
+name = 翼支付
+# Converted from rewrite/翼支付.snippet by tools/convert_clients.py
+hostname = mapi-app.bestpay.com.cn
+0, 0, ^https?://mapi-app\.bestpay\.com\.cn/gapi/appclient/noEnc/getAppPopup, 4, e30=
+0, 0, ^https?://mapi-app\.bestpay\.com\.cn/gapi/appClient/noEnc/getHomePageAds, 4, e30=

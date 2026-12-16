@@ -1,0 +1,46 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "adproxy.autohome.com.cn",
+    "rd.autohome.com.cn",
+    "al.autohome.com.cn",
+    "applogapi.autohome.com.cn",
+    "adm0.autoimg.cn",
+    "adm1.autoimg.cn",
+    "adm2.autoimg.cn",
+    "adm3.autoimg.cn"
+   ],
+   "domain_suffix": [
+    "adm0.autoimg.cn",
+    "adm1.autoimg.cn",
+    "adm2.autoimg.cn",
+    "adm3.autoimg.cn",
+    "33.autohome.com.cn",
+    "adproxy.autohome.com.cn",
+    "al.autohome.com.cn",
+    "applogapi.autohome.com.cn",
+    "c.autohome.com.cn",
+    "cmx.autohome.com.cn",
+    "dspmnt.autohome.com.cn",
+    "pcd.autohome.com.cn",
+    "pcmx.autohome.com.cn",
+    "pvx.autohome.com.cn",
+    "rd.autohome.com.cn",
+    "rdx.autohome.com.cn",
+    "pv.alert.autohome.com.cn",
+    "activity.app.autohome.com.cn",
+    "public.app.autohome.com.cn",
+    "push.app.autohome.com.cn",
+    "h.pcd.autohome.com.cn"
+   ],
+   "domain_keyword": [
+    "adm3.autoimg.cn",
+    "collectionpv.che168.com",
+    "adproxy.autohome.com",
+    "applogapi.autohome.com"
+   ]
+  }
+ ]
+}

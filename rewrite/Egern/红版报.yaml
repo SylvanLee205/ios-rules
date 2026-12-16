@@ -1,0 +1,8 @@
+name: "红版报"
+description: "Converted from rewrite/红版报.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/fbchina\\.flipchina\\.cn\\/v\\d\\/ad\\/query"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "fbchina.flipchina.cn"

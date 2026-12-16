@@ -1,0 +1,4 @@
+name = 全民生活
+# Converted from rewrite/全民生活.snippet by tools/convert_clients.py
+hostname = rs.creditcard.cmbc.com.cn
+0, 0, ^https?://rs.creditcard.cmbc.com.cn/mmc/img/126f35586ece469aa2daf2e451ba7b4d.jpg, 2

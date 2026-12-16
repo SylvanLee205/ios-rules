@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "fp.fraudmetrix.cn",
+    "fptest.fraudmetrix.cn",
+    "fraudmetrix.cn",
+    "statictest.fraudmetrix.cn"
+   ]
+  }
+ ]
+}

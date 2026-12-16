@@ -1,0 +1,5 @@
+name = 招商银行
+# Converted from rewrite/招商银行.snippet by tools/convert_clients.py
+hostname = mbmodule-openapi.paas.cmbchina.com, webappcfg.paas.cmbchina.com
+0, 0, ^https?://webappcfg\.paas\.cmbchina\.com/v\d/func/getmarketconfig, 2
+0, 0, ^https?://mbmodule-openapi\.paas\.cmbchina\.com/graphic/v2/module/graphic, 4, e30=

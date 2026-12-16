@@ -1,0 +1,4 @@
+name = 希沃白板5
+# Converted from rewrite/希沃白板5.snippet by tools/convert_clients.py
+hostname = cstore-en-public-tx.seewo.com
+0, 0, ^https?://cstore-en-public-tx\.seewo\.com/easinote5_public, 4, e30=

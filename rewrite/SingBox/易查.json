@@ -1,0 +1,12 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "yicha.cn",
+    "adsmart.yicha.cn",
+    "tuiguang.yicha.cn"
+   ]
+  }
+ ]
+}

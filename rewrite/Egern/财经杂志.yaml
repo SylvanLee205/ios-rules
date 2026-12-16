@@ -1,0 +1,8 @@
+name: "财经杂志"
+description: "Converted from rewrite/财经杂志.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.caijingmobile\\.com\\/(ad|advert)\\/"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "api.caijingmobile.com"

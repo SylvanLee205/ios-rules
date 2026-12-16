@@ -1,0 +1,14 @@
+name: "Douban"
+desc: "Converted from rewrite/Douban.conf"
+http:
+  mitm:
+    - "m.douban.com"
+  script:
+    - name: "Douban_0"
+      match: "^https?:\\/\\/m\\.douban\\.com\\/(home_guide|movie|tv|book|group|music)"
+      type: response
+      require-body: true
+script-providers:
+  "Douban_0":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/douban.js"
+    interval: 86400

@@ -1,0 +1,12 @@
+name: "到梦空间"
+description: "Converted from rewrite/到梦空间.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/appdmkj\\.5idream\\.net\\/appPic\\/homepage"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/appdmkj\\.5idream\\.net\\/v2\\/login\\/message\\/tip"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/appdmkj\\.5idream\\.net\\/v3\\/user\\/advertising\\/list"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "appdmkj.5idream.net"

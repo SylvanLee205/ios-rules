@@ -1,0 +1,12 @@
+name: "LinkWiFi"
+description: "Converted from rewrite/LinkWiFi.snippet"
+rules:
+  - domain:
+      match: "a.wkanx.com"
+      policy: REJECT
+  - domain:
+      match: "cwx.lianwangtech.com"
+      policy: REJECT
+  - domain:
+      match: "c1wx.lianwangtech.com"
+      policy: REJECT

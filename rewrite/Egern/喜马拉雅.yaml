@@ -1,0 +1,83 @@
+name: "喜马拉雅"
+description: "Converted from rewrite/喜马拉雅.snippet"
+rules:
+  - domain:
+      match: "adsehera.ximalaya.com"
+      policy: REJECT
+  - domain:
+      match: "adse.wsa.ximalaya.com"
+      policy: REJECT
+  - domain:
+      match: "adbehavior.ximalaya.com"
+      policy: REJECT
+  - domain:
+      match: "adbehavior.wsa.ximalaya.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ad.ximalaya.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "adse.ximalaya.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "adse-v2.ximalaya.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "open.ximalaya.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "upos-app.ximalaya.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https:\\/\\/(search|searchwsa)\\.ximalaya\\.com\\/hub\\/(guideWord|hotWord)V\\d\\/"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/(mobile|mobilehera|mobwsa)\\.ximalaya\\.com\\/discovery-feed\\/v\\d\\/scene\\/listen\\/refresh\\?"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/(m|mwsa)\\.ximalaya\\.com\\/x-web-activity\\/signIn\\/getHomePageSignInInfo\\/"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/(mobile|mobilehera|mobwsa)\\.ximalaya\\.com\\/subscribe\\/v\\d\\/subscribe\\/tagAlbumList$"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/(mobile|mobilehera|mobwsa)\\.ximalaya\\.com\\/track-feed\\/v\\d\\/chase\\/recommend\\/"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/(mobile|mobilehera|mobwsa)\\.ximalaya\\.com\\/social-web\\/follow-stream\\/category\\/\\d+$"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/(mobile|mobilehera|mobwsa)\\.ximalaya\\.com\\/mobile-playpage\\/playpage\\/recommendContentV\\d\\/"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/(mobile|mobilehera|mobwsa)\\.ximalaya\\.com\\/mobile-playpage\\/playpage\\/recommend\\/resource\\/allocation\\/"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/(mobile|mobilehera|mobwsa)\\.ximalaya\\.com\\/firework-portal\\/v\\d+\\/sync\\?"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/(mobile|mobilehera|mobwsa)\\.ximalaya\\.com\\/business-sale-promotion-guide-mobile-web\\/popup\\/"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/(mobile|mobilehera|mobwsa)\\.ximalaya\\.com\\/app-skin-service\\/skin\\/setting\\/info\\/"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/(live|livewsa)\\.ximalaya\\.com\\/lamia\\/v1\\/subscribe\\/status$"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/(mobile|mobilehera|mobwsa)\\.ximalaya\\.com\\/subscribe\\/v\\d\\/subscribe\\/recommend\\?"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/(mobile|mobilehera|mobwsa)\\.ximalaya\\.com\\/mobile-user\\/v\\d\\/purchased\\/recommend\\/"
+    location: "http://reject-dict/"
+body_rewrites:
+  - response_jq:
+      match: "^https:\\/\\/(mobile|mobilehera|mobwsa)\\.ximalaya\\.com\\/discovery-feed\\/v\\d\\/mix\\/"
+      filter: ".heData |= map(select(.item.list[].bizType != \"SceneListenCard\"))"
+  - response_jq:
+      match: "^https:\\/\\/(mobile|mobilehera|mobwsa)\\.ximalaya\\.com\\/discovery-category\\/customCategories\\/"
+      filter: ".categoryList |= map(.itemList |= map(select(.title | test(\"直播|123狂欢节|SVIP\"; \"i\") | not))) | .customCategoryList |= map(select(.title | test(\"直播|123狂欢节|SVIP\"; \"i\") | not))"
+  - response_jq:
+      match: "^https:\\/\\/(mobile|mobilehera|mobwsa)\\.ximalaya\\.com\\/nexus-web\\/v\\d\\/tabs\\/customTabs\\?"
+      filter: ".data.feedTabs |= map(select(.name != \"大赛\"))"
+  - response_jq:
+      match: "^https:\\/\\/(mobile|mobilehera|mobwsa)\\.ximalaya\\.com\\/mobile-user\\/v\\d\\/homePage\\/"
+      filter: ".data.serviceModule.entrances |= map(select(.name == \"全部服务\"))"
+mitm:
+  hostnames:
+    - "live.ximalaya.com"
+    - "livewsa.ximalaya.com"
+    - "m.ximalaya.com"
+    - "mobile.ximalaya.com"
+    - "mobilehera.ximalaya.com"
+    - "mobwsa.ximalaya.com"
+    - "mwsa.ximalaya.com"
+    - "search.ximalaya.com"
+    - "searchwsa.ximalaya.com"

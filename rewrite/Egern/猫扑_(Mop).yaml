@@ -1,0 +1,9 @@
+name: "猫扑_(Mop)"
+description: "Converted from rewrite/猫扑_(Mop).snippet"
+rules:
+  - domain_suffix:
+      match: "pub.mop.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "union.mop.com"
+      policy: REJECT

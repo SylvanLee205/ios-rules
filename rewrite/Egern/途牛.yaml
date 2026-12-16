@@ -1,0 +1,8 @@
+name: "途牛"
+description: "Converted from rewrite/途牛.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/m\\.tuniu\\.com\\/api\\/operation\\/splash\\/"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "m.tuniu.com"

@@ -1,0 +1,5 @@
+name = 西施眼
+# Converted from rewrite/西施眼.snippet by tools/convert_clients.py
+hostname = vapp.tmuyun.com
+0, 0, ^https://vapp\.tmuyun\.com/api/app_start_page/list/new, 4, e30=
+0, 0, ^https://vapp\.tmuyun\.com/api/buoy/list, 4, e30=

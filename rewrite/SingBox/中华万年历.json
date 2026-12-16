@@ -1,0 +1,21 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "ad.51wnl.com",
+    "ad-android.51wnl.com",
+    "ad.51wnl-cq.com",
+    "adextra.51wnl-cq.com"
+   ],
+   "domain_keyword": [
+    "lkme.cc",
+    "api.freed.so",
+    "log-dmp.suishenyun.cn",
+    "client-dmp.suishenyun.cn",
+    "pc.suishenyun.net",
+    "v0-client-lz.rili.cn"
+   ]
+  }
+ ]
+}

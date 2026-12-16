@@ -1,0 +1,11 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "regist.fotoable.com",
+    "cdn.adapi.fotoable.com"
+   ]
+  }
+ ]
+}

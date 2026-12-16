@@ -1,0 +1,30 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "emma-414870e223.huodonghezi.com"
+   ],
+   "domain_suffix": [
+    "webp2p.letv.com",
+    "ark.letv.com",
+    "dc.letv.com",
+    "fz.letv.com",
+    "g3.letv.com",
+    "minisite.letv.com",
+    "pro.letv.com",
+    "stat.letv.com",
+    "pro.hoye.letv.com",
+    "msg.m.letv.com",
+    "static.app.m.letv.com",
+    "n.mark.letv.com",
+    "1.letvlive.com",
+    "2.letvlive.com",
+    "api.game.letvstore.com",
+    "api.push.le.com",
+    "cn.api.push.le.com",
+    "guang.lesports.com"
+   ]
+  }
+ ]
+}

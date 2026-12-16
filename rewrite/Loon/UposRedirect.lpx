@@ -1,0 +1,8 @@
+#!name=UposRedirect
+#!desc=Converted from rewrite/UposRedirect.conf by tools/convert_clients.py
+
+[Rewrite]
+^https?:\/\/upos-hz-mirrorakam\.akamaized\.net\/(.*) 302 https://upos-sz-mirrorcos.bilivideo.com/$1
+
+[Mitm]
+hostname = upos-hz-mirrorakam.akamaized.net

@@ -1,0 +1,8 @@
+name: "淘票票"
+description: "Converted from rewrite/淘票票.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/acs\\.m\\.taobao\\.com\\/gw\\/mtop\\.film\\.mtopadvertiseapi\\.(queryadvertise|queryloadingbanner)\\/"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "acs.m.taobao.com"

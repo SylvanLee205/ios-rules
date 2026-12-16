@@ -1,0 +1,10 @@
+name = 转转
+# Converted from rewrite/转转.snippet by tools/convert_clients.py
+# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = app.zhuanzhuan.com
+0, 0, ^https?://app\.zhuanzhuan\.com/zzx/transfer/getConfigInfo, 4, e30=
+0, 0, ^https?://app\.zhuanzhuan\.com/zzopen/popwindow/getallpopwin\?, 4, e30=
+0, 0, ^https?://app\.zhuanzhuan\.com/zz/v2/zzlogic/getOpenScreen, 4, e30=
+0, 0, ^https?://app\.zhuanzhuan\.com/zz/transfer/userred\?scene=homePage, 4, e30=
+1, 4, ^https?://app\.zhuanzhuan\.com/zz/v2/zzinfoshow/getfeedflowinfo\?, userRed, fmz200
+1, 4, ^https?://app\.zhuanzhuan\.com/zz/v2/zzinfoshow/getchoicegoodsinfos, infoData, fmz200

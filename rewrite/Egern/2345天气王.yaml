@@ -1,0 +1,5 @@
+name: "2345天气王"
+description: "Converted from rewrite/2345天气王.snippet"
+url_rewrites:
+  - match: "^http?:\\/\\/tianqi\\.2345\\.com\\/api\\/content\\/getContentFeeds\\.php"
+    location: "http://reject-dict/"

@@ -1,0 +1,4 @@
+name = 蘑菇租房
+# Converted from rewrite/蘑菇租房.snippet by tools/convert_clients.py
+hostname = api.mgzf.com
+0, 0, ^https?://api\.mgzf\.com/renter-operation/home/startHomePage, 2

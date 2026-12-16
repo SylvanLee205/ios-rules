@@ -1,0 +1,3 @@
+name = New_Relic
+# Converted from rewrite/New_Relic.snippet by tools/convert_clients.py
+# DROPPED: 3 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere

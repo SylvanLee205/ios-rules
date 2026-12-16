@@ -1,0 +1,35 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "i-lq.snssdk.com",
+    "is-lq.snssdk.com",
+    "ug-sinfonlinea.bytedance.com",
+    "dig.bdurl.net",
+    "activity-ag.awemeughun.com",
+    "mcs.snssdk.com",
+    "tnc3-alisc1.snssdk.com",
+    "security-lq.snssdk.com",
+    "tnc3-aliec2.snssdk.com",
+    "v6-novelapp.ixigua.com",
+    "msync-im1-vip6-std.easemob.com",
+    "apd-pcdnwxlogin.teg.tencent-cloud.net",
+    "api.iegadp.qq.com"
+   ],
+   "domain_suffix": [
+    "novelapp.ixigua.com",
+    "default.ixigua.com",
+    "byteorge.com"
+   ],
+   "ip_cidr": [
+    "49.71.37.101/32",
+    "117.71.105.23/32",
+    "218.94.207.205/32",
+    "117.92.229.188/32",
+    "101.36.166.16/32",
+    "180.96.2.114/32"
+   ]
+  }
+ ]
+}

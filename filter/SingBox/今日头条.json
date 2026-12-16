@@ -1,0 +1,32 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "ad.toutiao.com",
+    "dm.pstatp.com",
+    "dm.toutiao.com",
+    "dsp.toutiao.com",
+    "nativeapp.toutiao.com",
+    "partner.toutiao.com",
+    "pb3.pstatp.com",
+    "s3a.pstatp.com",
+    "track.toutiao.com"
+   ],
+   "domain_keyword": [
+    "a3.bytecdn.cn",
+    "a3.pstatp.com",
+    "adshare.toutiao.com",
+    "clk.gentags.net",
+    "dm.bytedance.com",
+    "dm.pstatp.com",
+    "m.suning.com",
+    "s1.pstatp.com",
+    "s2.pstatp.com",
+    "s3.pstatp.com",
+    "tunion-api.m.taobao.com",
+    "uop.umeng.com"
+   ]
+  }
+ ]
+}

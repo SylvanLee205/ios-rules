@@ -1,0 +1,33 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "taichi.51y5.net"
+   ],
+   "domain_suffix": [
+    "mi.gdt.qq.com"
+   ],
+   "domain_keyword": [
+    "a.wkanx.com",
+    "ap.51y5.net",
+    "apiinit.amap.com",
+    "app.51y5.net",
+    "c.51y5.net",
+    "c.wkanx.com",
+    "c1.wkanx.com",
+    "cds.51y5.net",
+    "config.51y5.net",
+    "config.y5en.com",
+    "dc.51y5.net",
+    "insurance.lianwifi.com",
+    "login.push.51y5.net",
+    "msg.push.51y5.net",
+    "news-log.51y5.net",
+    "news.51y5.net",
+    "push-dc.51y5.net",
+    "static.wkanx.com"
+   ]
+  }
+ ]
+}

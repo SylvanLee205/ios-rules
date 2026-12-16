@@ -1,0 +1,4 @@
+name = 推栏
+# Converted from rewrite/推栏.snippet by tools/convert_clients.py
+hostname = m.pvp.xoyo.com
+0, 0, ^https?://m\.pvp\.xoyo\.com/conf/server-mapping, 4, e30=

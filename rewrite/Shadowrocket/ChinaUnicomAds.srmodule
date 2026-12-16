@@ -1,0 +1,14 @@
+#!name=ChinaUnicomAds
+#!desc=Converted from rewrite/ChinaUnicomAds.conf by tools/convert_clients.py
+#!desc=DROPPED 7 rule(s) this client cannot express
+
+[Rule]
+DOMAIN-SUFFIX,ad.10010.com,REJECT
+
+[URL Rewrite]
+^https?:\/\/m\.client\.10010\.com\/mobileserviceimportant\/customer\/querySmartServicekhd.htm - reject
+^https?:\/\/m\.client\.10010\.com\/clientIndex\/api\/v1\/index\/queryIndexExclusiveOffers - reject
+^https?:\/\/img\.client\.10010\.com\/homejingxuan12\/js\/(pubuliu|1homeView) - reject
+
+[MITM]
+hostname = %APPEND% img.client.10010.com,m.client.10010.com

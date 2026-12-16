@@ -1,0 +1,11 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "aaid.uyunad.com",
+    "adui.tg.meitu.com"
+   ]
+  }
+ ]
+}

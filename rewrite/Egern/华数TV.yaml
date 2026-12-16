@@ -1,0 +1,27 @@
+name: "华数TV"
+description: "Converted from rewrite/华数TV.snippet"
+rules:
+  - domain_suffix:
+      match: "acsystem.wasu.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "afp.wasu.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "afpcreative.wasu.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "collector.wasu.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "delivery.wasu.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "delivery-pc.wasu.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "adsystem.wasu.tv"
+      policy: REJECT
+  - domain_suffix:
+      match: "adwasu.tv"
+      policy: REJECT

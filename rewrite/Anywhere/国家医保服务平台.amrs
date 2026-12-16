@@ -1,0 +1,4 @@
+name = 国家医保服务平台
+# Converted from rewrite/国家医保服务平台.snippet by tools/convert_clients.py
+hostname = fuwu.nhsa.gov.cn
+0, 0, ^https?://fuwu\.nhsa\.gov\.cn/ebus/fuwu/api/base/cms/iep/web/cms/hmpgcfg/queryAppHmpgCfgByApp, 2

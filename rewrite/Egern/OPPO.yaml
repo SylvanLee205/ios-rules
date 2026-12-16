@@ -1,0 +1,9 @@
+name: "OPPO"
+description: "Converted from rewrite/OPPO.snippet"
+rules:
+  - domain:
+      match: "adsfs.oppomobile.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ads.oppomobile.com"
+      policy: REJECT

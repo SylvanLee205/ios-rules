@@ -1,0 +1,4 @@
+name = e代驾
+# Converted from rewrite/e代驾.snippet by tools/convert_clients.py
+hostname = pic.edaijia.cn
+0, 0, ^https?://pic\.edaijia\.cn/adsplash/, 2

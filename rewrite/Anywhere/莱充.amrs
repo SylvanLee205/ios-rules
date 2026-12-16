@@ -1,0 +1,4 @@
+name = 莱充
+# Converted from rewrite/莱充.snippet by tools/convert_clients.py
+hostname = mobile.laichon.com, shop.laichon.com
+0, 0, ^https?://(mobile|shop)\.laichon\.com/api/(v1/goods/goodsList|exposureAdvStatistics|getWebAdvList), 2

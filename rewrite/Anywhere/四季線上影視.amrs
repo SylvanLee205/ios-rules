@@ -1,0 +1,4 @@
+name = 四季線上影視
+# Converted from rewrite/四季線上影視.snippet by tools/convert_clients.py
+hostname = service.4gtv.tv
+0, 0, ^https?://service\.4gtv\.tv/4gtv/Data/(?>GetAD|ADLog), 2

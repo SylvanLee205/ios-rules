@@ -1,0 +1,72 @@
+name: "央视网"
+description: "Converted from rewrite/央视网.snippet"
+rules:
+  - domain:
+      match: "galaxy.bjcathay.com"
+      policy: REJECT
+  - domain:
+      match: "mdrecv.app.cntvwb.cn"
+      policy: REJECT
+  - domain:
+      match: "sdapprecv.app.cntvwb.cn"
+      policy: REJECT
+  - domain:
+      match: "vdapprecv.app.cntvwb.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "a.cctv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ad.cntv.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "ad.cctv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ad-cdn.cctv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ad-cdn_core.cctv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ad_core.cctv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ad_m.cctv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "adguanggao.eee114.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "afp.qiyi.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "cctv.adsunion.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "d.cntv.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "de.pandora.xiaomi.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "mishop.pandora.xiaomi.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "cws-cctv.conviva.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "mdrecv.app.cntvwb.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "sdapprecv.app.cntvwb.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "vdapprecv.app.cntvwb.cn"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/www\\.cntv\\.cn\\/nettv\\/adp\\/"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "cntv.cn"

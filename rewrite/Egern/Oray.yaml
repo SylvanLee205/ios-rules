@@ -1,0 +1,10 @@
+name: "Oray"
+description: "Converted from rewrite/Oray.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/slapi\\.oray\\.net\\/client\\/ad"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/slapi\\.oray\\.net\\/adver"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "slapi.oray.net"

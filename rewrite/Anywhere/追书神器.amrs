@@ -1,0 +1,4 @@
+name = 追书神器
+# Converted from rewrite/追书神器.snippet by tools/convert_clients.py
+hostname = adx-cn.anythinktech.com
+0, 0, ^https?://adx-cn\.anythinktech\.com/bid, 2

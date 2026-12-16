@@ -1,0 +1,7 @@
+name = 邮储银行
+# Converted from rewrite/邮储银行.snippet by tools/convert_clients.py
+# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = d.psbc.com, mcc.psbc.com, static.mobile-bank.psbc.com, static.psbc.com
+0, 0, ^https?://mcc.psbc.com:9090/mcc/resources/[0-9]+\.(jpg|png), 2
+0, 0, ^https?://d\.psbc\.com:9091/mcc/resources/[0-9]+\.(jpg|png|jpeg), 2
+0, 0, ^https?://static\.mobile-bank\.psbc\.com/mgs, 2

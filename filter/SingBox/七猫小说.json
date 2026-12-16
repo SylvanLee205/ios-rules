@@ -1,0 +1,18 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "a-remad.qm989.com",
+    "cdn-new-ad.wtzw.com",
+    "mobads-pre-config.cdn.bcebos.com",
+    "mobads.baidu.com",
+    "pgdt.ugdtimg.com",
+    "qzs.gdtimg.com"
+   ],
+   "domain_suffix": [
+    "gdt.qq.com"
+   ]
+  }
+ ]
+}

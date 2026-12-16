@@ -1,0 +1,4 @@
+name = 丁香医生
+# Converted from rewrite/丁香医生.snippet by tools/convert_clients.py
+hostname = dxy.com
+0, 0, ^https?://dxy\.com/app/i/ask/biz/feed/launch, 2

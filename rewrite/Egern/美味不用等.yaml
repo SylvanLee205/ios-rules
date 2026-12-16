@@ -1,0 +1,8 @@
+name: "美味不用等"
+description: "Converted from rewrite/美味不用等.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/capi\\.mwee\\.cn\\/app-api\\/V\\d{2}\\/app\\/(ad|getstartad)"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "capi.mwee.cn"

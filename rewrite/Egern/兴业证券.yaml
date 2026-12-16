@@ -1,0 +1,8 @@
+name: "兴业证券"
+description: "Converted from rewrite/兴业证券.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/static.xyzq.cn\\/image\\/splash\\/opera3.*.jpg"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "static.xyzq.cn"

@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "adsfs.oppomobile.com"
+   ],
+   "domain_suffix": [
+    "ads.oppomobile.com"
+   ]
+  }
+ ]
+}

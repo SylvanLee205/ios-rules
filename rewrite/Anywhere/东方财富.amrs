@@ -1,0 +1,5 @@
+name = 东方财富
+# Converted from rewrite/东方财富.snippet by tools/convert_clients.py
+# DROPPED: 3 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = emdcadvertise.eastmoney.com
+0, 0, ^https?://emdcadvertise\.eastmoney\.com/infoService/v\d, 2

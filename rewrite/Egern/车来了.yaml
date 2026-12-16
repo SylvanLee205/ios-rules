@@ -1,0 +1,34 @@
+name: "车来了"
+description: "Converted from rewrite/车来了.snippet"
+rules:
+  - domain_suffix:
+      match: "atrace.chelaile.net.cn"
+      policy: REJECT
+  - domain:
+      match: "logs.chelaile.net.cn"
+      policy: REJECT
+  - domain:
+      match: "ad.chelaile.net.cn"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/pic1\\.chelaile\\.net\\.cn\\/adv\\/"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/(api|atrace)\\.chelaile\\.net\\.cn\\/adpub\\/"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/api\\.chelaile\\.net\\.cn\\/goocity\\/advert\\/"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/atrace\\.chelaile\\.net\\.cn\\/adpub\\/"
+    location: "http://reject-img/"
+  - match: "^https?:\\/\\/atrace\\.chelaile\\.net\\.cn\\/exhibit\\?&adv_image"
+    location: "http://reject-img/"
+  - match: "^https?:\\/\\/web\\.chelaile\\.net\\.cn\\/api\\/adpub\\/ad"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/cdn\\.\\w{3}\\.chelaileapp\\.cn\\/(api\\/)?adpub"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "api.chelaile.net.cn"
+    - "atrace.chelaile.net.cn"
+    - "chelaileapp.cn"
+    - "pic1.chelaile.net.cn"
+    - "web.chelaile.net.cn"

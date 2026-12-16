@@ -1,0 +1,8 @@
+name: "小Biu智家"
+description: "Converted from rewrite/小Biu智家.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/shcss\\.suning\\.com\\/shcss-web\\/api\\/appImage\\/queryAppImage\\.do"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "shcss.suning.com"

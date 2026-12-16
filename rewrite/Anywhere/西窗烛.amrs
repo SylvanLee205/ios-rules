@@ -1,0 +1,4 @@
+name = 西窗烛
+# Converted from rewrite/西窗烛.snippet by tools/convert_clients.py
+hostname = lchttpapi.xczim.com
+0, 0, ^https?://lchttpapi\.xczim\.com/1\.1/functions/getLaunchImageForIOS, 2

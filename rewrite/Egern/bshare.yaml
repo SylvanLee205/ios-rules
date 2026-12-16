@@ -1,0 +1,9 @@
+name: "bshare"
+description: "Converted from rewrite/bshare.snippet"
+rules:
+  - domain_suffix:
+      match: "bshare.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "bshare.optimix.asia"
+      policy: REJECT

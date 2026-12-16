@@ -1,0 +1,11 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "ad.gameley.com",
+    "zlsdk.1rtb.net"
+   ]
+  }
+ ]
+}

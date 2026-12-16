@@ -1,0 +1,8 @@
+name: "首旅如家"
+description: "Converted from rewrite/首旅如家.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/app\\.homeinns\\.com\\/api\\/landing"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "app.homeinns.com"

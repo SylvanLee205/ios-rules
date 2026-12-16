@@ -1,0 +1,9 @@
+name = 闪动校园
+# Converted from rewrite/闪动校园.snippet by tools/convert_clients.py
+hostname = api.huachenjie.com, open.e.kuaishou.cn, zlsdk.1rtb.net
+0, 0, ^https://api\.huachenjie\.com/run-front/ai/getAICategory, 4, e30=
+0, 0, ^https://api\.huachenjie\.com/run-front/home/sports/getPopup, 4, e30=
+0, 0, ^https://api\.huachenjie\.com/run-front/ad, 4, e30=
+0, 0, ^http://ad\.shunchangzhixing\.com/getAd, 4, e30=
+0, 0, ^https://open\.e\.kuaishou\.cn/rest/e/v3/open, 4, e30=
+0, 0, ^https://zlsdk\.1rtb\.net/sdk/req_ad\?sdk_version=\d+\.\d+\.\d+\.\d+&device_os=iOS&accept_ad_type=\d+&app_id=\d+&pid=\d+&sdk_version_code=\d+, 4, e30=

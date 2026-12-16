@@ -1,0 +1,4 @@
+name = 盈立智投
+# Converted from rewrite/盈立智投.snippet by tools/convert_clients.py
+hostname = hz.yxzq.com
+0, 0, ^https?://hz\.yxzq\.com/news-configserver/api/v1/query/banner_advertisement, 4, e30=

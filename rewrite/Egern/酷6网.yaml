@@ -1,0 +1,24 @@
+name: "酷6网"
+description: "Converted from rewrite/酷6网.snippet"
+rules:
+  - domain_suffix:
+      match: "st.vq.ku6.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "addata.ku6.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "pvdata.ku6.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "static.ku6.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "gug.ku6cdn.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "vi1.ku6img.net"
+      policy: REJECT
+  - domain_suffix:
+      match: "vi2.ku6img.net"
+      policy: REJECT

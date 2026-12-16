@@ -1,0 +1,8 @@
+name: "智行APP"
+description: "Converted from rewrite/智行APP.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/m\\.ctrip\\.com\\/restapi\\/soa2\\/13916\\/scjson\\/tripAds"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "m.ctrip.com"

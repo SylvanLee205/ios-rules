@@ -1,0 +1,44 @@
+name: "金山词霸"
+description: "Converted from rewrite/金山词霸.snippet"
+rules:
+  - domain:
+      match: "ad-stat.ksosoft.com"
+      policy: REJECT
+  - domain:
+      match: "img.auction-ads.wpscdn.cn"
+      policy: REJECT
+  - domain:
+      match: "counter.kingsoft.com"
+      policy: REJECT
+  - domain:
+      match: "counter.ksosoft.com"
+      policy: REJECT
+  - domain:
+      match: "minfo.wps.cn"
+      policy: REJECT
+  - domain:
+      match: "mobad.ijinshan.com"
+      policy: REJECT
+  - domain:
+      match: "ups.ksmobile.net"
+      policy: REJECT
+  - domain:
+      match: "ws.ksmobile.net"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/dict-mobile\\.iciba\\.com\\/interface\\/index\\.php\\?.+(c=ad|collectFeedsAdShowCount|KSFeedsAdCardViewController)"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/mobile-pic\\.cache\\.iciba\\.com\\/feeds_ad\\/"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/service\\.iciba\\.com\\/popo\\/open\\/screens\\/v\\d\\?adjson"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/\\w+?\\.kingsoft-office-service\\.com\\/ad"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/.+?\\.kingsoft-office-service\\.com"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "dict-mobile.iciba.com"
+    - "kingsoft-office-service.com"
+    - "mobile-pic.cache.iciba.com"
+    - "service.iciba.com"

@@ -2470,6 +2470,17 @@ def build(root: Path, upstream_dir: Path, skip_base: bool,
     #    Anywhere) from the canonical Surge files.
     manifest["derived_platforms"] = build_derived_platforms(root)
 
+    # 10. Per-client rewrite/ + filter/ files (upstream-native
+    #     fmz200 split for Surge/Loon/Shadowrocket/Stash, converted
+    #     elsewhere; inexpressible rules dropped + counted).
+    try:
+        import convert_clients
+        manifest["client_convert"] = convert_clients.build(
+            root, upstream_dir)
+    except Exception as exc:  # never fail the daily build on this
+        print(f"WARNING: convert_clients failed: {exc}",
+              file=sys.stderr)
+
     return manifest
 
 

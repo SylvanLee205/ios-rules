@@ -1,0 +1,8 @@
+name: "中国知网"
+description: "Converted from rewrite/中国知网.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/xyz\\.cnki\\.net\\/resourcev7\\/api\\/manualpush\\/SlidsList$"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "xyz.cnki.net"

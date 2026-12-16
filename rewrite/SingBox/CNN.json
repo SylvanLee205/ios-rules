@@ -1,0 +1,14 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "customad.cnn.com",
+    "gdyn.cnn.com",
+    "metrics.cnn.com",
+    "cnn.dyn.cnn.com",
+    "i.l.cnn.net"
+   ]
+  }
+ ]
+}

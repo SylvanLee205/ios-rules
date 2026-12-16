@@ -1,0 +1,4 @@
+name = General
+# Converted from rewrite/General.conf by tools/convert_clients.py
+hostname = g.cn, google.cn, www.google.cn
+0, 0, ^https?://(www.)?(g|google)\.cn, 1, https://www.google.com

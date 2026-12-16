@@ -1,0 +1,33 @@
+name: "TubeMax"
+description: "Converted from rewrite/TubeMax.snippet"
+rules:
+  - domain_suffix:
+      match: "adjust.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "applvn.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "app-measurement.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "pangle.io"
+      policy: REJECT
+  - domain_suffix:
+      match: "applovin.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "appier.net"
+      policy: REJECT
+  - domain_suffix:
+      match: "adsmoloco.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "adcanvas.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/.*\\.i18n-pglstatp\\.com\\/obj\\/ad-pattern-sg"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "i18n-pglstatp.com"

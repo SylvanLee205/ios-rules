@@ -1,0 +1,8 @@
+name: "东方航空"
+desc: "Converted from rewrite/东方航空.snippet"
+http:
+  mitm:
+    - "app.ceair.com"
+  url-rewrite:
+    - "^https?:\\/\\/app\\.ceair\\.com\\/customize\\/security\\/update - reject-200"
+    - "^https?:\\/\\/app\\.ceair\\.com\\/customize\\/main\\/adScreen - reject-dict"

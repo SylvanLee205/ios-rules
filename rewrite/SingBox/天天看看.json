@@ -1,0 +1,16 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "biz5.kankan.com",
+    "distf.kankan.com",
+    "float.kankan.com",
+    "kkpgv.kankan.com",
+    "kkpgv2.kankan.com",
+    "cpm.cm.kankan.com",
+    "count.cpm.cm.kankan.com"
+   ]
+  }
+ ]
+}

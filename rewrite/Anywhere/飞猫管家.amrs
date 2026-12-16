@@ -1,0 +1,4 @@
+name = 飞猫管家
+# Converted from rewrite/飞猫管家.snippet by tools/convert_clients.py
+hostname = app.flymodem.com.cn
+0, 0, ^https://app\.flymodem\.com\.cn/Appapi/Public/welecome, 2

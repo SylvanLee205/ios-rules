@@ -1,0 +1,6 @@
+name: "温尼伯站"
+description: "Converted from rewrite/温尼伯站.snippet"
+# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
+mitm:
+  hostnames:
+    - "vue3-api.zhixiny.cn"

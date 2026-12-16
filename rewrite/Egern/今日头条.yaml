@@ -1,0 +1,75 @@
+name: "今日头条"
+description: "Converted from rewrite/今日头条.snippet"
+rules:
+  - domain_keyword:
+      match: "clk.gentags.net"
+      policy: REJECT
+  - domain_keyword:
+      match: "dm.pstatp.com"
+      policy: REJECT
+  - domain_keyword:
+      match: "dm.bytedance.com"
+      policy: REJECT
+  - domain_keyword:
+      match: "uop.umeng.com"
+      policy: REJECT
+  - domain_keyword:
+      match: "m.suning.com"
+      policy: REJECT
+  - domain_keyword:
+      match: "adshare.toutiao.com"
+      policy: REJECT
+  - domain_keyword:
+      match: "tunion-api.m.taobao.com"
+      policy: REJECT
+  - domain_keyword:
+      match: "s1.pstatp.com"
+      policy: REJECT
+  - domain_keyword:
+      match: "s2.pstatp.com"
+      policy: REJECT
+  - domain_keyword:
+      match: "s3.pstatp.com"
+      policy: REJECT
+  - domain_keyword:
+      match: "a3.pstatp.com"
+      policy: REJECT
+  - domain_keyword:
+      match: "a3.bytecdn.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "ad.toutiao.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "dm.toutiao.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "dsp.toutiao.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "nativeapp.toutiao.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "partner.toutiao.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "track.toutiao.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "dm.pstatp.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "pb3.pstatp.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "s3a.pstatp.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/p\\d\\.pstatp.com\\/origin"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/pb\\d\\.pstatp.com\\/origin"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "pbd.pstatp.com"
+    - "pd.pstatp.com"

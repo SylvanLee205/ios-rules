@@ -1,0 +1,14 @@
+name: "农业银行"
+description: "Converted from rewrite/农业银行.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/midc\\.cdn-static\\.abchina\\.com\\.cn\\/distributecenterimg\\/file\\/download\\/(ed64|74b5)"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/enjoy\\.cdn-static\\.abchina\\.com\\/yx-engine-web\\/file\\/download\\/(?!7dc2|fe96|cea3|06a8|1b11|d57b|6918|61db|2d58|aa23|)"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/firefly\\.abchina\\.com\\.cn\\/firefly-collection\\/Collect"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "enjoy.cdn-static.abchina.com"
+    - "firefly.abchina.com.cn"
+    - "midc.cdn-static.abchina.com.cn"

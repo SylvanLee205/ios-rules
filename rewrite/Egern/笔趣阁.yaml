@@ -1,0 +1,12 @@
+name: "笔趣阁"
+description: "Converted from rewrite/笔趣阁.snippet"
+rules:
+  - domain_suffix:
+      match: "j.biquge520.cc"
+      policy: REJECT
+  - domain_suffix:
+      match: "m.biquge5200.cc"
+      policy: REJECT
+  - domain_suffix:
+      match: "tt.biquge.la"
+      policy: REJECT

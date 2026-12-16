@@ -1,0 +1,18 @@
+name: "东方财富"
+description: "Converted from rewrite/东方财富.snippet"
+rules:
+  - domain_suffix:
+      match: "bduserlog.eastmoney.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "js4.eastmoney.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "same.eastmoney.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/emdcadvertise\\.eastmoney\\.com\\/infoService\\/v\\d"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "emdcadvertise.eastmoney.com"

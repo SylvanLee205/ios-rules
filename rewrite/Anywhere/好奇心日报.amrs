@@ -1,0 +1,5 @@
+name = 好奇心日报
+# Converted from rewrite/好奇心日报.snippet by tools/convert_clients.py
+hostname = app3.qdaily.com, notch.qdaily.com
+0, 0, ^https?://notch\.qdaily\.com/api/v\d/boot_ad, 2
+0, 0, ^https?://app3\.qdaily\.com/app3/boot_advertisements\.json, 2

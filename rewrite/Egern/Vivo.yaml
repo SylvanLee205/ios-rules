@@ -1,0 +1,30 @@
+name: "Vivo"
+description: "Converted from rewrite/Vivo.snippet"
+rules:
+  - domain:
+      match: "adlog.vivo.com.cn"
+      policy: REJECT
+  - domain:
+      match: "adreq.vivo.com.cn"
+      policy: REJECT
+  - domain:
+      match: "ads-marketing-vivofs.vivo.com.cn"
+      policy: REJECT
+  - domain:
+      match: "adsdk.vivo.com.cn"
+      policy: REJECT
+  - domain:
+      match: "adsstatic.vivo.com.cn"
+      policy: REJECT
+  - domain:
+      match: "adxlog.vivo.com.cn"
+      policy: REJECT
+  - domain:
+      match: "vcardsdkservice.vivo.com.cn"
+      policy: REJECT
+  - domain_keyword:
+      match: "stsdk.vivo.com.cn"
+      policy: REJECT
+  - domain_keyword:
+      match: "stsdk.vivoglobal.com"
+      policy: REJECT

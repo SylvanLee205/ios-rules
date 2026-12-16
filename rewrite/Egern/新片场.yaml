@@ -1,0 +1,8 @@
+name: "新片场"
+description: "Converted from rewrite/新片场.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/app\\.xinpianchang\\.com\\/open_screen\\?"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "app.xinpianchang.com"

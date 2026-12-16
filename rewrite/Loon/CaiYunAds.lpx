@@ -1,0 +1,21 @@
+#!name=CaiYunAds
+#!desc=Converted from rewrite/CaiYunAds.conf by tools/convert_clients.py
+
+[Rewrite]
+^https?:\/\/ad\.cyapi\.cn\/v\d reject-200
+
+[Script]
+http-response ^https?:\/\/biz\.cyapi\.cn\/api\/v\d\/user_detail script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun_json.js, requires-body=true, tag=CaiYunAds_0
+http-response ^https?:\/\/biz\.cyapi\.cn\/v\d\/user script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun_json.js, requires-body=true, tag=CaiYunAds_1
+http-response ^https?:\/\/wrapper\.cyapi\.cn\/v\d\/activity script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun_json.js, requires-body=true, tag=CaiYunAds_2
+http-response ^https?:\/\/api\.caiyunapp\.com\/v\d\/activity script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun_json.js, requires-body=true, tag=CaiYunAds_3
+http-response ^https?:\/\/starplucker\.cyapi\.cn\/v\d/operation/homefeatures script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun_json.js, requires-body=true, tag=CaiYunAds_4
+http-response ^https?:\/\/starplucker\.cyapi\.cn\/v\d/notification/message_center script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun_json.js, requires-body=true, tag=CaiYunAds_5
+http-response ^https?:\/\/starplucker\.cyapi\.cn\/v\d/config/cypage script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun_json.js, requires-body=true, tag=CaiYunAds_6
+http-response ^https?:\/\/starplucker\.cyapi\.cn\/v\d/operation/feeds script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun_json.js, requires-body=true, tag=CaiYunAds_7
+http-response ^https?:\/\/starplucker\.cyapi\.cn\/v\d/operation/banners script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun_json.js, requires-body=true, tag=CaiYunAds_8
+http-response ^https?:\/\/starplucker\.cyapi\.cn\/v\d/operation/features script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun_json.js, requires-body=true, tag=CaiYunAds_9
+http-response ^https?:\/\/starplucker\.cyapi\.cn\/v\d/campaigns script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun_json.js, requires-body=true, tag=CaiYunAds_10
+
+[Mitm]
+hostname = ad.cyapi.cn,api.caiyunapp.com,biz.cyapi.cn,starplucker.cyapi.cn,wrapper.cyapi.cn

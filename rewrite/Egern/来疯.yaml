@@ -1,0 +1,11 @@
+name: "来疯"
+description: "Converted from rewrite/来疯.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.laifeng\\.com\\/v\\d\\/start\\/ads"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/api\\.jxedt\\.com\\/ad\\/"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "api.jxedt.com"
+    - "api.laifeng.com"

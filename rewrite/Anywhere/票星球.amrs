@@ -1,0 +1,4 @@
+name = 票星球
+# Converted from rewrite/票星球.snippet by tools/convert_clients.py
+hostname = appapi.caiyicloud.com
+0, 0, ^https://appapi\.caiyicloud\.com/cyy_gatewayapi/home/pub/v3/banners/app_start_page, 4, e30=

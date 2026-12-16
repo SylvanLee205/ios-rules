@@ -1,0 +1,8 @@
+name: "合利宝展业通"
+description: "Converted from rewrite/合利宝展业通.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/promote-trx\\.helipay\\.com\\/promote-business-client\\/pos\\/appAdvertisement\\/appAdvertisementList"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "promote-trx.helipay.com"

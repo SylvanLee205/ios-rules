@@ -1,0 +1,34 @@
+name: "GoofishAds"
+desc: "Converted from rewrite/GoofishAds.conf"
+# DROPPED: 11 rule(s) Stash cannot express
+rules:
+  - "DOMAIN-SUFFIX,iyes.youku.com,REJECT"
+http:
+  mitm:
+    - "acs.m.goofish.com"
+    - "ad.expose"
+    - "buy.feeds"
+    - "circle.list"
+    - "g-acs.m.goofish.com"
+    - "goofish.ads"
+    - "home.nextfresh"
+    - "idlemtopsearch.search"
+    - "item.recommend"
+    - "local.home"
+    - "my.adapter"
+    - "search.activate"
+    - "search.discover"
+    - "search.shade"
+    - "strategy.list"
+  url-rewrite:
+    - "^https?:\\/\\/(g-)?acs\\.m\\.goofish\\.com\\/gw\\/mtop.*splash\\.ads - reject-200"
+    - "^https?:\\/\\/(g-)?acs\\.m\\.goofish\\.com\\/gw\\/mtop.idle.ad.expose - reject-200"
+  script:
+    - name: "GoofishAds_13"
+      match: "^http:\\/\\/[a-zA-Z0-9_-]+(\\.[a-zA-Z0-9_-]+){1,4}(:\\d+)?\\/amdc\\/mobileDispatch"
+      type: response
+      require-body: true
+script-providers:
+  "GoofishAds_13":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/amdc-ddgksf2013.js"
+    interval: 86400

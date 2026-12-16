@@ -1,0 +1,21 @@
+name: "赶集网"
+description: "Converted from rewrite/赶集网.snippet"
+rules:
+  - domain_suffix:
+      match: "jiaoben.ganji.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "wuliao.ganji.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "ad.ganji.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ganjituiguang.ganji.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "sta.ganji.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "tralog.ganji.com"
+      policy: REJECT

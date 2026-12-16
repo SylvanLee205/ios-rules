@@ -1,0 +1,10 @@
+name: "央视频"
+description: "Converted from rewrite/央视频.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/cdn\\.cmgadx\\.com\\/sdk\\/pool\\/m8uTS50pt3DC0Xd6\\.json"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/cdn\\.cmgadx\\.com\\/sdk\\/pool\\/\\w+\\.json"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "cdn.cmgadx.com"

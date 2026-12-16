@@ -1,0 +1,8 @@
+name: "工商银行"
+description: "Converted from rewrite/工商银行.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/v\\.icbc\\.com\\.cn\\/userfiles\\/Resources\\/WAP\\/advertisement\\/"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "v.icbc.com.cn"

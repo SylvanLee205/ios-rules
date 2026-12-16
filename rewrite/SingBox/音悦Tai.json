@@ -1,0 +1,14 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "shop.yinyuetai.com",
+    "statisticsv2.yinyuetai.com",
+    "shop.admin.yinyuetai.com",
+    "t.collect.yinyuetai.com",
+    "client.stats.yinyuetai.com"
+   ]
+  }
+ ]
+}

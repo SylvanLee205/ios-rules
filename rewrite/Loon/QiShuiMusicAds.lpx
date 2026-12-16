@@ -1,0 +1,18 @@
+#!name=QiShuiMusicAds
+#!desc=Converted from rewrite/QiShuiMusicAds.conf by tools/convert_clients.py
+
+[Rewrite]
+^https:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,3}\/luna\/media_ads reject-200
+^https:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,3}\/luna\/ads reject-200
+^https:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,3}\/location\/info reject-200
+^https:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,3}\/luna\/commerce reject-200
+^https:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,3}\/luna\/hashtag\/recommend reject-200
+^https:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,3}\/luna\/me\? jsonjq-response-body 'del(.reward_ad_banner)'
+^https:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,3}\/luna\/card jsonjq-response-body 'del(.preview_guide)'
+^https:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,3}\/luna\/search-block jsonjq-response-body 'del(.search_chart_block)'
+^https:\/\/tnc.*zijieapi\.com\/get_domains reject-200
+^https:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,3}\/luna\/activities jsonjq-response-body 'del(.activity_map)'
+^https:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,3}\/luna\/feed\/song-tab jsonjq-response-body '.items |= map(select(.type == "track"))'
+
+[Mitm]
+hostname = api.qishui.com,beta-luna.douyin.com,tnc*-*.zijieapi.com,tnc.com

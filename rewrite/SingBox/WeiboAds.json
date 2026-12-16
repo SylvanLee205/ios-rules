@@ -1,0 +1,14 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "sdkapp.uve.weibo.com",
+    "adstrategy.biz.weibo.com"
+   ],
+   "domain_suffix": [
+    "api.touch-moblie.com"
+   ]
+  }
+ ]
+}

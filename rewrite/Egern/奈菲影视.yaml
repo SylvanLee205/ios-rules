@@ -1,0 +1,12 @@
+name: "奈菲影视"
+description: "Converted from rewrite/奈菲影视.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/www\\.nfmovies\\.com\\/pic\\/tu\\/"
+    location: "http://reject-img/"
+  - match: "^https?:\\/\\/www\\.nfmovies\\.com\\/templets\\/default\\/images\\/logos"
+    location: "http://reject-img/"
+  - match: "^https?:\\/\\/www\\.nfmovies\\.com\\/uploads\\/images\\/play\\.jpg"
+    location: "http://reject-img/"
+mitm:
+  hostnames:
+    - "nfmovies.com"

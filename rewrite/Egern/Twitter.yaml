@@ -1,0 +1,21 @@
+name: "Twitter"
+description: "Converted from rewrite/Twitter.snippet"
+rules:
+  - domain_suffix:
+      match: "ads-twitter.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "p.twitter.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "scribe.twitter.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "syndication.twitter.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "syndication-o.twitter.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "urls.api.twitter.com"
+      policy: REJECT

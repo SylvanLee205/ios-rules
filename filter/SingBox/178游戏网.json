@@ -1,0 +1,11 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "market.178.com",
+    "tuiguang.178.com"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+name: "中国移动云盘"
+description: "Converted from rewrite/中国移动云盘.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/mcmm\\.caiyun\\.feixin\\.10086\\.cn:80\\/mcmm\\/api\\/IAdvert"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/mcmm\\.caiyun\\.feixin\\.10086\\.cn:80\\/mcmm\\/api\\/v\\d\\/getAdverts"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/middle\\.yun\\.139\\.com\\/openapi\\/cardConfig\\/queryCardInfoV3"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/ad\\.mcloud\\.139\\.com\\/advertapi\\/adv-filter\\/adv-filter\\/AdInfoFilter\\/getAdInfos"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/mrp\\.mcloud\\.139\\.com\\/mc\\/mc-client-service\\/openapi\\/letter\\/query"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "ad.mcloud.139.com"
+    - "mcmm.caiyun.feixin.10086.cn"
+    - "middle.yun.139.com"
+    - "mrp.mcloud.139.com"

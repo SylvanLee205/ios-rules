@@ -1,0 +1,21 @@
+name: "朴朴超市"
+description: "Converted from rewrite/朴朴超市.snippet"
+# DROPPED: 11 rule(s); Egern script API is incompatible with QX $done scripts
+url_rewrites:
+  - match: "^https:\\/\\/j1\\.pupuapi\\.com\\/client\\/marketing\\/advertisement\\/search_input_ranking"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/j1\\.pupuapi\\.com\\/client\\/assets\\/discount\\/order"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/j1\\.pupuapi\\.com\\/client\\/marketing\\/channel\\/global_redeem\\/top_tip\\/v2"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/j1\\.pupuapi\\.com\\/client\\/recommendation\\/hub\\/interests\\/products\\/v2"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/j1\\.pupuapi\\.com\\/client\\/member_card\\/premium\\/user_center"
+    location: "http://reject-dict/"
+body_rewrites:
+  - response_jq:
+      match: "^https:\\/\\/j1\\.pupuapi\\.com\\/client\\/notification\\/message_center\\/unread_number"
+      filter: ".data = []"
+mitm:
+  hostnames:
+    - "j1.pupuapi.com"

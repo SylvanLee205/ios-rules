@@ -1,0 +1,16 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "ads.95516.com",
+    "tysdk.95516.com",
+    "cm-10-138.getui.com",
+    "sdk.open.talk.getui.net",
+    "sdk-conf.getui.com",
+    "switch.cup.com.cn",
+    "ads.cup.com.cn"
+   ]
+  }
+ ]
+}

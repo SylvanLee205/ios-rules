@@ -450,6 +450,44 @@ def test_secret_exclusion():
     print("test_secret_exclusion: PASS")
 
 
+
+def test_convert_clients():
+    import convert_clients as cc
+    parsed = cc.parse_canonical(
+        "host-suffix, ads.example.com, reject\n"
+        "^https:\\/\\/api\\.example\\.com\\/ad url reject-dict\n"
+        "^https:\\/\\/api\\.example\\.com\\/x url "
+        "script-response-body https://example.com/s.js\n"
+        "[mitm]\nhostname = api.example.com\n")
+    assert len(parsed["host"]) == 1
+    assert len(parsed["url"]) == 2
+    surge, dropped = cc.convert_rewrite(
+        "Surge", "T", parsed, "rewrite/T.snippet")
+    assert "[URL Rewrite]" in surge
+    assert "type=http-response" in surge
+    assert dropped == 0
+    egern, dropped = cc.convert_rewrite(
+        "Egern", "T", parsed, "rewrite/T.snippet")
+    assert "reject-dict" in egern
+    assert dropped == 1  # script API incompatible
+    clash, dropped = cc.convert_rewrite(
+        "Mihomo", "T", parsed, "rewrite/T.snippet")
+    assert "DOMAIN-SUFFIX,ads.example.com" in clash
+    assert dropped == 2  # no MITM
+
+
+def test_convert_filter_render():
+    import convert_clients as cc
+    host = [("DOMAIN-SUFFIX", "ads.example.com", "reject"),
+            ("USER-AGENT", "BadBot*", "reject")]
+    text, dropped = cc.render_host("AdGuard", "T", host, [])
+    assert "||ads.example.com^" in text
+    assert dropped == 1
+    text, dropped = cc.render_host("Loon", "T", host, [])
+    assert "DOMAIN-SUFFIX,ads.example.com,REJECT" in text
+    assert dropped == 0
+
+
 if __name__ == "__main__":
     test_parse_and_emit_all_platforms()
     test_qx_and_clash_parsers()
@@ -465,4 +503,7 @@ if __name__ == "__main__":
     test_service_policy_detection()
     test_extra_layer()
     test_secret_exclusion()
+    test_convert_clients()
+    test_convert_filter_render()
     print("ALL TESTS PASSED")
+

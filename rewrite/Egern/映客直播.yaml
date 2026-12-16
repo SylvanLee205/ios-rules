@@ -1,0 +1,8 @@
+name: "映客直播"
+description: "Converted from rewrite/映客直播.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/service\\.busi\\.inke\\.cn\\/api\\/flash\\/screen"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "service.busi.inke.cn"

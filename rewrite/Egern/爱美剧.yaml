@@ -1,0 +1,12 @@
+name: "爱美剧"
+description: "Converted from rewrite/爱美剧.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.bjxkhc\\.com\\/index\\.php\\/app\\/ios\\/ver/index_ios$"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/api\\.bjxkhc\\.com\\/index\\.php\\/app\\/ios\\/pay/ok$"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/api\\.bjxkhc\\.com\\/index\\.php\\/app\\/ios\\/ads\\/"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "api.bjxkhc.com"

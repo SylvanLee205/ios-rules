@@ -1,0 +1,6 @@
+name: "粉笔"
+description: "Converted from rewrite/粉笔.snippet"
+# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
+mitm:
+  hostnames:
+    - "tiku.fenbi.com"

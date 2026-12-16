@@ -1,0 +1,4 @@
+name = 银盛通
+# Converted from rewrite/银盛通.snippet by tools/convert_clients.py
+hostname = ad.ysepay.com
+0, 0, ^https?://ad\.ysepay\.com/yst-ad/ST101001/[0-9]{11}\.jpg, 2

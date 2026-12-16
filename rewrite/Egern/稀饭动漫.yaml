@@ -1,0 +1,8 @@
+name: "稀饭动漫"
+description: "Converted from rewrite/稀饭动漫.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/pzoap\\.moedot\\.net\\/xgapp\\.php\\/v2\\/top_notice"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "pzoap.moedot.net"

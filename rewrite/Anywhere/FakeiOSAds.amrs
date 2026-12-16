@@ -1,0 +1,5 @@
+name = FakeiOSAds
+# Converted from rewrite/FakeiOSAds.conf by tools/convert_clients.py
+# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = app.dsx.ac
+0, 0, "^http://[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,4}(:\d+)?/.*?/v\d/(version|notice\?|top_notice\?|advert\?position=[^2]+)", 2

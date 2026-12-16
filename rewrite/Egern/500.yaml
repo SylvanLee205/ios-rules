@@ -1,0 +1,8 @@
+name: "500"
+description: "Converted from rewrite/500.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/evs\\.500\\.com\\/esinfo\\/loading\\/loading"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "evs.500.com"

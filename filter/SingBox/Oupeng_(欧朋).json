@@ -1,0 +1,15 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "c.bxb.oupeng.com",
+    "ezine.oupeng.com",
+    "img-ad.oupeng.com",
+    "notify.oupeng.com",
+    "r.bxb.oupeng.com",
+    "startup.oupeng.com"
+   ]
+  }
+ ]
+}

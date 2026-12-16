@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_keyword": [
+    "ossp.voicecloud.cn",
+    "bj.imp.voiceads.cn",
+    "m.panda.voiceads.cn",
+    "iflyad.bj.openstorage.cn"
+   ]
+  }
+ ]
+}

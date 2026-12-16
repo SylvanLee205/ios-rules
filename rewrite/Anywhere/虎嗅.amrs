@@ -1,0 +1,4 @@
+name = 虎嗅
+# Converted from rewrite/虎嗅.snippet by tools/convert_clients.py
+hostname = api-ad-product.huxiu.com
+0, 0, ^https?://api-ad-product\.huxiu\.com/Api/Product/SDK/Advert/Query/queryAdvertListInfo, 2

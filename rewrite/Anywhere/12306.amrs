@@ -1,0 +1,4 @@
+name = 12306
+# Converted from rewrite/12306.snippet by tools/convert_clients.py
+# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = ad.12306.cn

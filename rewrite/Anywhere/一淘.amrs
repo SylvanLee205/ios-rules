@@ -1,0 +1,5 @@
+name = 一淘
+# Converted from rewrite/一淘.snippet by tools/convert_clients.py
+hostname = acs.m.taobao.com
+0, 0, ^https?://acs\.m\.taobao\.com/gw/mtop\.etao\.noah\.query/.+tao_splash, 2
+0, 0, ^https?://acs\.m\.taobao\.com/gw/mtop\.alimama\.etao\.config\.query/.+?etao_advertise, 2

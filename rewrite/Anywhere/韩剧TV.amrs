@@ -1,0 +1,5 @@
+name = 韩剧TV
+# Converted from rewrite/韩剧TV.snippet by tools/convert_clients.py
+hostname = api.hanju.koudaibaobao.com, gfp.veta.naver.com
+0, 0, ^https?://gfp\.veta\.naver\.com/adcall\?, 2
+0, 0, ^https?://api\.hanju\.koudaibaobao\.com/api/carp/kp\?, 2

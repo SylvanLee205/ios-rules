@@ -1,0 +1,3 @@
+name = 暴风影音
+# Converted from rewrite/暴风影音.snippet by tools/convert_clients.py
+# DROPPED: 45 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere

@@ -1,0 +1,8 @@
+name: "厦门航空"
+description: "Converted from rewrite/厦门航空.snippet"
+url_rewrites:
+  - match: "^https:\\/\\/mobileapi\\.xiamenair\\.com\\/mobile-starter"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "mobileapi.xiamenair.com"

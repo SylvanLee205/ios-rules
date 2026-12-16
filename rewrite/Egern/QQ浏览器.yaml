@@ -1,0 +1,8 @@
+name: "QQ浏览器"
+description: "Converted from rewrite/QQ浏览器.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/us\\.l\\.qq\\.com\\/exapp\\?spsa=\\d"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "us.l.qq.com"

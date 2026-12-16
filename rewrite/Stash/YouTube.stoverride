@@ -1,0 +1,17 @@
+name: "YouTube"
+desc: "Converted from rewrite/YouTube.snippet"
+http:
+  mitm:
+    - "googlevideo.com"
+    - "youtubei.googleapis.com"
+  url-rewrite:
+    - "^https:\\/\\/rr[\\w-]+\\.googlevideo\\.com\\/initplayback\\? - reject-dict"
+  script:
+    - name: "YouTube_0"
+      match: "^https:\\/\\/youtubei\\.googleapis\\.com\\/youtubei\\/v1\\/(browse|next|player|search|reel\\/reel_watch_sequence|guide|account\\/get_setting|get_watch)"
+      type: response
+      require-body: true
+script-providers:
+  "YouTube_0":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/Youtube/youtube.response.js"
+    interval: 86400

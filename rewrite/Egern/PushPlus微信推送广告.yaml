@@ -1,0 +1,10 @@
+name: "PushPlus微信推送广告"
+description: "Converted from rewrite/PushPlus微信推送广告.snippet"
+body_rewrites:
+  - response_regex:
+      match: "^https?:\\/\\/www\\.pushplus\\.plus.*"
+      find: "(<head>)"
+      replace: "$1<style type=\"text/css\">  div.container.py-3.text-center {display: none! important} </style />"
+mitm:
+  hostnames:
+    - "pushplus.plus"

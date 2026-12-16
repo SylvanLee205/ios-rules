@@ -1,0 +1,8 @@
+name: "天山云TV"
+description: "Converted from rewrite/天山云TV.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/www\\.tsytv\\.com\\.cn\\/api\\/app\\/ios\\/ads"
+    location: "http://reject-img/"
+mitm:
+  hostnames:
+    - "tsytv.com.cn"

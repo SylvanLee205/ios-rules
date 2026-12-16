@@ -1,0 +1,12 @@
+name: "百意"
+description: "Converted from rewrite/百意.snippet"
+rules:
+  - domain_suffix:
+      match: "bayimob.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "hdggcdn.bayimob.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "interaction.bayimob.com"
+      policy: REJECT

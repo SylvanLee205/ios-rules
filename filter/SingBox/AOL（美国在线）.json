@@ -1,0 +1,14 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "adinfo.aol.com",
+    "cdn.komentary.aol.com",
+    "dynamic.aol.com",
+    "free.aol.com",
+    "mads.aol.com"
+   ]
+  }
+ ]
+}

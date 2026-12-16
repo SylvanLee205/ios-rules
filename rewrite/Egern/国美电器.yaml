@@ -1,0 +1,14 @@
+name: "国美电器"
+description: "Converted from rewrite/国美电器.snippet"
+rules:
+  - domain_suffix:
+      match: "prom.gome.com.cn"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/prom\\.mobile\\.gome\\.com\\.cn\\/mobile\\/promotion\\/promscms\\/\\w+\\.jsp"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/prom\\.mobile\\.gome\\.com\\.cn\\/mobile\\/promotion\\/promscms\\/sale\\w+\\.jsp"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "prom.mobile.gome.com.cn"

@@ -1,0 +1,4 @@
+name = 比特球云盘
+# Converted from rewrite/比特球云盘.snippet by tools/convert_clients.py
+hostname = pan-api.bitqiu.com
+0, 0, ^https?://pan-api\.bitqiu\.com/activity/getPromoteGuide, 2

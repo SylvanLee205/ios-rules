@@ -1,0 +1,12 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "a.wkanx.com",
+    "c1wx.lianwangtech.com",
+    "cwx.lianwangtech.com"
+   ]
+  }
+ ]
+}

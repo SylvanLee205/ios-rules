@@ -1,0 +1,8 @@
+name: "看理想"
+description: "Converted from rewrite/看理想.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.vistopia\\.com\\.cn\\/api\\/v\\d\\/home\\/advertisement"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "api.vistopia.com.cn"

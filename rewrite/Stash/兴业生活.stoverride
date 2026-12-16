@@ -1,0 +1,7 @@
+name: "兴业生活"
+desc: "Converted from rewrite/兴业生活.snippet"
+http:
+  mitm:
+    - "file.cibfintech.com"
+  url-rewrite:
+    - "^https?:\\/\\/file\\.cibfintech\\.com\\/file\\/M0[1-9]{1}\\/*\\/*\\/.*.zip - reject-img"

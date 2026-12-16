@@ -1,0 +1,4 @@
+name = 指点天下
+# Converted from rewrite/指点天下.snippet by tools/convert_clients.py
+hostname = zua.zhidiantianxia.cn
+0, 0, ^https?://zua\.zhidiantianxia\.cn/api/adverts, 2

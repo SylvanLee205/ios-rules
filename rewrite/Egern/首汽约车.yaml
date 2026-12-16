@@ -1,0 +1,15 @@
+name: "首汽约车"
+description: "Converted from rewrite/首汽约车.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/gw-passenger\\.01zhuanche\\.com\\/gw-passenger\\/car-rest\\/webservice\\/passenger\\/recommendADs"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/gw-passenger\\.01zhuanche\\.com\\/gw-passenger\\/zhuanche-passenger-token\\/leachtoken\\/webservice\\/homepage\\/queryADs"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/gw-passenger\\.01zhuanche\\.com\\/gw-passenger\\/zhuanche-passengerController\\/notk\\/passenger\\/recommendADs"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/img\\.yun\\.01zhuanche\\.com\\/statics\\/app\\/advertisement\\/.+?-750-1334"
+    location: "http://reject-img/"
+mitm:
+  hostnames:
+    - "gw-passenger.01zhuanche.com"
+    - "img.yun.01zhuanche.com"

@@ -1,0 +1,16 @@
+#!name=GoofishAds
+#!desc=Converted from rewrite/GoofishAds.conf by tools/convert_clients.py
+#!desc=DROPPED 11 rule(s) this client cannot express
+
+[Rule]
+DOMAIN-SUFFIX,iyes.youku.com,REJECT
+
+[URL Rewrite]
+^https?:\/\/(g-)?acs\.m\.goofish\.com\/gw\/mtop.*splash\.ads - reject-200
+^https?:\/\/(g-)?acs\.m\.goofish\.com\/gw\/mtop.idle.ad.expose - reject-200
+
+[Script]
+GoofishAds_13 = type=http-response,pattern=^http:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,4}(:\d+)?\/amdc\/mobileDispatch,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/amdc-ddgksf2013.js
+
+[MITM]
+hostname = %APPEND% acs.m.goofish.com,ad.expose,buy.feeds,circle.list,g-acs.m.goofish.com,goofish.ads,home.nextfresh,idlemtopsearch.search,item.recommend,local.home,my.adapter,search.activate,search.discover,search.shade,strategy.list

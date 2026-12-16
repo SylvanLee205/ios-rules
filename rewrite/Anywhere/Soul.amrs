@@ -1,0 +1,9 @@
+name = Soul
+# Converted from rewrite/Soul.snippet by tools/convert_clients.py
+# DROPPED: 22 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = 47.110.187.87, api-a.soulapp.cn, api-account.soulapp.cn, api-chat.soulapp.cn, api-global.soulapp.me, api-user.soulapp.cn, chat-live.soulapp.cn, data-collector.soulapp.cn, gateway-mobile-gray.soulapp.cn, post.soulapp.cn, ssp.soulapp.cn
+0, 0, ^https?://ssp\.soulapp\.cn/api/q, 4, e30=
+0, 0, ^https?://ssp\.soulapp\.cn/api/ad/config, 4, e30=
+0, 0, ^https?://chat-live\.soulapp\.cn/live/planet/recListV2, 2
+0, 0, ^https?://api-chat\.soulapp\.cn/chat/entrance/first, 4, e30=
+0, 0, ^https?://api-global\.soulapp\.me/app/open/get, 2

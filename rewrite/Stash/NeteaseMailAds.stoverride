@@ -1,0 +1,14 @@
+name: "NeteaseMailAds"
+desc: "Converted from rewrite/NeteaseMailAds.conf"
+# DROPPED: 2 rule(s) Stash cannot express
+http:
+  mitm:
+    - "appconf.mail.163.com"
+    - "dashi.163.com"
+    - "mail.163.com"
+  url-rewrite:
+    - "^https?:\\/\\/dashi\\.163\\.com\\/task-center-api\\/fapi\\/task - reject-dict"
+    - "^https?:\\/\\/appconf\\.mail\\.163\\.com\\/mmad\\/master\\/get\\.do - reject-200"
+    - "^https?:\\/\\/appconf\\.mail\\.163\\.com\\/mailoperating\\/mailmaster\\/api\\/operator\\/get - reject-dict"
+    - "^https?:\\/\\/appconf\\.mail\\.163\\.com\\/mailmaster\\/getRegConfig\\.do - reject-dict"
+    - "^https?:\\/\\/appconf\\.mail\\.163\\.com\\/mailmaster\\/api\\/config\\/function\\.do - reject-dict"

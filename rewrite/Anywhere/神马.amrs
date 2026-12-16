@@ -1,0 +1,4 @@
+name = 神马
+# Converted from rewrite/神马.snippet by tools/convert_clients.py
+hostname = editor.sm.cn
+0, 0, ^https?://editor\.sm\.cn/launch_picture, 2

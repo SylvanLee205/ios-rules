@@ -1,0 +1,4 @@
+name = 永安行
+# Converted from rewrite/永安行.snippet by tools/convert_clients.py
+hostname = api5.youonbike.com
+0, 0, ^https://api5\.youonbike\.com/ibike-rest-service/user/fun_IBF_GetAdvert, 4, e30=

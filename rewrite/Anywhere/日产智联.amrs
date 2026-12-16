@@ -1,0 +1,4 @@
+name = 日产智联
+# Converted from rewrite/日产智联.snippet by tools/convert_clients.py
+hostname = oneapph5.dongfeng-nissan.com.cn
+0, 0, ^https?://oneapph5\.dongfeng-nissan\.com\.cn/mb-gw/vmsp-discover/rest/business-service/v1/advert/advertinfo, 4, e30=

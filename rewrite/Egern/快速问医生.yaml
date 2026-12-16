@@ -1,0 +1,18 @@
+name: "快速问医生"
+description: "Converted from rewrite/快速问医生.snippet"
+rules:
+  - domain_suffix:
+      match: "ax.120ask.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "eclick.120ask.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "x.120ask.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "bdjs.120askimages.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "bdlm.120askimages.com"
+      policy: REJECT

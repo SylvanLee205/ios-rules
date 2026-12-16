@@ -1,0 +1,8 @@
+name: "江苏银行"
+description: "Converted from rewrite/江苏银行.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/mbank5\\.jsbchina\\.cn:443"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "mbank5.jsbchina.cn"

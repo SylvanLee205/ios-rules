@@ -1,0 +1,30 @@
+name: "TieBaAds"
+description: "Converted from rewrite/TieBaAds.conf"
+# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
+rules:
+  - ip_cidr:
+      match: "180.76.76.200/32"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/tieba(c)?\\.baidu\\.com\\/c\\/f\\/ad\\/getFeedAd"
+    location: "http://reject-200/"
+body_rewrites:
+  - response_jq:
+      match: "^https?:\\/\\/tieba(c)?\\.baidu\\.com\\/c\\/f\\/search\\/discover"
+      filter: ".data.discover_list = []"
+  - response_jq:
+      match: "^https?:\\/\\/tieba(c)?\\.baidu\\.com\\/c\\/f\\/sidebar\\/home"
+      filter: "del(.game_center, .tools, .vip_banner, .task_list)"
+  - response_jq:
+      match: "^https?:\\/\\/tieba(c)?\\.baidu\\.com\\/c\\/u\\/user\\/profile"
+      filter: "del(.duxiaoman, .namoaixud, .namoaixud_entry, .recom_naws_list, .duxiaoman_entry, .vip_banner) | .zone_info |= map(select(.type == \"common_func\" or .type == \"auxiliary_func\"))"
+  - response_jq:
+      match: "^https?:\\/\\/tieba(c)?\\.baidu\\.com\\/c\\/f\\/forum\\/forumGuide"
+      filter: ".hot_search = []"
+  - response_jq:
+      match: "^https?:\\/\\/tieba(c)?\\.baidu\\.com\\/mo\\/q\\/search\\/startPage"
+      filter: "del(.data)"
+mitm:
+  hostnames:
+    - "tieba.baidu.com"
+    - "tiebac.baidu.com"

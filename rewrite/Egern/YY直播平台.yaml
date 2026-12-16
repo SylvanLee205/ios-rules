@@ -1,0 +1,6 @@
+name: "YY直播平台"
+description: "Converted from rewrite/YY直播平台.snippet"
+rules:
+  - domain_suffix:
+      match: "gt.yy.com"
+      policy: REJECT

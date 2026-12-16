@@ -1,0 +1,4 @@
+name = 火猫
+# Converted from rewrite/火猫.snippet by tools/convert_clients.py
+hostname = api.huomao.com
+0, 0, ^https?://api\.huomao\.com/channels/loginAd, 2

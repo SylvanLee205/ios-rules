@@ -1,0 +1,23 @@
+name = Ximalaya
+# Converted from rewrite/Ximalaya.conf by tools/convert_clients.py
+# DROPPED: 5 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = xima*.*, xima.com, xmcdn.*, xmcdn.com
+0, 0, ^https?://.*\.xima.*\.com/discovery-feed/focus/queryF, 2
+0, 0, ^https?://.*\.xima.*\.com/mobile-playpage/view/, 2
+0, 0, ^https?://.*\.xima.*\.com/chaos-notice-web/v1/message/preview/list, 2
+0, 0, ^https?://.*\.xima.*\.com/social-web/bottomTabs/dynamicEntrance/status, 2
+0, 0, ^https?://.*\.xmcdn\.com/\w{8}/\w{4}-\w{16}/.+gif$, 2
+0, 0, ^https?://gslb.*\.xima.*\.com/, 2
+0, 0, ^https?://.*\.xima.*\.com/(dog-portal/checkOld|(child-mobile/child|aged-mobile/aged)/mode/query), 2
+0, 0, ^https?://.*\.xima.*\.com/discovery-feed/isShowUserGiftPendant, 2
+0, 0, ^https?://.*\.xima.*\.com/mobile-user/unread, 2
+0, 0, ^https?://.*\.xima.*\.com/mobile-user/minorProtection/pop, 2
+0, 0, ^https?://.*\.xima.*\.com/collector/xl/v\d, 2
+0, 0, ^https?://.*\.xima.*\.com/butler-portal/versionCheck, 2
+0, 0, ^https?://(adse\.wsa|adse|adbehavior|xdcs-collector)\.xima.*\.com/.*, 2
+0, 0, ^https?://.*\.xima.*\.com/mobile/discovery/v\d/location, 2
+0, 0, ^https?://.*\.xima.*\.com/(hub/)?hotWord, 2
+0, 0, ^https?://.*\.xima.*\.com/(hub/)?hotWordBillboard, 2
+0, 0, ^https?://.*\.xima.*\.com/(hub)?guideWord, 2
+0, 0, ^https?://.*\.xima.*\.com/api/v\d/adRealTime, 2
+0, 0, ^https?://.*\.xima.*\.com/ting/(loading|feed|home)?, 2

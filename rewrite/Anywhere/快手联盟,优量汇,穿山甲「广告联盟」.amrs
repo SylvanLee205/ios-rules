@@ -1,0 +1,4 @@
+name = 快手联盟,优量汇,穿山甲「广告联盟」
+# Converted from rewrite/快手联盟,优量汇,穿山甲「广告联盟」.snippet by tools/convert_clients.py
+# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = api-access.pangolin-sdk-toutiao.com, mi.gdt.qq.com, open.e.kuaishou.com

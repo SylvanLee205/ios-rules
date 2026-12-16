@@ -1,0 +1,7 @@
+name = 全球购骑士卡
+# Converted from rewrite/全球购骑士卡.snippet by tools/convert_clients.py
+hostname = facade-api.black-unique.com
+0, 0, ^https?://facade-api\.black-unique\.com/app/v1/startScreen\?cityId=102923&channelId=0&width=1170&height=2532, 4, e30=
+0, 0, ^https?://facade-api\.black-unique\.com/app/v1/startScreen\?.*, 4, e30=
+0, 0, ^https?://facade-api\.black-unique\.com/advertise/v1/get\?cityId=102923&positions=mine_popup, 4, e30=
+0, 0, ^https?://facade-api\.black-unique\.com/advertise/v1/get\?.*, 4, e30=

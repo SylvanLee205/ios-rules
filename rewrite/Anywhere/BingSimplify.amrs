@@ -1,0 +1,7 @@
+name = BingSimplify
+# Converted from rewrite/BingSimplify.conf by tools/convert_clients.py
+# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = api.msn.com, assets.msn.com, sapphire.api.microsoftapp.net
+0, 0, ^https?://assets\.msn\.com/service/weather/locations/search, 4, e30=
+0, 0, ^https://assets\.msn\.com/service/news/feed/pages/startmhp, 4, e30=
+0, 0, ^https?://api\.msn\.com/weather, 4, e30=

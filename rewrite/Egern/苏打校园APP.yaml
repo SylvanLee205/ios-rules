@@ -1,0 +1,17 @@
+name: "苏打校园APP"
+description: "Converted from rewrite/苏打校园APP.snippet"
+# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.sodalife\\.xyz\\/v1\\/posters\\?location=SODA_APP%3AHOME%3ABOTTOM"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/api\\.sodalife\\.xyz\\/v1\\/posters\\?location=SODA_APP%3AHOME%3ACENTER"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/api\\.sodalife\\.xyz\\/v1\\/posters\\?location=SODA_APP%3AMINE%3ABOTTOM"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/api\\.sodalife\\.xyz\\/v1\\/goods"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/api\\.sodalife\\.xyz\\/v1\\/posters\\?location=SODA_APP%3AREWARDS%3ACENTER"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "api.sodalife.xyz"

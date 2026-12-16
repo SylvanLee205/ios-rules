@@ -1,0 +1,4 @@
+name = 南方航空
+# Converted from rewrite/南方航空.snippet by tools/convert_clients.py
+hostname = 3g.csair.com
+0, 0, ^https?://3g\.csair\.com/CSMBP/bookProcess/homepopup/queryAdvertisement, 2

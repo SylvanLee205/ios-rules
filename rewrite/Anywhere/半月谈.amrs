@@ -1,0 +1,4 @@
+name = 半月谈
+# Converted from rewrite/半月谈.snippet by tools/convert_clients.py
+hostname = banyuetanapp.com
+0, 0, ^https?://www\.banyuetanapp\.com/byt-api/ad/getAdvertList\?adSpaceId=100000002, 2

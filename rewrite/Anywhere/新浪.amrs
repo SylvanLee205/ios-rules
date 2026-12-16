@@ -1,0 +1,3 @@
+name = 新浪
+# Converted from rewrite/新浪.snippet by tools/convert_clients.py
+# DROPPED: 77 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere

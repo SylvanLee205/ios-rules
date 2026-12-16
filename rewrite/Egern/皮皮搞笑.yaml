@@ -1,0 +1,8 @@
+name: "皮皮搞笑"
+description: "Converted from rewrite/皮皮搞笑.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/adapi\\.izuiyou\\.com\\/ad\\/fetch_api_ads\\?"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "adapi.izuiyou.com"

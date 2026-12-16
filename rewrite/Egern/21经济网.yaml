@@ -1,0 +1,8 @@
+name: "21经济网"
+description: "Converted from rewrite/21经济网.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.21jingji\\.com\\/ad\\/"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "api.21jingji.com"

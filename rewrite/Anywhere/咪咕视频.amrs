@@ -1,0 +1,11 @@
+name = 咪咕视频
+# Converted from rewrite/咪咕视频.snippet by tools/convert_clients.py
+# DROPPED: 9 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = app-sc.miguvideo.com, common-sc.miguvideo.com, display-sc.miguvideo.com, ggc.miguvideo.com, miguvideo.com, public-deliver9.miguvideo.com, recommend-dy.miguvideo.com
+0, 0, ^https?://ggc\.miguvideo\.com/v1/iflyad/deliverysystem/direct/, 3
+0, 0, ^https?://public-deliver9\.miguvideo\.com/deliver/site/batchMatch/mergeSpot/miguvideo/, 4, e30=
+0, 0, ^https?://recommend-dy\.miguvideo\.com/recommend-dynamic/dataSource/v1/recommend/merge, 4, e30=
+0, 0, ^https?://app-sc\.miguvideo\.com/app-management/v1/staticcache/settings/miguvideo/SHARE_PIC, 4, e30=
+0, 0, ^https?://common-sc\.miguvideo\.com/videoActivity/activityList/, 4, e30=
+0, 0, ^https?://ggx.+\.miguvideo\.com/request/sdk.+[^?]*$, 4, e30=
+0, 0, ^https?://ggic\d+.miguvideo\.com/ad/, 4, e30=

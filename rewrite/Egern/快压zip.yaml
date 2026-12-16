@@ -1,0 +1,6 @@
+name: "快压zip"
+description: "Converted from rewrite/快压zip.snippet"
+rules:
+  - domain_suffix:
+      match: "kuaizip.com"
+      policy: REJECT

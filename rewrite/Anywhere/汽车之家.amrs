@@ -1,0 +1,6 @@
+name = 汽车之家
+# Converted from rewrite/汽车之家.snippet by tools/convert_clients.py
+# DROPPED: 33 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = adproxy.autohome.com.cn, app2.autoimg.cn
+0, 0, ^https?://adproxy\.autohome\.com\.cn/AdvertiseService/, 3
+0, 0, ^https?://app2\.autoimg\.cn/apppdfs/, 3

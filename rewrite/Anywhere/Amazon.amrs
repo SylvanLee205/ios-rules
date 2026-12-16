@@ -1,0 +1,6 @@
+name = Amazon
+# Converted from rewrite/Amazon.snippet by tools/convert_clients.py
+# DROPPED: 10 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = api-cslp-emt.amazon.cn
+0, 0, ^https?://api-cslp-emt\.amazon\.cn/gateway/content/widget/popup, 2
+0, 0, ^https?://api-cslp-emt\.amazon\.cn/gateway/recommend, 4, e30=

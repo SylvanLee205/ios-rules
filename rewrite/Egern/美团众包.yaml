@@ -1,0 +1,8 @@
+name: "美团众包"
+description: "Converted from rewrite/美团众包.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/peisongapi\\.meituan\\.com\\/client\\/getInitiateImage"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "peisongapi.meituan.com"

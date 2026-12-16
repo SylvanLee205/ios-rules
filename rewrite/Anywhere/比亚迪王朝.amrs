@@ -1,0 +1,4 @@
+name = 比亚迪王朝
+# Converted from rewrite/比亚迪王朝.snippet by tools/convert_clients.py
+hostname = cache.bydauto.com.cn
+0, 0, ^https://cache\.bydauto\.com\.cn/dilink_user_upload/20, 2

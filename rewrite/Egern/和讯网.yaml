@@ -1,0 +1,15 @@
+name: "和讯网"
+description: "Converted from rewrite/和讯网.snippet"
+rules:
+  - domain_suffix:
+      match: "hxsame.hexun.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "itv.hexun.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "utrack.hexun.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "hxjs.tool.hexun.com"
+      policy: REJECT

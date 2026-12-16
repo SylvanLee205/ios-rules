@@ -1,0 +1,24 @@
+name: "哔哩哔哩漫画"
+description: "Converted from rewrite/哔哩哔哩漫画.snippet"
+# DROPPED: 4 rule(s); Egern script API is incompatible with QX $done scripts
+url_rewrites:
+  - match: "^https?:\\/\\/i\\d\\.hdslb\\.com\\/bfs\\/fawkes"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/i\\d\\.hdslb\\.com\\/bfs\\/manga-static\\/\\w+\\.(?>jpg|png)$"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/i\\d\\.hdslb\\.com\\/bfs\\/manga-static\\/\\w+\\.(?>jpg|png)@1200w_1500h_1e_1c"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/manga\\.bilibili\\.com\\/twirp\\/comic\\.v\\d\\.Comic\\/(?>Recommend|MoreRecommend|Flash|ListFlash|GetBubbles|GetActivityTab|GetCommonBanner|GetComicConfigPicList|SearchBanner|AppInit)"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/manga\\.bilibili\\.com\\/twirp\\/comic\\.v\\d\\.Shop\\/GetShopItems"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/manga\\.bilibili\\.com\\/twirp\\/user\\.v\\d\\.SeasonV\\d\\/GetSeasonInfo"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/manga\\.bilibili\\.com\\/twirp\\/user\\.v\\d\\.Read\\/ActInfo"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/manga\\.bilibili\\.com\\/twirp\\/novel\\.v\\d\\.Novel\\/MoreRecommend"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "id.hdslb.com"
+    - "manga.bilibili.com"

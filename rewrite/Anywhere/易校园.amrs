@@ -1,0 +1,4 @@
+name = 易校园
+# Converted from rewrite/易校园.snippet by tools/convert_clients.py
+hostname = compus.xiaofubao.com
+0, 0, ^https?://compus\.xiaofubao\.com/compus/advertising/getStartupAdvertising, 4, e30=

@@ -1,0 +1,8 @@
+name: "爱牵挂care"
+description: "Converted from rewrite/爱牵挂care.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/manager\\.aiqiangua\\.com:8080\\/AqgNews\\/api\\/start_ad\\.do"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "manager.aiqiangua.com"

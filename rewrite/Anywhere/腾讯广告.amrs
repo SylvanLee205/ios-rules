@@ -1,0 +1,22 @@
+name = 腾讯广告
+# Converted from rewrite/腾讯广告.snippet by tools/convert_clients.py
+hostname = 3gimg.qq.com, api2.helper.qq.com, bk.bingo.qq.com, bla.gtimg.com, btrace.qq.com, discuz.gtimg.cn, imgcache.qq.com, lives.l.qq.com, mi.gdt.qq.com, mmgr.gtimg.com, mtteve.beacon.qq.com, qq.com, qt.qq.com, qzonestyle.gtimg.cn, splashqqlive.gtimg.com, vv.video.qq.com, y.gtimg.cn
+0, 0, ^https?://btrace\.qq\.com, 2
+0, 0, ^https?://api2\.helper\.qq\.com/game/buttons, 3
+0, 0, ^https?://\w+\.beacon\.qq\.com, 2
+0, 0, ^https?://mi\.gdt\.qq\.com/gdt_mview\.fcg, 2
+0, 0, ^https?://lives\.l\.qq\.com/livemsg\?sdtfrom=, 3
+0, 0, ^https?://imgcache\.qq\.com/qqlive/, 3
+0, 0, ^https?://mtteve\.beacon\.qq\.com/analytics, 3
+0, 0, ^https?://vv\.video\.qq\.com/getvmind\?, 2
+0, 0, ^https?://qt\.qq\.com/lua/mengyou/get_splash_screen_info, 2
+0, 0, ^https?://3gimg\.qq\.com/tencentMapTouch/app/activity/, 2
+0, 0, ^https?://3gimg\.qq\.com/tencentMapTouch/splash/, 2
+0, 0, ^https?://y\.gtimg\.cn/music/.*?_Ad/\d+\.png, 3
+0, 0, ^https?://splashqqlive\.gtimg\.com/website/\d{6}, 3
+0, 0, ^https?://qzonestyle\.gtimg\.cn/qzone/biz/gdt/mob/sdk/ios/v2/, 3
+0, 0, ^https?://discuz\.gtimg\.cn/cloud/scripts/discuz_tips\.js, 3
+0, 0, ^https?://bla\.gtimg\.com/qqlive/\d{6}.+?\.png, 3
+0, 0, ^https?://mmgr\.gtimg\.com/gjsmall/qiantu/upload/, 3
+0, 0, ^https?://mmgr\.gtimg\.com/gjsmall/qqpim/public/ios/splash/.+?/\d{4}_\d{4}, 3
+0, 0, ^https?://bk\.bingo\.qq\.com/bk/crx/data/videoAd.*$, 4, e30=

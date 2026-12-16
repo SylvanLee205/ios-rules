@@ -1,0 +1,20 @@
+name: "华住会"
+description: "Converted from rewrite/华住会.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/appapi\\.huazhu\\.com:\\d+\\/client\\/app\\/getAppStartPage\\/"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/hweb-hotel\\.huazhu\\.com\\/home\\/queryRecommond"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/hweb-hotel\\.huazhu\\.com\\/{1,2}home\\/(?>queryNewNotice|querySelectHotel|queryHotelBrand|queryMall|huazhuWorld)"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/hweb-manager\\.huazhu\\.com\\/notice\\/getAppPopupNotifyAlert"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/hweb-manager\\.huazhu\\.com\\/bundle\\/upgrade\\/check"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/hweb-manager\\.huazhu\\.com\\/hotels\\/ad\\/"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "appapi.huazhu.com"
+    - "hweb-hotel.huazhu.com"
+    - "hweb-manager.huazhu.com"

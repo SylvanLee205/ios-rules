@@ -1,0 +1,20 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "dl.2345.com",
+    "download.2345.com",
+    "g.wan.2345.com",
+    "ggcode.2345.com",
+    "houtai.2345.com",
+    "jifen.2345.com",
+    "minipage.2345.com",
+    "tg.jifen.2345.com",
+    "update.minipage.2345.com",
+    "wan.2345.com",
+    "zhushou.2345.com"
+   ]
+  }
+ ]
+}

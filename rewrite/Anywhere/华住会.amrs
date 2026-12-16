@@ -1,0 +1,9 @@
+name = 华住会
+# Converted from rewrite/华住会.snippet by tools/convert_clients.py
+hostname = appapi.huazhu.com, hweb-hotel.huazhu.com, hweb-manager.huazhu.com
+0, 0, ^https?://appapi\.huazhu\.com:\d+/client/app/getAppStartPage/, 2
+0, 0, ^https?://hweb-hotel\.huazhu\.com/home/queryRecommond, 4, e30=
+0, 0, "^https?://hweb-hotel\.huazhu\.com/{1,2}home/(?>queryNewNotice|querySelectHotel|queryHotelBrand|queryMall|huazhuWorld)", 2
+0, 0, ^https?://hweb-manager\.huazhu\.com/notice/getAppPopupNotifyAlert, 4, e30=
+0, 0, ^https?://hweb-manager\.huazhu\.com/bundle/upgrade/check, 4, e30=
+0, 0, ^https?://hweb-manager\.huazhu\.com/hotels/ad/, 4, e30=

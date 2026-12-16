@@ -1,0 +1,4 @@
+name = 红版报
+# Converted from rewrite/红版报.snippet by tools/convert_clients.py
+hostname = fbchina.flipchina.cn
+0, 0, ^https?://fbchina\.flipchina\.cn/v\d/ad/query, 2

@@ -1,0 +1,8 @@
+name: "少数派"
+description: "Converted from rewrite/少数派.snippet"
+url_rewrites:
+  - match: "https://ios.sspai.com/api/v3/recommend/page/get\\?ad.*ios_home_modal"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "ios.sspai.com"

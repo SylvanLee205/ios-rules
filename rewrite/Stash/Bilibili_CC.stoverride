@@ -1,0 +1,16 @@
+name: "Bilibili_CC"
+desc: "Converted from rewrite/Bilibili_CC.conf"
+http:
+  mitm:
+    - "aisubtitle.hdslb.com"
+    - "hdslb.com"
+    - "i0.hdslb.com"
+  script:
+    - name: "Bilibili_CC_0"
+      match: "^https?:\\/\\/.*\\.hdslb\\.com\\/bfs\\/subtitle\\/.+\\.json"
+      type: response
+      require-body: true
+script-providers:
+  "Bilibili_CC_0":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/bilibili_cc.js"
+    interval: 86400

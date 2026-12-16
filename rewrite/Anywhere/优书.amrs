@@ -1,0 +1,4 @@
+name = 优书
+# Converted from rewrite/优书.snippet by tools/convert_clients.py
+hostname = gongdu.youshu.cc
+0, 0, ^https?://gongdu\.youshu\.cc/m/open_screen/list_by_udid, 2

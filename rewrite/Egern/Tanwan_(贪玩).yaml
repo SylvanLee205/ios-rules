@@ -1,0 +1,39 @@
+name: "Tanwan_(贪玩)"
+description: "Converted from rewrite/Tanwan_(贪玩).snippet"
+rules:
+  - domain_suffix:
+      match: "mytanwan.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "tanwanyx.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "app.tanwan.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "wap.tanwan.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "gafxa.code.mytanwan.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ldpgl.code.mytanwan.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "pop.code.mytanwan.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "sy.code.mytanwan.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "sy.flash.mytanwan.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "b.code.tanwanyx.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "hv.code.tanwanyx.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "xd.code.tanwanyx.com"
+      policy: REJECT

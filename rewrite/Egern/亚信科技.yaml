@@ -1,0 +1,6 @@
+name: "亚信科技"
+description: "Converted from rewrite/亚信科技.snippet"
+rules:
+  - domain_suffix:
+      match: "ad.asiainfo.com"
+      policy: REJECT

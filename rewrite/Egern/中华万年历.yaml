@@ -1,0 +1,33 @@
+name: "中华万年历"
+description: "Converted from rewrite/中华万年历.snippet"
+rules:
+  - domain_keyword:
+      match: "lkme.cc"
+      policy: REJECT
+  - domain_keyword:
+      match: "api.freed.so"
+      policy: REJECT
+  - domain_keyword:
+      match: "log-dmp.suishenyun.cn"
+      policy: REJECT
+  - domain_keyword:
+      match: "client-dmp.suishenyun.cn"
+      policy: REJECT
+  - domain_keyword:
+      match: "pc.suishenyun.net"
+      policy: REJECT
+  - domain_keyword:
+      match: "v0-client-lz.rili.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "ad.51wnl.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ad-android.51wnl.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ad.51wnl-cq.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "adextra.51wnl-cq.com"
+      policy: REJECT

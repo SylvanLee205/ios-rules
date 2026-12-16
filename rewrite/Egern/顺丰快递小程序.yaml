@@ -1,0 +1,20 @@
+name: "顺丰快递小程序"
+description: "Converted from rewrite/顺丰快递小程序.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/mcs-mimp-web\\.sf-express\\.com\\/mcs-mimp\\/integralPlanet\\/getCxAdvertiseList"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/ucmp-static\\.sf-express\\.com\\/proxy\\/wxbase\\/wxTicket\\/wxLiveStreamInfo\\?pageNo"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/ucmp\\.sf-express\\.com\\/proxy\\/esgcempcore\\/memberGoods\\/pointMallService\\/goodsList"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/ucmp\\.sf-express\\.com\\/proxy\\/operation-platform\\/info-flow-adver\\/query"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/ucmp\\.sf-express\\.com\\/proxy\\/esgcempcore\\/memberManage\\/memberEquity\\/queryRecommendEquity"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/ucmp\\.sf-express\\.com\\/proxy\\/esgcempcore\\/memberActLengthy\\/fullGiveActivityService\\/fullGiveInfo"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "mcs-mimp-web.sf-express.com"
+    - "ucmp-static.sf-express.com"
+    - "ucmp.sf-express.com"

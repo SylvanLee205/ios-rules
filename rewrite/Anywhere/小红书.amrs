@@ -1,0 +1,12 @@
+name = 小红书
+# Converted from rewrite/小红书.snippet by tools/convert_clients.py
+# DROPPED: 15 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = ci.rnote.com, ci.xiaohongshu.com, edith.rnote.com, edith.xiaohongshu.com, rec.rnote.com, rec.xiaohongshu.com, rnote.com, so.rnote.com, so.xiaohongshu.com, xiaohongshu.com
+0, 0, ^https?://edith\.(xiaohongshu|rnote)\.com/api/sns/v\d+/surprisebox/(get_style|open|submit_action), 4, e30=
+0, 0, ^https?://www\.(xiaohongshu|rnote)\.com/api/marketing/box/trigger\?, 4, e30=
+0, 0, ^https?://edith\.(xiaohongshu|rnote)\.com/api/sns/v\d+/note/guide\?, 4, e30=
+0, 0, ^https?://edith\.(xiaohongshu|rnote)\.com/api/sns/v\d+/note/detailfeed/preload\?, 4, e30=
+0, 0, ^https?://edith\.(xiaohongshu|rnote)\.com/api/sns/v\d+/guide/user_banner, 4, e30=
+0, 0, ^https?://www\.(xiaohongshu|rnote)\.com/api/sns/(v\d+/ads/resource|v\d+/hey/\w+/hey_gallery), 4, e30=
+1, 4, ^https?://edith\.(xiaohongshu|rnote)\.com/api/sns/v\d/note/comment/list, red_id, fmz200
+0, 0, ^https?://ci\.(xiaohongshu|rnote)\.com/system_config/watermark, 3

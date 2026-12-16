@@ -1,0 +1,15 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "afpimages.eastday",
+    "afpimages.eastday.com",
+    "jiaoben.eastday.com",
+    "mini.eastday.com",
+    "tt123.eastday.com",
+    "tt321.eastday.com"
+   ]
+  }
+ ]
+}

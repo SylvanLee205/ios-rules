@@ -1,0 +1,5 @@
+name = Spotify
+# Converted from rewrite/Spotify.snippet by tools/convert_clients.py
+# DROPPED: 3 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = gae2-spclient.spotify.com, spclient.wg.spotify.com, spotify.com
+0, 0, ^https://gae2-spclient\.spotify\.com:443/ad, 2

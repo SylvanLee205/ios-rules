@@ -1,0 +1,14 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "ad.17173.com",
+    "cvda.17173.com",
+    "log1.17173.com",
+    "s.17173cdn.com",
+    "vda.17173.com"
+   ]
+  }
+ ]
+}

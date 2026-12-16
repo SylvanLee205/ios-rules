@@ -1,0 +1,12 @@
+name: "18183游戏网"
+description: "Converted from rewrite/18183游戏网.snippet"
+rules:
+  - domain_suffix:
+      match: "img1.18183.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "eezdx.erc.18183.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "zpe.klre.18183.com"
+      policy: REJECT

@@ -1,0 +1,5 @@
+name = CaiYunAds
+# Converted from rewrite/CaiYunAds.conf by tools/convert_clients.py
+# DROPPED: 11 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = ad.cyapi.cn, api.caiyunapp.com, biz.cyapi.cn, starplucker.cyapi.cn, wrapper.cyapi.cn
+0, 0, ^https?://ad\.cyapi\.cn/v\d, 2

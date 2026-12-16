@@ -1,0 +1,12 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "bam.nr-data.net",
+    "js-agent.newrelic.com",
+    "newrelic.com"
+   ]
+  }
+ ]
+}

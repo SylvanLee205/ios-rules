@@ -1,0 +1,5 @@
+name = 盛趣游戏
+# Converted from rewrite/盛趣游戏.snippet by tools/convert_clients.py
+# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = daoyu.sdo.com
+0, 0, ^https?://daoyu\.sdo\.com/api/userCommon/getAppStartAd, 2

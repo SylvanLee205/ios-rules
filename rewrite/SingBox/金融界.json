@@ -1,0 +1,14 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "same.jrj.com.cn",
+    "same01.jrj.com.cn",
+    "same02.jrj.com.cn",
+    "same03.jrj.com.cn",
+    "8.jrj.com"
+   ]
+  }
+ ]
+}

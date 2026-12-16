@@ -1,0 +1,23 @@
+name: "民生银行"
+description: "Converted from rewrite/民生银行.snippet"
+rules:
+  - domain_keyword:
+      match: "cm-10-134.getui.com"
+      policy: REJECT
+  - domain_keyword:
+      match: "sdk.open.talk.getui.com"
+      policy: REJECT
+  - domain_keyword:
+      match: "cm-10-35.getui.com"
+      policy: REJECT
+  - domain_keyword:
+      match: "c-hzgt2.getui.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/www\\.cmbc\\.com\\.cn\\/m\\/image\\/loadingpage\\/"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/www\\.cmbc\\.com\\.cn\\/m\\/image\\/banner\\/.*.png"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "cmbc.com.cn"

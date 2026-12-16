@@ -1,0 +1,12 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "adm.myzaker.com",
+    "ggs.myzaker.com",
+    "push-android.myzaker.com"
+   ]
+  }
+ ]
+}

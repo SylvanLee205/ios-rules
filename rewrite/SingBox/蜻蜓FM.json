@@ -1,0 +1,12 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "ad.qingting.fm",
+    "adlaunch.qingting.fm",
+    "ad-cdn.qingting.fm"
+   ]
+  }
+ ]
+}

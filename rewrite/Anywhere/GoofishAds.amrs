@@ -1,0 +1,6 @@
+name = GoofishAds
+# Converted from rewrite/GoofishAds.conf by tools/convert_clients.py
+# DROPPED: 13 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = acs.m.goofish.com, ad.expose, buy.feeds, circle.list, g-acs.m.goofish.com, goofish.ads, home.nextfresh, idlemtopsearch.search, item.recommend, local.home, my.adapter, search.activate, search.discover, search.shade, strategy.list
+0, 0, ^https?://(g-)?acs\.m\.goofish\.com/gw/mtop.*splash\.ads, 2
+0, 0, ^https?://(g-)?acs\.m\.goofish\.com/gw/mtop.idle.ad.expose, 2

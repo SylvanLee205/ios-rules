@@ -1,0 +1,23 @@
+name: "XiaoYuZhouAds"
+description: "Converted from rewrite/XiaoYuZhouAds.conf"
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.xiaoyuzhoufm\\.com\\/v\\d\\/search\\/get-express"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/api\\.xiaoyuzhoufm\\.com\\/v\\d\\/search\\/get-preset"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/api\\.xiaoyuzhoufm\\.com\\/v\\d\\/category\\/list-daily-suggestion"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/api\\.xiaoyuzhoufm\\.com\\/v\\d\\/flash-screen\\/list"
+    location: "http://reject-200/"
+body_rewrites:
+  - response_jq:
+      match: "^https?:\\/\\/api\\.xiaoyuzhoufm\\.com\\/v\\d\\/discovery-feed\\/list"
+      filter: ".data |= map(select(.type != \"DISCOVERY_BANNER\"))"
+mitm:
+  hostnames:
+    - "112.124.203.116"
+    - "118.31.123.175"
+    - "118.31.125.171"
+    - "47.57.181.112"
+    - "47.57.182.96"
+    - "api.xiaoyuzhoufm.com"

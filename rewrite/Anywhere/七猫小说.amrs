@@ -1,0 +1,11 @@
+name = 七猫小说
+# Converted from rewrite/七猫小说.snippet by tools/convert_clients.py
+# DROPPED: 7 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = api-access.pangolin-sdk-toutiao-b.com, api-access.pangolin-sdk-toutiao.com, api-access.pangolin-sdk-toutiao1.com, api-cfg.wtzw.com, dsp-x.jd.com, lf-cdn-tos.bytescm.com, open.e.kuaishou.cn, p1-lm.adukwai.com
+0, 0, ^https?://open\.e\.kuaishou\.cn/rest/e/v3/open/univ, 2
+0, 0, ^https?://api-access\.pangolin-sdk-toutiao-b\.com/api/ad/union/sdk/get_ads, 2
+0, 0, ^https?://api-access\.(pangolin-sdk-toutiao|pangolin-sdk-toutiao1)\.com/api/ad, 2
+0, 0, ^https?://dsp\-x\.jd\.com/adx/sdk, 2
+0, 0, ^https?://api\-cfg\.wtzw\.com/v1/(adv|reward|operation), 2
+0, 0, ^https?://p1\-lm\.adukwai\.com/bs2/adUnionVideo, 2
+0, 0, ^https?://lf\-cdn\-tos\.bytescm\.com/obj/static/ad, 2

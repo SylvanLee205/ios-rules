@@ -1,0 +1,3 @@
+name = AOL（美国在线）
+# Converted from rewrite/AOL（美国在线）.snippet by tools/convert_clients.py
+# DROPPED: 5 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere

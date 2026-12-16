@@ -1,0 +1,12 @@
+#!name=XiaoYuZhouAds
+#!desc=Converted from rewrite/XiaoYuZhouAds.conf by tools/convert_clients.py
+#!desc=DROPPED 1 rule(s) this client cannot express
+
+[URL Rewrite]
+^https?:\/\/api\.xiaoyuzhoufm\.com\/v\d\/search\/get-express - reject-200
+^https?:\/\/api\.xiaoyuzhoufm\.com\/v\d\/search\/get-preset - reject-200
+^https?:\/\/api\.xiaoyuzhoufm\.com\/v\d\/category\/list-daily-suggestion - reject-200
+^https?:\/\/api\.xiaoyuzhoufm\.com\/v\d\/flash-screen\/list - reject-200
+
+[MITM]
+hostname = %APPEND% 112.124.203.116,118.31.123.175,118.31.125.171,47.57.181.112,47.57.182.96,api.xiaoyuzhoufm.com

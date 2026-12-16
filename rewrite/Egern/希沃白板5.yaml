@@ -1,0 +1,8 @@
+name: "希沃白板5"
+description: "Converted from rewrite/希沃白板5.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/cstore-en-public-tx\\.seewo\\.com\\/easinote5_public"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "cstore-en-public-tx.seewo.com"

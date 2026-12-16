@@ -1,0 +1,10 @@
+name: "华盛通"
+description: "Converted from rewrite/华盛通.snippet"
+url_rewrites:
+  - match: "^https:\\/\\/interface\\.hstong\\.com\\/pdp\\/ad\\/images\\/v2"
+    location: "http://reject-200/"
+  - match: "^https:\\/\\/interface\\.hstong\\.com\\/ad\\/images\\/v2"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "interface.hstong.com"

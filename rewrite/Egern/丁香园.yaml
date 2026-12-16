@@ -1,0 +1,8 @@
+name: "丁香园"
+description: "Converted from rewrite/丁香园.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/dq\\.dxy\\.cn\\/api\\.php\\?action=getpostbanners"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "dq.dxy.cn"

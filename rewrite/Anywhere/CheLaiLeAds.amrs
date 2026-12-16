@@ -1,0 +1,11 @@
+name = CheLaiLeAds
+# Converted from rewrite/CheLaiLeAds.conf by tools/convert_clients.py
+# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = 124.70.194.16, api.chelaile.net.cn, atrace.chelaile.net.cn, cdn.api.chelaile.net.cn, cdn.web.chelaile.net.cn, net.cn, web.chelaile.net.cn
+0, 0, ^https?://.*chelaile\.net\.cn/goocity/flowPos/listByPos, 2
+0, 0, ^https?://cdn\.web\.chelaile\.net\.cn/info-flow/index\.html, 2
+0, 0, ^https?://.*chelaile\.net\.cn/(api/)?adpub, 2
+0, 0, ^https?://124\.70\.194\.16/(ip|adpub), 2
+0, 0, ^https?://124\.70\.194\.16/goocity/flowPos/listByPos, 2
+0, 0, ^https?://web\.chelaile\.net\.cn/api/operative_position/infoflow, 2
+0, 0, ^https?://atrace\.chelaile\.net\.cn/(wx_preloadAd|adAnalysis), 2

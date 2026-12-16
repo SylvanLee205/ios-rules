@@ -1,0 +1,12 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_keyword": [
+    "log-api.pangolin-sdk-toutiao-b.com",
+    "log-api.pangolin-sdk-toutiao.com",
+    "api-access.pangolin-sdk-toutiao.com"
+   ]
+  }
+ ]
+}

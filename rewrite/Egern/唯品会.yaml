@@ -1,0 +1,27 @@
+name: "唯品会"
+description: "Converted from rewrite/唯品会.snippet"
+rules:
+  - domain_suffix:
+      match: "n-st.vip.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "api.union.vip.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ms.vipstatic.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/b\\.appsimg\\.com\\/upload\\/momin"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/mapi\\.appvipshop\\.com\\/vips-mobile\\/rest\\/activity\\/advertisement\\/get"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/mapi\\.appvipshop\\.com\\/vips-mobile\\/rest\\/iosAdInfo\\/report"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/mapi\\.appvipshop\\.com\\/vips-mobile\\/rest\\/layout\\/productList\\/eventData\\/v"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/mapi\\.appvipshop\\.com\\/vips-mobile\\/rest\\/activity\\/coupon\\/float_entrance\\/get\\?api_key"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "b.appsimg.com"
+    - "mapi.appvipshop.com"

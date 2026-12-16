@@ -1,0 +1,8 @@
+name: "中羽在线"
+description: "Converted from rewrite/中羽在线.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/app\\.badmintoncn\\.com\\/mag\\/operative\\/v\\d\\/ad\\/listNotEndByPlace\\?place=first_page"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "app.badmintoncn.com"

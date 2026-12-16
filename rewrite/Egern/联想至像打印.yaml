@@ -1,0 +1,8 @@
+name: "联想至像打印"
+description: "Converted from rewrite/联想至像打印.snippet"
+url_rewrites:
+  - match: "^https:\\/\\/abcapi\\.lenovoimage\\.com\\/v1\\/promote\\/startup"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "abcapi.lenovoimage.com"

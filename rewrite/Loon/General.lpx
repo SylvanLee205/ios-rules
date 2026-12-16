@@ -1,0 +1,8 @@
+#!name=General
+#!desc=Converted from rewrite/General.conf by tools/convert_clients.py
+
+[Rewrite]
+^https?:\/\/(www.)?(g|google)\.cn 302 https://www.google.com
+
+[Mitm]
+hostname = g.cn,google.cn,www.google.cn

@@ -1,0 +1,8 @@
+name = 网上国网
+# Converted from rewrite/网上国网.snippet by tools/convert_clients.py
+hostname = com.cn, osg-service.sgcc.com.cn
+0, 0, ^https?://(?>csc|osg)-service\.sgcc\.com\.cn:\d+/emss-pfa-appset-front/appForceUpdate, 2
+0, 0, ^https?://(?>csc|osg)-service\.sgcc\.com\.cn:\d+/emss-pfa-appset-front/appSync/getAppForceUpgrade, 2
+0, 0, ^https?://(?>csc|osg)-service\.sgcc\.com\.cn:\d+/emss-pfa-appset-front/bootpageoutter/, 4, e30=
+0, 0, ^https?://(?>csc|osg)-service\.sgcc\.com\.cn:\d+/.*/app_api/selectInfoByCondition, 4, e30=
+0, 0, ^https?://(?>csc|osg)-service\.sgcc\.com\.cn:\d+/.*/inner/cache, 2

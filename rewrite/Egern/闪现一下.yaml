@@ -1,0 +1,8 @@
+name: "闪现一下"
+description: "Converted from rewrite/闪现一下.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.gameplus\\.qq\\.com\\/community\\.OnloadSrv\\/GetPreloadScreenInfo"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "api.gameplus.qq.com"

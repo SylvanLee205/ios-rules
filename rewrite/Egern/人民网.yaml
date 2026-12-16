@@ -1,0 +1,9 @@
+name: "人民网"
+description: "Converted from rewrite/人民网.snippet"
+rules:
+  - domain_suffix:
+      match: "pmm.people.com.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "a1.peoplecdn.cn"
+      policy: REJECT

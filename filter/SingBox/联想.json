@@ -1,0 +1,26 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "adapi.lenovogame.com",
+    "adcore.lenovomm.com",
+    "ams.lenovomm.com",
+    "fsr.lenovomm.com",
+    "fus.lenovomm.com",
+    "imfsr.lenovomm.com",
+    "lds.lenovomm.com",
+    "mfsr.lenovomm.com",
+    "pbs.lenovomm.com",
+    "prw.lenovomm.com",
+    "psb.lenovomm.com",
+    "pushapi.lenovomm.com",
+    "sdac.lenovomm.com",
+    "susapi.lenovomm.com",
+    "uss-pid.lenovomm.com",
+    "wth.lenovomm.com",
+    "yx.lenovomm.com"
+   ]
+  }
+ ]
+}

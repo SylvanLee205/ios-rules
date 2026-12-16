@@ -1,0 +1,4 @@
+name = 浙里办
+# Converted from rewrite/浙里办.snippet by tools/convert_clients.py
+hostname = portal.zjzwfw.gov.cn
+1, 4, ^https?://portal\.zjzwfw\.gov\.cn/app_api/appHome/selectStartPic, "data":\{.+\}, "data":{}

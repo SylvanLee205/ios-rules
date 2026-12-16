@@ -1,0 +1,8 @@
+name: "易校园"
+description: "Converted from rewrite/易校园.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/compus\\.xiaofubao\\.com\\/compus\\/advertising\\/getStartupAdvertising"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "compus.xiaofubao.com"

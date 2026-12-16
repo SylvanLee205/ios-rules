@@ -1,0 +1,11 @@
+name: "易捷加油"
+description: "Converted from rewrite/易捷加油.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/a\\.sinopecsales\\.com\\/app\\/cms"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/ocrifs\\.ejoy\\.sinopec\\.com\\/advertitfs\\/advert\\/findAdvertInfo"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "a.sinopecsales.com"
+    - "ocrifs.ejoy.sinopec.com"

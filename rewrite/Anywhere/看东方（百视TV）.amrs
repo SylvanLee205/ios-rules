@@ -1,0 +1,5 @@
+name = 看东方（百视TV）
+# Converted from rewrite/看东方（百视TV）.snippet by tools/convert_clients.py
+# DROPPED: 2 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = bp-api.bestv.cn, bp-api.bestv.com.cn
+0, 0, ^https://bp-api\.bestv\.com\.cn/cms/api/free/open/advertisingV2, 4, e30=

@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "img.taotaosou.cn",
+    "img01.taotaosou.cn",
+    "re.taotaosou.com",
+    "show.kc.taotaosou.com"
+   ]
+  }
+ ]
+}

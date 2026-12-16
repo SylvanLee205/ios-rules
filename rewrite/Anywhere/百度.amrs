@@ -1,0 +1,21 @@
+name = 百度
+# Converted from rewrite/百度.snippet by tools/convert_clients.py
+# DROPPED: 157 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = afd.baidu.com, als.baidu.com, apid.tuisong.baidu.com, baichuan.baidu.com, baidu.com, cover.baidu.com, fcvbjbcebos.baidu.com, issuecdn.baidupcs.com, log.com, mobads.baidu.com, sad.tuisong.baidu.com, update.pan.baidu.com
+0, 0, ^https?://fcvbjbcebos\.baidu\.com/.+.mp4, 2
+0, 0, ^https?://fcvbjbcebos\.baidu\.com/.+?\.mp4, 3
+0, 0, ^https?://cover\.baidu\.com/cover/page/dspSwitchAds/, 2
+0, 0, ^https?://baichuan\.baidu\.com/rs/adpmobile/launch, 2
+0, 0, ^https?://baichuan\.baidu\.com/rs/adpmobile/launch, 3
+0, 0, ^https?://api\d\.tuisong\.baidu\.com, 3
+0, 0, ^https?://afd\.baidu\.com/afd/entry, 2
+0, 0, ^https?://afd\.baidu\.com/afd/entry, 3
+0, 0, ^https?://als\.baidu\.com/clog/clog, 2
+0, 0, ^https?://mobads\.baidu\.com/cpro/ui/mads.+, 2
+0, 0, ^https?://issuecdn\.baidupcs\.com/issue/netdisk/guanggao/, 2
+0, 0, ^https?://[\s\S]*\.baidu\.com/.*?ad[xs]\.php, 3
+0, 0, ^https?://t\d{2}\.baidu\.com, 3
+0, 0, ^https?://update\.pan\.baidu\.com/statistics, 2
+0, 0, ^https?://log.+?baidu\.com, 2
+0, 0, ^https?://sa\d\.tuisong\.baidu\.com, 3
+0, 0, ^https?://www.baidu.com/?action=static&ms=1&version=css_page_2@0.*?, 2

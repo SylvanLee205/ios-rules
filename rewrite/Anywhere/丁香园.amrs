@@ -1,0 +1,4 @@
+name = 丁香园
+# Converted from rewrite/丁香园.snippet by tools/convert_clients.py
+hostname = dq.dxy.cn
+0, 0, ^https?://dq\.dxy\.cn/api\.php\?action=getpostbanners, 2

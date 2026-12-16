@@ -1,0 +1,4 @@
+name = 职工普惠
+# Converted from rewrite/职工普惠.snippet by tools/convert_clients.py
+hostname = preprod.cdzghome.com
+0, 0, ^https?://preprod\.cdzghome\.com:8100/banner/bootUp, 2

@@ -1,0 +1,8 @@
+name = 苏e行
+# Converted from rewrite/苏e行.snippet by tools/convert_clients.py
+hostname = ad.shunchangzhixing.com, api.bwton.com
+0, 0, ^https?://ad\.shunchangzhixing\.com/getAd, 4, e30=
+0, 0, ^https?://api\.bwton\.com/bff/app/h5/v1/station/goods, 4, e30=
+0, 0, ^https?://api\.bwton\.com/bas/ad, 2
+0, 0, ^https?://api\.bwton\.com/bff/app/index/goods, 4, e30=
+0, 0, ^https?://api\.bwton\.com/bff/app/index/recommend, 4, e30=

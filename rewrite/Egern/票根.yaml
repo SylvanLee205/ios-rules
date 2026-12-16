@@ -1,0 +1,8 @@
+name: "票根"
+description: "Converted from rewrite/票根.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/pss\\.txffp\\.com\\/piaogen\\/images\\/launchScreen/"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "pss.txffp.com"

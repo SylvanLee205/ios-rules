@@ -1,0 +1,4 @@
+name = 合利宝展业通
+# Converted from rewrite/合利宝展业通.snippet by tools/convert_clients.py
+hostname = promote-trx.helipay.com
+0, 0, ^https?://promote-trx\.helipay\.com/promote-business-client/pos/appAdvertisement/appAdvertisementList, 2

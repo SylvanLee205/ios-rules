@@ -1,0 +1,8 @@
+#!name=WeChat
+#!desc=Converted from rewrite/WeChat.conf by tools/convert_clients.py
+
+[Body Rewrite]
+http-response ^https?:\/\/mp\.weixin\.qq\.com\/mp\/getappmsgad advertisement ddgksf2013
+
+[MITM]
+hostname = %APPEND% mp.weixin.qq.com

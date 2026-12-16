@@ -1,0 +1,24 @@
+name: "澎湃新闻"
+description: "Converted from rewrite/澎湃新闻.snippet"
+rules:
+  - domain:
+      match: "admonitor.thepaper.cn"
+      policy: REJECT
+  - domain:
+      match: "adpai.thepaper.cn"
+      policy: REJECT
+  - domain:
+      match: "imgadpai.thepaper.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "ad.thepaper.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "imgad.thepaper.cn"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/adpai\\.thepaper\\.cn\\/.+&ad="
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "adpai.thepaper.cn"

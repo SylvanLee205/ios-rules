@@ -1,0 +1,5 @@
+name = 小兔充充
+# Converted from rewrite/小兔充充.snippet by tools/convert_clients.py
+# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = ad.xiaotucc.com, mapi.xiaotucc.com
+0, 0, ^https?://ad\.xiaotucc\.com/advert, 2

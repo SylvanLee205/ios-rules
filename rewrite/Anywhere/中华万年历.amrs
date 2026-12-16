@@ -1,0 +1,3 @@
+name = 中华万年历
+# Converted from rewrite/中华万年历.snippet by tools/convert_clients.py
+# DROPPED: 10 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere

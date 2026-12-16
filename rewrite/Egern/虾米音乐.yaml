@@ -1,0 +1,8 @@
+name: "虾米音乐"
+description: "Converted from rewrite/虾米音乐.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/acs\\.m\\.taobao\\.com\\/gw\\/mtop\\.alimusic\\.common\\.mobileservice\\.startinit\\/"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "acs.m.taobao.com"

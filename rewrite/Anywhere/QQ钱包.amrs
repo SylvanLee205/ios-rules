@@ -1,0 +1,4 @@
+name = QQ钱包
+# Converted from rewrite/QQ钱包.snippet by tools/convert_clients.py
+hostname = m.qianbao.qq.com
+0, 0, ^https?://m\.qianbao\.qq\.com/pages/walletHome\?invisible, 2

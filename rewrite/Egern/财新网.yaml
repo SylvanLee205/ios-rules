@@ -1,0 +1,16 @@
+name: "财新网"
+description: "Converted from rewrite/财新网.snippet"
+# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
+rules:
+  - domain_suffix:
+      match: "apollo.caixin.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "logstat.caixin.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "promote.caixin.com"
+      policy: REJECT
+mitm:
+  hostnames:
+    - "gg.caixin.com"

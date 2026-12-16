@@ -1,0 +1,4 @@
+name = 乐堡潮玩馆小程序
+# Converted from rewrite/乐堡潮玩馆小程序.snippet by tools/convert_clients.py
+hostname = tbgapplet.carlsberg.asia
+0, 0, ^https?://tbgapplet\.carlsberg\.asia/tuborg/banner/(loading|index), 4, e30=

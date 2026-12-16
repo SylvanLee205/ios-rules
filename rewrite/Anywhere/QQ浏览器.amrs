@@ -1,0 +1,4 @@
+name = QQ浏览器
+# Converted from rewrite/QQ浏览器.snippet by tools/convert_clients.py
+hostname = us.l.qq.com
+0, 0, ^https?://us\.l\.qq\.com/exapp\?spsa=\d, 2

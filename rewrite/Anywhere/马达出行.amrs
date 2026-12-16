@@ -1,0 +1,7 @@
+name = 马达出行
+# Converted from rewrite/马达出行.snippet by tools/convert_clients.py
+hostname = mada-travel.17u.cn
+0, 0, ^https://mada-travel\.17u\.cn/mdapi/config/ads, 4, e30=
+0, 0, ^https://mada-travel\.17u\.cn/mdapi/config/mine, 4, e30=
+0, 0, ^https://mada-travel\.17u\.cn/mdapi/config/tabAct, 4, e30=
+0, 0, ^http://ebk\.17u\.cn/tctrafficappversionadmin/api/getLatestVersionApp, 4, e30=

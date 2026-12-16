@@ -1,0 +1,9 @@
+name: "快懂百科"
+description: "Converted from rewrite/快懂百科.snippet"
+rules:
+  - domain_suffix:
+      match: "ehd.baike.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "hdad.baike.com"
+      policy: REJECT

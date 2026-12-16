@@ -1,0 +1,4 @@
+name = 小米有品
+# Converted from rewrite/小米有品.snippet by tools/convert_clients.py
+hostname = shopapi.io.mi.com
+0, 0, ^https?://shopapi\.io\.mi\.com/mtop/mf/resource/homePage/pageConfig, 2

@@ -1,0 +1,4 @@
+name = 苏周到
+# Converted from rewrite/苏周到.snippet by tools/convert_clients.py
+hostname = szdmobile.suzhou.gov.cn
+0, 0, ^https?://szdmobile\.suzhou\.gov\.cn/thirdapp-center/appUpdate/update, 4, e30=

@@ -1,0 +1,7 @@
+name: "百度贴吧"
+description: "Converted from rewrite/百度贴吧.snippet"
+# DROPPED: 2 rule(s); Egern script API is incompatible with QX $done scripts
+rules:
+  - ip_cidr:
+      match: "180.76.76.200/32"
+      policy: REJECT

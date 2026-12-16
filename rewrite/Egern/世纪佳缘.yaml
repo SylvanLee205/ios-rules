@@ -1,0 +1,6 @@
+name: "世纪佳缘"
+description: "Converted from rewrite/世纪佳缘.snippet"
+rules:
+  - domain_suffix:
+      match: "ad.jiayuan.com"
+      policy: REJECT

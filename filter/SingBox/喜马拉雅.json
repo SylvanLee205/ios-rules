@@ -1,0 +1,20 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "adbehavior.wsa.ximalaya.com",
+    "adbehavior.ximalaya.com",
+    "adse.wsa.ximalaya.com",
+    "adsehera.ximalaya.com"
+   ],
+   "domain_suffix": [
+    "ad.ximalaya.com",
+    "adse-v2.ximalaya.com",
+    "adse.ximalaya.com",
+    "open.ximalaya.com",
+    "upos-app.ximalaya.com"
+   ]
+  }
+ ]
+}

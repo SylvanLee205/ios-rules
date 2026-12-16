@@ -1,0 +1,16 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "st.vq.ku6.cn",
+    "addata.ku6.com",
+    "pvdata.ku6.com",
+    "static.ku6.com",
+    "gug.ku6cdn.com",
+    "vi1.ku6img.net",
+    "vi2.ku6img.net"
+   ]
+  }
+ ]
+}

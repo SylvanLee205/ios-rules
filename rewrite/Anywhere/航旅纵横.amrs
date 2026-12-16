@@ -1,0 +1,6 @@
+name = 航旅纵横
+# Converted from rewrite/航旅纵横.snippet by tools/convert_clients.py
+# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = oss.umetrip.com
+0, 0, ^https://oss\.umetrip\.com/fs/advert/polite, 2
+0, 0, ^http?://(discardrp|startup)\.umetrip\.com/gateway/api/umetrip/native, 2

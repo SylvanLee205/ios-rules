@@ -1,0 +1,5 @@
+name = 优酷
+# Converted from rewrite/优酷.snippet by tools/convert_clients.py
+# DROPPED: 34 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = acs.youku.com, push.m.youku.com, un-acs.youku.com
+0, 0, ^https?://acs\.youku\.com/gw/mtop\.youku\.(pisp\.scripts\.get|xspace\.play\.position\.preload\.query|xspace\.poplayer\.position\.query), 4, e30=

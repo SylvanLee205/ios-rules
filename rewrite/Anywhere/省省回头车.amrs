@@ -1,0 +1,4 @@
+name = 省省回头车
+# Converted from rewrite/省省回头车.snippet by tools/convert_clients.py
+hostname = ymm56.com
+0, 0, ^https://www\.ymm56\.com/short-distance-match-app/openAppAd, 4, e30=

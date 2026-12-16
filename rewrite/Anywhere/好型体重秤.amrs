@@ -1,0 +1,4 @@
+name = 好型体重秤
+# Converted from rewrite/好型体重秤.snippet by tools/convert_clients.py
+hostname = open.fitdays.cn
+0, 0, ^https?://open\.fitdays\.cn/uploads/ad/, 2

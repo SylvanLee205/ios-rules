@@ -1,0 +1,10 @@
+name: "东方航空"
+description: "Converted from rewrite/东方航空.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/app\\.ceair\\.com\\/customize\\/security\\/update"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/app\\.ceair\\.com\\/customize\\/main\\/adScreen"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "app.ceair.com"

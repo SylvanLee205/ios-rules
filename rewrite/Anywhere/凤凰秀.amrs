@@ -1,0 +1,5 @@
+name = 凤凰秀
+# Converted from rewrite/凤凰秀.snippet by tools/convert_clients.py
+hostname = api.fengshows.com, dsa-mfp.fengshows.cn
+0, 0, ^https?://dsa-mfp\.fengshows\.cn/mfp/mfpMultipleDelivery\.do\?.+?adunitid, 2
+0, 0, ^https?://api\.fengshows\.com/api/launchAD, 3

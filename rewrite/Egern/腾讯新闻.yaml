@@ -1,0 +1,12 @@
+name: "腾讯新闻"
+description: "Converted from rewrite/腾讯新闻.snippet"
+# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
+url_rewrites:
+  - match: "^https?:\\/\\/r\\.inews\\.qq\\.com\\/(adsBlacklist|getFullScreenPic|getQQNewsRemoteConfig)"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/r\\.inews\\.qq\\.com\\/(getBannerAds|getNewsRemoteConfig|getSplash|searchHotCatList|upLoadLoc)"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "news.ssp.qq.com"
+    - "r.inews.qq.com"

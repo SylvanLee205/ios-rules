@@ -1,0 +1,8 @@
+name: "币世界"
+description: "Converted from rewrite/币世界.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/iapi\\.bishijie\\.com\\/actopen\\/advertising\\/"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "iapi.bishijie.com"

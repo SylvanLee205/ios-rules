@@ -1,0 +1,8 @@
+name: "创客贴设计"
+description: "Converted from rewrite/创客贴设计.snippet"
+url_rewrites:
+  - match: "^https:\\/\\/gw\\.chuangkit\\.com\\/team\\/app\\/common\\/ad\\/"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "gw.chuangkit.com"

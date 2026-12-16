@@ -1,0 +1,12 @@
+name: "环球网"
+description: "Converted from rewrite/环球网.snippet"
+rules:
+  - domain_suffix:
+      match: "boardx.huanqiu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "interactive.huanqiu.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ipengtai.huanqiu.com"
+      policy: REJECT

@@ -1,0 +1,8 @@
+name: "中国人寿"
+description: "Converted from rewrite/中国人寿.snippet"
+url_rewrites:
+  - match: "^https:\\/\\/ecssmobile\\.e-chinalife\\.com:8082\\/ecss\\/web\\/appupdate\\/customization\\/getFlashScreenInfo"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "ecssmobile.e-chinalife.com"

@@ -1,0 +1,110 @@
+name: "QQ音乐"
+description: "Converted from rewrite/QQ音乐.snippet"
+rules:
+  - domain:
+      match: "adstats.tencentmusic.com"
+      policy: REJECT
+  - domain:
+      match: "ad.tencentmusic.com"
+      policy: REJECT
+  - domain:
+      match: "adcdn.tencentmusic.com"
+      policy: REJECT
+  - domain:
+      match: "adcdn6.tencentmusic.com"
+      policy: REJECT
+  - domain:
+      match: "adexpo.tencentmusic.com"
+      policy: REJECT
+  - domain:
+      match: "adclick.tencentmusic.com"
+      policy: REJECT
+  - domain:
+      match: "otheve.beacon.qq.com"
+      policy: REJECT
+  - domain:
+      match: "monitor.music.qq.com"
+      policy: REJECT
+  - domain:
+      match: "stat.y.qq.com"
+      policy: REJECT
+  - domain:
+      match: "tmead.y.qq.com"
+      policy: REJECT
+  - domain:
+      match: "oth.str.mdt.qq.com"
+      policy: REJECT
+  - domain:
+      match: "h.trace.qq.com"
+      policy: REJECT
+  - domain:
+      match: "sdk.e.qq.com"
+      policy: REJECT
+  - domain:
+      match: "p.l.qq.com"
+      policy: REJECT
+  - domain:
+      match: "us.l.qq.com"
+      policy: REJECT
+  - domain:
+      match: "tangram.e.qq.com"
+      policy: REJECT
+  - domain:
+      match: "tmeadbak.y.qq.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "imtmp.net"
+      policy: REJECT
+  - domain:
+      match: "tmeadcomm.y.qq.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "rqd.qq.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "wup.imtt.qq.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "gdt.qq.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "android.rqd.qq.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "e.qq.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "beacon.qq.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "v.gdt.qq.com"
+      policy: REJECT
+  - domain:
+      match: "amsweb-cdn-gz-1258344696.file.myqcloud.com"
+      policy: REJECT
+  - domain:
+      match: "wallpaper-1258344696.file.myqcloud.com"
+      policy: REJECT
+  - domain:
+      match: "xs.gdt.qq.com"
+      policy: REJECT
+  - ip_cidr:
+      match: "120.222.240.171/32"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/us\\.l\\.qq\\.com\\/exapp"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/y\\.gtimg\\.cn\\/music\\/common\\/upload\\/t_splash_info\\/"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/.+?\\/music\\/common\\/upload\\/t_splash_info\\/"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/y\\.gtimg\\.cn\\/music\\/common\\/\\/upload\\/kg_ad/.*?\\d{4}\\.jpg"
+    location: "http://reject-img/"
+  - match: "^https?:\\/\\/y\\.gtimg\\.cn\\/music\\/common\\/upload\\/targeted_ads"
+    location: "http://reject-img/"
+  - match: "^https?:\\/\\/((25[0-5]|2[0-4]\\d|1\\d{2}|[1-9]?\\d)\\.){3}(25[0-5]|2[0-4]\\d|1\\d{2}|[1-9]?\\d)\\/music\\/common\\/upload\\/t_splash_info\\/"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "us.l.qq.com"
+    - "y.gtimg.cn"

@@ -1,0 +1,39 @@
+name: "国双_(Gridsum)"
+description: "Converted from rewrite/国双_(Gridsum).snippet"
+rules:
+  - domain_suffix:
+      match: "gridsumdissector.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "recv-vd.gridsumdissector.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "gridsumdissector.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "cfg-md.gridsumdissector.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "cfg-vd.gridsumdissector.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "diag-vd.gridsumdissector.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "diag-wd.gridsumdissector.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "geo.gridsumdissector.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "impression.gridsumdissector.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "recv-wd.gridsumdissector.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "sso-cas.gridsumdissector.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "g.gridsum.com"
+      policy: REJECT

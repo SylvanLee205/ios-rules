@@ -1,0 +1,15 @@
+name: "Sape"
+description: "Converted from rewrite/Sape.snippet"
+rules:
+  - domain_suffix:
+      match: "sape.ru"
+      policy: REJECT
+  - domain_suffix:
+      match: "cdn-rtb.sape.ru"
+      policy: REJECT
+  - domain_suffix:
+      match: "dispenser-rtb.sape.ru"
+      policy: REJECT
+  - domain_suffix:
+      match: "ssp-rtb.sape.ru"
+      policy: REJECT

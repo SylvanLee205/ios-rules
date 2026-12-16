@@ -1,0 +1,8 @@
+name: "界面新闻"
+description: "Converted from rewrite/界面新闻.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/img\\.jiemian\\.com\\/ads\\/"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "img.jiemian.com"

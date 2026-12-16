@@ -1,0 +1,13 @@
+name: "CaiYunAds"
+description: "Converted from rewrite/CaiYunAds.conf"
+# DROPPED: 11 rule(s); Egern script API is incompatible with QX $done scripts
+url_rewrites:
+  - match: "^https?:\\/\\/ad\\.cyapi\\.cn\\/v\\d"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "ad.cyapi.cn"
+    - "api.caiyunapp.com"
+    - "biz.cyapi.cn"
+    - "starplucker.cyapi.cn"
+    - "wrapper.cyapi.cn"

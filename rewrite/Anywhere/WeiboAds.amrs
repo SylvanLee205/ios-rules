@@ -1,0 +1,20 @@
+name = WeiboAds
+# Converted from rewrite/WeiboAds.conf by tools/convert_clients.py
+# DROPPED: 29 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = api.weibo.*, api.weibo.cn, boot.biz.weibo.com, boot.com, mapi.weibo.*, new.vip.weibo.cn, preload-click.uve.weibo.com, preload-impression.uve.weibo.com, sdkapp.uve.weibo.com, uve.weibo.com, wbapp.uve.weibo.com, weibo.cn, weibo.com, weibointl.api.weibo.cn, weibointl.api.weibo.com
+0, 0, ^https?://api\.weibo\.cn/\d/statuses/container_positive, 2
+0, 0, ^https?://api\.weibo\.cn/\d/push/info, 2
+0, 0, ^https?://api\.weibo\.cn/.*account/recommend_interesttags, 4, e30=
+0, 0, ^https?://api\.weibo\.cn/.*/media_homelist, 2
+0, 0, ^https?://api\.weibo\.cn/.*finder/searchbarchange, 2
+0, 0, ^https?://api\.weibo\.cn/\d/ad/preload, 4, e30=
+0, 0, ^https?://api\.weibo\.cn/\d/profile/recommend_popuser, 4, e30=
+0, 0, ^https?://boot.*weibo\.com/v\d/ad/realtime, 2
+0, 0, ^https?://api\.weibo\.cn/.*discovery_home_bottom_getdotinfo, 4, e30=
+0, 0, ^https?://m?api\.weibo\.c(n|om)/\d/push/daily, 4, e30=
+0, 0, ^https?://(preload-click|preload-impression)\.uve\.weibo\.com/(interface/wbpullad/wbpullad_click\.php|wbapplua/get_wbpullad_log\.lua), 2
+0, 0, ^https?://sdkapp\.uve\.weibo\.com/interface/sdk/sdkconfig\.php, 2
+0, 0, ^https?://m?api\.weibo\.c(n|om)/\d/hot/hours_spotlight, 4, e30=
+0, 0, ^https?://api\.weibo\.cn/\d/cardlist\?v_f=.*Weibo_intl, 4, e30=
+0, 0, ^https?://weibointl\.api\.weibo\.c(n|om)/portal\.php\?a=hot_search_users, 4, e30=
+0, 0, ^https?://m?api\.weibo\.c(n|om)/\d/ad/weibointl\?, 4, e30=

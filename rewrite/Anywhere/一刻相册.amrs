@@ -1,0 +1,4 @@
+name = 一刻相册
+# Converted from rewrite/一刻相册.snippet by tools/convert_clients.py
+hostname = issuecdn.baidupcs.com
+0, 0, ^https?://issuecdn\.baidupcs\.com/issue/netdisk/ts_ad/, 2

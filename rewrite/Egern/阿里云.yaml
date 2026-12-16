@@ -1,0 +1,6 @@
+name: "阿里云"
+description: "Converted from rewrite/阿里云.snippet"
+rules:
+  - ip_cidr:
+      match: "203.107.1.1/24"
+      policy: REJECT

@@ -1,0 +1,11 @@
+name: "凤凰秀"
+description: "Converted from rewrite/凤凰秀.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/dsa-mfp\\.fengshows\\.cn\\/mfp\\/mfpMultipleDelivery\\.do\\?.+?adunitid"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/api\\.fengshows\\.com\\/api\\/launchAD"
+    location: "http://reject-img/"
+mitm:
+  hostnames:
+    - "api.fengshows.com"
+    - "dsa-mfp.fengshows.cn"

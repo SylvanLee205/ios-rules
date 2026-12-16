@@ -1,0 +1,11 @@
+name: "天猫精灵"
+description: "Converted from rewrite/天猫精灵.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/ossgw.alicdn.com\\/creatives-assets\\/image\\/"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/zconfig\\.alibabausercontent\\.com\\/zconfig"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "ossgw.alicdn.com"
+    - "zconfig.alibabausercontent.com"

@@ -1,0 +1,16 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "ad.hpplay.cn",
+    "adc.hpplay.cn",
+    "adcdn.hpplay.cn",
+    "adeng.hpplay.cn",
+    "pin.hpplay.cn",
+    "rp.hpplay.cn",
+    "rpt.hpplay.cn"
+   ]
+  }
+ ]
+}

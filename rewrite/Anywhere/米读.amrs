@@ -1,0 +1,6 @@
+name = 米读
+# Converted from rewrite/米读.snippet by tools/convert_clients.py
+hostname = apiwz.midukanshu.com
+0, 0, ^https?://apiwz\.midukanshu\.com/advert/getPopup$, 2
+0, 0, ^https?://apiwz\.midukanshu\.com/advert/treasureInfo$, 2
+0, 0, ^https?://apiwz\.midukanshu\.com/config/getAds$, 2

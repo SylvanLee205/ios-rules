@@ -1,0 +1,10 @@
+name: "自如"
+description: "Converted from rewrite/自如.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/ztoread\\.ziroom\\.com\\/foka-card-api\\/popup\\/v2\\/get"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/ztoread\\.ziroom\\.com\\/ymerApi\\/v\\d\\/index\\/open"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "ztoread.ziroom.com"

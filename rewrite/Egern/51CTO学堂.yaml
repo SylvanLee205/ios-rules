@@ -1,0 +1,12 @@
+name: "51CTO学堂"
+description: "Converted from rewrite/51CTO学堂.snippet"
+rules:
+  - domain_suffix:
+      match: "gg.51cto.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "gg2.51cto.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "gg3.51cto.com"
+      policy: REJECT

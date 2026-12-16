@@ -1,0 +1,6 @@
+name: "Unity_Ads"
+description: "Converted from rewrite/Unity_Ads.snippet"
+rules:
+  - domain_suffix:
+      match: "config.unityads.unity3d.com"
+      policy: REJECT

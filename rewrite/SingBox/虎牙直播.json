@@ -1,0 +1,18 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "pp-cdnfile2pcdn.msstatic.com",
+    "livewebbs2pcdn.msstatic.com",
+    "huyafile.msstatic.com",
+    "livewebbs2.msstatic.com",
+    "business.msstatic.com"
+   ],
+   "domain_suffix": [
+    "v1d.szbdyd.com",
+    "3dm.huya.com"
+   ]
+  }
+ ]
+}

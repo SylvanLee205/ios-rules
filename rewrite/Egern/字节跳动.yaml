@@ -1,0 +1,87 @@
+name: "字节跳动"
+description: "Converted from rewrite/字节跳动.snippet"
+rules:
+  - domain:
+      match: "ad.zijieapi.com"
+      policy: REJECT
+  - domain:
+      match: "applog.zijieapi.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "-normal-lq.zijieapi.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "dm.bytedance.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "xlog-va.byteoversea.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "tosv.byted.org"
+      policy: REJECT
+  - domain_suffix:
+      match: "tosv.boe.byted.org"
+      policy: REJECT
+  - domain_suffix:
+      match: "extlog.snssdk.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "sdfp.snssdk.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "temai.snssdk.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "xlog.snssdk.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ad.toutiao.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "dm.toutiao.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "dsp.toutiao.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "nativeapp.toutiao.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "partner.toutiao.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "track.toutiao.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "dm.pstatp.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "pb3.pstatp.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "s3a.pstatp.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/.+\\.(amemv|musical|snssdk|tiktokv)\\.com\\/(api|motor)\\/ad\\/"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/.+\\.snssdk\\.com\\/motor\\/operation\\/activity\\/display\\/config\\/V2\\/"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/dsp\\.toutiao\\.com\\/api\\/xunfei\\/ads\\/"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/[\\w-]+\\.amemv\\.com\\/aweme\\/v\\d\\/ad\\/"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/[\\w-]+\\.snssdk\\.com\\/.+_ad\\/"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/.+\\.amemv\\.com\\/.+app_log"
+    location: "http://reject-img/"
+  - match: "^https?:\\/\\/.+\\.amemv\\.com\\/.+report"
+    location: "http://reject-img/"
+  - match: "^https?:\\/\\/.+\\.amemv\\.com\\/.+stats"
+    location: "http://reject-img/"
+mitm:
+  hostnames:
+    - "amemv.com"
+    - "dsp.toutiao.com"
+    - "musical.com"
+    - "snssdk.com"
+    - "tiktokv.com"

@@ -1,0 +1,4 @@
+name = i3
+# Converted from rewrite/i3.snippet by tools/convert_clients.py
+hostname = i3zh.com
+1, 4, ^https?://www\.i3zh\.com, cm-pop-up-banners, fmz200

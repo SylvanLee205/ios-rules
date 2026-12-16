@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "appsflyersdk.com",
+    "intlgame.com",
+    "sgameglobal.com"
+   ],
+   "domain_keyword": [
+    "sgameglobal.com"
+   ],
+   "ip_cidr": [
+    "183.192.65.101/16",
+    "43.132.55.55/16"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+name: "分期乐"
+description: "Converted from rewrite/分期乐.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/fm\\.fenqile\\.com\\/routev2\\/other\\/getfloatAd\\.json"
+    location: "http://reject-img/"
+  - match: "^https?:\\/\\/fm\\.fenqile\\.com\\/routev2\\/other\\/startImg\\.json"
+    location: "http://reject-img/"
+mitm:
+  hostnames:
+    - "fm.fenqile.com"

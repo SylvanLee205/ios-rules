@@ -1,0 +1,8 @@
+name: "360儿童卫士"
+description: "Converted from rewrite/360儿童卫士.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/ad\\.life\\.360\\.cn\\/v2\\/app\\/advertisement\\/config\\?sdk_ver="
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "ad.life.360.cn"

@@ -1,0 +1,128 @@
+name: "微博去广告&净化"
+description: "Converted from rewrite/微博去广告&净化.snippet"
+# DROPPED: 23 rule(s); Egern script API is incompatible with QX $done scripts
+rules:
+  - domain_suffix:
+      match: "fastimage.uve.weibo.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "adimg.vue.weibo.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "zymo.mps.weibo.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "weibomingzi.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "sdkapp.uve.weibo.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "promote.biz.weibo.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "gw5.push.mcp.weibo.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "gw6.push.mcp.weibo.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "game.weibo.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "adimg.uve.weibo.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "game.weibo.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ads.viber.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ads-d.viber.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ads.aws.viber.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "alitui.weibo.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "dp.im.weibo.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "biz.weibo.com.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "biz.weibo.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "click.uve.weibo.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "wax.weibo.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "wbapp.uve.weibo.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "widget.weibo.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "dsp.edm.weibo.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "alitui.weibo.com.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "tui.weibo.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "wax.weibo.com.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "ad.weibo.com"
+      policy: REJECT
+  - domain:
+      match: "bootpreload.uve.weibo.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/weibointl\\.api\\.weibo\\.cn\\/portal\\.php\\?a=get_searching_info"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/weibointl\\.api\\.weibo\\.cn\\/portal\\.php\\?a=treehole&auth="
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/m?api\\.weibo\\.c(n|om)\\/2\\/!\\/huati\\/discovery_home_bottom_channels"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/m?api\\.weibo\\.c(n|om)\\/2\\/!\\/chaohua\\/discovery\\/home_bottom\\/switch"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/m?api\\.weibo\\.c(n|om)\\/2\\/!\\/was\\/finder\\/searchbarchange\\?"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/m?api\\.weibo\\.c(n|om)\\/2\\/push\\/info\\?"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/m?api\\.weibo\\.c(n|om)\\/\\d/push/daily"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/m?api\\.weibo\\.c(n|om)\\/2\\/!\\/huati\\/discovery_home_bottom_getdotinfo"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/bootrealtime\\.uve\\.weibo\\.com\\/v\\d\\/ad\\/realtime"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/bootpreload\\.uve\\.weibo\\.com\\/v\\d\\/ad\\/preload"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/sdkapp\\.uve\\.weibo\\.com\\/interface\\/sdk\\/(get-lbs-cell-info\\.php|sdkconfig\\.php)"
+    location: "http://reject-dict/"
+body_rewrites:
+  - response_jq:
+      match: "^https?:\\/\\/weibointl\\.api\\.weibo\\.cn\\/portal\\.php\\?a=trends&"
+      filter: "del(.data.banner)"
+mitm:
+  hostnames:
+    - "api.weibo.cn"
+    - "api.weibo.com"
+    - "bootpreload.uve.weibo.com"
+    - "bootrealtime.uve.weibo.com"
+    - "new.vip.weibo.cn"
+    - "new.vip.weibo.com"
+    - "sdkapp.uve.weibo.com"
+    - "wbapp.uve.weibo.com"
+    - "weibo.cn"
+    - "weibo.com"
+    - "weibointl.api.weibo.cn"

@@ -1,0 +1,50 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "mfx.mobilefuse.co"
+   ],
+   "domain_suffix": [
+    "4dvertible.com",
+    "adrta.com",
+    "ads.inmobi.com",
+    "ads.pubmatic.com",
+    "adsrvr.org",
+    "amazon-adsystem.com",
+    "bidder.criteo.com",
+    "doubleclick-cn.net",
+    "fonts.gstatic.cn",
+    "googleads.g.doubleclick.net",
+    "googleadsserving.cn",
+    "googlesyndication-cn.com",
+    "gum.criteo.com",
+    "i.sng.link",
+    "impression.link",
+    "inhousedsp.com",
+    "inner-active.mobi",
+    "jampp.com",
+    "mobilefuse.com",
+    "outbrain.com",
+    "outbrainimg.com",
+    "pomodoromedia.com",
+    "richmob.cn",
+    "smaato.net",
+    "smadex.com",
+    "spadsync.com",
+    "tappx.com",
+    "tktn.be",
+    "tpc.googlesyndication.com",
+    "trustarc.com",
+    "truste.com",
+    "zemanta.com"
+   ],
+   "ip_cidr": [
+    "205.164.56.29/24",
+    "50.117.27.0/24",
+    "63.251.124.0/24",
+    "69.46.75.0/24"
+   ]
+  }
+ ]
+}

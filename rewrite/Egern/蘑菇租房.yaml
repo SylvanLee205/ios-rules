@@ -1,0 +1,8 @@
+name: "蘑菇租房"
+description: "Converted from rewrite/蘑菇租房.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.mgzf\\.com\\/renter-operation\\/home\\/startHomePage"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "api.mgzf.com"

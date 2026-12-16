@@ -1,0 +1,114 @@
+name: "芒果TV"
+description: "Converted from rewrite/芒果TV.snippet"
+# DROPPED: 7 rule(s); Egern script API is incompatible with QX $done scripts
+rules:
+  - domain:
+      match: "dflow.bz.mgtv.com"
+      policy: REJECT
+  - domain:
+      match: "encounter.bz.mgtv.com"
+      policy: REJECT
+  - domain:
+      match: "floor.bz.mgtv.com"
+      policy: REJECT
+  - domain:
+      match: "img.da.mgtv.com"
+      policy: REJECT
+  - domain:
+      match: "layer.bz.mgtv.com"
+      policy: REJECT
+  - domain:
+      match: "mob.bz.mgtv.com"
+      policy: REJECT
+  - domain:
+      match: "mobile.da.mgtv.com"
+      policy: REJECT
+  - domain:
+      match: "rc-topic-api.bz.mgtv.com"
+      policy: REJECT
+  - domain:
+      match: "v2.da.mgtv.com"
+      policy: REJECT
+  - domain:
+      match: "video.da.mgtv.com"
+      policy: REJECT
+  - domain:
+      match: "vip.bz.mgtv.com"
+      policy: REJECT
+  - domain:
+      match: "ys.da.mgtv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "mobile2.da.mgtv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "cdn.cmop.mgtv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "cmop.mgtv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "imgaliyun.da.mgtv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "imgaliyun.res.mgtv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "m2.da.mgtv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "mobaliyun.res.mgtv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "pc.da.mgtv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "pc1.da.mgtv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "pcvideoaliyun.titan.mgtv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "pcvideoyd.titan.mgtv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "pcweb.v1.mgtv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "py.da.mgtv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "web.da.mgtv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "x.da.mgtv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "y.da.mgtv.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "da.mgtv.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/[\\d\\.]+:\\d{5}\\/\\?cmd=indexes"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/[\\d\\.]+\\/odin\\/c1\\/(channel\\/ads|skin\\/config)\\?"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/damang\\.api\\.mgtv\\.com\\/station\\/album\\/red\\/dot\\?"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/hb-boom\\.api\\.mgtv\\.com\\/release\\/pullReleaseInfo"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/mobile\\.api\\.mgtv\\.com\\/v2\\/mobile\\/checkUpdate\\?"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/mobileso\\.bz\\.mgtv\\.com\\/spotlight\\/search\\/v1\\?"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "damang.api.mgtv.com"
+    - "hb-boom.api.mgtv.com"
+    - "me.bz.mgtv.com"
+    - "mgtv.com"
+    - "mob-st.bz.mgtv.com"
+    - "mobile-thor.api.mgtv.com"
+    - "mobile.api.mgtv.com"
+    - "mobileso.bz.mgtv.com"

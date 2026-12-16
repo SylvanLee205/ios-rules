@@ -1,0 +1,4 @@
+name = 一汽大众
+# Converted from rewrite/一汽大众.snippet by tools/convert_clients.py
+# DROPPED: 7 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = oneapp-api.faw-vw.com

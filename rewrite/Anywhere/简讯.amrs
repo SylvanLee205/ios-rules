@@ -1,0 +1,4 @@
+name = 简讯
+# Converted from rewrite/简讯.snippet by tools/convert_clients.py
+hostname = api.tipsoon.com
+0, 0, ^https?://api\.tipsoon\.com/api/v1/top/ad, 3

@@ -1,0 +1,8 @@
+name = 建行生活
+# Converted from rewrite/建行生活.snippet by tools/convert_clients.py
+# DROPPED: 3 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = g.alicdn.com, waimai-guide.ele.me, yunbusiness.ccb.com
+0, 0, ^https?://waimai-guide\.ele\.me/\w+/mtop\.alsc\.eleme\.\w+\.trigger\.respond, 4, e30=
+0, 0, ^https?://waimai-guide\.ele\.me/\w+/mtop\.alsc\.wamai\.store\.detail\.miniapp\.popup, 2
+0, 0, ^https?://waimai-guide\.ele\.me/\w+/mtop\.venus\.shopcouponpopupservice\.getshopcouponspopup, 2
+1, 4, ^https?://waimai-guide\.ele\.me/\w+/mtop\.venus\.shopresourceservice\.getshopresource, posterList, random_body

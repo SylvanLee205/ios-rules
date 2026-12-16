@@ -1,0 +1,39 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "httpdns.alicdn.com",
+    "adsmind.ugdtimg.com",
+    "amdc.m.youku.com",
+    "apiv4-iyes.youku.com",
+    "yk-ssp.ad.youku.com",
+    "ykad-data.youku.com",
+    "ad.mobile.youku.com"
+   ],
+   "domain_suffix": [
+    "partner.uc.cn",
+    "ubixioe.com",
+    "uczzd.cn",
+    "ranfenghd.com",
+    "zconfig.alibabausercontent.com",
+    "bgg.baidu.com",
+    "adx-core.youku.com",
+    "adx-open-service.youku.com",
+    "rhdc-acs.youku.com",
+    "ad.api.3g.tudou.com",
+    "ad.api.3g.youku.com",
+    "ad.api.mobile.youku.com",
+    "gamex.mobile.youku.com",
+    "p.l.youku.com",
+    "r.l.youku.com",
+    "v.l.youku.com",
+    "l.ykimg.com",
+    "p-log.ykimg.com",
+    "s.p.youku.com",
+    "tdrec.youku.com",
+    "test.ott.youku.com"
+   ]
+  }
+ ]
+}

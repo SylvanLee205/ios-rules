@@ -1,0 +1,7 @@
+name = 网易严选
+# Converted from rewrite/网易严选.snippet by tools/convert_clients.py
+hostname = m.you.163.com, support.you.163.com, yanxuan.nosdn.127.net
+0, 0, ^https?://support\.you\.163\.com/xhr/boot/getBootMedia\.json, 2
+0, 0, https://support.you.163.com/appversync/check.do, 2
+0, 0, ^https?://m\.you\.163\.com/activity/popWindow, 2
+0, 0, ^https?://yanxuan\.nosdn\.127\.net/.*\.mp4, 2

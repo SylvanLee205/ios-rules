@@ -1,0 +1,12 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "n-st.vip.com",
+    "api.union.vip.com",
+    "ms.vipstatic.com"
+   ]
+  }
+ ]
+}

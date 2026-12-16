@@ -1,0 +1,30 @@
+name: "中国电信"
+description: "Converted from rewrite/中国电信.snippet"
+rules:
+  - domain:
+      match: "ad.21cn.com"
+      policy: REJECT
+  - domain:
+      match: "ad.k.21cn.com"
+      policy: REJECT
+  - domain:
+      match: "admarket.21cn.com"
+      policy: REJECT
+  - domain:
+      match: "adshows.21cn.com"
+      policy: REJECT
+  - ip_cidr:
+      match: "122.229.8.47/32"
+      policy: REJECT
+  - ip_cidr:
+      match: "122.229.29.89/32"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/cloud\\.189\\.cn\\/include\\/splash\\/"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/zt-app\\.go189\\.cn\\/zt-app\\/welcome\\/.*?Animation"
+    location: "http://reject-img/"
+mitm:
+  hostnames:
+    - "cloud.189.cn"
+    - "zt-app.go189.cn"

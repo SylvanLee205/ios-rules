@@ -1,0 +1,105 @@
+name = cleanup
+# Converted from rewrite/cleanup.snippet by tools/convert_clients.py
+# DROPPED: 50 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = 3pp.starbucks.com.cn, 4thdimension.top, a.jxjt888.top, aag.enmonster.com, ad.maoyan.com, ad.xiaotucc.com, ads.ishansong.com, ads.zhinengxiyifang.cn, adsoss.zhinengxiyifang.cn, alittle-tea.oss-cn-shanghai.aliyuncs.com, api-fouth-mem.huazhu.com, api-marketing.zhinengxiyifang.cn, api.hellobike.com, api.hellobike.coming, api.hongyibo.com.cn, api.kuaidihelp.com, api.maoyan.com, api.mcd.cn, api.sodalife.xyz, api.songguo7.com, api.ulife.group, apiproxy.zuche.com, apis.alenable.com, app.homeinns.com, applets.jtexpress.com.cn, appuser-static.huolala.cn, b.tslt.xyz, bbkj.work, benbenfx.xyz, c.jxjt888.top, capis*.didapinche.com, capis-d.didapinche.com, capis.didapinche.com, cappapi.alittle-tea.com, cbd-gateway-service-applets.hualala.com, ccmsupport-sz.tenpay.com, coco-com.e.verystar.net, comic.321mh.com, common.diditaxi.com.cn, conf.diditaxi.com.cn, customer-app.sto.cn, d.smkj33.top, d.syshhc.top, ddly666.top, deppon.com, dock.tenchii.com, dsp.fcbox.com, dynamicad.kfc.com.cn, file.dian.so, freeheikeji.cn, fscdn.zto.com, g.syshhc.top, gjsx.vip, go.heytea.com, gw-passenger-wap.01zhuanche.com, gz.gongzijx.com, hdgateway.zto.com, hkj178.com, htwkop.xiaojukeji.com, hwimg.beingfine.cn, i3zh.com, images.qmai.cn, iosoi.cn, jabi.coding.net, jt.jxjt888.top, laoguikeji.cn, lawsonapi.yorentown.com, learnywhere.cn, lysl2020.com, m.ctrip.com, m.xgjyouhui.com, mapi.xiaotucc.com, member.alipan.com, member.lxjchina.com.cn, miniapp.sexytea2013.com, minicap.caocaokeji.cn, minifm.maxxipoint.com, miniprogram.ishansong.com, mobile-api.imlaidian.com, mxsa.mxbc.net, mystore-gw.watsonsvip.com.cn, newton.gumingnc.com, orders.kfc.com.cn, passenger.t3go.cn, passengerapi.saicmobility.com, plt.yorentown.com, qapi.huolala.cn, qj.bpojie.com, r2.gzyct.com, res.hongyibo.com.cn, res.kfc.com.cn, res.pizzahut.com.cn, s.jiediankeji.com, smarket.dian.so, smkj33.top, sto-customer-app.oss-cn-shanghai.aliyuncs.co, sto-customer-app.oss-cn-shanghai.aliyuncs.com, supplier-api.imdada.cn, suyun-guest.daojia.com, suyun-user.daojia.com, tan.ipnas.ltd, tm-api.pin-dao.cn, triangle.wearemanner.com, tslt.xyz, tvapp.guilaile.cn, ump.ems.com.cn, uranus.sharedaka.com, vod-movie.maoyan.com, webapi.qmai.cn, webchatapp.fcbox.com, wechat-api.i-xiaoma.com.cn, wp3.lobdol.cn, www.bbkj.work, www.benbenfx.xyz, www.deppon.com, www.freeheikeji.cn, www.i3zh.com, www.laoguikeji.cn, wx.bthhotels.com, wx.maoyan.com, wx.mygolbs.com, wx.wxqqurl.cn, wxapp.bestwehotel.com, wxproj.seeyouyima.com, wxs-weixin.sd.zhumanggroup.com, xcx.xianbaow.com
+0, 0, ^https://member\.alipan\.com/v2/activity/sign_in_info, 4, e30=
+0, 0, ^https://hwimg\.beingfine\.cn/float_button, 4, e30=
+0, 0, ^https://hwimg\.beingfine\.cn/card, 4, e30=
+0, 0, ^https://learnywhere\.cn/api/activity/23/423dsj/inapp/bb/promote, 4, e30=
+0, 0, ^https://minicap\.caocaokeji\.cn/advert-bss/pullAdvert, 4, e30=
+0, 0, ^https://ccmsupport-sz\.tenpay\.com/cgi-bin/common/ccm_page_element.cgi, 2
+0, 0, ^https://cbd-gateway-service-applets\.hualala\.com/arch/api/banner/QueryBannerImgList, 4, e30=
+0, 0, ^https://supplier-api\.imdada\.cn/fe/public/ad/spot\?forwardServiceName=growth-activity, 4, e30=
+0, 0, ^https://conf\.diditaxi\.com\.cn/homepage/v1/core, 4, e30=
+0, 0, ^https://capis(-\d)?\.didapinche\.com/adbase, 2
+0, 0, ^https://wechat-api\.i-xiaoma\.com\.cn/app/v1/bus/wechat/content, 4, e30=
+0, 0, ^https://www\.deppon\.com/gwapi/memberService/eco/member/grade/commonInterface, 4, e30=
+0, 0, ^https://webchatapp\.fcbox\.com/fcboxactivityweb/api/v2/clientPage, 4, e30=
+0, 0, ^https://dsp\.fcbox\.com, 4, e30=
+0, 0, ^https://aag\.enmonster\.com/apa/index/advert/skin, 2
+0, 0, ^https://aag\.enmonster\.com/apa/(index/)?advert/(skin|multi/positions|demand/home/poster), 2
+0, 0, ^https://aag\.enmonster\.com/apa/advert/multi/positions, 2
+0, 0, ^https://aag\.enmonster\.com/apa/advert/demand/home/poster, 2
+0, 0, ^https://apis\.alenable\.com/mall/v1/api/mall/skin/user/get, 4, e30=
+0, 0, ^https://apis\.alenable\.com/ycx/v1/api/adPut, 4, e30=
+0, 0, ^https://res\.hongyibo\.com\.cn/os/gs/resapi/activity, 4, e30=
+0, 0, ^https://qapi\.huolala\.cn/ads, 4, e30=
+0, 0, ^https://appuser-static\.huolala\.cn/imgs, 4, e30=
+0, 0, ^https://qapi\.huolala\.cn/home_new_user, 4, e30=
+0, 0, ^https://qapi\.huolala\.cn/get_service_list, 4, e30=
+0, 0, ^https://api\.hellobike\.com/api\?adx, 4, e30=
+0, 0, ^https://api-fouth-mem\.huazhu\.com/api/rights/bannerList, 4, e30=
+0, 0, ^https://hkj178.com/wp-json/mp/v2/advert/wechat, 2
+0, 0, ^https://s\.jiediankeji\.com/adv, 4, e30=
+0, 0, ^https://applets\.jtexpress\.com\.cn, 4, e30=
+0, 0, ^https://wxapp\.bestwehotel\.com/gw3/app-mini/trip-hotel-banner/activity/getActivityInfo, 4, e30=
+0, 0, ^https://orders\.kfc\.com\.cn/preorder-portal/api/v2/coupon, 4, e30=
+0, 0, ^https://dynamicad\.kfc\.com\.cn/api, 4, e30=
+0, 0, ^https://res\.kfc\.com\.cn/CRM/kfcad/custom_v2/wxapp, 4, e30=
+0, 0, ^https://orders\.kfc\.com\.cn/preorder-portal/api/v2/activity, 4, e30=
+0, 0, ^https://suyun-guest\.daojia\.com/api/kuaigou/banjia/review, 4, e30=
+0, 0, ^https://mobile-api\.imlaidian\.com/api/args, 4, e30=
+0, 0, ^https://plt\.yorentown\.com/pltapp/v1/banner, 4, e30=
+0, 0, ^https://member\.lxjchina\.com\.cn/mini-server/home/page/banner, 4, e30=
+0, 0, ^https://wxproj\.seeyouyima\.com/data/today_tips, 4, e30=
+0, 0, ^https://api\.mcd\.cn/bff/portal/home/hotActivity, 4, e30=
+0, 0, ^https://mxsa\.mxbc\.net/api/v1/adinfo/adplace/query, 4, e30=
+0, 0, ^https://triangle\.wearemanner\.com/mp-api/v1/ads, 4, e30=
+0, 0, ^https://ad\.maoyan\.com/api/position/detail, 4, e30=
+0, 0, ^https://wx\.maoyan\.com/maoyansh/api/mobile/(hotMatchList|eSportsIps), 4, e30=
+0, 0, ^https://vod-movie\.maoyan\.com/vod/video/onlineMovies\.json, 4, e30=
+0, 0, ^https://wx\.maoyan\.com/maoyansh/myshow/ajax/movie/wonderShow, 4, e30=
+0, 0, ^https://wx\.maoyan\.com/maoyansh/myshow/ajax/performances/calendar/0, 4, e30=
+0, 0, ^https://wx\.maoyan\.com/maoyansh/myshow/ajax/performances/rob/main, 4, e30=
+0, 0, ^https://wx\.maoyan\.com/maoyansh/myshow/ajax/celebrityBasicList/query, 4, e30=
+0, 0, ^https://wx\.maoyan\.com/maoyansh/myshow/ajax/recommend/performances, 4, e30=
+0, 0, ^https://api\.maoyan\.com/sns/common/feed/channel/v2/list\.json, 4, e30=
+0, 0, ^https://wx\.maoyan\.com/maoyansh/myshow/ajax/ad/detail, 4, e30=
+0, 0, ^https://tm-api\.pin-dao\.cn/home/api/index/activeConfig/v2, 4, e30=
+0, 0, ^https://tm-api\.pin-dao\.cn/home/api/resource/config/homeBannerNodes, 4, e30=
+0, 0, ^https://webapi\.qmai\.cn/web/catering/advertising/ad, 4, e30=
+0, 0, ^https://images\.qmai\.cn/s214925/2023, 4, e30=
+0, 0, ^https://htwkop\.xiaojukeji\.com/gateway\?api=cms\.htw\.delivery, 4, e30=
+0, 0, ^https://htwkop\.xiaojukeji\.com/gateway\?api=hm\.fa\.combineHomepageInfo, 4, e30=
+0, 0, ^https://htwkop\.xiaojukeji\.com/gateway\?api=hm\.fa\.mallRecommend, 4, e30=
+0, 0, ^https://customer-app\.sto\.cn/api/app/banner/banner, 4, e30=
+0, 0, ^https://sto-customer-app\.oss-cn-shanghai\.aliyuncs\.com/images, 4, e30=
+0, 0, ^https://api\.sodalife\.xyz/v1/posters\?location=SODA_APP%3AHOME%3ABOTTOM, 4, e30=
+0, 0, ^https://api\.sodalife\.xyz/v1/posters\?location=SODA_APP%3AHOME%3ACENTER, 4, e30=
+0, 0, ^https://api\.sodalife\.xyz/v1/posters\?location=SODA_APP%3AMINE%3ABOTTOM, 4, e30=
+0, 0, ^https://api\.sodalife\.xyz/v1/goods, 4, e30=
+0, 0, ^https://api\.sodalife\.xyz/v1/posters\?location=SODA_APP%3AREWARDS%3ACENTER, 4, e30=
+0, 0, ^https://wxs-weixin\.sd\.zhumanggroup\.com/api/v2/ad, 4, e30=
+0, 0, ^https://apiproxy\.zuche\.com/resource/carrctapi/home/marketing, 4, e30=
+0, 0, ^https://apiproxy\.zuche\.com/resource/carrctapi/home/page/advertising, 4, e30=
+0, 0, ^https://miniprogram\.ishansong\.com/cms/faq/query, 4, e30=
+0, 0, ^https://ads\.ishansong\.com/advert, 4, e30=
+0, 0, ^https://wx\.bthhotels\.com/miniapp/weixin/v1/home/index_banner, 4, e30=
+0, 0, ^https://app\.homeinns\.com/api/v6/indexs, 4, e30=
+0, 0, ^https://app\.homeinns\.com/api/v5/local, 4, e30=
+0, 0, ^https://app\.homeinns\.com/api/v5/index, 4, e30=
+0, 0, ^https://api\.songguo7\.com/(\w{3})?mp/v2/misc/(toast|user_operate_info), 4, e30=
+0, 0, ^https://gw-passenger-wap\.01zhuanche\.com/gw-passenger-wap/zhuanche-passenger-token/commonSkipToken/common/getAdList, 4, e30=
+0, 0, ^https://passenger\.t3go\.cn/passenger-activity-api/notoken/api/v1/resource/getSource, 4, e30=
+0, 0, ^https://adsoss\.zhinengxiyifang\.cn/ads, 2
+0, 0, ^https?://ads\.zhinengxiyifang\.cn/api/v1\.1/ads/*, 2
+0, 0, ^https://api\.kuaidihelp\.com/g_order_core/v2/mina/User/getBannerList, 4, e30=
+0, 0, ^https://smarket\.dian\.so, 4, e30=
+0, 0, ^https://file\.dian\.so/c/leto, 4, e30=
+0, 0, ^https://ad\.xiaotucc\.com/advert, 2
+0, 0, ^https://3pp\.starbucks\.com\.cn/wxmem/popup, 4, e30=
+0, 0, ^https://3pp\.starbucks\.com\.cn/wxmem/index/banner, 4, e30=
+0, 0, ^https://3pp\.starbucks\.com\.cn/wxmem/index/global, 4, e30=
+0, 0, ^https://passengerapi\.saicmobility\.com/(ad/requestAd|pay/v1/queryOpenedCouponPackages), 4, e30=
+0, 0, ^https://m\.ctrip\.com/restapi/soa2/13916/tripAds, 4, e30=
+0, 0, ^https://m\.ctrip\.com/restapi/soa2/12673/queryWeChatHotEvent, 4, e30=
+0, 0, ^https://api\.ulife\.group/signintask/adServing, 4, e30=
+0, 0, ^https://api\.ulife\.group/auth/account/getUpgradeStrategy, 4, e30=
+0, 0, ^https://api\.ulife\.group/market/frontEntrance/getThirdAdvertising\?displayPort=1&type=15, 4, e30=
+0, 0, ^https://api\.ulife\.group/market/memberCard/listMemberCard\?isShowSecondaryCard=1, 4, e30=
+0, 0, ^https://api\.ulife\.group/auth/account/entrance, 4, e30=
+0, 0, ^https://alittle-tea\.oss-cn-shanghai\.aliyuncs\.com/images/platform/alittle, 4, e30=
+0, 0, ^https://hdgateway\.zto\.com/getApolloConfig, 4, e30=
+0, 0, ^https://hdgateway\.zto\.com/track, 4, e30=
+0, 0, ^https://hdgateway\.zto\.com/getAdInfo, 4, e30=
+0, 0, ^https://hdgateway\.zto\.com/listJumperShow, 4, e30=

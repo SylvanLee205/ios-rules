@@ -1,0 +1,17 @@
+name: "涨乐财富通"
+description: "Converted from rewrite/涨乐财富通.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/c\\.zhangle\\.com\\/pic\\/mktg\\/diversity\\/.+\\.jpg$"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/live\\.inst-service\\.htsc\\.com\\/live"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/geetest\\.htsc\\.com:8888\\/pre_get_token"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/119\\.29\\.29\\.\\d+\\/d"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "29.29"
+    - "c.zhangle.com"
+    - "geetest.htsc.com"
+    - "live.inst-service.htsc.com"

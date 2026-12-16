@@ -1,0 +1,6 @@
+name = 天猫养车
+# Converted from rewrite/天猫养车.snippet by tools/convert_clients.py
+hostname = api.ncarzone.com
+0, 0, ^https?://api\.ncarzone\.com/superapi/canary/appHomeFacade/getNewUserPlateActivity, 2
+0, 0, ^https?://api\.ncarzone\.com/superapi/canary/bannerFacade/app/list, 2
+0, 0, ^https?://api\.ncarzone\.com/superapi/canary/popupDialogFacade/popupDialogList, 2

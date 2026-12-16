@@ -1,0 +1,6 @@
+name = 横店电影小程序
+# Converted from rewrite/横店电影小程序.snippet by tools/convert_clients.py
+hostname = api.hengdianfilm.com
+0, 0, ^https?://api\.hengdianfilm\.com//cinema/queryAvailableBannerInfo/1, 1, https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/hengdian.json
+0, 0, ^https?://api\.hengdianfilm\.com//cinema/queryAvailableBannerInfo/2\?cid=, 4, e30=
+0, 0, ^https?://api\.hengdianfilm\.com//cinema/queryAvailableBannerInfo/4\?cid=, 4, e30=

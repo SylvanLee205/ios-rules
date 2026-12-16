@@ -1,0 +1,8 @@
+name: "本来生活"
+description: "Converted from rewrite/本来生活.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/img0[1-9]{1}\\.benlailife\\.com\\/AppHomePageImage\\/upload\\/files\\/.*.jpg"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "benlailife.com"

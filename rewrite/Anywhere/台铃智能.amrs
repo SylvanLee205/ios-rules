@@ -1,0 +1,4 @@
+name = 台铃智能
+# Converted from rewrite/台铃智能.snippet by tools/convert_clients.py
+hostname = tailgdd.com
+1, 4, ^https://www\.tailgdd\.com/v8/smart/app/config/get$, "data":\{.+\}, "data":{}

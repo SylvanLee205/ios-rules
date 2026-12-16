@@ -1,0 +1,4 @@
+name = 国泰君安
+# Converted from rewrite/国泰君安.snippet by tools/convert_clients.py
+hostname = dl.app.gtja.com
+0, 0, ^https?://dl\.app\.gtja\.com/dzswem/kvController, 2

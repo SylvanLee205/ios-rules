@@ -1,0 +1,12 @@
+name: "我爱卡社区管家"
+description: "Converted from rewrite/我爱卡社区管家.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.51credit\\.com\\/app\\/popup\\/appPopup"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/api\\.51credit\\.com\\/ks\\/a\\/list\\?"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/api\\.51credit\\.com\\/bbs\\/app\\/api\\/v\\d\\/topic\\/chat"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "api.51credit.com"

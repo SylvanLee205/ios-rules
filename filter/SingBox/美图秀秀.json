@@ -1,0 +1,21 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "adui.tg.meitu.com",
+    "corp.meitu.com",
+    "dc.meitustat.com",
+    "gg.meitu.com",
+    "mdc.meitustat.com",
+    "meitubeauty.meitudata.com",
+    "message.meitu.com",
+    "rabbit.meitustat.com",
+    "rabbit.tg.meitu.com",
+    "tuiguang.meitu.com",
+    "xiuxiu.android.dl.meitu.com",
+    "xiuxiu.mobile.meitudata.com"
+   ]
+  }
+ ]
+}

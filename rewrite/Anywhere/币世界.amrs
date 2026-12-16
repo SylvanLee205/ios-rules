@@ -1,0 +1,4 @@
+name = 币世界
+# Converted from rewrite/币世界.snippet by tools/convert_clients.py
+hostname = iapi.bishijie.com
+0, 0, ^https?://iapi\.bishijie\.com/actopen/advertising/, 2

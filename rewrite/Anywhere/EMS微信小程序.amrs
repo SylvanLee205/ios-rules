@@ -1,0 +1,7 @@
+name = EMS微信小程序
+# Converted from rewrite/EMS微信小程序.snippet by tools/convert_clients.py
+# DROPPED: 2 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = ec.ems.com.cn, ump.ems.com.cn
+0, 0, ^https?://ec\.ems\.com\.cn/mailAd$, 2
+0, 0, ^https?://ec\.ems\.com\.cn/ecr-exp-web/advert, 2
+0, 0, ^https?://ump\.ems\.com\.cn/mailAd$, 2

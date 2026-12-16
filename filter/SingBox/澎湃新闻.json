@@ -1,0 +1,16 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "admonitor.thepaper.cn",
+    "adpai.thepaper.cn",
+    "imgadpai.thepaper.cn"
+   ],
+   "domain_suffix": [
+    "ad.thepaper.cn",
+    "imgad.thepaper.cn"
+   ]
+  }
+ ]
+}

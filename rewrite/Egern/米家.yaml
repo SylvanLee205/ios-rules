@@ -1,0 +1,14 @@
+name: "米家"
+description: "Converted from rewrite/米家.snippet"
+rules:
+  - domain:
+      match: "sdkconfig.ad.xiaomi.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/home\\.mi\\.com\\/cgi-op\\/api\\/v1\\/recommendation\\/(banner|carousel\\/banners|myTab|openingBanner)"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/home\\.mi\\.com\\/cgi-op\\/api\\/v1\\/resource\\/realtime\\/openingBanner"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "home.mi.com"

@@ -1,0 +1,7 @@
+name: "夸克"
+description: "Converted from rewrite/夸克.snippet"
+# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
+mitm:
+  hostnames:
+    - "open-cms-api.quark.cn"
+    - "open-cms-api.uc.cn"

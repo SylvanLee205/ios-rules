@@ -1,0 +1,24 @@
+name: "中华网"
+description: "Converted from rewrite/中华网.snippet"
+rules:
+  - domain_suffix:
+      match: "union.china.com.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "dvs.china.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "dvsend.china.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "dvser.china.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "dvser02.china.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "sssvd.china.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "rank.hit.china.com"
+      policy: REJECT

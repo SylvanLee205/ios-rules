@@ -1,0 +1,4 @@
+name = 亚朵开屏
+# Converted from rewrite/亚朵开屏.snippet by tools/convert_clients.py
+hostname = api2.yaduo.com
+0, 0, ^https?://api2\.yaduo\.com/atourlife/activity/appLaunch, 4, e30=

@@ -1,0 +1,12 @@
+name: "Outlook"
+description: "Converted from rewrite/Outlook.snippet"
+rules:
+  - domain:
+      match: "acdn.adnxs.com"
+      policy: REJECT
+  - domain:
+      match: "mediation.adnxs.com"
+      policy: REJECT
+  - domain:
+      match: "sin3-ib.adnxs.com"
+      policy: REJECT

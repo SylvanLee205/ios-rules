@@ -1,0 +1,4 @@
+name = 育学园
+# Converted from rewrite/育学园.snippet by tools/convert_clients.py
+hostname = yuxueyuan.cn
+0, 0, ^https?://.*\.yuxueyuan\.cn/yxy-api-gateway/api/json/advert/getsAdStartScreen, 2

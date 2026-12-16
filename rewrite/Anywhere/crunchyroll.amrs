@@ -1,0 +1,4 @@
+name = crunchyroll
+# Converted from rewrite/crunchyroll.snippet by tools/convert_clients.py
+hostname = beta-api.crunchyroll.com
+1, 4, ^https?://beta-api\.crunchyroll\.com/cms, offset_ms":\d+, offset_ms":99999999999999

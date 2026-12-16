@@ -1,0 +1,8 @@
+#!name=兴业生活
+#!desc=Converted from rewrite/兴业生活.snippet by tools/convert_clients.py
+
+[URL Rewrite]
+^https?:\/\/file\.cibfintech\.com\/file\/M0[1-9]{1}\/*\/*\/.*.zip - reject-img
+
+[MITM]
+hostname = %APPEND% file.cibfintech.com

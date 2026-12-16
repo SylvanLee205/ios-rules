@@ -1,0 +1,8 @@
+name: "亚朵开屏"
+description: "Converted from rewrite/亚朵开屏.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/api2\\.yaduo\\.com\\/atourlife\\/activity\\/appLaunch"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "api2.yaduo.com"

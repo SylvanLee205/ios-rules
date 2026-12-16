@@ -1,0 +1,8 @@
+name: "工银E生活"
+description: "Converted from rewrite/工银E生活.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/pv\\.elife\\.icbc\\.com\\.cn\\/OFSTPV\\/utm\\.gif"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "pv.elife.icbc.com.cn"

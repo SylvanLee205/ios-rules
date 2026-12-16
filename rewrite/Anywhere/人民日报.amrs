@@ -1,0 +1,6 @@
+name = 人民日报
+# Converted from rewrite/人民日报.snippet by tools/convert_clients.py
+hostname = adstatic.peopleapp.com, app.peopleapp.com, stat.peopleapp.com
+0, 0, ^https?://app\.peopleapp\.com/Api/\d+/HomeApi/(adv|getAdvertImage), 2
+0, 0, ^https?://stat\.peopleapp\.com/, 2
+0, 0, ^https?://adstatic\.peopleapp\.com/upload/AppLoad/.*.(jpg|png), 2

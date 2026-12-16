@@ -1,0 +1,15 @@
+name: "淘淘搜"
+description: "Converted from rewrite/淘淘搜.snippet"
+rules:
+  - domain_suffix:
+      match: "img.taotaosou.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "img01.taotaosou.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "re.taotaosou.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "show.kc.taotaosou.com"
+      policy: REJECT

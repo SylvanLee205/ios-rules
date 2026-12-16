@@ -1,0 +1,5 @@
+name = 猫眼
+# Converted from rewrite/猫眼.snippet by tools/convert_clients.py
+hostname = p0.pipi.cn
+0, 0, ^https://p0\.pipi\.cn/adAdmin/\w+\.jpg\?imageMogr2/quality/, 4, e30=
+0, 0, ^https://p0\.pipi\.cn/adAdmin/\w+\.(jpg|png)\?imageMogr2/thumbnail/(860x0|!165x165|!1049x1169), 4, e30=

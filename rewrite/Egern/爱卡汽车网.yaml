@@ -1,0 +1,12 @@
+name: "爱卡汽车网"
+description: "Converted from rewrite/爱卡汽车网.snippet"
+rules:
+  - domain_suffix:
+      match: "d0.xcar.com.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "dw.xcar.com.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "pv.xcar.com.cn"
+      policy: REJECT

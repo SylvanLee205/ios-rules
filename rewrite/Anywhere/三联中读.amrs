@@ -1,0 +1,4 @@
+name = 三联中读
+# Converted from rewrite/三联中读.snippet by tools/convert_clients.py
+hostname = apis.lifeweek.com.cn
+0, 0, https://apis.lifeweek.com.cn/api/baseConfig/getIosNewConfig, 2

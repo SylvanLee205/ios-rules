@@ -1,0 +1,12 @@
+name = 途虎养车
+# Converted from rewrite/途虎养车.snippet by tools/convert_clients.py
+# DROPPED: 5 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = cl-gateway.tuhu, gateway.tuhu, mkt-gateway.tuhu
+0, 0, ^https?://(mkt-)?gateway\.tuhu\.cn(/mkt)?/mkt-cms/circle/recommend/, 2
+0, 0, ^https?://(mkt-)?gateway\.tuhu\.cn(/mkt)?/[a-z-]+/recommend, 4, e30=
+0, 0, ^https?://(mkt-)?gateway\.tuhu\.cn(/mkt)?/mkt-scene-marketing-service/api/scene/queryScheme, 2
+0, 0, ^https?://(mkt-)?gateway\.tuhu\.cn(/mkt)?/mkt-push-message-box/banner/cms/getIndexBanner, 2
+0, 0, ^https?://(mkt-)?gateway\.tuhu\.cn(/mkt)?/mlp-product-search-api/search/helper/defaultAndHotWord, 2
+0, 0, ^https?://(cl-)?gateway\.tuhu\.cn(/cl)?/ext-website-cl-beauty-api/beautyIndex/getBeautyIndex, 2
+0, 0, ^https?://(cl-)?gateway\.tuhu\.cn(/cl)?/ext-website-cl-beauty-api/channelPage/v\d/channelPageCouponPromptComponent, 2
+0, 0, ^https?://(cl-)?gateway\.tuhu\.cn(/cl)?/cl-common-api/api/personalCenter/getAutoSuperConfig, 2

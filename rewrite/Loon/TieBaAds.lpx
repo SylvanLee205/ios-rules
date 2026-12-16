@@ -1,0 +1,19 @@
+#!name=TieBaAds
+#!desc=Converted from rewrite/TieBaAds.conf by tools/convert_clients.py
+
+[Rule]
+IP-CIDR,180.76.76.200/32,REJECT
+
+[Rewrite]
+^https?:\/\/tieba(c)?\.baidu\.com\/c\/f\/search\/discover jsonjq-response-body '.data.discover_list = []'
+^https?:\/\/tieba(c)?\.baidu\.com\/c\/f\/sidebar\/home jsonjq-response-body 'del(.game_center, .tools, .vip_banner, .task_list)'
+^https?:\/\/tieba(c)?\.baidu\.com\/c\/u\/user\/profile jsonjq-response-body 'del(.duxiaoman, .namoaixud, .namoaixud_entry, .recom_naws_list, .duxiaoman_entry, .vip_banner) | .zone_info |= map(select(.type == "common_func" or .type == "auxiliary_func"))'
+^https?:\/\/tieba(c)?\.baidu\.com\/c\/f\/forum\/forumGuide jsonjq-response-body '.hot_search = []'
+^https?:\/\/tieba(c)?\.baidu\.com\/mo\/q\/search\/startPage jsonjq-response-body 'del(.data)'
+^https?:\/\/tieba(c)?\.baidu\.com\/c\/f\/ad\/getFeedAd reject-200
+
+[Script]
+http-response ^http(s:\/\/tiebac|:\/\/c\.tieba)\.baidu\.com\/c\/f\/(frs\/(page|threadlist|generalTabList)|pb\/page|excellent\/personalized)\?cmd script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/tieba-proto.js, requires-body=true, tag=TieBaAds_6
+
+[Mitm]
+hostname = tieba.baidu.com,tiebac.baidu.com

@@ -1,0 +1,11 @@
+name: "滴滴代驾"
+description: "Converted from rewrite/滴滴代驾.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/as\\.xiaojukeji\\.com\\/ep\\/as\\/conf\\?ns=daijia-front&name="
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/daijia\\.kuaidadi\\.com\\/gateway\\?api=prado\\.cms\\.delivery\\.batch&apiVe"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "as.xiaojukeji.com"
+    - "daijia.kuaidadi.com"

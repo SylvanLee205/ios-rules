@@ -1,0 +1,4 @@
+name = 看理想
+# Converted from rewrite/看理想.snippet by tools/convert_clients.py
+hostname = api.vistopia.com.cn
+0, 0, ^https?://api\.vistopia\.com\.cn/api/v\d/home/advertisement, 2

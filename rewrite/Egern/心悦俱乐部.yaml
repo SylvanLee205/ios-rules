@@ -1,0 +1,8 @@
+name: "心悦俱乐部"
+description: "Converted from rewrite/心悦俱乐部.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/bgw\\.xinyue\\.qq\\.com\\/xyapi\\.PageService\\/GetIndexPopFlash"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "bgw.xinyue.qq.com"

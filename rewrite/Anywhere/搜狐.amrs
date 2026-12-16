@@ -1,0 +1,17 @@
+name = 搜狐
+# Converted from rewrite/搜狐.snippet by tools/convert_clients.py
+# DROPPED: 23 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = agn.aty.sohu.com, api.k.sohu.com, api.tv.sohu.com, hui.sohu.com, m.aty.sohu.com, mmg.aty.sohu.com, photocdn.sohu.com, pic.k.sohu.com, s.go.sohu.com, s1.api.tv.itc.cn, sohu.com
+0, 0, ^https?://api\.k\.sohu\.com/api/news/adsense, 2
+0, 0, ^https?://pic\.k\.sohu\.com/img8/wb/tj/, 2
+0, 0, ^https?://s1\.api\.tv\.itc\.cn/v4/mobile/control/switch\.json, 2
+0, 0, ^https?://(api|api-bk\d+)\.tv\.sohu\.com/agg/api/app/config/bootstrap, 2
+0, 0, ^https?://agn\.aty\.sohu\.com/m?, 3
+0, 0, ^https?://api\.k\.sohu\.com/api/channel/ad/, 3
+0, 0, ^https?://hui\.sohu\.com/predownload2/?, 3
+0, 0, ^https?://m\.aty\.sohu\.com/openload?, 3
+0, 0, ^https?://mmg\.aty\.sohu\.com/mqs?, 3
+0, 0, ^https?://mmg\.aty\.sohu\.com/pvlog?, 3
+0, 0, ^https?://photocdn\.sohu\.com/tvmobilemvms, 3
+0, 0, ^https?://pic\.k\.sohu\.com/img\d/wb/tj/, 2
+0, 0, ^https?://s\.go\.sohu\.com/adgtr/\?gbcode=, 3

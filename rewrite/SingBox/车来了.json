@@ -1,0 +1,14 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "logs.chelaile.net.cn",
+    "ad.chelaile.net.cn"
+   ],
+   "domain_suffix": [
+    "atrace.chelaile.net.cn"
+   ]
+  }
+ ]
+}

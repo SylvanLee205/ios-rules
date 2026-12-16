@@ -1,0 +1,5 @@
+name = 看天下
+# Converted from rewrite/看天下.snippet by tools/convert_clients.py
+hostname = open3.vistastory.com
+0, 0, ^https?://open3\.vistastory\.com/v\d/api/index/loading_ad, 2
+0, 0, ^https?://open3\.vistastory\.com/v\d/api.*get_popup, 2

@@ -1,0 +1,4 @@
+name = 天府手机银行
+# Converted from rewrite/天府手机银行.snippet by tools/convert_clients.py
+hostname = cgbank.oss-cn-shenzhen.aliyuncs.com
+0, 0, ^https?://cgbank\.oss-cn-shenzhen\.aliyuncs\.com/visual/advertisingImg/.+.jpg, 2

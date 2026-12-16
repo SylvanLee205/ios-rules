@@ -1,0 +1,8 @@
+name: "旅法师营地"
+description: "Converted from rewrite/旅法师营地.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/www\\.iyingdi\\.cn\\/ad"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "iyingdi.cn"

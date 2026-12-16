@@ -1,0 +1,6 @@
+#!name=WeChat
+#!desc=Converted from rewrite/WeChat.conf by tools/convert_clients.py
+#!desc=DROPPED 1 rule(s) this client cannot express
+
+[MITM]
+hostname = %APPEND% mp.weixin.qq.com

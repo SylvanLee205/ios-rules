@@ -1,0 +1,4 @@
+name = 天翼云盘
+# Converted from rewrite/天翼云盘.snippet by tools/convert_clients.py
+hostname = api.cloud.189.cn
+0, 0, ^https?://api\.cloud\.189\.cn/guns/(img/recommendedPosition|getOpenscreenBanners), 4, e30=

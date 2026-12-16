@@ -1,0 +1,10 @@
+name: "一淘"
+description: "Converted from rewrite/一淘.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/acs\\.m\\.taobao\\.com\\/gw\\/mtop\\.etao\\.noah\\.query\\/.+tao_splash"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/acs\\.m\\.taobao\\.com\\/gw\\/mtop\\.alimama\\.etao\\.config\\.query\\/.+?etao_advertise"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "acs.m.taobao.com"

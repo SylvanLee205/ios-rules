@@ -1,0 +1,12 @@
+name: "乐播投屏"
+description: "Converted from rewrite/乐播投屏.snippet"
+rules:
+  - domain_suffix:
+      match: "ad.hpplay.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "adeng.hpplay.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "rp.hpplay.cn"
+      policy: REJECT

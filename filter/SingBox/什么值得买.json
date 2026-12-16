@@ -1,0 +1,22 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "aaid.uyunad.com",
+    "acs4baichuan.m.taobao.com",
+    "adashxgc.ut.taobao.com",
+    "analytics-api.smzdm.com",
+    "baichuan-sdk.alicdn.com",
+    "dgstatic.jd.com",
+    "msg.umengcloud.com",
+    "sec.umeng.com",
+    "ulogs.umeng.com",
+    "ynuf.aliapp.org"
+   ],
+   "domain_suffix": [
+    "res-ga.smzdm.com"
+   ]
+  }
+ ]
+}

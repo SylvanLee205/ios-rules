@@ -1,0 +1,12 @@
+name: "乐居"
+description: "Converted from rewrite/乐居.snippet"
+rules:
+  - domain_suffix:
+      match: "adm.leju.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "src.leju.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "staticadm.leju.com"
+      policy: REJECT

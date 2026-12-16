@@ -1,0 +1,90 @@
+name: "晓晓优选"
+description: "Converted from rewrite/晓晓优选.snippet"
+rules:
+  - domain_suffix:
+      match: "adintl.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "zhangyuyidong.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "1sapp.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "aiclk.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "adbiding.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "xwpbj.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "qttunion.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "qiyukf.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "fancyapi.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ad.richmob.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "api-htp.beizi.biz"
+      policy: REJECT
+  - domain_suffix:
+      match: "yfanads.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "1rtb.net"
+      policy: REJECT
+  - domain_suffix:
+      match: "adwangmai.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "yunxinfw.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "bridgeoos.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "cloooud.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "baihemob.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "ad.bwton.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "api.wxcjgg.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "shunchangzhixing.com"
+      policy: REJECT
+  - ip_cidr:
+      match: "114.132.165.205/32"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/xxyx-client-api\\.xiaoxiaoyouxuan\\.com\\/get_big_module_bottom_ad"
+    location: "http://reject/"
+  - match: "^https:\\/\\/xxyx-client-api\\.xiaoxiaoyouxuan\\.com\\/get_index_activity_list_ad"
+    location: "http://reject/"
+  - match: "^https:\\/\\/xxyx-client-api\\.xiaoxiaoyouxuan\\.com\\/bottom_banner"
+    location: "http://reject/"
+  - match: "^https:\\/\\/xxyx-client-api\\.xiaoxiaoyouxuan\\.com\\/new_banner\\?"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/xxyx-client-api\\.xiaoxiaoyouxuan\\.com\\/agent_ad"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/xxyx-client-api\\.xiaoxiaoyouxuan\\.com\\/activity\\/show"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/xxyx-client-api\\.xiaoxiaoyouxuan\\.com\\/client\\/urban\\/activity\\/index\\/data\\?agentId=12"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/statistic\\.live\\.126\\.net\\/statics\\/report\\/common\\/form"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "statistic.live.126.net"
+    - "xxyx-client-api.xiaoxiaoyouxuan.com"

@@ -1,0 +1,8 @@
+name: "开源中国"
+description: "Converted from rewrite/开源中国.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/www\\.oschina\\.net\\/action\\/apiv2\\/get_launcher"
+    location: "http://reject-img/"
+mitm:
+  hostnames:
+    - "oschina.net"

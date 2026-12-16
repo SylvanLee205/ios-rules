@@ -1,0 +1,12 @@
+name: "蜻蜓FM"
+description: "Converted from rewrite/蜻蜓FM.snippet"
+rules:
+  - domain:
+      match: "ad.qingting.fm"
+      policy: REJECT
+  - domain:
+      match: "adlaunch.qingting.fm"
+      policy: REJECT
+  - domain:
+      match: "ad-cdn.qingting.fm"
+      policy: REJECT

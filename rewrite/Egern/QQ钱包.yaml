@@ -1,0 +1,8 @@
+name: "QQ钱包"
+description: "Converted from rewrite/QQ钱包.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/m\\.qianbao\\.qq\\.com\\/pages\\/walletHome\\?invisible"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "m.qianbao.qq.com"

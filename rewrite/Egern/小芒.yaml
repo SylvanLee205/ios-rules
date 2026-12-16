@@ -1,0 +1,15 @@
+name: "小芒"
+description: "Converted from rewrite/小芒.snippet"
+# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
+url_rewrites:
+  - match: "^https:\\/\\/mgesq\\.api\\.mgtv\\.com\\/v2\\/goods\\/guess_you_like"
+    location: "http://reject-dict/"
+  - match: "https://mgesq.api.mgtv.com/v2/user/center/icon"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/mgesq\\.api\\.mgtv\\.com\\/search\\/goods\\/rank"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/mgesq\\.api\\.mgtv\\.com\\/user\\/center\\/config"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "mgesq.api.mgtv.com"

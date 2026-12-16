@@ -1,0 +1,6 @@
+name = 云快充
+# Converted from rewrite/云快充.snippet by tools/convert_clients.py
+hostname = gw3.ykccn.com
+0, 0, ^https://gw3\.ykccn\.com/api/omp/mt/enterpriseWeChatConfig/app/queryCityConfig, 4, e30=
+0, 0, ^https://gw3\.ykccn\.com/api/omp/mt/appAdvertising/queryAdvertisingByParams, 4, e30=
+0, 0, ^https://gw3\.ykccn\.com/api/omp/mt/charge/activity/package/newest, 4, e30=

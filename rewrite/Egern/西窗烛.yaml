@@ -1,0 +1,8 @@
+name: "西窗烛"
+description: "Converted from rewrite/西窗烛.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/lchttpapi\\.xczim\\.com\\/1\\.1\\/functions\\/getLaunchImageForIOS"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "lchttpapi.xczim.com"

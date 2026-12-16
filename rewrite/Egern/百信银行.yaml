@@ -1,0 +1,8 @@
+name: "百信银行"
+description: "Converted from rewrite/百信银行.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/mres\\.aibank\\.com\\/app\\/resource\\/cim\\/cim0000001\\/.+\\.jpg"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "mres.aibank.com"

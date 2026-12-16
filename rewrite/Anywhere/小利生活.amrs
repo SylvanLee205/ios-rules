@@ -1,0 +1,5 @@
+name = 小利生活
+# Converted from rewrite/小利生活.snippet by tools/convert_clients.py
+# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = mpos-pic.helipay.com
+0, 0, ^https?://mpos-pic\.helipay\.com/upload/images/advertisment/image, 2

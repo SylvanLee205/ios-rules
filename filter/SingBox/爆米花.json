@@ -1,0 +1,12 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "a.baomihua.com",
+    "djs.baomihua.com",
+    "resource.baomihua.com"
+   ]
+  }
+ ]
+}

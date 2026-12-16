@@ -1,0 +1,11 @@
+name: "网易邮箱"
+description: "Converted from rewrite/网易邮箱.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/appconf\\.mail\\.163\\.com\\/mmad\\/"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/client\\.mail\\.163\\.com\\/apptrack\\/confinfo\\/(searchMultiAds|showAds)"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "appconf.mail.163.com"
+    - "client.mail.163.com"

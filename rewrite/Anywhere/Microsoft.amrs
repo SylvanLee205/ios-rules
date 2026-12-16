@@ -1,0 +1,3 @@
+name = Microsoft
+# Converted from rewrite/Microsoft.snippet by tools/convert_clients.py
+# DROPPED: 38 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere

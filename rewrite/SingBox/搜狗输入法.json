@@ -1,0 +1,10 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "push-service-ios.sginput.qq.com"
+   ]
+  }
+ ]
+}

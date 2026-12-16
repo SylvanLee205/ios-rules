@@ -1,0 +1,90 @@
+name: "CaiYunAds"
+desc: "Converted from rewrite/CaiYunAds.conf"
+http:
+  mitm:
+    - "ad.cyapi.cn"
+    - "api.caiyunapp.com"
+    - "biz.cyapi.cn"
+    - "starplucker.cyapi.cn"
+    - "wrapper.cyapi.cn"
+  url-rewrite:
+    - "^https?:\\/\\/ad\\.cyapi\\.cn\\/v\\d - reject-200"
+  script:
+    - name: "CaiYunAds_0"
+      match: "^https?:\\/\\/biz\\.cyapi\\.cn\\/api\\/v\\d\\/user_detail"
+      type: response
+      require-body: true
+    - name: "CaiYunAds_1"
+      match: "^https?:\\/\\/biz\\.cyapi\\.cn\\/v\\d\\/user"
+      type: response
+      require-body: true
+    - name: "CaiYunAds_2"
+      match: "^https?:\\/\\/wrapper\\.cyapi\\.cn\\/v\\d\\/activity"
+      type: response
+      require-body: true
+    - name: "CaiYunAds_3"
+      match: "^https?:\\/\\/api\\.caiyunapp\\.com\\/v\\d\\/activity"
+      type: response
+      require-body: true
+    - name: "CaiYunAds_4"
+      match: "^https?:\\/\\/starplucker\\.cyapi\\.cn\\/v\\d/operation/homefeatures"
+      type: response
+      require-body: true
+    - name: "CaiYunAds_5"
+      match: "^https?:\\/\\/starplucker\\.cyapi\\.cn\\/v\\d/notification/message_center"
+      type: response
+      require-body: true
+    - name: "CaiYunAds_6"
+      match: "^https?:\\/\\/starplucker\\.cyapi\\.cn\\/v\\d/config/cypage"
+      type: response
+      require-body: true
+    - name: "CaiYunAds_7"
+      match: "^https?:\\/\\/starplucker\\.cyapi\\.cn\\/v\\d/operation/feeds"
+      type: response
+      require-body: true
+    - name: "CaiYunAds_8"
+      match: "^https?:\\/\\/starplucker\\.cyapi\\.cn\\/v\\d/operation/banners"
+      type: response
+      require-body: true
+    - name: "CaiYunAds_9"
+      match: "^https?:\\/\\/starplucker\\.cyapi\\.cn\\/v\\d/operation/features"
+      type: response
+      require-body: true
+    - name: "CaiYunAds_10"
+      match: "^https?:\\/\\/starplucker\\.cyapi\\.cn\\/v\\d/campaigns"
+      type: response
+      require-body: true
+script-providers:
+  "CaiYunAds_0":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun_json.js"
+    interval: 86400
+  "CaiYunAds_1":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun_json.js"
+    interval: 86400
+  "CaiYunAds_2":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun_json.js"
+    interval: 86400
+  "CaiYunAds_3":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun_json.js"
+    interval: 86400
+  "CaiYunAds_4":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun_json.js"
+    interval: 86400
+  "CaiYunAds_5":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun_json.js"
+    interval: 86400
+  "CaiYunAds_6":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun_json.js"
+    interval: 86400
+  "CaiYunAds_7":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun_json.js"
+    interval: 86400
+  "CaiYunAds_8":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun_json.js"
+    interval: 86400
+  "CaiYunAds_9":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun_json.js"
+    interval: 86400
+  "CaiYunAds_10":
+    url: "https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/caiyun_json.js"
+    interval: 86400

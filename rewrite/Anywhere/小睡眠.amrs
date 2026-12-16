@@ -1,0 +1,4 @@
+name = 小睡眠
+# Converted from rewrite/小睡眠.snippet by tools/convert_clients.py
+hostname = api.psy-1.com
+0, 0, ^https?://api\.psy-1\.com/cosleep/startup, 2

@@ -1,0 +1,67 @@
+name: "58同城"
+description: "Converted from rewrite/58同城.snippet"
+rules:
+  - domain:
+      match: "track.58.com"
+      policy: REJECT
+  - domain:
+      match: "tracklog.58.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "58mingri.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "58mingtian.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "sc.58mingtian.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "t1.58cdn.com.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "t2.58cdn.com.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "t3.58cdn.com.cn"
+      policy: REJECT
+  - domain_suffix:
+      match: "adshow.58.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "brandshow.58.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "jing.58.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "jumpluna.58.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "news.58.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "track.58.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "tracklog.58.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "zzpush.58.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "jump.luna.58.com"
+      policy: REJECT
+url_rewrites:
+  - match: "^https?:\\/\\/.+?\\.58cdn\\.com\\.cn\\/brandads\\/"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/app\\.58\\.com\\/api\\/home\\/(advertising|appadv)\\/"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/app\\.58\\.com\\/api\\/home\\/invite\\/popupAdv"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/app\\.58\\.com\\/api\\/log\\/"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "app.58.com"
+    - "com.cn"

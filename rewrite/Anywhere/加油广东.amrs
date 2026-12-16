@@ -1,0 +1,4 @@
+name = 加油广东
+# Converted from rewrite/加油广东.snippet by tools/convert_clients.py
+hostname = img.gdoil.cn
+0, 0, ^https?://img\.gdoil\.cn/upload/ad/.*.(jpg|png), 2

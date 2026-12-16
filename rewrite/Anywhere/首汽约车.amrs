@@ -1,0 +1,7 @@
+name = 首汽约车
+# Converted from rewrite/首汽约车.snippet by tools/convert_clients.py
+hostname = gw-passenger.01zhuanche.com, img.yun.01zhuanche.com
+0, 0, ^https?://gw-passenger\.01zhuanche\.com/gw-passenger/car-rest/webservice/passenger/recommendADs, 2
+0, 0, ^https?://gw-passenger\.01zhuanche\.com/gw-passenger/zhuanche-passenger-token/leachtoken/webservice/homepage/queryADs, 2
+0, 0, ^https?://gw-passenger\.01zhuanche\.com/gw-passenger/zhuanche-passengerController/notk/passenger/recommendADs, 2
+0, 0, ^https?://img\.yun\.01zhuanche\.com/statics/app/advertisement/.+?-750-1334, 3

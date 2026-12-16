@@ -1,0 +1,5 @@
+name = TubeMax
+# Converted from rewrite/TubeMax.snippet by tools/convert_clients.py
+# DROPPED: 8 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = i18n-pglstatp.com
+0, 0, ^https?://.*\.i18n-pglstatp\.com/obj/ad-pattern-sg, 2

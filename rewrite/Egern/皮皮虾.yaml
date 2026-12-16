@@ -1,0 +1,12 @@
+name: "皮皮虾"
+description: "Converted from rewrite/皮皮虾.snippet"
+rules:
+  - domain_keyword:
+      match: "log-api.pangolin-sdk-toutiao-b.com"
+      policy: REJECT
+  - domain_keyword:
+      match: "log-api.pangolin-sdk-toutiao.com"
+      policy: REJECT
+  - domain_keyword:
+      match: "api-access.pangolin-sdk-toutiao.com"
+      policy: REJECT

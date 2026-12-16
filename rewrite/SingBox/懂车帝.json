@@ -1,0 +1,11 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_keyword": [
+    "p3-pack.byteimg.com",
+    "p6-pack.byteimg.com"
+   ]
+  }
+ ]
+}

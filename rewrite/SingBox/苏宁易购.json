@@ -1,0 +1,14 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "show.suning.beer",
+    "apm.suning.cn",
+    "mads.suning.com",
+    "ssac.suning.com",
+    "tad.suning.com"
+   ]
+  }
+ ]
+}

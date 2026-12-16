@@ -1,0 +1,4 @@
+name = 京东云无线宝
+# Converted from rewrite/京东云无线宝.snippet by tools/convert_clients.py
+hostname = router-app-api.jdcloud.com
+0, 0, ^https?://router-app-api\.jdcloud\.com/v\d/board/routerAppSplash, 2

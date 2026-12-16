@@ -1,0 +1,10 @@
+name: "两步路"
+description: "Converted from rewrite/两步路.snippet"
+# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
+rules:
+  - domain_suffix:
+      match: "admobile.top"
+      policy: REJECT
+mitm:
+  hostnames:
+    - "helper.2bulu.com"

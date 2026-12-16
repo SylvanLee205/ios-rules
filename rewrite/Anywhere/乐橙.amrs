@@ -1,0 +1,4 @@
+name = 乐橙
+# Converted from rewrite/乐橙.snippet by tools/convert_clients.py
+hostname = dl-cu-hz.lechange.cn
+0, 0, ^https://dl-cu-hz\.lechange\.cn/oms-online/advertisementPush, 2

@@ -1,0 +1,14 @@
+name: "掌上英雄联盟"
+description: "Converted from rewrite/掌上英雄联盟.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/us\\.l\\.qq\\.com\\/exapp"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/ossweb-img\\.qq\\.com\\/upload\\/adw\\/image\\/[0-9]{3}\\/202[0-9]{5}\\/[a-z0-9]{32}\\.(jpg|jpeg)"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/mlol\\.qt\\.qq\\.com\\/go\\/recommend\\/(?!v2\\/platactivity.*)"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "mlol.qt.qq.com"
+    - "ossweb-img.qq.com"
+    - "us.l.qq.com"

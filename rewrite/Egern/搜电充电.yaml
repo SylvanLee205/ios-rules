@@ -1,0 +1,8 @@
+name: "搜电充电"
+description: "Converted from rewrite/搜电充电.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/wxs-weixin\\.sd\\.zhumanggroup\\.com\\/api\\/v2\\/ad"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "wxs-weixin.sd.zhumanggroup.com"

@@ -1,0 +1,4 @@
+name = 北京首汽
+# Converted from rewrite/北京首汽.snippet by tools/convert_clients.py
+hostname = gateway.shouqiev.com
+0, 0, ^https?://gateway\.shouqiev\.com/fsda/app/bootImage\.json, 2

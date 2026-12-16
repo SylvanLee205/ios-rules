@@ -1,0 +1,18 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "ad.go.com",
+    "adimages.go.com",
+    "ngads.go.com",
+    "w88.go.com",
+    "verdict.abc.go.com",
+    "oascentral.abclocal.go.com",
+    "dcapps.disney.go.com",
+    "adsatt.espn.go.com",
+    "seavideo-ak.espn.go.com"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+name = 贝壳找房
+# Converted from rewrite/贝壳找房.snippet by tools/convert_clients.py
+hostname = apps.api.ke.com
+0, 0, ^https?://apps\.api\.ke\.com/config/config/(bootpage|getactivityconfig), 2

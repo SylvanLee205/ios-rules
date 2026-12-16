@@ -1,0 +1,5 @@
+name = 最右
+# Converted from rewrite/最右.snippet by tools/convert_clients.py
+hostname = adapi.izuiyou.com, api.izuiyou.com
+0, 0, ^https?://api\.izuiyou\.com/ad/, 2
+0, 0, ^https?://adapi\.izuiyou\.com/, 2

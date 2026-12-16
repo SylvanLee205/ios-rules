@@ -1,0 +1,8 @@
+name: "公考雷达"
+description: "Converted from rewrite/公考雷达.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/api\\.gongkaoleida\\.com\\/api\\/v2\\/ad\\/info"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "api.gongkaoleida.com"

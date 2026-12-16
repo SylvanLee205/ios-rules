@@ -1,0 +1,8 @@
+name: "故宫博物馆小程序"
+description: "Converted from rewrite/故宫博物馆小程序.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/gugongmini\\.dpm\\.org\\.cn\\/gugong_applet\\/open-screen"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "gugongmini.dpm.org.cn"

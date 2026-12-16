@@ -1,0 +1,4 @@
+name = 完美世界电竞
+# Converted from rewrite/完美世界电竞.snippet by tools/convert_clients.py
+hostname = api.wmpvp.com
+0, 0, ^https?://api\.wmpvp\.com/api/v\d/config/promote, 2

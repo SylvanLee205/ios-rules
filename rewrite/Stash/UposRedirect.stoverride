@@ -1,0 +1,7 @@
+name: "UposRedirect"
+desc: "Converted from rewrite/UposRedirect.conf"
+http:
+  mitm:
+    - "upos-hz-mirrorakam.akamaized.net"
+  url-rewrite:
+    - "^https?:\\/\\/upos-hz-mirrorakam\\.akamaized\\.net\\/(.*) https://upos-sz-mirrorcos.bilivideo.com/$1 302"

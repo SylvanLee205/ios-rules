@@ -1,0 +1,25 @@
+name: "NeteaseMailAds"
+description: "Converted from rewrite/NeteaseMailAds.conf"
+url_rewrites:
+  - match: "^https?:\\/\\/dashi\\.163\\.com\\/task-center-api\\/fapi\\/task"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/appconf\\.mail\\.163\\.com\\/mmad\\/master\\/get\\.do"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/appconf\\.mail\\.163\\.com\\/mailoperating\\/mailmaster\\/api\\/operator\\/get"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/appconf\\.mail\\.163\\.com\\/mailmaster\\/getRegConfig\\.do"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/appconf\\.mail\\.163\\.com\\/mailmaster\\/api\\/config\\/function\\.do"
+    location: "http://reject-dict/"
+body_rewrites:
+  - response_jq:
+      match: "^https?:\\/\\/appconf\\.mail\\.163\\.com\\/mailmaster\\/api\\/page\\/.*conf\\.do"
+      filter: ".data |= del(.masterLoginGuideList, .masterOperatorList, .functionOperatorInfoList, .memberOperator, .activityTabInfoList, .extList)"
+  - response_jq:
+      match: "^https?:\\/\\/mail\\.163\\.com\\/fgw\\/mailsrv-webrobot\\/.*user\\/info"
+      filter: ".result |= del(.assistantInfo, .quotaData)"
+mitm:
+  hostnames:
+    - "appconf.mail.163.com"
+    - "dashi.163.com"
+    - "mail.163.com"

@@ -1,0 +1,8 @@
+name: "爱桐乡"
+description: "Converted from rewrite/爱桐乡.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/mapi\\.txcmapp\\.com\\/api\\/open\\/atx2\\/ad\\.php"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "mapi.txcmapp.com"

@@ -1,0 +1,27 @@
+name: "菜鸟裹裹"
+description: "Converted from rewrite/菜鸟裹裹.snippet"
+# DROPPED: 3 rule(s); Egern script API is incompatible with QX $done scripts
+url_rewrites:
+  - match: "^http:\\/\\/.+\\/amdc\\/mobileDispatch"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/cn-acs\\.m\\.cainiao\\.com\\/gw\\/mtop\\.cainiao\\.adkeyword\\.get\\.cn"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/cn-acs\\.m\\.cainiao\\.com\\/gw\\/mtop\\.cainiao\\.cncommunity\\.my\\.station\\.query\\.cn"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/cn-acs\\.m\\.cainiao\\.com\\/gw\\/mtop\\.cainiao\\.guoguo\\.nbnetflow\\.ads\\.(batch\\.show\\.v2|index)\\.cn"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/cn-acs\\.m\\.cainiao\\.com\\/gw\\/mtop\\.cainiao\\.nbopen\\.miniapp\\.recommend\\.cpc\\.cn"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/cn-acs\\.m\\.cainiao\\.com\\/gw\\/mtop\\.cainiao\\.nbmensa\\.research\\.researchservice\\.(acquire|event|close)\\.cn"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/cn-acs\\.m\\.cainiao\\.com\\/gw\\/mtop\\.cainiao\\.nbpresentation\\.(homepage\\.merge|tabbar\\.marketing)\\.get\\.cn"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/cn-acs\\.m\\.cainiao\\.com\\/gw\\/mtop\\.com\\.cainiao\\.cnactivitycenter"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/cn-acs\\.m\\.cainiao\\.com\\/gw\\/mtop\\.com\\.cainiao\\.cncreditmarket\\.hit\\.getactivityhit\\.cn"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/cn-acs\\.m\\.cainiao\\.com\\/gw\\/mtop\\.com\\.cainiao\\.longquan\\.place\\.getpageresourcecontent\\.cn"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "cn-acs.m.cainiao.com"

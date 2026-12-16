@@ -1,0 +1,6 @@
+name = 到梦空间
+# Converted from rewrite/到梦空间.snippet by tools/convert_clients.py
+hostname = appdmkj.5idream.net
+0, 0, ^https?://appdmkj\.5idream\.net/appPic/homepage, 4, e30=
+0, 0, ^https?://appdmkj\.5idream\.net/v2/login/message/tip, 4, e30=
+0, 0, ^https?://appdmkj\.5idream\.net/v3/user/advertising/list, 4, e30=

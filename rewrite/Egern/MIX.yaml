@@ -1,0 +1,8 @@
+name: "MIX"
+description: "Converted from rewrite/MIX.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/dispatcher\\.camera360\\.com\\/api\\/v\\d\\/list$"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "dispatcher.camera360.com"

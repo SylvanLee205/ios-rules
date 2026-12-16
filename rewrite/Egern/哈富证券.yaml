@@ -1,0 +1,8 @@
+name: "哈富证券"
+description: "Converted from rewrite/哈富证券.snippet"
+url_rewrites:
+  - match: "^https:\\/\\/emisdatacenteraws\\.hafoo\\.com\\/ad\\/api\\/v2\\/appMarket"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "emisdatacenteraws.hafoo.com"

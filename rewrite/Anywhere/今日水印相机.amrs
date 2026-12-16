@@ -1,0 +1,4 @@
+name = 今日水印相机
+# Converted from rewrite/今日水印相机.snippet by tools/convert_clients.py
+hostname = api.sogaha.cn
+0, 0, ^https?://api\.sogaha\.cn/ssp/ad/get\?ip, 4, e30=

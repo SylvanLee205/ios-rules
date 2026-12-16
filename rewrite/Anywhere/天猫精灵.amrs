@@ -1,0 +1,5 @@
+name = 天猫精灵
+# Converted from rewrite/天猫精灵.snippet by tools/convert_clients.py
+hostname = ossgw.alicdn.com, zconfig.alibabausercontent.com
+0, 0, ^https?://ossgw.alicdn.com/creatives-assets/image/, 2
+0, 0, ^https?://zconfig\.alibabausercontent\.com/zconfig, 2

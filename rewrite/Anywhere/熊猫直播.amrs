@@ -1,0 +1,4 @@
+name = 熊猫直播
+# Converted from rewrite/熊猫直播.snippet by tools/convert_clients.py
+hostname = static.api.m.panda.tv
+0, 0, "^https?://static\.api\.m\.panda\.tv/index\.php\?method=clientconf\.firstscreen&__version=(play_cnmb|(\d+\.){0,3}\d+)&__plat=ios&__channel=appstore", 3

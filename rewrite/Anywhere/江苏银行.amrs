@@ -1,0 +1,4 @@
+name = 江苏银行
+# Converted from rewrite/江苏银行.snippet by tools/convert_clients.py
+hostname = mbank5.jsbchina.cn
+0, 0, ^https?://mbank5\.jsbchina\.cn:443, 4, e30=

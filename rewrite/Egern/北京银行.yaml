@@ -1,0 +1,8 @@
+name: "北京银行"
+description: "Converted from rewrite/北京银行.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/cdnmobibank\\.bankofbeijing\\.com\\.cn\\/cdn\\/MarketingCloud\\/.+\\/.+\\/99_1\\/.+\\.jpg"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "cdnmobibank.bankofbeijing.com.cn"

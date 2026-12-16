@@ -1,0 +1,15 @@
+name = weibo
+# Converted from rewrite/weibo.snippet by tools/convert_clients.py
+# DROPPED: 52 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = api.weibo.c, api.weibo.cn, api.weibo.com, bootpreload.uve.weibo.com, bootrealtime.uve.weibo.com, new.vip.weibo.c, new.vip.weibo.cn, new.vip.weibo.com, sdkapp.uve.weibo.com, wbapp.uve.weibo.com, weibo.cn, weibo.com, weibointl.api.weibo.cn
+0, 0, ^https?://weibointl\.api\.weibo\.cn/portal\.php\?a=get_searching_info, 4, e30=
+0, 0, ^https://weibointl\.api\.weibo\.cn/portal\.php\?a=treehole&auth=, 4, e30=
+0, 0, ^https://m?api\.weibo\.c(n|om)/2/!/huati/discovery_home_bottom_channels, 4, e30=
+0, 0, ^https://m?api\.weibo\.c(n|om)/2/!/chaohua/discovery/home_bottom/switch, 4, e30=
+0, 0, ^https://m?api\.weibo\.c(n|om)/2/!/was/finder/searchbarchange\?, 4, e30=
+0, 0, ^https://m?api\.weibo\.c(n|om)/2/push/info\?, 4, e30=
+0, 0, ^https?://m?api\.weibo\.c(n|om)/\d/push/daily, 4, e30=
+0, 0, ^https?://m?api\.weibo\.c(n|om)/2/!/huati/discovery_home_bottom_getdotinfo, 2
+0, 0, ^https?://bootrealtime\.uve\.weibo\.com/v\d/ad/realtime, 4, e30=
+0, 0, ^https?://bootpreload\.uve\.weibo\.com/v\d/ad/preload, 4, e30=
+0, 0, ^https?://sdkapp\.uve\.weibo\.com/interface/sdk/(get-lbs-cell-info\.php|sdkconfig\.php), 4, e30=

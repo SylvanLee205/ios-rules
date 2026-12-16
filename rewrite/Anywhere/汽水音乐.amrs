@@ -1,0 +1,8 @@
+name = 汽水音乐
+# Converted from rewrite/汽水音乐.snippet by tools/convert_clients.py
+hostname = api-access.com, ether-pack.pangolin-sdk-toutiao.com, lf-cdn-tos.bytescm.com, pglstatp-toutiao.com, webcast-open.douyin.com
+0, 0, ^https://webcast-open\.douyin\.com/webcast/openapi/feed/\?, 4, e30=
+0, 0, ^https://ether-pack\.pangolin-sdk-toutiao\.com/union/endcard/, 2
+0, 0, ^https://api-access\.pangolin-sdk-toutiao\d?\.com/api/ad/, 2
+0, 0, ^https://sf\d+-fe-tos\.pglstatp-toutiao\.com/obj/ad-pattern/, 2
+0, 0, ^https://lf-cdn-tos\.bytescm\.com/obj/static/ad/, 2

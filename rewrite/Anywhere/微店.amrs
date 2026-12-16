@@ -1,0 +1,4 @@
+name = 微店
+# Converted from rewrite/微店.snippet by tools/convert_clients.py
+hostname = thor.weidian.com
+0, 0, ^https?://thor\.weidian\.com/ares/home\.splash, 2

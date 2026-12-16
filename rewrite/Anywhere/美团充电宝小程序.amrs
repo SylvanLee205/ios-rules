@@ -1,0 +1,4 @@
+name = 美团充电宝小程序
+# Converted from rewrite/美团充电宝小程序.snippet by tools/convert_clients.py
+hostname = cdb.meituan.com
+0, 0, ^https?://cdb\.meituan\.com/marketing/source/getPageSlotList, 4, e30=

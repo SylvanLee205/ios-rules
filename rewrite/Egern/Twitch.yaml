@@ -1,0 +1,9 @@
+name: "Twitch"
+description: "Converted from rewrite/Twitch.snippet"
+rules:
+  - domain_suffix:
+      match: "fan.twitch.tv"
+      policy: REJECT
+  - domain_suffix:
+      match: "spade.twitch.tv"
+      policy: REJECT

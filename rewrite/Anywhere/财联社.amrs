@@ -1,0 +1,4 @@
+name = 财联社
+# Converted from rewrite/财联社.snippet by tools/convert_clients.py
+hostname = api3.cls.cn
+0, 0, ^https?://api3\.cls\.cn/v1/boot/ad, 2

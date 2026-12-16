@@ -1,0 +1,9 @@
+name = YoutubeAds
+# Converted from rewrite/YoutubeAds.conf by tools/convert_clients.py
+# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = -redirector*.googlevideo.com, googlevideo.com, s.youtube.com, www.youtube.com, youtube.com, youtubei.googleapis.com
+0, 0, "(^https?://[\w-]+\.googlevideo\.com/(?!dclk_video_ads).+?)&ctier=L(&.+?),ctier,(.+)", 1, $1$2$3
+0, 0, ^https?://[\w-]+\.googlevideo\.com/(?!(dclk_video_ads|videoplayback\?)).+&oad, 2
+0, 0, ^https?://(www|s)\.youtube\.com/api/stats/ads, 2
+0, 0, ^https?://(www|s)\.youtube\.com/(pagead|ptracking), 2
+0, 0, ^https?://s\.youtube\.com/api/stats/qoe\?adcontext, 2

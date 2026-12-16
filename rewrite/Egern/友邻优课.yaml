@@ -1,0 +1,8 @@
+name: "友邻优课"
+description: "Converted from rewrite/友邻优课.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/new-app-api\\.ylyk\\.com\\/v\\d\\/user\\/myinfo\\/adviser"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "new-app-api.ylyk.com"

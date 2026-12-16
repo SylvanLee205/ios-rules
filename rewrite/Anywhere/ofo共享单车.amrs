@@ -1,0 +1,7 @@
+name = ofo共享单车
+# Converted from rewrite/ofo共享单车.snippet by tools/convert_clients.py
+hostname = activity2.api.ofo.com, ma.ofo.com, supportda.ofo.com
+0, 0, ^https?://supportda\.ofo\.com/adaction\?, 2
+0, 0, ^https?://ma\.ofo\.com/adImage/, 2
+0, 0, ^https?://ma\.ofo\.com/ads, 2
+0, 0, ^https?://activity2\.api\.ofo\.com/ofo/Api/v2/ads, 2

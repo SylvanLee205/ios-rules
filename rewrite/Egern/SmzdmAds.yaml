@@ -1,0 +1,20 @@
+name: "SmzdmAds"
+description: "Converted from rewrite/SmzdmAds.conf"
+# DROPPED: 10 rule(s); Egern script API is incompatible with QX $done scripts
+url_rewrites:
+  - match: "^https?:\\/\\/haojia\\.m\\.smzdm\\.com\\/detail_modul\\/other_modul"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/haojia\\.m\\.smzdm\\.com\\/detail_modul\\/user_related_modul"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/haojia\\.m\\.smzdm\\.com\\/detail_modul\\/wiki_related_modul"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "app-api.smzdm.com"
+    - "baike-api.smzdm.com"
+    - "haojia-api.smzdm.com"
+    - "haojia.m.smzdm.com"
+    - "homepage-api.smzdm.com"
+    - "s-api.smzdm.com"
+    - "zdmimg.com"
+    - "zhiyou.m.smzdm.com"

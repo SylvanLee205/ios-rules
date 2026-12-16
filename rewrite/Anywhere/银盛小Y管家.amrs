@@ -1,0 +1,4 @@
+name = 银盛小Y管家
+# Converted from rewrite/银盛小Y管家.snippet by tools/convert_clients.py
+hostname = ads.ysepay.com
+0, 0, ^https://ads\.ysepay\.com/ads/ctrl/getAdvertisingInfo, 4, e30=

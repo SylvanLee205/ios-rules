@@ -1,0 +1,12 @@
+name: "创维"
+description: "Converted from rewrite/创维.snippet"
+rules:
+  - domain_suffix:
+      match: "hoisin.coocaa.com"
+      policy: REJECT
+  - domain_suffix:
+      match: "hoisin.coocaatv.com"
+      policy: REJECT
+  - domain:
+      match: "data-hoisin.coocaa.com"
+      policy: REJECT

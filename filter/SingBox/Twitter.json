@@ -1,0 +1,15 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "ads-twitter.com",
+    "p.twitter.com",
+    "scribe.twitter.com",
+    "syndication-o.twitter.com",
+    "syndication.twitter.com",
+    "urls.api.twitter.com"
+   ]
+  }
+ ]
+}

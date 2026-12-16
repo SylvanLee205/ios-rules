@@ -1,0 +1,12 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "1.hao123.com",
+    "hao123rt.com",
+    "mini.hao123.com"
+   ]
+  }
+ ]
+}

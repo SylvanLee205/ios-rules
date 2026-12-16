@@ -1,0 +1,4 @@
+name = 小米运动
+# Converted from rewrite/小米运动.snippet by tools/convert_clients.py
+hostname = huami.com
+0, 0, ^https?://api-mifit.+?\.huami\.com/discovery/mi/discovery/.+?_ad\?, 2

@@ -1,0 +1,16 @@
+name: "看东方（百视TV）"
+description: "Converted from rewrite/看东方（百视TV）.snippet"
+url_rewrites:
+  - match: "^https:\\/\\/bp-api\\.bestv\\.com\\.cn\\/cms\\/api\\/free\\/open\\/advertisingV2"
+    location: "http://reject-dict/"
+body_rewrites:
+  - response_jq:
+      match: "^https:\\/\\/bp-api\\.bestv\\.cn\\/cms\\/api\\/free\\/open\\/advertisingV2"
+      filter: ".dt = []"
+  - response_jq:
+      match: "^https:\\/\\/bp-api\\.bestv\\.cn\\/cms\\/api\\/c\\/search\\/hot\\/v(2|4)"
+      filter: ".dt.hot = [] | .dt.recommand = [] | .dt.bannerList = []"
+mitm:
+  hostnames:
+    - "bp-api.bestv.cn"
+    - "bp-api.bestv.com.cn"

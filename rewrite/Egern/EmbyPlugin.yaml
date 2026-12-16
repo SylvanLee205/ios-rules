@@ -1,0 +1,8 @@
+name: "EmbyPlugin"
+description: "Converted from rewrite/EmbyPlugin.conf"
+# DROPPED: 6 rule(s); Egern script API is incompatible with QX $done scripts
+mitm:
+  hostnames:
+    - "emby.wtf"
+    - "mb3admin.com"
+    - "plusmedia.site"

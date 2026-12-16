@@ -1,0 +1,16 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "v3.fstats.xyz",
+    "wss.haoyundmn.com",
+    "new.xiongzhangad.com",
+    "alexametrics.com"
+   ],
+   "domain_keyword": [
+    "in-page-push"
+   ]
+  }
+ ]
+}

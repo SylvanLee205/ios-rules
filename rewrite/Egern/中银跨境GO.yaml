@@ -1,0 +1,8 @@
+name: "中银跨境GO"
+description: "Converted from rewrite/中银跨境GO.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/openapi\\.boc\\.cn\\/unlogin\\/app\\/cbsp\\/query_ad_list"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "openapi.boc.cn"

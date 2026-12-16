@@ -1,0 +1,4 @@
+name = 星火英语
+# Converted from rewrite/星火英语.snippet by tools/convert_clients.py
+hostname = apid.sparke.cn
+0, 0, ^https?://api\d\.sparke\.cn/admodel/list\?adspace=spgg&flag=\d$, 2

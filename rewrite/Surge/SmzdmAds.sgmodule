@@ -1,0 +1,22 @@
+#!name=SmzdmAds
+#!desc=Converted from rewrite/SmzdmAds.conf by tools/convert_clients.py
+
+[URL Rewrite]
+^https?:\/\/haojia\.m\.smzdm\.com\/detail_modul\/other_modul - reject-200
+^https?:\/\/haojia\.m\.smzdm\.com\/detail_modul\/user_related_modul - reject-200
+^https?:\/\/haojia\.m\.smzdm\.com\/detail_modul\/wiki_related_modul - reject-200
+
+[Script]
+SmzdmAds_0 = type=http-response,pattern=^https?:\/\/s-api.smzdm\.com\/sou\/search_default_keyword,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/smzdm_json.js
+SmzdmAds_4 = type=http-response,pattern=^https?:\/\/app-api\.smzdm\.com\/util\/loading,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/smzdm_json.js
+SmzdmAds_5 = type=http-response,pattern=^https?:\/\/.*zdmimg\.com\/cpm\/api\/v\d\/advert_distribution\/get_all_advertise,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/smzdm_json.js
+SmzdmAds_6 = type=http-response,pattern=^https?:\/\/homepage-api\.smzdm\.com\/v3\/home,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/smzdm_json.js
+SmzdmAds_7 = type=http-response,pattern=^https?:\/\/haojia-api\.smzdm\.com\/home\/list,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/smzdm_json.js
+SmzdmAds_8 = type=http-response,pattern=^https?:\/\/haojia\.m\.smzdm\.com\/detail_modul\/article_releated_modul,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/smzdm_json.js
+SmzdmAds_9 = type=http-response,pattern=^https?:\/\/baike-api\.smzdm\.com\/home_v3\/list,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/smzdm_json.js
+SmzdmAds_10 = type=http-response,pattern=^https?:\/\/s-api\.smzdm\.com\/sou\/list_v10,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/smzdm_json.js
+SmzdmAds_11 = type=http-response,pattern=^https?:\/\/s-api\.smzdm\.com\/sou\/filter\/tags\/hot_tags,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/smzdm_json.js
+SmzdmAds_12 = type=http-response,pattern=^https?:\/\/zhiyou\.m\.smzdm\.com\/user\/vip\/ajax_get_banner,requires-body=1,script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/smzdm_json.js
+
+[MITM]
+hostname = %APPEND% app-api.smzdm.com,baike-api.smzdm.com,haojia-api.smzdm.com,haojia.m.smzdm.com,homepage-api.smzdm.com,s-api.smzdm.com,zdmimg.com,zhiyou.m.smzdm.com

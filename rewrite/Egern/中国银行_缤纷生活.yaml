@@ -1,0 +1,8 @@
+name: "中国银行_缤纷生活"
+description: "Converted from rewrite/中国银行_缤纷生活.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/mlife\\.jf365\\.boc\\.cn\\/AppPrj\\/FirstPic\\.do\\?txnId=2PIC000001"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "mlife.jf365.boc.cn"

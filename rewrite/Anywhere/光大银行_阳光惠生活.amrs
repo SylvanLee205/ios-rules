@@ -1,0 +1,5 @@
+name = 光大银行_阳光惠生活
+# Converted from rewrite/光大银行_阳光惠生活.snippet by tools/convert_clients.py
+# DROPPED: 1 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
+hostname = yghsh.cebbank.com
+0, 0, ^https?://yghsh\.cebbank\.com/static/picture/.*.jpg, 2

@@ -1,0 +1,8 @@
+name: "腾讯手机管家"
+description: "Converted from rewrite/腾讯手机管家.snippet"
+url_rewrites:
+  - match: "^https?://otheve.beacon.qq.com\\/analytics\\/upload\\?sid=.*"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "otheve.beacon.qq.com"

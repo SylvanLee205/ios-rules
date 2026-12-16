@@ -1,0 +1,8 @@
+name: "TruthSocial"
+description: "Converted from rewrite/TruthSocial.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/truthsocial\\.com\\/api\\/v\\d\\/truth\\/ads"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "truthsocial.com"

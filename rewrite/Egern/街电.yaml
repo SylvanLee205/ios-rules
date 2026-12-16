@@ -1,0 +1,8 @@
+name: "街电"
+description: "Converted from rewrite/街电.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/s\\.jiediankeji\\.com\\/adv"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "s.jiediankeji.com"

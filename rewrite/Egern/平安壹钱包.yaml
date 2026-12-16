@@ -1,0 +1,8 @@
+name: "平安壹钱包"
+description: "Converted from rewrite/平安壹钱包.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/mobile\\.1qianbao\\.com\\/mtp-web\\/ui\\/op_common_query_business_yqb\\.json"
+    location: "http://reject-200/"
+mitm:
+  hostnames:
+    - "mobile.1qianbao.com"

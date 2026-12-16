@@ -1,0 +1,4 @@
+name = 全民K歌
+# Converted from rewrite/全民K歌.snippet by tools/convert_clients.py
+hostname = y.gtimg.cn
+0, 0, "^https?://y\.gtimg\.cn/music/common//upload/kg_ad/.+?\d{3,4}x\d{4}", 2

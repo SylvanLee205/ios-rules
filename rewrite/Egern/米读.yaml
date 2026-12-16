@@ -1,0 +1,12 @@
+name: "米读"
+description: "Converted from rewrite/米读.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/apiwz\\.midukanshu\\.com\\/advert\\/getPopup$"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/apiwz\\.midukanshu\\.com\\/advert\\/treasureInfo$"
+    location: "http://reject/"
+  - match: "^https?:\\/\\/apiwz\\.midukanshu\\.com\\/config\\/getAds$"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "apiwz.midukanshu.com"

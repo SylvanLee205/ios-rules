@@ -1,0 +1,13 @@
+name: "挂号网（微医）"
+description: "Converted from rewrite/挂号网（微医）.snippet"
+url_rewrites:
+  - match: "^https?:\\/\\/kano\\.guahao\\.cn\\/[a-zA-Z0-9]{12}"
+    location: "http://reject-200/"
+  - match: "^https?:\\/\\/kano\\.guahao\\.cn\\/.+?\\?resize=\\d{3}-\\d{4}"
+    location: "http://reject-img/"
+  - match: "^https?:\\/\\/app\\.wy\\.guahao\\.com\\/json\\/white\\/dayquestion\\/getpopad"
+    location: "http://reject/"
+mitm:
+  hostnames:
+    - "app.wy.guahao.com"
+    - "kano.guahao.cn"

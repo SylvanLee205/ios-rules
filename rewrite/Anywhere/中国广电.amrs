@@ -1,0 +1,4 @@
+name = 中国广电
+# Converted from rewrite/中国广电.snippet by tools/convert_clients.py
+hostname = app.10099.com.cn
+0, 0, ^https?://app\.10099\.com\.cn/contact-web/api/version/getFlashScreenPage, 2

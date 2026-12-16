@@ -1,0 +1,15 @@
+name: "BingSimplify"
+description: "Converted from rewrite/BingSimplify.conf"
+# DROPPED: 1 rule(s); Egern script API is incompatible with QX $done scripts
+url_rewrites:
+  - match: "^https?:\\/\\/assets\\.msn\\.com\\/service\\/weather\\/locations\\/search"
+    location: "http://reject-dict/"
+  - match: "^https:\\/\\/assets\\.msn\\.com\\/service\\/news\\/feed\\/pages\\/startmhp"
+    location: "http://reject-dict/"
+  - match: "^https?:\\/\\/api\\.msn\\.com\\/weather"
+    location: "http://reject-dict/"
+mitm:
+  hostnames:
+    - "api.msn.com"
+    - "assets.msn.com"
+    - "sapphire.api.microsoftapp.net"

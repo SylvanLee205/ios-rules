@@ -1,0 +1,10 @@
+name = 山姆会员商店
+# Converted from rewrite/山姆会员商店.snippet by tools/convert_clients.py
+hostname = api-sams.walmartmobile.cn
+0, 0, ^https?://api-sams\.walmartmobile\.cn/api/v\d/sams/sams-user/(window/getGoUpPlus|screen_promotion/get), 2
+0, 0, ^https?://api-sams\.walmartmobile\.cn/api/v\d/sams/channel/portal/AdgroupData, 4, e30=
+0, 0, ^https?://api-sams\.walmartmobile\.cn/api/v\d/sams/configuration/personCenterEntrance/query, 4, e30=
+0, 0, ^https?://api-sams\.walmartmobile\.cn/api/v\d/sams/trade/order/getOftenBuyGoods, 4, e30=
+0, 0, ^https?://api-sams\.walmartmobile\.cn/api/v\d/sams/goods-portal/spu/searchRecommendPool, 4, e30=
+0, 0, ^https?://api-sams\.walmartmobile\.cn/api/v\d/sams/configuration/appVersionUpdate/getAppVersionUpdateInfo, 4, e30=
+0, 0, ^https?://api-sams\.walmartmobile\.cn/api/v1/sams/configuration/portal/beUpdate, 4, e30=
