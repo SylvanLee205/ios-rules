@@ -813,7 +813,7 @@ html[data-theme="dark"] body::before{background:
 radial-gradient(900px 520px at 8% -10%,rgba(45,212,191,.13),transparent 60%),
 radial-gradient(820px 500px at 92% -6%,rgba(99,102,241,.16),transparent 60%),
 radial-gradient(700px 600px at 55% 115%,rgba(14,165,183,.08),transparent 60%)}
-.wrap{max-width:1440px;margin:0 auto;display:grid;grid-template-columns:288px minmax(0,1fr);min-height:100vh}
+.wrap{width:100%;display:grid;grid-template-columns:288px minmax(0,1fr);min-height:100vh}
 aside{position:sticky;top:0;height:100dvh;padding:24px 24px 20px;display:flex;flex-direction:column;gap:18px;overflow:hidden;
 background:var(--panel);-webkit-backdrop-filter:blur(28px) saturate(1.7);backdrop-filter:blur(28px) saturate(1.7);
 border-right:1px solid var(--line)}
@@ -868,7 +868,7 @@ border:1px solid var(--line);border-bottom-width:2px;border-radius:7px;padding:2
 #clear{position:absolute;right:14px;top:50%;transform:translateY(-50%);background:none;border:none;
 color:var(--muted);font-size:20px;cursor:pointer;display:none;padding:4px 8px}
 #meta{color:var(--faint);font-size:13px;margin:26px 2px 0;font-variant-numeric:tabular-nums}
-#list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:16px}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:18px;margin-top:16px}
 @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 .card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;
 min-height:142px;cursor:pointer;text-align:left;color:var(--text);font:inherit;display:flex;flex-direction:column;gap:10px;
