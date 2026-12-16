@@ -1,4 +1,0 @@
-name = 21经济网
-# Converted from rewrite/21经济网.snippet by tools/convert_clients.py
-hostname = api.21jingji.com
-0, 0, ^https?://api\.21jingji\.com/ad/, 2

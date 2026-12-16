@@ -1,4 +1,0 @@
-name = 360儿童卫士
-# Converted from rewrite/360儿童卫士.snippet by tools/convert_clients.py
-hostname = ad.life.360.cn
-0, 0, ^https?://ad\.life\.360\.cn/v2/app/advertisement/config\?sdk_ver=, 4, e30=

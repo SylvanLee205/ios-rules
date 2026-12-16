@@ -1,4 +1,0 @@
-name = AppSo
-# Converted from rewrite/AppSo.snippet by tools/convert_clients.py
-hostname = sso.ifanr.com
-0, 0, ^https?://sso\.ifanr\.com/jiong/IOS/appso/splash/, 2

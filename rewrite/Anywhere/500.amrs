@@ -1,4 +1,0 @@
-name = 500
-# Converted from rewrite/500.snippet by tools/convert_clients.py
-hostname = evs.500.com
-0, 0, ^https?://evs\.500\.com/esinfo/loading/loading, 2

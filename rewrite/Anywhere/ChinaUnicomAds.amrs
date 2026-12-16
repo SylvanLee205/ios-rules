@@ -1,7 +1,0 @@
-name = ChinaUnicomAds
-# Converted from rewrite/ChinaUnicomAds.conf by tools/convert_clients.py
-# DROPPED: 8 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = img.client.10010.com, m.client.10010.com
-0, 0, ^https?://m\.client\.10010\.com/mobileserviceimportant/customer/querySmartServicekhd.htm, 2
-0, 0, ^https?://m\.client\.10010\.com/clientIndex/api/v1/index/queryIndexExclusiveOffers, 2
-0, 0, ^https?://img\.client\.10010\.com/homejingxuan12/js/(pubuliu|1homeView), 2

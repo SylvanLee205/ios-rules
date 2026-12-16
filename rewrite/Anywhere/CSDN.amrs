@@ -1,7 +1,0 @@
-name = CSDN
-# Converted from rewrite/CSDN.snippet by tools/convert_clients.py
-# DROPPED: 5 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = app-gw.csdn.net, gw.csdn.net
-0, 0, ^https?://app-gw\.csdn\.net/silkroad-api/api/v\d/assemble/list/pub/channel/app_open_screen_ad, 2
-0, 0, ^https?://app-gw\.csdn\.net/abtesting/v2/getList?, 2
-0, 0, ^https?://gw\.csdn\.net/cms-app/v\d+/home_page/open_advertisement, 2

@@ -1,5 +1,0 @@
-name = 51信用卡管家
-# Converted from rewrite/51信用卡管家.snippet by tools/convert_clients.py
-# DROPPED: 2 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = api.u51.com
-0, 0, ^https?://api\.u51\.com/(generic-config-gateway|rs-resys)/api/v\d/(creditpage-config|recommend), 2

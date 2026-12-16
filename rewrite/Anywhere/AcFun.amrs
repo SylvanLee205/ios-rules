@@ -1,5 +1,0 @@
-name = AcFun
-# Converted from rewrite/AcFun.snippet by tools/convert_clients.py
-hostname = aes.acfun.cn, api-new.app.acfun.cn
-0, 0, ^https?://aes\.acfun\.cn/s\?adzones, 2
-0, 0, ^https?://api-new\.app\.acfun\.cn/rest/app/flash/screen/, 2

@@ -1,3 +1,0 @@
-name = 2345天气王
-# Converted from rewrite/2345天气王.snippet by tools/convert_clients.py
-0, 0, ^http?://tianqi\.2345\.com/api/content/getContentFeeds\.php, 4, e30=

@@ -1,4 +1,0 @@
-name = BiliBiliComicsAds
-# Converted from rewrite/BiliBiliComicsAds.conf by tools/convert_clients.py
-# DROPPED: 20 rule(s); Anywhere script API is incompatible with QX $done scripts, host rules live in filter/Anywhere
-hostname = manga.bilibili.com
