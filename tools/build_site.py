@@ -1000,6 +1000,20 @@ aside{position:static;height:auto;overflow:visible;padding:22px 18px 14px;gap:14
 </div>
 <div id="toast"></div>
 <script>
+// Standalone guard, registered before the main script: if the main
+// script fails to parse (e.g. a corrupt embedded index), its own
+// error handler never registers and the page would sit on 加载中
+// forever. This guard survives that and offers a reload instead.
+window.__rhGuard=setTimeout(function(){
+ var m=document.getElementById("meta");
+ if(m&&m.textContent.indexOf("加载中")===0)
+  m.innerHTML="加载失败。<button onclick='location.reload(true)'>重新加载</button>";},5000);
+window.addEventListener("error",function(){
+ var m=document.getElementById("meta");
+ if(m&&m.textContent.indexOf("加载中")===0)
+  m.innerHTML="页面脚本出错。<button onclick='location.reload(true)'>重新加载</button>";});
+</script>
+<script>
 const $=id=>document.getElementById(id);
 const COPY='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>';
 const CHECK='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
@@ -1291,6 +1305,7 @@ function boot(){
   if(platform==="Clash")platform="Mihomo";
   if(!DATA.platforms.some(p=>p.id===platform))platform="QuantumultX";
   renderTabs();renderPlatforms();renderLine();render(true);
+  clearTimeout(window.__rhGuard);
   refresh();}
 function start(){
  try{boot();
@@ -1413,6 +1428,14 @@ def build_site(root: Path, icons_cap: int = 120) -> dict:
     html = (INDEX_HTML.replace("__RAW_BASE__", RAW_BASE)
             .replace("__CDN_BASE__", CDN_BASE)
             .replace("__INDEX_JSON__", embedded))
+    # A malformed embedded index kills the whole page script at
+    # parse time (stuck on 加载中, no error handler). Fail the
+    # build instead of shipping that.
+    if "__INDEX_JSON__" in html or html.count("DATA=decode(") != 1:
+        raise ValueError("embedded index placeholder not replaced once")
+    if ("DATA=decode(" + embedded + ");") not in html:
+        raise ValueError("embedded index does not round-trip into html")
+    json.loads(text)
     (docs / "index.html").write_text(html, encoding="utf-8")
     stats = {
         "rule": len(rule), "rewrite": len(rewrite),
