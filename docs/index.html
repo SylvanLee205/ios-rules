@@ -309,12 +309,18 @@ function render(reset){
  shown+=next.length;
  $("meta").textContent=results.length.toLocaleString()+" 个"+
   (tab==="rule"?"服务":"文件")+"（"+platformLabel()+"）";}
+const NO_MITM=["Mihomo","SingBox","Surfboard","AdGuard"];
 function renderTabs(){
+ // No-MITM clients cannot run rewrites: hide the tab entirely
+ // (host lists must not masquerade as rewrites). Filter stays.
+ if(NO_MITM.includes(platform)&&tab==="rewrite"){
+  tab="filter";$("q").value=queries[tab];
+  $("q").placeholder=PLACEHOLDER[tab];}
  // Sidebar shows totals; the meta line shows the platform-filtered
  // count with its platform name (1733 total vs 1730 on QX).
  const counts={rule:DATA.rule.length,rewrite:DATA.rewrite.length,
   filter:DATA.filter.length};
- $("tabs").innerHTML='<div class="seg">'+Object.keys(LABEL).map(k=>
+ $("tabs").innerHTML='<div class="seg">'+Object.keys(LABEL).filter(k=>k!=="rewrite"||!NO_MITM.includes(platform)).map(k=>
   '<button data-tab="'+k+'" class="'+(k===tab?"on":"")+'">'+LABEL[k]+
   '<span class="n">'+counts[k].toLocaleString()+'</span></button>'
  ).join("")+'</div>';}
