@@ -34,10 +34,10 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-# Alphabetical, matching MagicRule's client order (+ Clash).
-PLATFORMS = ["AdGuard", "Anywhere", "Clash", "Egern", "Loon",
-             "Mihomo", "QuantumultX", "Shadowrocket", "SingBox",
-             "Stash", "Surfboard", "Surge"]
+# Quantumult X first (primary client), rest alphabetical.
+PLATFORMS = ["QuantumultX", "AdGuard", "Anywhere", "Clash", "Egern",
+             "Loon", "Mihomo", "Shadowrocket", "SingBox", "Stash",
+             "Surfboard", "Surge"]
 PLATFORM_LABELS = {"QuantumultX": "Quantumult X"}
 RAW_BASE = "https://raw.githubusercontent.com/mingforge/ios-rules/main"
 CDN_BASE = "https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main"
@@ -521,33 +521,37 @@ radial-gradient(900px 520px at 8% -10%,rgba(45,212,191,.13),transparent 60%),
 radial-gradient(820px 500px at 92% -6%,rgba(99,102,241,.16),transparent 60%),
 radial-gradient(700px 600px at 55% 115%,rgba(14,165,183,.08),transparent 60%)}
 .wrap{max-width:1440px;margin:0 auto;display:grid;grid-template-columns:288px minmax(0,1fr);min-height:100vh}
-aside{position:sticky;top:0;height:100vh;padding:36px 26px 28px;display:flex;flex-direction:column;gap:30px;
+aside{position:sticky;top:0;height:100dvh;padding:24px 24px 20px;display:flex;flex-direction:column;gap:18px;overflow:hidden;
 background:var(--panel);-webkit-backdrop-filter:blur(28px) saturate(1.7);backdrop-filter:blur(28px) saturate(1.7);
 border-right:1px solid var(--line)}
 .brand .logo{display:inline-flex;filter:drop-shadow(0 10px 22px rgba(11,127,140,.35))}
-h1{font-size:34px;font-weight:780;letter-spacing:-.04em;margin:16px 0 0;line-height:1.05}
+h1{font-size:30px;font-weight:780;letter-spacing:-.04em;margin:16px 0 0;line-height:1.05}
 h1 .grad{background:linear-gradient(92deg,var(--accent),var(--accent2));
 -webkit-background-clip:text;background-clip:text;color:transparent}
 .sub{color:var(--muted);font-size:13.5px;margin-top:9px;letter-spacing:.02em}
-.side-label{font-size:11px;font-weight:700;letter-spacing:.16em;color:var(--faint);text-transform:uppercase;margin:0 4px 10px}
-.tabs .seg{display:flex;flex-direction:column;gap:4px}
-.tabs button{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:1px solid transparent;
-color:var(--muted);cursor:pointer;font-size:15.5px;font-weight:600;padding:12px 14px;border-radius:14px;transition:.18s var(--ease)}
-.tabs button .n{margin-left:auto;font-size:12px;font-weight:650;color:var(--faint);
-background:color-mix(in srgb,var(--text) 6%,transparent);border-radius:999px;padding:2px 9px;font-variant-numeric:tabular-nums}
+.side-label{font-size:11px;font-weight:700;letter-spacing:.16em;color:var(--faint);text-transform:uppercase;margin:0 4px 7px}
+.top-tabs{max-width:520px;margin:0 0 16px}
+.top-tabs .seg{border-radius:16px;padding:4px}
+.top-tabs button{font-size:14.5px;padding:10px 6px;border-radius:12px}
+.tabs .seg{display:flex;flex-direction:row;gap:4px;background:color-mix(in srgb,var(--text) 5%,transparent);border:1px solid var(--line);border-radius:14px;padding:3px}
+.tabs button{display:flex;align-items:center;justify-content:center;gap:3px;flex:1;min-width:0;text-align:center;background:none;border:1px solid transparent;
+color:var(--muted);cursor:pointer;font-size:13px;font-weight:600;padding:8px 2px;border-radius:11px;white-space:nowrap;transition:.18s var(--ease)}
+.tabs button .n{font-size:11px;font-weight:650;color:var(--faint);
+background:color-mix(in srgb,var(--text) 6%,transparent);border-radius:999px;padding:1px 6px;font-variant-numeric:tabular-nums}
 .tabs button:hover{color:var(--text);background:color-mix(in srgb,var(--text) 4%,transparent)}
 .tabs button.on{color:var(--text);background:linear-gradient(120deg,var(--soft),color-mix(in srgb,var(--accent2) 10%,transparent));
 border-color:color-mix(in srgb,var(--accent) 26%,transparent);box-shadow:var(--shadow)}
 .tabs button.on .n{color:var(--accent);background:var(--soft)}
-#platforms{display:flex;flex-direction:column;gap:2px;overflow-y:auto;scrollbar-width:none}
+.plat-wrap{display:flex;flex-direction:column;flex:1 1 auto;min-height:0}
+#platforms{display:flex;flex-direction:column;gap:1px;overflow-y:auto;min-height:0;flex:1 1 auto;scrollbar-width:thin}
 #platforms::-webkit-scrollbar{display:none}
 #platforms button{display:flex;align-items:center;gap:11px;background:none;border:none;cursor:pointer;color:var(--muted);
-font-size:14px;font-weight:550;padding:8px 12px;border-radius:12px;white-space:nowrap;opacity:.78;transition:.16s;text-align:left}
-#platforms button img{width:26px;height:26px;border-radius:22%;object-fit:contain}
-#platforms button .pletter{width:26px;height:26px;color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:750;font-size:16px}
+font-size:14px;font-weight:550;padding:6px 12px;flex:none;border-radius:12px;white-space:nowrap;opacity:.78;transition:.16s;text-align:left}
+#platforms button img{width:23px;height:23px;flex:none;border-radius:22%;object-fit:contain}
+#platforms button .pletter{width:23px;height:23px;flex:none;color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:750;font-size:16px}
 #platforms button:hover{opacity:1;color:var(--text);background:color-mix(in srgb,var(--text) 4%,transparent)}
 #platforms button.on{color:var(--text);font-weight:680;opacity:1;background:color-mix(in srgb,var(--text) 5%,transparent)}
-.side-foot{margin-top:auto;display:flex;flex-direction:column;gap:12px}
+.side-foot{margin-top:auto;flex:none;display:flex;flex-direction:column;gap:9px}
 .line{display:flex;background:color-mix(in srgb,var(--text) 5%,transparent);border:1px solid var(--line);border-radius:12px;padding:3px}
 .line button{flex:1;background:none;border:none;color:var(--muted);font-size:12.5px;padding:7px 10px;cursor:pointer;border-radius:9px;transition:.15s}
 .line button.on{background:var(--card);color:var(--text);font-weight:650;box-shadow:0 2px 8px rgba(0,0,0,.10)}
@@ -624,14 +628,14 @@ html[data-theme="dark"] #toast{background:rgba(232,242,244,.93);color:#0a181e}
 @media(max-width:1180px){#list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:900px){
 .wrap{grid-template-columns:minmax(0,1fr);min-height:0}
-aside{position:static;height:auto;padding:22px 18px 14px;gap:14px;border-right:none;border-bottom:1px solid var(--line);align-self:start}
+aside{position:static;height:auto;overflow:visible;padding:22px 18px 14px;gap:14px;border-right:none;border-bottom:1px solid var(--line);align-self:start}
 .side-foot{margin-top:0}
 #platforms{padding-bottom:2px}
 #platforms button{padding:7px 10px}
 .content .hero{display:none}
 .brand{display:flex;align-items:center;gap:16px}.brand h1{margin:0;font-size:30px}.brand .sub{margin-top:4px}
 .tabs .seg{flex-direction:row}.tabs button{justify-content:center}.tabs button .n{margin-left:2px}
-#platforms{flex-direction:row;overflow-x:auto}.side-foot{flex-direction:row}.side-foot>*{flex:1}
+#platforms{flex-direction:row;overflow-x:auto;overflow-y:hidden;flex:none}.plat-wrap{flex:none}.side-foot{flex-direction:row}.side-foot>*{flex:1}
 .side-label{display:none}
 .content{padding:26px 20px 64px}.sticky{top:12px}}
 @media(max-width:560px){#list{grid-template-columns:minmax(0,1fr);gap:12px}.card{padding:17px;min-height:0}
@@ -647,8 +651,7 @@ aside{position:static;height:auto;padding:22px 18px 14px;gap:14px;border-right:n
 <aside>
 <div class="brand"><span class="logo"><svg width="46" height="46" viewBox="0 0 48 48" fill="none"><rect x="4" y="4" width="40" height="40" rx="13" fill="url(#lg)"/><path d="M14 19.5 24 13.5l10 6-10 6-10-6Z" fill="#fff" fill-opacity=".96"/><path d="M14 27l10 6 10-6" stroke="#fff" stroke-opacity=".78" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 33.5l10 6 10-6" stroke="#fff" stroke-opacity=".45" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(0,-3.5)"/><defs><linearGradient id="lg" x1="4" y1="4" x2="44" y2="44"><stop stop-color="#0b7f8c"/><stop offset="1" stop-color="#5b5bd6"/></linearGradient></defs></svg></span>
 <div><h1>Rule<span class="grad">Hub</span></h1><div class="sub">规则资源来自于网络</div></div></div>
-<div><p class="side-label">分类</p><nav class="tabs" id="tabs"></nav></div>
-<div><p class="side-label">平台</p><div id="platforms"></div></div>
+<div class="plat-wrap"><p class="side-label">客户端</p><div id="platforms"></div></div>
 <div class="side-foot">
 <div class="line" id="line"><button data-line="raw" class="on">raw</button><button data-line="cdn">jsDelivr</button></div>
 <button id="themeBtn" title="昼夜模式">跟随系统</button>
@@ -656,6 +659,7 @@ aside{position:static;height:auto;padding:22px 18px 14px;gap:14px;border-right:n
 </aside>
 <main class="content">
 <p class="hero">搜索，点卡片，<b>复制直链</b>。</p>
+<nav class="tabs top-tabs" id="tabs"></nav>
 <div class="sticky"><div class="search">
 <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
 <input id="q" type="search" autocomplete="off" placeholder="搜索分流规则">
@@ -770,11 +774,11 @@ function renderTabs(){
   '<button data-tab="'+k+'" class="'+(k===tab?"on":"")+'">'+LABEL[k]+
   '<span class="n">'+counts[k].toLocaleString()+'</span></button>'
  ).join("")+'</div>';}
+function platIconFail(img){const s=document.createElement("span");s.className="pletter";s.textContent=img.dataset.ch||"?";img.replaceWith(s);}
 function renderPlatforms(){
- $("platforms").style.visibility=tab==="rule"?"visible":"hidden";
  $("platforms").innerHTML=DATA.platforms.map(p=>
   '<button data-platform="'+p.id+'" class="'+(p.id===platform?"on":"")+'">'+
-  (p.icon?'<img alt="" onerror="this.style.display=\\\'none\\\'" src="'+esc(p.icon)+'">':
+  (p.icon?'<img alt="" data-ch="'+esc(p.label[0])+'" onerror="platIconFail(this)" src="'+esc(p.icon)+'">':
    '<span class="pletter">'+esc(p.label[0])+'</span>')+
   esc(p.label)+'</button>').join("");}
 function renderLine(){
