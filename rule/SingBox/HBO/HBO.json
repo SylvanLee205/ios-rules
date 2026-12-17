@@ -3,6 +3,7 @@
  "rules": [
   {
    "domain_suffix": [
+    "44wilhpljf.execute-api.ap-southeast-1.amazonaws.com",
     "bcbolthboa-a.akamaihd.net",
     "beforeigners.com",
     "brightline.tv",
@@ -91,6 +92,7 @@
     "nowe.hk",
     "players.brightcove.net",
     "redbyhbo.com",
+    "s3-ap-southeast-1.amazonaws.com",
     "warnermediacdn.com",
     "youboranqs01.com"
    ]

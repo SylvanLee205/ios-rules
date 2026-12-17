@@ -2565,6 +2565,7 @@
 .ap-tokyo.tencentcos.cn
 .ap-tokyo.tencentcos.com
 .ap-tokyo.tencentcos.com.cn
+.aqqmusic.tc.qq.com
 .badjs.weixinbridge.com
 .beacon.cdn.qq.com
 .beacon.qq.com
@@ -2616,6 +2617,7 @@
 .hk.file.myqcloud.com
 .hq-tracking.qq.com
 .htrace.wetvinfo.com
+.i.qq.com
 .inte.sogou.com
 .inte.sogoucdn.com
 .intltencentcos.com
@@ -2672,9 +2674,13 @@
 .pinyin.cn
 .pmir.3g.qq.com
 .push.qq.com
+.qcloudcdn.中国
 .qd.ink
+.qq.中国
 .qqdata.ab.qq.com
 .qqmusic.com
+.qqmusic.qq.com
+.qq邮箱.中国
 .report.qqweb.qq.com
 .report.tencentmusic.com
 .rmonitor.qq.com
@@ -2726,8 +2732,11 @@
 .tmeadcomm.y.qq.com
 .tpstelemetry.tencent.com
 .trace.qq.com
+.trpc.中国
 .ultimatemusic.cn
 .uranus.sogou.com
+.v.qq.com
+.video.qq.com
 .wannianqingjianzhan.com
 .webnovel.com
 .wesure.cn
@@ -2750,4 +2759,6 @@
 .yxwsgame.com
 .yzyxgame.com
 .zcjbgame.com
+.云游明长城.cn
+.腾讯.中国
 # ===== END AUTO-MERGED =====

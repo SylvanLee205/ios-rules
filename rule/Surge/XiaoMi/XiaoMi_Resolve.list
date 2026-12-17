@@ -185,6 +185,7 @@ DOMAIN-SUFFIX,global.market.xiaomi.com
 DOMAIN-SUFFIX,ha.api.io.mi.com
 DOMAIN-SUFFIX,logupdate.avlyun.sec.miui.com
 DOMAIN-SUFFIX,mi-fds.com
+DOMAIN-SUFFIX,mi.中国
 DOMAIN-SUFFIX,miaibox.com
 DOMAIN-SUFFIX,misc.in.duokanbox.com
 DOMAIN-SUFFIX,sentry.d.mi.com
@@ -194,5 +195,17 @@ DOMAIN-SUFFIX,tjqonline.cn
 DOMAIN-SUFFIX,tracker.ai.xiaomi.com
 DOMAIN-SUFFIX,tracker.xiaomixiaoai.com
 DOMAIN-SUFFIX,tracking.miui.com
+DOMAIN-SUFFIX,xiaomiauto.com
 DOMAIN-SUFFIX,zmifi.com
+DOMAIN-SUFFIX,小米科技有限责任公司.中国
+IP-CIDR,111.205.195.120/32,no-resolve
+IP-CIDR,111.205.195.121/32,no-resolve
+IP-CIDR,111.205.195.122/32,no-resolve
+IP-CIDR,111.205.195.123/32,no-resolve
+IP-CIDR,111.205.195.124/32,no-resolve
+IP-CIDR,111.205.195.125/32,no-resolve
+IP-CIDR,114.247.175.210/32,no-resolve
+IP-CIDR,114.247.175.211/32,no-resolve
+IP-CIDR,58.220.58.152/32,no-resolve
+IP-CIDR,58.220.58.153/32,no-resolve
 # ===== END AUTO-MERGED =====

@@ -22,6 +22,7 @@ domain_suffix_set:
   - algolia.net
   - api.statsig.com
   - auth0.com
+  - challenges.cloudflare.com
   - chat.com
   - chatgpt.com
   - chatgpt.livekit.cloud
@@ -43,9 +44,12 @@ domain_suffix_set:
   - openai.com.cdn.cloudflare.net
   - openai.org
   - openaiapi-site.azureedge.net
+  - openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
   - openaicom.imgix.net
+  - openaicomproductionae4b.blob.core.windows.net
   - openaifoundation.org
   - openaimerge.com
+  - production-openaicom-storage.azureedge.net
   - searchgpt.com
   - segment.io
   - sentry.io

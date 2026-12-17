@@ -537,6 +537,48 @@ def test_merge_flat_newest_wins():
             "rewrite/Youtube-ZenmoFeiShi.snippet"]
 
 
+def test_refinement_overlay():
+    """ACL4SSR/LM-Firefly/Semporia/QuixoticHeart per-service lists
+    overlay main services; aggregates and IP-ASN never land."""
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp) / "repo"
+        upstream = Path(tmp) / "upstream"
+        qx = root / "rule" / "QuantumultX"
+        for name in ("TikTok", "Advertising", "Disney"):
+            d = qx / name
+            d.mkdir(parents=True)
+            (d / (name + ".list")).write_text(
+                f"# NAME: {name}\nHOST-SUFFIX,example.com,{name}\n",
+                encoding="utf-8")
+        acl = upstream / "acl4ssr" / "Clash" / "Ruleset"
+        acl.mkdir(parents=True)
+        (acl / "TikTok.list").write_text(
+            "DOMAIN-KEYWORD,tiktokcdn\nIP-ASN,12345\n"
+            "DOMAIN-SUFFIX,capcutcdn-us.com\n", encoding="utf-8")
+        (acl / "DisneyPlus.list").write_text(
+            "DOMAIN-SUFFIX,disney.example.com\n", encoding="utf-8")
+        sem = upstream / "semporia" / "Filter"
+        sem.mkdir(parents=True)
+        (sem / "Advertising.list").write_text(
+            "HOST-SUFFIX,ads.example.com,Advertising\n",
+            encoding="utf-8")
+        stats = generate.merge_freshness(root, upstream,
+                                         include_v2fly=False)
+        tiktok = (qx / "TikTok" / "TikTok.list").read_text(
+            encoding="utf-8")
+        assert "HOST-KEYWORD,tiktokcdn,TikTok" in tiktok
+        assert "capcutcdn-us.com" in tiktok
+        assert "IP-ASN" not in tiktok
+        disney = (qx / "Disney" / "Disney.list").read_text(
+            encoding="utf-8")
+        assert "disney.example.com" in disney
+        ads = (qx / "Advertising" / "Advertising.list").read_text(
+            encoding="utf-8")
+        assert "ads.example.com" not in ads
+        assert stats["refinement_services"] == 2, stats
+    print("test_refinement_overlay: PASS")
+
+
 if __name__ == "__main__":
     test_parse_and_emit_all_platforms()
     test_qx_and_clash_parsers()
@@ -556,5 +598,6 @@ if __name__ == "__main__":
     test_convert_filter_render()
     test_zenmo_auto_discovery()
     test_merge_flat_newest_wins()
+    test_refinement_overlay()
     print("ALL TESTS PASSED")
 

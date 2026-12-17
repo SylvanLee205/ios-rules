@@ -8,6 +8,7 @@ name = TikTok
 2, capcut.com
 2, capcutapi.com
 2, capcutapi.us
+2, capcutcdn-us.com
 2, capcutstatic.com
 2, ibytedtos.com
 2, ibyteimg.com
@@ -60,6 +61,8 @@ name = TikTok
 2, ttoverseaus.net
 2, ttwebview.com
 2, ttwstatic.com
+3, -tiktokcdn-com
 3, musical.ly
 3, tiktok
+3, tiktokcdn
 4, com.zhiliaoapp.musically

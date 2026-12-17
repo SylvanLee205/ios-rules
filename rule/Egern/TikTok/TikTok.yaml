@@ -20,6 +20,7 @@ domain_suffix_set:
   - capcut.com
   - capcutapi.com
   - capcutapi.us
+  - capcutcdn-us.com
   - capcutstatic.com
   - ibytedtos.com
   - ibyteimg.com
@@ -64,5 +65,7 @@ domain_suffix_set:
   - ttwebview.com
   - ttwstatic.com
 domain_keyword_set:
+  - -tiktokcdn-com
   - musical.ly
   - tiktok
+  - tiktokcdn

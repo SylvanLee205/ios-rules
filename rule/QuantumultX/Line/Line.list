@@ -44,4 +44,8 @@ HOST-SUFFIX,linemobile.com,Line
 HOST-SUFFIX,linemyshop.com,Line
 HOST-SUFFIX,lineshoppingseller.com,Line
 HOST-SUFFIX,linetv.tw,Line
+IP-CIDR,103.2.28.0/24,Line
+IP-CIDR,103.2.30.0/23,Line
+IP-CIDR,119.235.224.0/24,Line
+IP-CIDR,119.235.232.0/24,Line
 # ===== END AUTO-MERGED =====

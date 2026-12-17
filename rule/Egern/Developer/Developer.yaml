@@ -23,6 +23,7 @@ domain_suffix_set:
   - docker.io
   - elastic.co
   - elastic.com
+  - figma.com
   - fontawesome.com
   - foundationdb.org
   - gcr.io
@@ -30,6 +31,7 @@ domain_suffix_set:
   - gitlab.io
   - jetbra.in
   - jitpack.io
+  - linear.app
   - macosforge.org
   - macosicons.com
   - macruby.com
@@ -38,8 +40,10 @@ domain_suffix_set:
   - maven.org
   - medium.com
   - mvnrepository.com
+  - neon.com
   - notary-submissions-prod.s3-accelerate.amazonaws.com
   - notary-submissions-prod.s3.us-west-2.amazonaws.com
+  - npmjs.com
   - openai.com
   - p-events-delivery.akamaized.net
   - playgrounds-cdn.apple.com
@@ -68,6 +72,7 @@ domain_suffix_set:
   - swiftui.com.cn
   - timestamp.apple.com
   - unpkg.com
+  - vercel.com
   - webkit.org
   - webkitgtk.org
   - webobjects.com

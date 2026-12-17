@@ -7,6 +7,7 @@ name = OpenAI
 2, api.statsig.com
 2, auth0.com
 2, browser-intake-datadoghq.com
+2, challenges.cloudflare.com
 2, chat.com
 2, chat.openai.com.cdn.cloudflare.net
 2, chatgpt.com

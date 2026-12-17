@@ -3,6 +3,7 @@
 no_resolve: true
 domain_suffix_set:
   - qbittorrent.org
+  - smtp
 domain_keyword_set:
   - aria2
   - thunder

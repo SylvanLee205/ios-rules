@@ -41,6 +41,10 @@ USER-AGENT,BBCiPlayer*,BBC
 HOST,aod-pod-uk-live.akamaized.net,BBC
 HOST,ve-dash-uk-live.akamaized.net,BBC
 HOST,ve-uhd-push-uk-live.akamaized.net,BBC
+HOST,vod-dash-uk-live.bbcfmt.hs.llnwd.net,BBC
+HOST,vod-dash-ww-live.bbcfmt.s.llnwi.net,BBC
+HOST,vod-thumb-uk-live.bbcfmt.hs.llnwd.net,BBC
+HOST,vod-thumb-ww-live.bbcfmt.s.llnwi.net,BBC
 HOST,vs-cmaf-pushb-ww-live.akamaized.net,BBC
 HOST,vs-hls-push-uk-live.akamaized.net,BBC
 HOST,vs-hls-pushb-uk-live.akamaized.net,BBC

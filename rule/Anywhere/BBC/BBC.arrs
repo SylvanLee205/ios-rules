@@ -25,11 +25,15 @@ name = BBC
 2, ve-dash-uk-live.akamaized.net
 2, ve-uhd-push-uk-live.akamaized.net
 2, vod-dash-uk-live.akamaized.net
+2, vod-dash-uk-live.bbcfmt.hs.llnwd.net
 2, vod-dash-ww-live.akamaized.net
+2, vod-dash-ww-live.bbcfmt.s.llnwi.net
 2, vod-hls-uk-live.akamaized.net
 2, vod-sub-uk-live.akamaized.net
 2, vod-thumb-uk-live.akamaized.net
+2, vod-thumb-uk-live.bbcfmt.hs.llnwd.net
 2, vod-thumb-ww-live.akamaized.net
+2, vod-thumb-ww-live.bbcfmt.s.llnwi.net
 2, vs-cmaf-push-uk-live.akamaized.net
 2, vs-cmaf-pushb-ww-live.akamaized.net
 2, vs-hls-push-uk-live.akamaized.net

@@ -29,6 +29,7 @@ name = NaSDDNS
 2, dnsapi.cn
 2, duckdns.org
 2, dyndns.org
+2, edge.api.myqnapcloud.com
 2, elb.amazonaws.com
 2, myddns.rocks
 2, myqnapcloud.com

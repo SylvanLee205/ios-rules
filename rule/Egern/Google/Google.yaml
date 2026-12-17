@@ -9,6 +9,7 @@ domain_set:
   - ai.google.dev
   - aicode.clients.google.com
   - aicode.clients6.google.com
+  - aida.googleapis.com
   - alkalicore-pa.clients.google.com
   - alkalicore-pa.clients6.google.com
   - alkalimakersuite-pa.clients.google.com
@@ -116,6 +117,8 @@ domain_set:
   - gtm.oasisfeng.com
   - i.pki.goog
   - imasdk.googleapis.com
+  - lens.l.google.com
+  - makersuite.google.com
   - mtalk-dev.google.com
   - mtalk-staging.google.com
   - mtalk.google.com
@@ -138,6 +141,7 @@ domain_set:
   - recaptcha-cn.net
   - recaptcha.net
   - redirector.bdn.dev
+  - redirector.c.bigcache.googleapis.com
   - redirector.c.chat.google.com
   - redirector.c.mail.google.com
   - redirector.c.pack.google.com
@@ -234,6 +238,7 @@ domain_set:
   - staging.databe.floonet.goog
   - tac.googleapis.com
   - tools.google.com
+  - translate.googleapis.com
   - update.crashlytics.com
   - update.googleapis.com
   - voice.telephony.goog
@@ -243,6 +248,7 @@ domain_set:
   - www-google-analytics.l.google.com
   - www-googletagmanager.l.google.com
   - www.destinationurl.com
+  - www.googleapis.com
   - www.gstatic.com
   - www.pxcc.com
   - www.recaptcha-cn.net
@@ -283,6 +289,7 @@ domain_suffix_set:
   - ampproject.net
   - ampproject.org
   - analytics-alv.google.com
+  - and
   - android
   - android.com
   - androidify.com
@@ -293,6 +300,7 @@ domain_suffix_set:
   - antigravity.google.com
   - api.ai
   - apigee.com
+  - apis.google.com
   - app-ads-services.com
   - app-analytics-services-att.com
   - app-analytics-services.com
@@ -305,8 +313,10 @@ domain_suffix_set:
   - apps5.oingo.com
   - appspot.com
   - apture.com
+  - ar
   - area120.com
   - asp-cc.com
+  - au
   - autodraw.com
   - avail.googleflights.net
   - bandpage.com
@@ -397,6 +407,8 @@ domain_suffix_set:
   - blogspot.tw
   - blogspot.ug
   - blogspot.vn
+  - bo
+  - br
   - brocaproject.com
   - brotli.org
   - bumpshare.com
@@ -406,6 +418,7 @@ domain_suffix_set:
   - bumptop.org
   - bumptunes.com
   - c.gle
+  - calicolabs.com
   - campuslondon.com
   - capitalg.com
   - certificate-transparency.dev
@@ -429,6 +442,7 @@ domain_suffix_set:
   - cloudfunctions.net
   - cloudproxy.app
   - cloudrobotics.com
+  - co
   - cobrasearch.com
   - codespot.com
   - conscrypt.com
@@ -444,6 +458,7 @@ domain_suffix_set:
   - crr.com
   - crrev.com
   - cs4hs.com
+  - cu
   - dart.dev
   - dartlang.org
   - dartpad.dev
@@ -464,12 +479,17 @@ domain_suffix_set:
   - digisfera.com
   - digitalassetlinks.org
   - digitalattackmap.com
+  - do
+  - docs.google.com
   - docs.new
   - doubleclick-cn.net
   - doubleclick.cn
   - doubleclick.com
   - doubleclick.ne.jp
   - doubleclick.net
+  - drive.google.com
+  - ec
+  - eg
   - episodic.com
   - fastlane.ci
   - fastlane.tools
@@ -518,6 +538,7 @@ domain_suffix_set:
   - getbumptop.com
   - getmdl.io
   - getoutline.org
+  - gfiber.com
   - ggoogle.com
   - ggpht.cn
   - ggpht.com
@@ -540,6 +561,7 @@ domain_suffix_set:
   - golang.org
   - gonglchuangl.net
   - gongyichuangyi.net
+  - goo
   - goo.gl
   - goog
   - googel.com
@@ -807,6 +829,7 @@ domain_suffix_set:
   - googlr.com
   - goolge.com
   - gooogle.com
+  - goοglе.com
   - gridaware.app
   - gsrc.io
   - gstatic-cn.com
@@ -814,6 +837,7 @@ domain_suffix_set:
   - gstatic.com
   - gstaticcnapps.cn
   - gsuite.com
+  - gt
   - guge
   - gv.com
   - gvt0.com
@@ -827,12 +851,15 @@ domain_suffix_set:
   - gvt7.com
   - gvt9.com
   - gwtproject.org
+  - gοoglе.com
+  - gооgle.com
   - hangout
   - haplorrhini.com
   - hdrplusdata.org
   - hey.boo
   - hey.gle
   - hindiweb.com
+  - hk
   - howtogetmo.co.uk
   - html5rocks.com
   - hwgo.com
@@ -841,6 +868,7 @@ domain_suffix_set:
   - idx.dev
   - igoogle.com
   - impermium.com
+  - isomorphiclabs.com
   - itasoftware.com
   - j2objc.org
   - jibemobile.com
@@ -859,6 +887,7 @@ domain_suffix_set:
   - labstailwind.pa.googleapis.com
   - lanternal.com
   - like.com
+  - ly
   - madewithcode.com
   - mail-ads.google.com
   - makersuite.google.com
@@ -870,11 +899,14 @@ domain_suffix_set:
   - mobileads.google.com
   - mobileview.page
   - moodstocks.com
+  - mx
+  - my
   - near.by
   - nest.com
   - neverware.com
   - new.day
   - nexus
+  - ni
   - nomulus.foo
   - notebook.google
   - notebook.google.com
@@ -896,6 +928,7 @@ domain_suffix_set:
   - openweave.io
   - openxla.org
   - orbitera.com
+  - pa
   - page.link
   - pagead.l.google.com
   - pagespeedmobilizer.com
@@ -904,6 +937,8 @@ domain_suffix_set:
   - partnerad.l.google.com
   - partylikeits1986.org
   - paxlicense.org
+  - pe
+  - ph
   - picasa.com
   - picasaweb.com
   - picasaweb.net
@@ -911,6 +946,7 @@ domain_suffix_set:
   - picnik.com
   - pittpatt.com
   - pixate.com
+  - pk
   - pki.goog
   - play-fe.googleapis.com
   - play-games.googleusercontent.com
@@ -921,6 +957,7 @@ domain_suffix_set:
   - polymer-project.org
   - polymerproject.org
   - postini.com
+  - pr
   - privacysandbox.com
   - proactivebackend-pa.googleapis.com
   - prod-controlbe.floonet.goog
@@ -930,6 +967,7 @@ domain_suffix_set:
   - projectbaseline.com
   - pub.dev
   - publishproxy.com
+  - py
   - qiao-cn.com
   - qpx.googleflights.net
   - questvisual.com
@@ -951,8 +989,84 @@ domain_suffix_set:
   - saynow.com
   - schema.org
   - schemer.com
+  - scholar.google.ae
+  - scholar.google.at
+  - scholar.google.be
+  - scholar.google.bg
+  - scholar.google.ca
+  - scholar.google.cat
+  - scholar.google.ch
+  - scholar.google.cl
+  - scholar.google.cn
+  - scholar.google.co.cr
+  - scholar.google.co.id
+  - scholar.google.co.il
+  - scholar.google.co.in
+  - scholar.google.co.jp
+  - scholar.google.co.kr
+  - scholar.google.co.nz
+  - scholar.google.co.th
+  - scholar.google.co.uk
+  - scholar.google.co.ve
+  - scholar.google.co.za
+  - scholar.google.com
+  - scholar.google.com.ar
+  - scholar.google.com.au
+  - scholar.google.com.bo
+  - scholar.google.com.br
+  - scholar.google.com.co
+  - scholar.google.com.cu
+  - scholar.google.com.do
+  - scholar.google.com.ec
+  - scholar.google.com.eg
+  - scholar.google.com.gt
+  - scholar.google.com.hk
+  - scholar.google.com.ly
+  - scholar.google.com.mx
+  - scholar.google.com.my
+  - scholar.google.com.ni
+  - scholar.google.com.pa
+  - scholar.google.com.pe
+  - scholar.google.com.ph
+  - scholar.google.com.pk
+  - scholar.google.com.pr
+  - scholar.google.com.py
+  - scholar.google.com.sg
+  - scholar.google.com.sv
+  - scholar.google.com.tr
+  - scholar.google.com.tw
+  - scholar.google.com.ua
+  - scholar.google.com.uy
+  - scholar.google.com.vn
+  - scholar.google.cz
+  - scholar.google.de
+  - scholar.google.dk
+  - scholar.google.es
+  - scholar.google.fi
+  - scholar.google.fr
+  - scholar.google.gr
+  - scholar.google.hn
+  - scholar.google.hr
+  - scholar.google.hu
+  - scholar.google.is
+  - scholar.google.it
+  - scholar.google.li
+  - scholar.google.lt
+  - scholar.google.lu
+  - scholar.google.lv
+  - scholar.google.nl
+  - scholar.google.no
+  - scholar.google.pl
+  - scholar.google.pt
+  - scholar.google.ro
+  - scholar.google.ru
+  - scholar.google.se
+  - scholar.google.si
+  - scholar.google.sk
+  - scholar.l.google.com
   - screenwisetrends.com
   - screenwisetrendspanel.com
+  - sg
   - shattered.io
   - sheets.new
   - slides.new
@@ -971,6 +1085,7 @@ domain_suffix_set:
   - stxmosquitoproject.com
   - stxmosquitoproject.net
   - stxmosquitoproject.org
+  - sv
   - synergyse.com
   - teachparentstech.org
   - tenor.com
@@ -982,13 +1097,17 @@ domain_suffix_set:
   - thinkquarterly.com
   - thinkwithgoogle.com
   - tiltbrush.com
+  - tr
+  - tw
   - txcloud.net
   - txvia.com
+  - ua
   - unfiltered.news
   - urchin.com
   - useplannr.com
   - usvimosquito.com
   - usvimosquitoproject.com
+  - uy
   - v8.dev
   - v8project.org
   - velostrata.com
@@ -997,6 +1116,7 @@ domain_suffix_set:
   - verilystudyhub.com
   - verilystudywatch.com
   - verilystudywatch.org
+  - vn
   - wallet.com
   - waveprotocol.org
   - waymo.com
@@ -1005,6 +1125,7 @@ domain_suffix_set:
   - web.dev
   - webappfieldguide.com
   - webmproject.org
+  - webpass.net
   - webpkgcache.com
   - webrtc.org
   - weltweitwachsen.de
@@ -1012,6 +1133,7 @@ domain_suffix_set:
   - whats.new
   - wide-youtube.l.google.com
   - widevine.com
+  - wing.com
   - withgoogle.com
   - withyoutube.com
   - womenwill.com
@@ -1208,12 +1330,21 @@ domain_suffix_set:
   - ytimg.com
   - zukunftswerkstatt.de
   - zynamics.com
+  - はじめよう.みんな
+  - 古博.com
+  - 咕果.com
+  - 谷歌.com
 domain_keyword_set:
   - appspot
   - blogspot
+  - colab
+  - developerprofiles
+  - generativelanguage
   - gmail
   - google
+  - pa.google
   - recaptcha
+  - www.google.
 ip_cidr_set:
   - 172.110.32.0/21
   - 173.194.0.0/16

@@ -3,10 +3,14 @@
  "rules": [
   {
    "domain_suffix": [
+    "api.mob.app.letv.com",
     "le.com",
+    "leautolink.com",
     "lecloud.com",
+    "lecloudapi.com",
     "lelecdn.com",
     "lemall.com",
+    "leso.cn",
     "letv.com",
     "letv8.com",
     "letvcdn.com",

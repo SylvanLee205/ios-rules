@@ -55,15 +55,21 @@ domain_set:
   - 4go41hcjtgazdoctqge4o.ourdvsss.com
   - apd-pcdnvodstat.teg.tencent-cloud.net
   - api.iplay.163.com
+  - apiintl.biliapi.net
   - aqqmusic.tc.qq.com
   - dldir1.qq.com
   - iacc.qq.com
   - ins-eeww7kom.ias.tencent-cloud.net
+  - intel-cache.m.iqiyi.com
+  - intel-cache.video.iqiyi.com
+  - intl-rcd.iqiyi.com
+  - intl-subscription.iqiyi.com
   - ios.video.mpush.qq.com
   - mam.netease.com
   - moo.qq.com
   - rdelivery.qq.com
   - ts.qq.com
+  - upos-hz-mirrorakam.akamaized.net
   - v.streaming.qq.com
   - video-public-1258344701.shiply-cdn.qq.com
   - video-search-1258344701.shiply-cdn.qq.com
@@ -102,6 +108,7 @@ domain_suffix_set:
   - anitama.cn
   - anitama.net
   - api.game.letvstore.com
+  - api.mob.app.letv.com
   - b23.tv
   - b82yxres.cn
   - baiying.com
@@ -198,6 +205,9 @@ domain_suffix_set:
   - ibkstore.com
   - im9.com
   - imgo.tv
+  - inter.iqiyi.com
+  - inter.ptqy.gitv.tv
+  - intl.iqiyi.com
   - ipanda.cn
   - ipanda.com
   - ipanda.com.cn
@@ -288,6 +298,7 @@ domain_suffix_set:
   - v1d.szbdyd.com
   - video.qq.com
   - videojj.com
+  - vv.video.qq.com
   - wenyupages.com
   - wingsmobiletek.cn
   - wwc.alicdn.com
@@ -364,6 +375,7 @@ ip_cidr_set:
   - 210.201.32.8/32
   - 210.71.227.200/32
   - 210.71.227.202/32
+  - 223.119.62.225/28
   - 223.252.199.66/31
   - 23.211.15.99/32
   - 23.40.241.251/32

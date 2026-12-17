@@ -9,8 +9,10 @@ name = Disney
 2, abc.com
 2, abcnews.com
 2, abcnews.edgesuite.net
+2, abcnews.go.com
 2, adobedtm.com
 2, adventuresbydisney.com
+2, assetshuluimcom-a.akamaihd.net
 2, babble.com
 2, babyzone.com
 2, bam.nr-data.net
@@ -20,7 +22,11 @@ name = Disney
 2, braze.com
 2, callhulu.com
 2, cdn.optimizely.com
+2, cdn.registerdisney.go.com
+2, cdn.unid.go.com
 2, conviva.com
+2, cws-hulu.conviva.com
+2, cws.conviva.com
 2, d9.flashtalking.com
 2, detpress.com
 2, dilcdn.com
@@ -144,6 +150,8 @@ name = Disney
 2, fxnetworks.com
 2, go-disneyworldgo.com
 2, go.com
+2, happyon.jp
+2, hjholdings.jp
 2, hongkongdisneyland.com
 2, hooloo.tv
 2, hoolu.com
@@ -157,8 +165,10 @@ name = Disney
 2, huloo.cc
 2, huloo.tv
 2, hulu.com
+2, hulu.hb.omtrdc.net
 2, hulu.jp
 2, hulu.playback.edge.bamgrid.com
+2, hulu.sc.omtrdc.net
 2, hulu.tv
 2, hulu.us
 2, huluaction.com
@@ -188,6 +198,7 @@ name = Disney
 2, huluusa.com
 2, joinmaidez.com
 2, js-agent.newrelic.com
+2, live-mediashield-ava-hulustream-com.akamaized.net
 2, lucasfilm.com
 2, marvel.com
 2, marvel10thanniversary.com
@@ -211,6 +222,7 @@ name = Disney
 2, payhulu.com
 2, pixar.com
 2, playmation.com
+2, prod.hjholdings.tv
 2, registerhulu.com
 2, searchlightpictures.com
 2, shanghaidisneyresort.com
@@ -229,6 +241,7 @@ name = Disney
 2, starwars.com
 2, starwarsgalacticstarcruiser.com
 2, starwarskids.com
+2, streaks.jp
 2, streamingdisney.net
 2, thehulubraintrust.com
 2, themarvelexperiencetour.com
@@ -240,5 +253,6 @@ name = Disney
 2, watchdisneyfe.com
 2, watchespn.com
 2, wwwhuluplus.com
+2, yb.uncn.jp
 4, com.disney.datg.videoplatforms.android.abc
 4, com.disney.disneyplus

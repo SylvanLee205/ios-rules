@@ -3,7 +3,8 @@
  "rules": [
   {
    "domain_suffix": [
-    "qbittorrent.org"
+    "qbittorrent.org",
+    "smtp"
    ],
    "domain_keyword": [
     "aria2",

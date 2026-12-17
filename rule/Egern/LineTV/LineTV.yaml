@@ -3,6 +3,7 @@
 no_resolve: true
 domain_set:
   - d17lx9ucc6k9fc.cloudfront.net
+  - d3c7rimkq79yfu.cloudfront.net
   - d3pgb93pk7bvxj.cloudfront.net
   - d3vm9lcxb6xcm4.cloudfront.net
 domain_suffix_set:
@@ -11,3 +12,4 @@ domain_suffix_set:
   - line-cdn.net
   - line-scdn.net
   - linetv.tw
+  - profile.line-scdn.net

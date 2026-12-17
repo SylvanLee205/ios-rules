@@ -51,6 +51,7 @@ payload:
   - DOMAIN-SUFFIX,getfirebug.com
   - DOMAIN-SUFFIX,getpersonas.com
   - DOMAIN-SUFFIX,hackasaurus.org
+  - DOMAIN-SUFFIX,interactive-examples.mdn.mozilla.net
   - DOMAIN-SUFFIX,interforest.org
   - DOMAIN-SUFFIX,itisatrap.org
   - DOMAIN-SUFFIX,learningfreedomandtheweb.org

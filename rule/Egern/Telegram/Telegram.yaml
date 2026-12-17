@@ -3,6 +3,7 @@
 no_resolve: true
 domain_set:
   - api.imem.app
+  - api.iturrit.com
   - api.swiftgram.app
 domain_suffix_set:
   - cdn-telegram.org
@@ -12,6 +13,7 @@ domain_suffix_set:
   - graph.org
   - legra.ph
   - mbrx.app
+  - nicegram.app
   - quiz.directory
   - stel.com
   - t.me
@@ -26,23 +28,38 @@ domain_suffix_set:
   - telegramdownload.com
   - telesco.pe
   - tg.dev
+  - tgstat.com
   - ton.org
   - toncenter.com
   - tx.me
   - usercontent.dev
 domain_keyword_set:
   - nicegram
+  - telegram
 ip_cidr_set:
   - 109.239.140.0/24
   - 139.59.210.98/32
   - 149.154.160.0/20
+  - 149.154.172.0/22
   - 185.76.151.0/24
   - 196.55.216.167/32
   - 5.28.192.0/18
   - 91.105.192.0/23
   - 91.108.0.0/16
+  - 91.108.12.0/22
+  - 91.108.16.0/21
+  - 91.108.16.0/22
+  - 91.108.20.0/22
+  - 91.108.4.0/22
+  - 91.108.56.0/22
+  - 91.108.8.0/21
+  - 91.108.8.0/22
   - 95.161.64.0/20
   - 2001:67c:4e8::/48
   - 2001:b28:f23c::/47
+  - 2001:b28:f23c::/48
+  - 2001:b28:f23d::/48
   - 2001:b28:f23f::/48
+  - 2a0a:f280:203::/48
   - 2a0a:f280::/29
+  - 2a0a:f280::/32

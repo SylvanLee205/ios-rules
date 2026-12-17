@@ -183,6 +183,7 @@ HOST-SUFFIX,global.market.xiaomi.com,XiaoMi
 HOST-SUFFIX,ha.api.io.mi.com,XiaoMi
 HOST-SUFFIX,logupdate.avlyun.sec.miui.com,XiaoMi
 HOST-SUFFIX,mi-fds.com,XiaoMi
+HOST-SUFFIX,mi.中国,XiaoMi
 HOST-SUFFIX,miaibox.com,XiaoMi
 HOST-SUFFIX,misc.in.duokanbox.com,XiaoMi
 HOST-SUFFIX,sentry.d.mi.com,XiaoMi
@@ -192,5 +193,17 @@ HOST-SUFFIX,tjqonline.cn,XiaoMi
 HOST-SUFFIX,tracker.ai.xiaomi.com,XiaoMi
 HOST-SUFFIX,tracker.xiaomixiaoai.com,XiaoMi
 HOST-SUFFIX,tracking.miui.com,XiaoMi
+HOST-SUFFIX,xiaomiauto.com,XiaoMi
 HOST-SUFFIX,zmifi.com,XiaoMi
+HOST-SUFFIX,小米科技有限责任公司.中国,XiaoMi
+IP-CIDR,111.205.195.120/32,XiaoMi
+IP-CIDR,111.205.195.121/32,XiaoMi
+IP-CIDR,111.205.195.122/32,XiaoMi
+IP-CIDR,111.205.195.123/32,XiaoMi
+IP-CIDR,111.205.195.124/32,XiaoMi
+IP-CIDR,111.205.195.125/32,XiaoMi
+IP-CIDR,114.247.175.210/32,XiaoMi
+IP-CIDR,114.247.175.211/32,XiaoMi
+IP-CIDR,58.220.58.152/32,XiaoMi
+IP-CIDR,58.220.58.153/32,XiaoMi
 # ===== END AUTO-MERGED =====

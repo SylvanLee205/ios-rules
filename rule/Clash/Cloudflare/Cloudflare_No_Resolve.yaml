@@ -106,5 +106,6 @@ payload:
   - DOMAIN-SUFFIX,foundationdns.org
   - DOMAIN-SUFFIX,imagedelivery.net
   - DOMAIN-SUFFIX,isbgpsafeyet.com
+  - DOMAIN-SUFFIX,one.one.one.one
   - DOMAIN-SUFFIX,r2.dev
 # ===== END AUTO-MERGED =====

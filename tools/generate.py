@@ -126,6 +126,46 @@ CLONE_SOURCES = {
     # ZenmoFeiShi/Qx: ad-blocking/purification snippets only
     # (auto-discovered; check-in and unlock items never imported).
     "zenmo": "https://github.com/ZenmoFeiShi/Qx.git",
+    # Refinement sources: per-service lists overlaid onto the main
+    # services in merge_freshness (see REFINEMENT_SOURCES).
+    "acl4ssr": "https://github.com/ACL4SSR/ACL4SSR.git",
+    "lmfirefly": "https://github.com/LM-Firefly/Rules.git",
+    "semporia": "https://github.com/Semporia/Quantumult-X.git",
+    "quixotic": "https://github.com/QuixoticHeart/rule-set.git",
+}
+
+# Refinement overlay: (clone dir, subdirs with per-service .list
+# files, line format). A file feeds the main-layer service whose
+# normalized name matches its stem (or REFINEMENT_ALIASES); files
+# with no matching main service are ignored, so aggregate lists
+# (BanAD, ChinaDomain, ProxyGFWlist, ...) never land anywhere.
+# Aggregate/meta services are excluded even when a same-named file
+# exists: Semporia's Advertising/Global/Proxy are 300k/36k/7.5k
+# line catch-alls, not per-service refinement.
+REFINEMENT_SOURCES = [
+    ("acl4ssr", ["Clash/Ruleset", "Clash"], "canonical"),
+    ("lmfirefly", ["Global-Services", "Domestic-Services", "PROXY"],
+     "canonical"),
+    ("semporia", ["Filter"], "qx"),
+    ("quixotic", ["custom"], "canonical"),
+]
+REFINEMENT_EXCLUDE = {
+    "Advertising", "AdvertisingLite", "Global", "GlobalMedia",
+    "Proxy", "ProxyLite", "Direct", "China", "Lan", "Privacy",
+    "ChinaASN",
+}
+REFINEMENT_ALIASES = {
+    "58": "58TongCheng", "claudeai": "Claude",
+    "disneyplus": "Disney", "jd": "JingDong", "mi": "XiaoMi",
+    "moo": "MOOMusic", "kakao": "KakaoTalk",
+    "kugoukuwo": "KugouKuwo", "netflixip": "Netflix",
+}
+# Kinds the overlay may add. IP-ASN / PROCESS-NAME are dropped:
+# QX emission has no form for them here and a stray one would
+# crash the merge; DOMAIN-REGEX likewise has no canonical kind.
+REFINEMENT_KINDS = {
+    "DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD",
+    "IP-CIDR", "IP-CIDR6", "USER-AGENT", "URL-REGEX",
 }
 
 # ZenmoFeiShi/Qx: ad-blocking / purification snippets only, auto-
@@ -849,7 +889,8 @@ def merge_freshness(root: Path, upstream_dir: Path,
     warning and leaves every service file untouched."""
     stats = {"matched_services": 0, "new_domains_total": 0,
              "new_services": 0, "new_service_domains": 0,
-             "top_services": 0, "top_domains": 0}
+             "top_services": 0, "top_domains": 0,
+             "refinement_services": 0, "refinement_rules": 0}
     qx_dir = root / "rule" / "QuantumultX"
     if not qx_dir.is_dir():
         print("WARNING: rule/QuantumultX missing; freshness merge skipped",
@@ -915,6 +956,44 @@ def merge_freshness(root: Path, upstream_dir: Path,
         if domains:
             stats["top_services"] += 1
             stats["top_domains"] += len(domains)
+    # -- refinement overlay (ACL4SSR / LM-Firefly / Semporia /
+    # QuixoticHeart per-service lists) --
+    svc_by_norm = {normalize_service_name(s): s for s in services}
+    refined: set = set()
+    for clone, subdirs, fmt in REFINEMENT_SOURCES:
+        parser = parse_qx_line if fmt == "qx" else parse_canonical_line
+        for sub in subdirs:
+            src_dir = upstream_dir / clone / sub
+            if not src_dir.is_dir():
+                continue
+            for p in sorted(src_dir.glob("*.list")):
+                if p.name.startswith("._"):
+                    continue
+                key = normalize_service_name(p.stem).replace("&", "")
+                service = svc_by_norm.get(
+                    normalize_service_name(
+                        REFINEMENT_ALIASES.get(key, ""))) \
+                    or svc_by_norm.get(key)
+                if service is None or service in REFINEMENT_EXCLUDE:
+                    continue
+                rules: set = set()
+                for line in p.read_text(
+                        encoding="utf-8", errors="replace").splitlines():
+                    rule = parser(line)
+                    if rule is None or rule.kind not in REFINEMENT_KINDS:
+                        continue
+                    value = rule.value
+                    if rule.kind in ("DOMAIN", "DOMAIN-SUFFIX",
+                                     "DOMAIN-WILDCARD"):
+                        value = value.lower()
+                    if not value or " " in value:
+                        continue
+                    rules.add((rule.kind, value))
+                if rules:
+                    add_fresh(service, rules)
+                    refined.add(service)
+                    stats["refinement_rules"] += len(rules)
+    stats["refinement_services"] = len(refined)
     # -- write the combined AUTO-MERGED section per service file --
     for service in sorted(fresh_by_service):
         domains = fresh_by_service[service]
@@ -956,6 +1035,14 @@ def merge_freshness(root: Path, upstream_dir: Path,
                               text = f".{value}"
                       elif target.suffix == ".yaml":
                           text = "  - " + text
+                      # IP rules carry no-resolve in the bm7 base
+                      # on Surge/Loon/Shadowrocket and in every
+                      # *_No_Resolve variant; match that style.
+                      if kind in ("IP-CIDR", "IP-CIDR6") and (
+                              platform in ("Surge", "Loon",
+                                           "Shadowrocket")
+                              or "No_Resolve" in target.stem):
+                          text += ",no-resolve"
                       new_rules.append(text)
               if not new_rules:
                   continue
@@ -1066,7 +1153,9 @@ def merge_freshness(root: Path, upstream_dir: Path,
           f"{stats['new_services']} new services "
           f"({stats['new_service_domains']} domains), "
           f"ddgksf2013.top: {stats['top_services']} lists, "
-          f"{stats['top_domains']} domains")
+          f"{stats['top_domains']} domains, "
+          f"refinement: {stats['refinement_services']} services, "
+          f"{stats['refinement_rules']} rules")
     return stats
 
 
@@ -2530,6 +2619,9 @@ def build(root: Path, upstream_dir: Path, skip_base: bool,
         if not skip_freshness:
             ensure_upstream(upstream_dir, "v2fly")
             ensure_upstream(upstream_dir, "ddranic")
+            for name in ("acl4ssr", "lmfirefly", "semporia",
+                         "quixotic"):
+                ensure_upstream(upstream_dir, name)
         # ddgksf2013's own site (a second home for his content).
         fetch_ddgksf2013_top(upstream_dir)
 

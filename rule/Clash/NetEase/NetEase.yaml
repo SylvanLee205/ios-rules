@@ -161,13 +161,23 @@ payload:
   - DOMAIN-SUFFIX,admusicpic.music.126.net
   - DOMAIN-SUFFIX,ads.music.126.net
   - DOMAIN-SUFFIX,analytics.163.com
+  - DOMAIN-SUFFIX,api.iplay.163.com
+  - DOMAIN-SUFFIX,apm.music.163.com
+  - DOMAIN-SUFFIX,apm3.music.163.com
   - DOMAIN-SUFFIX,crash.163.com
   - DOMAIN-SUFFIX,crashlytics.163.com
   - DOMAIN-SUFFIX,g.163.com
+  - DOMAIN-SUFFIX,hz.netease.com
   - DOMAIN-SUFFIX,iadmat.nosdn.127.net
   - DOMAIN-SUFFIX,iadmatapk.nosdn.127.net
   - DOMAIN-SUFFIX,iadmusicmat.music.126.net
   - DOMAIN-SUFFIX,iadmusicmatvideo.music.126.net
+  - DOMAIN-SUFFIX,interface.music.163.com
+  - DOMAIN-SUFFIX,interface3.music.163.com
+  - DOMAIN-SUFFIX,mam.netease.com
+  - DOMAIN-SUFFIX,music.126.net
+  - DOMAIN-SUFFIX,music.163.com
+  - DOMAIN-SUFFIX,music.163.com.163jiasu.com
   - DOMAIN-SUFFIX,qiyukf.net.cn
   - DOMAIN-SUFFIX,sentry.music.163.com
   - DOMAIN-SUFFIX,weiyang.cn
@@ -175,4 +185,20 @@ payload:
   - DOMAIN-SUFFIX,yjwujian.cn
   - DOMAIN-SUFFIX,youdaoads.com
   - DOMAIN-SUFFIX,yysls.cn
+  - DOMAIN-SUFFIX,大话西游.cn
+  - DOMAIN-SUFFIX,大话西游.com
+  - DOMAIN-SUFFIX,大话西游.net
+  - DOMAIN-SUFFIX,大话西游.中国
+  - DOMAIN-SUFFIX,梦幻西游.cn
+  - DOMAIN-SUFFIX,梦幻西游.com
+  - DOMAIN-SUFFIX,梦幻西游.net
+  - DOMAIN-SUFFIX,梦幻西游.中国
+  - DOMAIN-SUFFIX,飞飞.cn
+  - DOMAIN-SUFFIX,飞飞.com
+  - DOMAIN-SUFFIX,飞飞.net
+  - DOMAIN-SUFFIX,飞飞.中国
+  - IP-CIDR,103.126.92.132/32
+  - IP-CIDR,103.126.92.133/32
+  - IP-CIDR,223.252.199.66/32
+  - IP-CIDR,223.252.199.67/32
 # ===== END AUTO-MERGED =====

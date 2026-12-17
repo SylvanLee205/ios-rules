@@ -14,5 +14,6 @@ HOST-SUFFIX,stripe.dev,Stripe
 HOST-SUFFIX,stripe.events,Stripe
 HOST-SUFFIX,stripe.global,Stripe
 HOST-SUFFIX,stripe.network,Stripe
+HOST-SUFFIX,stripeassets.com,Stripe
 HOST-SUFFIX,stripecdn.com,Stripe
 # ===== END AUTO-MERGED =====

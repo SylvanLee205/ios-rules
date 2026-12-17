@@ -158,6 +158,7 @@ HOST,activate.wip1.adobe.com,Adobe
 HOST,activate.wip2.adobe.com,Adobe
 HOST,activate.wip3.adobe.com,Adobe
 HOST,activate.wip4.adobe.com,Adobe
+HOST,adbemdigitalmediarebootprod2.112.2o7.net,Adobe
 HOST,adobe-dns-1.adobe.com,Adobe
 HOST,adobe-dns-2.adobe.com,Adobe
 HOST,adobe-dns-3.adobe.com,Adobe
@@ -177,7 +178,11 @@ HOST,lm.licenses.adobe.com,Adobe
 HOST,lmlicenses.wip4.adobe.com,Adobe
 HOST,na1r.services.adobe.com,Adobe
 HOST,ood.opsource.net,Adobe
+HOST,practivate.adobe,Adobe
 HOST,practivate.adobe.com,Adobe
+HOST,practivate.adobe.ipp,Adobe
+HOST,practivate.adobe.newoa,Adobe
+HOST,practivate.adobe.ntp,Adobe
 HOST,wip.adobe.com,Adobe
 HOST,wip1.adobe.com,Adobe
 HOST,wip2.adobe.com,Adobe
@@ -281,5 +286,7 @@ HOST,wwis-dubc1-vip98.adobe.com,Adobe
 HOST,wwis-dubc1-vip99.adobe.com,Adobe
 HOST-SUFFIX,adobestats.io,Adobe
 HOST-SUFFIX,advertising.adobe.com,Adobe
+HOST-SUFFIX,ctldl.windowsupdate.com,Adobe
+HOST-SUFFIX,digicert.com,Adobe
 HOST-SUFFIX,tubemogul.com,Adobe
 # ===== END AUTO-MERGED =====

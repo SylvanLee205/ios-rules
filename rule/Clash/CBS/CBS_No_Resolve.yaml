@@ -48,4 +48,5 @@ payload:
   - DOMAIN,cbsplaylistserver.aws.syncbak.com
   - DOMAIN,cbsservice.aws.syncbak.com
   - DOMAIN,link.theplatform.com
+  - DOMAIN-SUFFIX,cbs
 # ===== END AUTO-MERGED =====

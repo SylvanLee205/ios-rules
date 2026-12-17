@@ -159,6 +159,7 @@ payload:
   - DOMAIN,activate.wip2.adobe.com
   - DOMAIN,activate.wip3.adobe.com
   - DOMAIN,activate.wip4.adobe.com
+  - DOMAIN,adbemdigitalmediarebootprod2.112.2o7.net
   - DOMAIN,adobe-dns-1.adobe.com
   - DOMAIN,adobe-dns-2.adobe.com
   - DOMAIN,adobe-dns-3.adobe.com
@@ -178,7 +179,11 @@ payload:
   - DOMAIN,lmlicenses.wip4.adobe.com
   - DOMAIN,na1r.services.adobe.com
   - DOMAIN,ood.opsource.net
+  - DOMAIN,practivate.adobe
   - DOMAIN,practivate.adobe.com
+  - DOMAIN,practivate.adobe.ipp
+  - DOMAIN,practivate.adobe.newoa
+  - DOMAIN,practivate.adobe.ntp
   - DOMAIN,wip.adobe.com
   - DOMAIN,wip1.adobe.com
   - DOMAIN,wip2.adobe.com
@@ -282,5 +287,7 @@ payload:
   - DOMAIN,wwis-dubc1-vip99.adobe.com
   - DOMAIN-SUFFIX,adobestats.io
   - DOMAIN-SUFFIX,advertising.adobe.com
+  - DOMAIN-SUFFIX,ctldl.windowsupdate.com
+  - DOMAIN-SUFFIX,digicert.com
   - DOMAIN-SUFFIX,tubemogul.com
 # ===== END AUTO-MERGED =====

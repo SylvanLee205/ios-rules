@@ -20,6 +20,8 @@ domain_suffix_set:
   - java
   - java.com
   - java.net
+  - odc-addthis-prod-01.oracle.com
+  - odc-pixel-prod-01.oracle.com
   - oracle
   - oracle.com
   - oraclecloud.com

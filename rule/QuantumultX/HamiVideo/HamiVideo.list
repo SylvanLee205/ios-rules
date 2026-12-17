@@ -31,4 +31,9 @@ HOST,tvcastlive-hamivideo.cdn.hinet.net,HamiVideo
 HOST,weblive-hamivideo.cdn.hinet.net,HamiVideo
 HOST,weblivea-hamivideo.cdn.hinet.net,HamiVideo
 HOST,webvodad-hamivideo.cdn.hinet.net,HamiVideo
+HOST-SUFFIX,apl-hamivideo.cdn.hinet.net,HamiVideo
+HOST-SUFFIX,mobilelive-hamivideo.cdn.hinet.net,HamiVideo
+HOST-SUFFIX,scc.ott.hinet.net,HamiVideo
+HOST-SUFFIX,static-hamivideo.cdn.hinet.net,HamiVideo
+HOST-SUFFIX,weblive-hamivideo.cdn.hinet.net,HamiVideo
 # ===== END AUTO-MERGED =====

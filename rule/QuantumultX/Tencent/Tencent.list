@@ -2591,6 +2591,7 @@ HOST-SUFFIX,ap-tokyo.myqcloud.com,Tencent
 HOST-SUFFIX,ap-tokyo.tencentcos.cn,Tencent
 HOST-SUFFIX,ap-tokyo.tencentcos.com,Tencent
 HOST-SUFFIX,ap-tokyo.tencentcos.com.cn,Tencent
+HOST-SUFFIX,aqqmusic.tc.qq.com,Tencent
 HOST-SUFFIX,badjs.weixinbridge.com,Tencent
 HOST-SUFFIX,beacon.cdn.qq.com,Tencent
 HOST-SUFFIX,beacon.qq.com,Tencent
@@ -2642,6 +2643,7 @@ HOST-SUFFIX,hdyxgame.com,Tencent
 HOST-SUFFIX,hk.file.myqcloud.com,Tencent
 HOST-SUFFIX,hq-tracking.qq.com,Tencent
 HOST-SUFFIX,htrace.wetvinfo.com,Tencent
+HOST-SUFFIX,i.qq.com,Tencent
 HOST-SUFFIX,inte.sogou.com,Tencent
 HOST-SUFFIX,inte.sogoucdn.com,Tencent
 HOST-SUFFIX,intltencentcos.com,Tencent
@@ -2698,9 +2700,13 @@ HOST-SUFFIX,pingjs.qq.com,Tencent
 HOST-SUFFIX,pinyin.cn,Tencent
 HOST-SUFFIX,pmir.3g.qq.com,Tencent
 HOST-SUFFIX,push.qq.com,Tencent
+HOST-SUFFIX,qcloudcdn.中国,Tencent
 HOST-SUFFIX,qd.ink,Tencent
+HOST-SUFFIX,qq.中国,Tencent
 HOST-SUFFIX,qqdata.ab.qq.com,Tencent
 HOST-SUFFIX,qqmusic.com,Tencent
+HOST-SUFFIX,qqmusic.qq.com,Tencent
+HOST-SUFFIX,qq邮箱.中国,Tencent
 HOST-SUFFIX,report.qqweb.qq.com,Tencent
 HOST-SUFFIX,report.tencentmusic.com,Tencent
 HOST-SUFFIX,rmonitor.qq.com,Tencent
@@ -2752,8 +2758,11 @@ HOST-SUFFIX,tmead.y.qq.com,Tencent
 HOST-SUFFIX,tmeadcomm.y.qq.com,Tencent
 HOST-SUFFIX,tpstelemetry.tencent.com,Tencent
 HOST-SUFFIX,trace.qq.com,Tencent
+HOST-SUFFIX,trpc.中国,Tencent
 HOST-SUFFIX,ultimatemusic.cn,Tencent
 HOST-SUFFIX,uranus.sogou.com,Tencent
+HOST-SUFFIX,v.qq.com,Tencent
+HOST-SUFFIX,video.qq.com,Tencent
 HOST-SUFFIX,wannianqingjianzhan.com,Tencent
 HOST-SUFFIX,webnovel.com,Tencent
 HOST-SUFFIX,wesure.cn,Tencent
@@ -2776,4 +2785,10 @@ HOST-SUFFIX,yxdmgame.com,Tencent
 HOST-SUFFIX,yxwsgame.com,Tencent
 HOST-SUFFIX,yzyxgame.com,Tencent
 HOST-SUFFIX,zcjbgame.com,Tencent
+HOST-SUFFIX,云游明长城.cn,Tencent
+HOST-SUFFIX,腾讯.中国,Tencent
+IP-CIDR,103.7.28.0/24,Tencent
+IP-CIDR,103.7.29.0/24,Tencent
+IP-CIDR,103.7.30.0/24,Tencent
+IP-CIDR,103.7.31.0/24,Tencent
 # ===== END AUTO-MERGED =====

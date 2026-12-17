@@ -21,6 +21,7 @@ name = Developer
 2, docker.io
 2, elastic.co
 2, elastic.com
+2, figma.com
 2, fontawesome.com
 2, foundationdb.org
 2, gcr.io
@@ -28,6 +29,7 @@ name = Developer
 2, gitlab.io
 2, jetbra.in
 2, jitpack.io
+2, linear.app
 2, macosforge.org
 2, macosicons.com
 2, macruby.com
@@ -36,8 +38,10 @@ name = Developer
 2, maven.org
 2, medium.com
 2, mvnrepository.com
+2, neon.com
 2, notary-submissions-prod.s3-accelerate.amazonaws.com
 2, notary-submissions-prod.s3.us-west-2.amazonaws.com
+2, npmjs.com
 2, openai.com
 2, p-events-delivery.akamaized.net
 2, playgrounds-cdn.apple.com
@@ -66,6 +70,7 @@ name = Developer
 2, swiftui.com.cn
 2, timestamp.apple.com
 2, unpkg.com
+2, vercel.com
 2, webkit.org
 2, webkitgtk.org
 2, webobjects.com

@@ -3,12 +3,14 @@
  "rules": [
   {
    "domain": [
+    "cdn.registerdisney.go.com",
     "disney.my.sentry.io",
     "disneyplus.com.ssl.sc.omtrdc.net",
     "espn.api.edge.bamgrid.com",
     "espn.hb.omtrdc.net",
     "espndotcom.tt.omtrdc.net",
-    "hulu.playback.edge.bamgrid.com"
+    "hulu.playback.edge.bamgrid.com",
+    "live-mediashield-ava-hulustream-com.akamaized.net"
    ],
    "domain_suffix": [
     "112263.com",
@@ -20,8 +22,10 @@
     "abc.com",
     "abcnews.com",
     "abcnews.edgesuite.net",
+    "abcnews.go.com",
     "adobedtm.com",
     "adventuresbydisney.com",
+    "assetshuluimcom-a.akamaihd.net",
     "babble.com",
     "babyzone.com",
     "bam.nr-data.net",
@@ -31,7 +35,11 @@
     "braze.com",
     "callhulu.com",
     "cdn.optimizely.com",
+    "cdn.registerdisney.go.com",
+    "cdn.unid.go.com",
     "conviva.com",
+    "cws-hulu.conviva.com",
+    "cws.conviva.com",
     "d9.flashtalking.com",
     "detpress.com",
     "dilcdn.com",
@@ -139,6 +147,7 @@
     "dtci.co",
     "dtci.technology",
     "edgedatg.com",
+    "espn.api.edge.bamgrid.com",
     "espn.co.uk",
     "espn.com",
     "espn.hb.omtrdc.net",
@@ -154,6 +163,8 @@
     "fxnetworks.com",
     "go-disneyworldgo.com",
     "go.com",
+    "happyon.jp",
+    "hjholdings.jp",
     "hongkongdisneyland.com",
     "hooloo.tv",
     "hoolu.com",
@@ -167,7 +178,10 @@
     "huloo.cc",
     "huloo.tv",
     "hulu.com",
+    "hulu.hb.omtrdc.net",
     "hulu.jp",
+    "hulu.playback.edge.bamgrid.com",
+    "hulu.sc.omtrdc.net",
     "hulu.tv",
     "hulu.us",
     "huluaction.com",
@@ -220,6 +234,7 @@
     "payhulu.com",
     "pixar.com",
     "playmation.com",
+    "prod.hjholdings.tv",
     "registerhulu.com",
     "searchlightpictures.com",
     "shanghaidisneyresort.com",
@@ -238,6 +253,7 @@
     "starwars.com",
     "starwarsgalacticstarcruiser.com",
     "starwarskids.com",
+    "streaks.jp",
     "streamingdisney.net",
     "thehulubraintrust.com",
     "themarvelexperiencetour.com",
@@ -248,7 +264,8 @@
     "waltdisneystudios.com",
     "watchdisneyfe.com",
     "watchespn.com",
-    "wwwhuluplus.com"
+    "wwwhuluplus.com",
+    "yb.uncn.jp"
    ]
   }
  ]

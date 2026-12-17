@@ -144,6 +144,8 @@ name = Microsoft
 2, bethesda.net
 2, bethesdagamestudios.com
 2, bethsoft.com
+2, bg.v4.a.dl.ws.microsoft.com
+2, bg4.v4.a.dl.ws.microsoft.com
 2, bibg.com
 2, biing.com
 2, binads.com
@@ -195,6 +197,7 @@ name = Microsoft
 2, cafe.github.com
 2, callersbane.com
 2, cbdstest.download.prss.microsoft.com
+2, cdn.marketplaceimages.windowsphone.com
 2, cegid-cloud.cn
 2, centralvalidation.com
 2, ch9.ms
@@ -249,6 +252,7 @@ name = Microsoft
 2, ditu.live.com
 2, dl.delivery.mp.microsoft.com
 2, docs.com
+2, docs.microsoft.com
 2, doom.com
 2, dot.net
 2, dotnetcli.trafficmanager.net
@@ -262,9 +266,12 @@ name = Microsoft
 2, dynamics.cn
 2, dynamics.com
 2, e-msedge.net
+2, edge.activity.windows.com
+2, edge.microsoft.com
 2, edgesuite.net
 2, efproject.net
 2, elderscrolls.com
+2, emoi-cncdn.bing.com
 2, engkoo.com
 2, evoke-windowsservices-tas.msedge
 2, exp-tas.com
@@ -280,6 +287,7 @@ name = Microsoft
 2, forzamotorsport.net
 2, forzaracingchampionship.com
 2, forzarc.com
+2, fs.microsoft.com
 2, g.akamaiedge.net
 2, gamepass.com
 2, gamesstack.com
@@ -339,6 +347,7 @@ name = Microsoft
 2, ie11.com
 2, ie8.co
 2, ie9.com
+2, iecvlist.microsoft.com
 2, imaginecup.pl
 2, img-prod-cms-rt-microsoft-com.akamaized.net
 2, img-s-msn-com.akamaized.net
@@ -555,6 +564,7 @@ name = Microsoft
 2, msdn.download.prss.microsoft.com
 2, msdprod-ad.download.prss.microsoft.com
 2, msecnd.net
+2, msedge.api.cdp.microsoft.com
 2, msedge.net
 2, msft.info
 2, msft.net
@@ -572,6 +582,8 @@ name = Microsoft
 2, msftstatic.com
 2, msgamesresearch.com
 2, msgamestudios.com
+2, msgr.dlservice.microsoft.com
+2, msgruser.dlservice.microsoft.com
 2, mshome.net
 2, msidentity.cn
 2, msidentity.com
@@ -647,6 +659,7 @@ name = Microsoft
 2, officeppe.net
 2, officewebapps.cn
 2, omniroot.com
+2, oneclient.sfx.ms
 2, onecollector.cloudapp.aria
 2, onedrive.co
 2, onedrive.co.uk
@@ -678,6 +691,7 @@ name = Microsoft
 2, passport.net
 2, pbiwebcontent.cn
 2, phonefactor.net
+2, photos.live.com
 2, pixapp.net
 2, playfab.com
 2, playfabapi.cn
@@ -686,6 +700,7 @@ name = Microsoft
 2, poshtestgallery.cloudapp.net
 2, poshtestgallery.com
 2, powerapps.cn
+2, powerapps.com
 2, powerappscdn.net
 2, powerappsportals.cn
 2, powerautomate.cn
@@ -723,6 +738,7 @@ name = Microsoft
 2, public-trust.com
 2, pwabuilder.com
 2, pxt.io
+2, qh.dlservice.microsoft.com
 2, r.bing.com
 2, reactorms.com.cn
 2, renlifang.com
@@ -749,6 +765,8 @@ name = Microsoft
 2, sharepointonline.com
 2, shell.cdn.office.net
 2, signalr.net
+2, silverlight.dlservice.microsoft.com
+2, skydrive.wns.windows.com
 2, skype
 2, skype-edf.akadns.net
 2, skype.com
@@ -757,6 +775,7 @@ name = Microsoft
 2, skypeassets.net
 2, skypedata.akadns.net
 2, skypeforbusiness.com
+2, slupdate.dlservice.microsoft.com
 2, software.download.prss.microsoft.com
 2, sovcloud-mx.cn
 2, sovcloud-static.cn
@@ -774,6 +793,7 @@ name = Microsoft
 2, statics-marketingsites-wcus-ms-com.akamaized.net
 2, statics.teams.cdn.office.net
 2, storage.live.com
+2, storage.msn.com
 2, storecorefulfillment.download.prss.microsoft.com
 2, storeedge.microsoft.com
 2, storeedgefd.dsx.mp.microsoft.com
@@ -790,6 +810,10 @@ name = Microsoft
 2, sysinternals.com
 2, t-msedge.net
 2, tailwindtraders.com
+2, teams.cdn.live.net
+2, teams.events.data.microsoft.com
+2, teams.live.com
+2, teams.microsoft.com
 2, techhub.ms
 2, telemetry.microsoft.com
 2, tellmewhygame.com
@@ -860,11 +884,15 @@ name = Microsoft
 2, winhec.com
 2, winhec.net
 2, winmp.cn
+2, wl.dlservice.microsoft.com
 2, wlxrs.com
 2, working-bing-int.com
+2, wscont1.apps.microsoft.com
+2, wscont2.apps.microsoft.com
 2, wunderlist.com
 2, www.microsoft.com
 2, xamarin.com
+2, xb.dlservice.microsoft.com
 2, xbox
 2, xbox.co
 2, xbox.com

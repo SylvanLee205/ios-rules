@@ -46,4 +46,5 @@ HOST,cbsi.live.ott.irdeto.com,CBS
 HOST,cbsplaylistserver.aws.syncbak.com,CBS
 HOST,cbsservice.aws.syncbak.com,CBS
 HOST,link.theplatform.com,CBS
+HOST-SUFFIX,cbs,CBS
 # ===== END AUTO-MERGED =====

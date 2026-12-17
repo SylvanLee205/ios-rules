@@ -20,4 +20,5 @@ HOST,client-teamviewer-com.trafficmanager.net,TeamViewer
 HOST,teamviewer.com.cdn.cloudflare.net,TeamViewer
 HOST-SUFFIX,teamviewer.cn,TeamViewer
 HOST-SUFFIX,teamviewer.us,TeamViewer
+IP-CIDR,185.188.32.1/28,TeamViewer
 # ===== END AUTO-MERGED =====

@@ -12,6 +12,7 @@ domain_suffix_set:
   - ibm.eu
   - ibm.net
   - ibm.us
+  - nic.ibm
   - nomadproject.io
   - packer.io
   - s-bluemix.net

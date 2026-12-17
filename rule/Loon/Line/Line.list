@@ -44,4 +44,8 @@ DOMAIN-SUFFIX,linemobile.com
 DOMAIN-SUFFIX,linemyshop.com
 DOMAIN-SUFFIX,lineshoppingseller.com
 DOMAIN-SUFFIX,linetv.tw
+IP-CIDR,103.2.28.0/24,no-resolve,no-resolve
+IP-CIDR,103.2.30.0/23,no-resolve,no-resolve
+IP-CIDR,119.235.224.0/24,no-resolve,no-resolve
+IP-CIDR,119.235.232.0/24,no-resolve,no-resolve
 # ===== END AUTO-MERGED =====

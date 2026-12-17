@@ -55,6 +55,7 @@ name = Google
 2, ampproject.org
 2, analytics-alv.google.com
 2, analytics.google.com
+2, and
 2, android
 2, android.com
 2, android.googlesource.com
@@ -69,6 +70,7 @@ name = Google
 2, antigravity.static.usercontent.goog
 2, api.ai
 2, apigee.com
+2, apis.google.com
 2, app-ads-services.com
 2, app-analytics-services-att.com
 2, app-analytics-services.com
@@ -84,8 +86,10 @@ name = Google
 2, appsgenaiserver-pa.googleapis.com
 2, appspot.com
 2, apture.com
+2, ar
 2, area120.com
 2, asp-cc.com
+2, au
 2, autodraw.com
 2, avail.googleflights.net
 2, bandpage.com
@@ -177,6 +181,8 @@ name = Google
 2, blogspot.tw
 2, blogspot.ug
 2, blogspot.vn
+2, bo
+2, br
 2, brocaproject.com
 2, brotli.org
 2, bumpshare.com
@@ -191,6 +197,7 @@ name = Google
 2, c.pki.goog
 2, cache-management-prod.google.com
 2, cache.pack.google.com
+2, calicolabs.com
 2, campuslondon.com
 2, capitalg.com
 2, certificate-transparency.dev
@@ -221,6 +228,7 @@ name = Google
 2, cloudproxy.app
 2, cloudrobotics.com
 2, cn.widevine.com
+2, co
 2, cobrasearch.com
 2, codespot.com
 2, connectivitycheck.gstatic.com
@@ -241,6 +249,7 @@ name = Google
 2, crrev.com
 2, cs4hs.com
 2, csi.gstatic.com
+2, cu
 2, daily-cloudcode-pa.googleapis.com
 2, dart.dev
 2, dartlang.org
@@ -265,6 +274,8 @@ name = Google
 2, digitalattackmap.com
 2, dl.google.com
 2, dl.l.google.com
+2, do
+2, docs.google.com
 2, docs.new
 2, doubleclick-cn.net
 2, doubleclick.cn
@@ -273,6 +284,9 @@ name = Google
 2, doubleclick.net
 2, download.mlcc.google.com
 2, download.tensorflow.google.com
+2, drive.google.com
+2, ec
+2, eg
 2, episodic.com
 2, fastlane.ci
 2, fastlane.tools
@@ -344,6 +358,7 @@ name = Google
 2, getbumptop.com
 2, getmdl.io
 2, getoutline.org
+2, gfiber.com
 2, ggoogle.com
 2, ggpht.cn
 2, ggpht.com
@@ -366,6 +381,7 @@ name = Google
 2, golang.org
 2, gonglchuangl.net
 2, gongyichuangyi.net
+2, goo
 2, goo.gl
 2, goog
 2, googel.com
@@ -634,6 +650,7 @@ name = Google
 2, googlr.com
 2, goolge.com
 2, gooogle.com
+2, goοglе.com
 2, gridaware.app
 2, gsrc.io
 2, gstatic-cn.com
@@ -642,6 +659,7 @@ name = Google
 2, gstaticadssl.l.google.com
 2, gstaticcnapps.cn
 2, gsuite.com
+2, gt
 2, gtm.oasisfeng.com
 2, guge
 2, gv.com
@@ -656,12 +674,15 @@ name = Google
 2, gvt7.com
 2, gvt9.com
 2, gwtproject.org
+2, gοoglе.com
+2, gооgle.com
 2, hangout
 2, haplorrhini.com
 2, hdrplusdata.org
 2, hey.boo
 2, hey.gle
 2, hindiweb.com
+2, hk
 2, howtogetmo.co.uk
 2, html5rocks.com
 2, hwgo.com
@@ -672,6 +693,7 @@ name = Google
 2, igoogle.com
 2, imasdk.googleapis.com
 2, impermium.com
+2, isomorphiclabs.com
 2, itasoftware.com
 2, j2objc.org
 2, jibemobile.com
@@ -689,7 +711,9 @@ name = Google
 2, labs.google.com
 2, labstailwind.pa.googleapis.com
 2, lanternal.com
+2, lens.l.google.com
 2, like.com
+2, ly
 2, madewithcode.com
 2, mail-ads.google.com
 2, makersuite.google.com
@@ -705,11 +729,14 @@ name = Google
 2, mtalk-staging.google.com
 2, mtalk.google.com
 2, mtalk4.google.com
+2, mx
+2, my
 2, near.by
 2, nest.com
 2, neverware.com
 2, new.day
 2, nexus
+2, ni
 2, nomulus.foo
 2, notebook.google
 2, notebook.google.com
@@ -735,6 +762,7 @@ name = Google
 2, openweave.io
 2, openxla.org
 2, orbitera.com
+2, pa
 2, page.link
 2, pagead-googlehosted.l.google.com
 2, pagead.l.google.com
@@ -744,7 +772,9 @@ name = Google
 2, partnerad.l.google.com
 2, partylikeits1986.org
 2, paxlicense.org
+2, pe
 2, performanceparameters.googleapis.com
+2, ph
 2, picasa.com
 2, picasaweb.com
 2, picasaweb.net
@@ -752,6 +782,7 @@ name = Google
 2, picnik.com
 2, pittpatt.com
 2, pixate.com
+2, pk
 2, pki-goog.l.google.com
 2, pki.goog
 2, pki.google.com
@@ -764,6 +795,7 @@ name = Google
 2, polymer-project.org
 2, polymerproject.org
 2, postini.com
+2, pr
 2, preprod-publicca.googleapis.com
 2, privacysandbox.com
 2, proactivebackend-pa.googleapis.com
@@ -775,6 +807,7 @@ name = Google
 2, pub.dev
 2, publicca.googleapis.com
 2, publishproxy.com
+2, py
 2, qiao-cn.com
 2, qpx.googleflights.net
 2, questvisual.com
@@ -784,6 +817,7 @@ name = Google
 2, recaptcha.net
 2, redhotlabs.com
 2, redirector.bdn.dev
+2, redirector.c.bigcache.googleapis.com
 2, redirector.c.chat.google.com
 2, redirector.c.mail.google.com
 2, redirector.c.pack.google.com
@@ -884,6 +918,7 @@ name = Google
 2, screenwisetrends.com
 2, screenwisetrendspanel.com
 2, service.urchin.com
+2, sg
 2, shattered.io
 2, sheets.new
 2, slides.new
@@ -904,6 +939,7 @@ name = Google
 2, stxmosquitoproject.com
 2, stxmosquitoproject.net
 2, stxmosquitoproject.org
+2, sv
 2, synergyse.com
 2, tac.googleapis.com
 2, teachparentstech.org
@@ -917,8 +953,12 @@ name = Google
 2, thinkwithgoogle.com
 2, tiltbrush.com
 2, tools.google.com
+2, tr
+2, translate.googleapis.com
+2, tw
 2, txcloud.net
 2, txvia.com
+2, ua
 2, unfiltered.news
 2, update.crashlytics.com
 2, update.googleapis.com
@@ -926,6 +966,7 @@ name = Google
 2, useplannr.com
 2, usvimosquito.com
 2, usvimosquitoproject.com
+2, uy
 2, v8.dev
 2, v8project.org
 2, velostrata.com
@@ -934,6 +975,7 @@ name = Google
 2, verilystudyhub.com
 2, verilystudywatch.com
 2, verilystudywatch.org
+2, vn
 2, voice.telephony.goog
 2, wallet.com
 2, waveprotocol.org
@@ -946,6 +988,7 @@ name = Google
 2, webchannel-alkalimakersuite-pa.clients.google.com
 2, webchannel-alkalimakersuite-pa.clients6.google.com
 2, webmproject.org
+2, webpass.net
 2, webpkgcache.com
 2, webrtc.org
 2, weltweitwachsen.de
@@ -953,6 +996,7 @@ name = Google
 2, whats.new
 2, wide-youtube.l.google.com
 2, widevine.com
+2, wing.com
 2, withgoogle.com
 2, withyoutube.com
 2, womenwill.com
@@ -963,6 +1007,7 @@ name = Google
 2, www-google-analytics.l.google.com
 2, www-googletagmanager.l.google.com
 2, www.destinationurl.com
+2, www.googleapis.com
 2, www.gstatic.com
 2, www.pxcc.com
 2, www.recaptcha-cn.net
@@ -1155,11 +1200,20 @@ name = Google
 2, ytimg.com
 2, zukunftswerkstatt.de
 2, zynamics.com
+2, はじめよう.みんな
+2, 古博.com
+2, 咕果.com
+2, 谷歌.com
 3, appspot
 3, blogspot
+3, colab
+3, developerprofiles
+3, generativelanguage
 3, gmail
 3, google
+3, pa.google
 3, recaptcha
+3, www.google.
 4, BackupandSync
 4, com.android.vending
 4, com.google.android.gms

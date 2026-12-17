@@ -35,4 +35,8 @@ HOST-SUFFIX,whatsapp.info,Whatsapp
 HOST-SUFFIX,whatsapp.org,Whatsapp
 HOST-SUFFIX,whatsapp.tv,Whatsapp
 HOST-SUFFIX,whatsappbrand.com,Whatsapp
+IP-CIDR,108.168.174.0/16,Whatsapp
+IP-CIDR,174.37.243.0/16,Whatsapp
+IP-CIDR,69.171.235.0/16,Whatsapp
+IP-CIDR,75.126.150.0/16,Whatsapp
 # ===== END AUTO-MERGED =====

@@ -40,6 +40,10 @@ payload:
   - DOMAIN,aod-pod-uk-live.akamaized.net
   - DOMAIN,ve-dash-uk-live.akamaized.net
   - DOMAIN,ve-uhd-push-uk-live.akamaized.net
+  - DOMAIN,vod-dash-uk-live.bbcfmt.hs.llnwd.net
+  - DOMAIN,vod-dash-ww-live.bbcfmt.s.llnwi.net
+  - DOMAIN,vod-thumb-uk-live.bbcfmt.hs.llnwd.net
+  - DOMAIN,vod-thumb-ww-live.bbcfmt.s.llnwi.net
   - DOMAIN,vs-cmaf-pushb-ww-live.akamaized.net
   - DOMAIN,vs-hls-push-uk-live.akamaized.net
   - DOMAIN,vs-hls-pushb-uk-live.akamaized.net

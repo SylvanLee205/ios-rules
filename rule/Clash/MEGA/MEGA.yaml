@@ -28,4 +28,12 @@ payload:
   - DOMAIN-SUFFIX,megapay.nz
   - DOMAIN-SUFFIX,megas4.com
   - DOMAIN-SUFFIX,transfer.it
+  - IP-CIDR,185.206.24.0/24
+  - IP-CIDR,185.206.25.0/24
+  - IP-CIDR,185.206.26.0/24
+  - IP-CIDR,185.206.27.0/24
+  - IP-CIDR,94.24.36.0/24
+  - IP-CIDR,94.24.37.0/24
+  - IP-CIDR6,2a0b:e40:2::/48
+  - IP-CIDR6,2a0b:e40:3::/48
 # ===== END AUTO-MERGED =====

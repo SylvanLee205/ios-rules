@@ -2585,6 +2585,7 @@ DOMAIN-SUFFIX,ap-tokyo.myqcloud.com
 DOMAIN-SUFFIX,ap-tokyo.tencentcos.cn
 DOMAIN-SUFFIX,ap-tokyo.tencentcos.com
 DOMAIN-SUFFIX,ap-tokyo.tencentcos.com.cn
+DOMAIN-SUFFIX,aqqmusic.tc.qq.com
 DOMAIN-SUFFIX,badjs.weixinbridge.com
 DOMAIN-SUFFIX,beacon.cdn.qq.com
 DOMAIN-SUFFIX,beacon.qq.com
@@ -2636,6 +2637,7 @@ DOMAIN-SUFFIX,hdyxgame.com
 DOMAIN-SUFFIX,hk.file.myqcloud.com
 DOMAIN-SUFFIX,hq-tracking.qq.com
 DOMAIN-SUFFIX,htrace.wetvinfo.com
+DOMAIN-SUFFIX,i.qq.com
 DOMAIN-SUFFIX,inte.sogou.com
 DOMAIN-SUFFIX,inte.sogoucdn.com
 DOMAIN-SUFFIX,intltencentcos.com
@@ -2692,9 +2694,13 @@ DOMAIN-SUFFIX,pingjs.qq.com
 DOMAIN-SUFFIX,pinyin.cn
 DOMAIN-SUFFIX,pmir.3g.qq.com
 DOMAIN-SUFFIX,push.qq.com
+DOMAIN-SUFFIX,qcloudcdn.中国
 DOMAIN-SUFFIX,qd.ink
+DOMAIN-SUFFIX,qq.中国
 DOMAIN-SUFFIX,qqdata.ab.qq.com
 DOMAIN-SUFFIX,qqmusic.com
+DOMAIN-SUFFIX,qqmusic.qq.com
+DOMAIN-SUFFIX,qq邮箱.中国
 DOMAIN-SUFFIX,report.qqweb.qq.com
 DOMAIN-SUFFIX,report.tencentmusic.com
 DOMAIN-SUFFIX,rmonitor.qq.com
@@ -2746,8 +2752,11 @@ DOMAIN-SUFFIX,tmead.y.qq.com
 DOMAIN-SUFFIX,tmeadcomm.y.qq.com
 DOMAIN-SUFFIX,tpstelemetry.tencent.com
 DOMAIN-SUFFIX,trace.qq.com
+DOMAIN-SUFFIX,trpc.中国
 DOMAIN-SUFFIX,ultimatemusic.cn
 DOMAIN-SUFFIX,uranus.sogou.com
+DOMAIN-SUFFIX,v.qq.com
+DOMAIN-SUFFIX,video.qq.com
 DOMAIN-SUFFIX,wannianqingjianzhan.com
 DOMAIN-SUFFIX,webnovel.com
 DOMAIN-SUFFIX,wesure.cn
@@ -2770,4 +2779,10 @@ DOMAIN-SUFFIX,yxdmgame.com
 DOMAIN-SUFFIX,yxwsgame.com
 DOMAIN-SUFFIX,yzyxgame.com
 DOMAIN-SUFFIX,zcjbgame.com
+DOMAIN-SUFFIX,云游明长城.cn
+DOMAIN-SUFFIX,腾讯.中国
+IP-CIDR,103.7.28.0/24
+IP-CIDR,103.7.29.0/24
+IP-CIDR,103.7.30.0/24
+IP-CIDR,103.7.31.0/24
 # ===== END AUTO-MERGED =====

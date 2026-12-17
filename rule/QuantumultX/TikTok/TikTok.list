@@ -49,7 +49,10 @@ HOST,roovza-launches.appsflyersdk.com,TikTok
 HOST,roovza.inapps.appsflyersdk.com,TikTok
 HOST,roovza.launches.appsflyersdk.com,TikTok
 HOST,roovza.skadsdk.appsflyersdk.com,TikTok
+HOST-KEYWORD,-tiktokcdn-com,TikTok
+HOST-KEYWORD,tiktokcdn,TikTok
 HOST-SUFFIX,analytics.tiktok.com,TikTok
+HOST-SUFFIX,capcutcdn-us.com,TikTok
 HOST-SUFFIX,tiktok-minis.com,TikTok
 HOST-SUFFIX,tiktok-row.net,TikTok
 HOST-SUFFIX,tiktokcdn-eu.com,TikTok

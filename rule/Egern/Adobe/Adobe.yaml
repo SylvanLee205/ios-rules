@@ -15,6 +15,7 @@ domain_set:
   - activate.wip2.adobe.com
   - activate.wip3.adobe.com
   - activate.wip4.adobe.com
+  - adbemdigitalmediarebootprod2.112.2o7.net
   - adobe-dns-1.adobe.com
   - adobe-dns-2.adobe.com
   - adobe-dns-3.adobe.com
@@ -35,7 +36,11 @@ domain_set:
   - lmlicenses.wip4.adobe.com
   - na1r.services.adobe.com
   - ood.opsource.net
+  - practivate.adobe
   - practivate.adobe.com
+  - practivate.adobe.ipp
+  - practivate.adobe.newoa
+  - practivate.adobe.ntp
   - wip.adobe.com
   - wip1.adobe.com
   - wip2.adobe.com
@@ -198,9 +203,11 @@ domain_suffix_set:
   - cotolia.com
   - creativecloud.com
   - creativesdk.com
+  - ctldl.windowsupdate.com
   - demandbase.com
   - demdex.net
   - developria.com
+  - digicert.com
   - dollarfotoclub.com
   - dollarphotoclub.com
   - dollarphotosclub.com

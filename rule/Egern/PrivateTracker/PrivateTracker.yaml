@@ -139,6 +139,7 @@ domain_suffix_set:
   - bibliotik.me
   - bittorrent.com
   - blutopia.cc
+  - blutopia.xyz
   - broadcasthe.net
   - bt.byr.cn
   - bt.neu6.edu.cn
@@ -249,6 +250,7 @@ domain_keyword_set:
   - chdbits
   - m-team
   - torrent
+  - tracker
 ip_cidr_set:
   - 207.241.226.111/32
   - 207.241.231.226/32

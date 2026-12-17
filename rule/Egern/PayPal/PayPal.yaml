@@ -250,5 +250,6 @@ domain_suffix_set:
   - xoom.net.cn
   - xoom.us
   - xoomcom.com
+  - 易付通.cn
 domain_keyword_set:
   - paypal

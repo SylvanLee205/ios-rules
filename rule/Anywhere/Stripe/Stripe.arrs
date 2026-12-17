@@ -7,5 +7,6 @@ name = Stripe
 2, stripe.events
 2, stripe.global
 2, stripe.network
+2, stripeassets.com
 2, stripecdn.com
 3, stripe

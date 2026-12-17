@@ -9,6 +9,7 @@ domain_suffix_set:
   - stripe.events
   - stripe.global
   - stripe.network
+  - stripeassets.com
   - stripecdn.com
 domain_keyword_set:
   - stripe

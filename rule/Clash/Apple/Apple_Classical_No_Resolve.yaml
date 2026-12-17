@@ -1618,6 +1618,7 @@ payload:
   - DOMAIN,amp-api-search-edge.apps.apple.com
   - DOMAIN,amp-api-updates.apps.apple.com
   - DOMAIN,amp-api.apps.apple.com
+  - DOMAIN,amp-api.fitness.apple.com
   - DOMAIN,amp-api.media.apple.com
   - DOMAIN,amp-api.music.apple.com
   - DOMAIN,amp-api.podcasts.apple.com
@@ -1625,21 +1626,37 @@ payload:
   - DOMAIN,aod.itunes.apple.com
   - DOMAIN,api-edge.apps.apple.com
   - DOMAIN,api-glb-sea.smoot.apple.com
+  - DOMAIN,api-p-ap-c.smoot.apple.com
+  - DOMAIN,api-p-ap-d.smoot.apple.com
+  - DOMAIN,api-p-ap-e.smoot.apple.com
+  - DOMAIN,api.apps.apple.com
   - DOMAIN,api.smoot.apple.cn
   - DOMAIN,app-site-association.cdn-apple.com
+  - DOMAIN,appldnld-cdn.apple.com.akadns.net
+  - DOMAIN,appldnld-cdn.origin-apple.com.akadns.net
+  - DOMAIN,appldnld-lb.apple.com.akadns.net
   - DOMAIN,appldnld.apple.com
+  - DOMAIN,appldnld.apple.com.akadns.net
+  - DOMAIN,appldnld.apple.com.edgesuite.net
+  - DOMAIN,appldnld.apple.com.mwcname.com
   - DOMAIN,appldnld.g.aaplimg.com
   - DOMAIN,apple-relay.apple.com
   - DOMAIN,apple-relay.fastly-edge.com
   - DOMAIN,apple-tv-plus-press.apple.com
   - DOMAIN,apple.com.akadns.net
   - DOMAIN,apple.comscoreresearch.com
+  - DOMAIN,appleid.apple.com
   - DOMAIN,appleid.cdn-apple.com
   - DOMAIN,apps.apple.com
   - DOMAIN,apps.mzstatic.com
+  - DOMAIN,appstoreconnect.apple.com
   - DOMAIN,apptrailers.itunes.apple.com
+  - DOMAIN,audio-ssl.itunes.apple.com
+  - DOMAIN,audio.itunes.apple.com
   - DOMAIN,bag-cdn.itunes-apple.com.akadns.net
   - DOMAIN,bag.itunes.apple.com
+  - DOMAIN,beta.apple.com
+  - DOMAIN,beta.music.apple.com
   - DOMAIN,bookkeeper.itunes.apple.com
   - DOMAIN,books.itunes.apple.com
   - DOMAIN,canary.mask.apple-dns.net
@@ -1683,6 +1700,7 @@ payload:
   - DOMAIN,configuration.apple.com
   - DOMAIN,configuration.apple.com.akadns.net
   - DOMAIN,configuration.ls.apple.com
+  - DOMAIN,courier-push-apple.com.akadns.net
   - DOMAIN,crl-lb.apple.com.akadns.net
   - DOMAIN,crl.apple.com
   - DOMAIN,cstat.apple.com
@@ -1700,14 +1718,36 @@ payload:
   - DOMAIN,entitlements-edge.itunes.apple.com
   - DOMAIN,experiments.apple.com
   - DOMAIN,fides-pol.apple.com
+  - DOMAIN,fmfmobile.icloud.com
+  - DOMAIN,fmipmobile.icloud.com
   - DOMAIN,fpinit.itunes.apple.com
+  - DOMAIN,gateway.icloud.com
+  - DOMAIN,gdmf-cdn.apple.com.akadns.net
+  - DOMAIN,gdmf-cdn.origin-apple.com.akadns.net
+  - DOMAIN,gdmf-lb.apple.com.akadns.net
+  - DOMAIN,gdmf.apple.com
+  - DOMAIN,gdmf.apple.com.akadns.net
+  - DOMAIN,gdmf.apple.com.mwcname.com
+  - DOMAIN,gdmf.g.aaplimg.com
+  - DOMAIN,gg-cdn.apple.com.akadns.net
+  - DOMAIN,gg-cdn.origin-apple.com.akadns.net
+  - DOMAIN,gg-lb.apple.com.akadns.net
+  - DOMAIN,gg.apple.com
+  - DOMAIN,gg.apple.com.akadns.net
+  - DOMAIN,gg.apple.com.mwcname.com
+  - DOMAIN,gg.g.aaplimg.com
+  - DOMAIN,gnf-mdn.apple.com
+  - DOMAIN,gnf-mr.apple.com
   - DOMAIN,gs-loc-cn.apple.com
   - DOMAIN,gs-loc.apple.com
+  - DOMAIN,gs.apple.com
+  - DOMAIN,gsa.apple.com
   - DOMAIN,gsp10-ssl-cn.ls.apple.com
   - DOMAIN,gsp11-cn.ls.apple.com
   - DOMAIN,gsp12-cn.ls.apple.com
   - DOMAIN,gsp13-cn.ls.apple.com
   - DOMAIN,gsp4-cn.ls.apple.com
+  - DOMAIN,gsp4-cn.ls.apple.com.edgekey.net
   - DOMAIN,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net
   - DOMAIN,gsp5-cn.ls.apple.com
   - DOMAIN,gsp85-cn-ssl.ls.apple.com
@@ -1720,6 +1760,7 @@ payload:
   - DOMAIN,gspe19-cn.ls-apple.com.akadns.net
   - DOMAIN,gspe19-cn.ls.apple.com
   - DOMAIN,gspe21-ssl.ls.apple.com
+  - DOMAIN,gspe21.ls.apple.com
   - DOMAIN,gspe35-ssl.ls.apple.com
   - DOMAIN,gspe79-cn-ssl.ls.apple.com
   - DOMAIN,gspe85-cn-ssl.ls.apple.com
@@ -1729,6 +1770,13 @@ payload:
   - DOMAIN,hls-amt.itunes.apple.com
   - DOMAIN,hls-svod.itunes.apple.com
   - DOMAIN,hls.itunes.apple.com
+  - DOMAIN,iadsdk.apple.com
+  - DOMAIN,icloud-cdn.icloud.com.akadns.net
+  - DOMAIN,icloud.cdn-apple.com
+  - DOMAIN,idmsa.apple.com
+  - DOMAIN,ig.apple.com
+  - DOMAIN,images.apple.com
+  - DOMAIN,images.apple.com.akadns.net
   - DOMAIN,images.apple.com.edgekey.net.globalredir.akadns.net
   - DOMAIN,inappcheck-cn.itunes-apple.com.akadns.net
   - DOMAIN,inappcheck-lb.itunes-apple.com.akadns.net
@@ -1744,11 +1792,19 @@ payload:
   - DOMAIN,init.gc-lb.apple.com.akadns.net
   - DOMAIN,init.gc.apple.com
   - DOMAIN,init.itunes.apple.com
+  - DOMAIN,iosapps-ssl.itunes.apple.com
   - DOMAIN,iosapps.itunes.apple.com
   - DOMAIN,iosapps.itunes.g.aaplimg.com
   - DOMAIN,ipcdn.apple.com
   - DOMAIN,iphone-ld.apple.com
   - DOMAIN,iphone-ld.origin-apple.com.akadns.net
+  - DOMAIN,iphonesubmissions-cdn.apple.com.akadns.net
+  - DOMAIN,iphonesubmissions-cdn.origin-apple.com.akadns.net
+  - DOMAIN,iphonesubmissions-lb.apple.com.akadns.net
+  - DOMAIN,iphonesubmissions.apple.com
+  - DOMAIN,iphonesubmissions.apple.com.akadns.net
+  - DOMAIN,iphonesubmissions.apple.com.mwcname.com
+  - DOMAIN,iphonesubmissions.g.aaplimg.com
   - DOMAIN,is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net
   - DOMAIN,is1-ssl.mzstatic.com
   - DOMAIN,is1.mzstatic.com
@@ -1760,6 +1816,7 @@ payload:
   - DOMAIN,is4.mzstatic.com
   - DOMAIN,is5-ssl.mzstatic.com
   - DOMAIN,is5.mzstatic.com
+  - DOMAIN,itcmobile.itunes.apple.com
   - DOMAIN,itunes-apple.com.akadns.net
   - DOMAIN,itunes.apple.com
   - DOMAIN,itunesconnect.apple.com
@@ -1776,8 +1833,13 @@ payload:
   - DOMAIN,mask.icloud.com
   - DOMAIN,mensura.cdn-apple.com
   - DOMAIN,mesu-cdn.apple.com.akadns.net
+  - DOMAIN,mesu-cdn.origin-apple.com.akadns.net
   - DOMAIN,mesu-china.apple.com.akadns.net
+  - DOMAIN,mesu-lb.apple.com.akadns.net
   - DOMAIN,mesu.apple.com
+  - DOMAIN,mesu.apple.com.akadns.net
+  - DOMAIN,mesu.apple.com.mwcname.com
+  - DOMAIN,mesu.g.aaplimg.com
   - DOMAIN,misc-assets.itunes.apple.com
   - DOMAIN,ml.cdn-apple.com
   - DOMAIN,music.apple.com
@@ -1787,19 +1849,30 @@ payload:
   - DOMAIN,myapp.itunes.apple.com
   - DOMAIN,mzstorekit.itunes.apple.com
   - DOMAIN,news-assets.apple.com
+  - DOMAIN,news-client-search.apple.com
   - DOMAIN,news-client.apple.com
   - DOMAIN,news-edge.apple.com
   - DOMAIN,news-events.apple.com
   - DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
   - DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com
   - DOMAIN,np-edge.itunes.apple.com
+  - DOMAIN,ns.itunes.apple.com
+  - DOMAIN,ocsp-cdn.apple.com.akadns.net
+  - DOMAIN,ocsp-cdn.origin-apple.com.akadns.net
+  - DOMAIN,ocsp-lb.apple.com.akadns.net
   - DOMAIN,ocsp.apple.com
+  - DOMAIN,ocsp.apple.com.akadns.net
+  - DOMAIN,ocsp.apple.com.mwcname.com
+  - DOMAIN,ocsp.g.aaplimg.com
+  - DOMAIN,ocsp2-lb.apple.com.akadns.net
   - DOMAIN,ocsp2.apple.com
   - DOMAIN,oscdn.apple.com
   - DOMAIN,oscdn.origin-apple.com.akadns.net
+  - DOMAIN,osrecovery.apple.com
   - DOMAIN,osxapps.itunes.apple.com
   - DOMAIN,osxapps.itunes.g.aaplimg.com
   - DOMAIN,pancake.apple.com
+  - DOMAIN,pancake.cdn-apple.com.akadns.net
   - DOMAIN,pba0.apple.com
   - DOMAIN,pd-nk.itunes.apple.com
   - DOMAIN,pd.itunes.apple.com
@@ -1808,11 +1881,20 @@ payload:
   - DOMAIN,play.music.apple.com
   - DOMAIN,podcasts.apple.com
   - DOMAIN,podcasts.itunes.apple.com
+  - DOMAIN,ppq.apple.com
   - DOMAIN,probe.siri.apple.com
   - DOMAIN,prod-support.apple-support.akadns.net
   - DOMAIN,publicassets.cdn-apple.com
   - DOMAIN,push-apple.com.akadns.net
+  - DOMAIN,radarsubmissions-cdn.apple.com.akadns.net
+  - DOMAIN,radarsubmissions-cdn.origin-apple.com.akadns.net
+  - DOMAIN,radarsubmissions-lb.apple.com.akadns.net
+  - DOMAIN,radarsubmissions.apple.com
+  - DOMAIN,radarsubmissions.apple.com.akadns.net
+  - DOMAIN,radarsubmissions.apple.com.mwcname.com
+  - DOMAIN,radarsubmissions.g.aaplimg.com
   - DOMAIN,radio.itunes.apple.com
+  - DOMAIN,reserve-prime.apple.com
   - DOMAIN,s.mzstatic.com
   - DOMAIN,s1.mzstatic.com
   - DOMAIN,s2.mzstatic.com
@@ -1821,6 +1903,7 @@ payload:
   - DOMAIN,s5.mzstatic.com
   - DOMAIN,sandbox.itunes.apple.com
   - DOMAIN,se-edge.itunes.apple.com
+  - DOMAIN,se.itunes.apple.com
   - DOMAIN,se2.itunes.apple.com
   - DOMAIN,search.itunes.apple.com
   - DOMAIN,seed-sequoia.siri.apple.com
@@ -1832,10 +1915,12 @@ payload:
   - DOMAIN,sh-pod2-smp-device.apple.com
   - DOMAIN,sh-pod3-smp-device.apple.com
   - DOMAIN,shazam-insights.cdn-apple.com
+  - DOMAIN,skl.apple.com
   - DOMAIN,smp-device-content.apple.com
   - DOMAIN,sp.itunes.apple.com
   - DOMAIN,speedysub.music.apple.com
   - DOMAIN,static.gc.apple.com
+  - DOMAIN,statici.icloud.com
   - DOMAIN,stocks-sparkline-lb.apple.com.akadns.net
   - DOMAIN,stocks-sparkline.apple.com
   - DOMAIN,store.apple.com
@@ -1847,6 +1932,7 @@ payload:
   - DOMAIN,su.itunes.apple.com
   - DOMAIN,support-china.apple-support.akadns.net
   - DOMAIN,support.apple.com
+  - DOMAIN,supportdownload.apple.com
   - DOMAIN,swallow-apple-com.v.aaplimg.com
   - DOMAIN,swallow.apple.com
   - DOMAIN,swcatalog-cdn.apple.com.akadns.net
@@ -1855,8 +1941,15 @@ payload:
   - DOMAIN,swcdn.g.aaplimg.com
   - DOMAIN,swdist.apple.com
   - DOMAIN,swdist.apple.com.akadns.net
+  - DOMAIN,swdownload.apple.com
+  - DOMAIN,swpost.apple.com
   - DOMAIN,swscan-cdn.apple.com.akadns.net
+  - DOMAIN,swscan-cdn.origin-apple.com.akadns.net
+  - DOMAIN,swscan-lb.apple.com.akadns.net
   - DOMAIN,swscan.apple.com
+  - DOMAIN,swscan.apple.com.akadns.net
+  - DOMAIN,swscan.apple.com.mwcname.com
+  - DOMAIN,swscan.g.aaplimg.com
   - DOMAIN,sylvan.apple.com
   - DOMAIN,sync.itunes.apple.com
   - DOMAIN,testflight.apple.com
@@ -1880,9 +1973,16 @@ payload:
   - DOMAIN,weatherkit.apple.com
   - DOMAIN,www-cdn.icloud.com.akadns.net
   - DOMAIN,www.apple.com
+  - DOMAIN,www.apple.com.edgekey.net
   - DOMAIN,www.apple.com.edgekey.net.globalredir.akadns.net
   - DOMAIN,www.support.apple.com
+  - DOMAIN,xp-cdn.apple.com.akadns.net
+  - DOMAIN,xp-cdn.origin-apple.com.akadns.net
+  - DOMAIN,xp-lb.apple.com.akadns.net
   - DOMAIN,xp.apple.com
+  - DOMAIN,xp.apple.com.akadns.net
+  - DOMAIN,xp.apple.com.mwcname.com
+  - DOMAIN,xp.g.aaplimg.com
   - DOMAIN-KEYWORD,icoudo
   - DOMAIN-KEYWORD,icoudos
   - DOMAIN-SUFFIX,a1.mzstatic.com
@@ -1898,7 +1998,9 @@ payload:
   - DOMAIN-SUFFIX,aod.itunes.apple.com
   - DOMAIN-SUFFIX,api-adservices.apple.com
   - DOMAIN-SUFFIX,app-site-association.cdn-apple.com
+  - DOMAIN-SUFFIX,appldnld-lb.apple.com.akadns.net
   - DOMAIN-SUFFIX,appldnld.apple.com
+  - DOMAIN-SUFFIX,appldnld.apple.com.akadns.net
   - DOMAIN-SUFFIX,appldnld.g.aaplimg.com
   - DOMAIN-SUFFIX,apple
   - DOMAIN-SUFFIX,apple-studies.com
@@ -1906,13 +2008,24 @@ payload:
   - DOMAIN-SUFFIX,apple.com.akadns.net
   - DOMAIN-SUFFIX,apple.com.edgekey.net
   - DOMAIN-SUFFIX,apple.com.edgekey.net.globalredir.akadns.net
+  - DOMAIN-SUFFIX,appledaily.com
+  - DOMAIN-SUFFIX,appledaily.com.hk
+  - DOMAIN-SUFFIX,appledaily.com.tw
+  - DOMAIN-SUFFIX,appledaily.hk
+  - DOMAIN-SUFFIX,applefruity.com
+  - DOMAIN-SUFFIX,applehealth.com.hk
   - DOMAIN-SUFFIX,appleid.cdn-apple.com
+  - DOMAIN-SUFFIX,appleworldwidedeveloper.hb-api.omtrdc.net
+  - DOMAIN-SUFFIX,appleworldwidedeveloper.sc.omtrdc.net
   - DOMAIN-SUFFIX,apps.apple.com
   - DOMAIN-SUFFIX,apps.mzstatic.com
+  - DOMAIN-SUFFIX,atnext.com
   - DOMAIN-SUFFIX,audio-ssl.itunes.apple.com
   - DOMAIN-SUFFIX,audio.itunes.apple.com
   - DOMAIN-SUFFIX,axm-usercontent-apple.com
   - DOMAIN-SUFFIX,bag-cdn.itunes-apple.com.akadns.net
+  - DOMAIN-SUFFIX,beatselectronicsllc.tt.omtrdc.net
+  - DOMAIN-SUFFIX,bestmallawards.com
   - DOMAIN-SUFFIX,blobstore.apple.com
   - DOMAIN-SUFFIX,captive.apple.com
   - DOMAIN-SUFFIX,cdn-apple.com.akadns.net
@@ -1953,16 +2066,21 @@ payload:
   - DOMAIN-SUFFIX,cstat.cdn-apple.com
   - DOMAIN-SUFFIX,dd-cdn.origin-apple.com.akadns.net
   - DOMAIN-SUFFIX,dejavu.apple.com
+  - DOMAIN-SUFFIX,deluxe.com.hk
   - DOMAIN-SUFFIX,developer.apple.com
   - DOMAIN-SUFFIX,developerservices2.apple.com
   - DOMAIN-SUFFIX,devimages-cdn.apple.com
   - DOMAIN-SUFFIX,devstreaming-cdn.apple.com
+  - DOMAIN-SUFFIX,digicert.cn
   - DOMAIN-SUFFIX,doh.dns.apple.com
   - DOMAIN-SUFFIX,download.developer.apple.com
+  - DOMAIN-SUFFIX,eracom.com.tw
   - DOMAIN-SUFFIX,experiments.apple.com
   - DOMAIN-SUFFIX,fcs-keys-pub-prod.cdn-apple.com
+  - DOMAIN-SUFFIX,gc.apple.com
   - DOMAIN-SUFFIX,gdmf-ados.apple.com
   - DOMAIN-SUFFIX,gdmf.apple.com
+  - DOMAIN-SUFFIX,gdmf.apple.com.akadns.net
   - DOMAIN-SUFFIX,gg.apple.com
   - DOMAIN-SUFFIX,gs-loc-cn.apple.com
   - DOMAIN-SUFFIX,gs-loc.apple.com
@@ -1992,6 +2110,8 @@ payload:
   - DOMAIN-SUFFIX,hls.itunes.apple.com
   - DOMAIN-SUFFIX,iad.apple.com
   - DOMAIN-SUFFIX,iadsdk.apple.com
+  - DOMAIN-SUFFIX,icloud.apple.com
+  - DOMAIN-SUFFIX,icloud.cn
   - DOMAIN-SUFFIX,icloud.com.akadns.net
   - DOMAIN-SUFFIX,icloud.com.edgekey.net
   - DOMAIN-SUFFIX,ig.apple.com
@@ -2024,8 +2144,11 @@ payload:
   - DOMAIN-SUFFIX,itunes.apple.com
   - DOMAIN-SUFFIX,itunesconnect.apple.com
   - DOMAIN-SUFFIX,itunesu.assets.itunes.com
+  - DOMAIN-SUFFIX,iwork.apple.com
   - DOMAIN-SUFFIX,ls-apple.com.akadns.net
   - DOMAIN-SUFFIX,ls.apple.com
+  - DOMAIN-SUFFIX,mail.icloud.com.cn
+  - DOMAIN-SUFFIX,mail.me.com
   - DOMAIN-SUFFIX,mail.me.com.akadns.net
   - DOMAIN-SUFFIX,mask-api.icloud.com
   - DOMAIN-SUFFIX,mask-h2.icloud.com
@@ -2033,8 +2156,10 @@ payload:
   - DOMAIN-SUFFIX,me.com.akadns.net
   - DOMAIN-SUFFIX,mensura.cdn-apple.com
   - DOMAIN-SUFFIX,mesu-cdn.apple.com.akadns.net
+  - DOMAIN-SUFFIX,mesu-cdn.origin-apple.com.akadns.net
   - DOMAIN-SUFFIX,mesu-china.apple.com.akadns.net
   - DOMAIN-SUFFIX,mesu.apple.com
+  - DOMAIN-SUFFIX,mesu.g.aaplimg.com
   - DOMAIN-SUFFIX,ml.cdn-apple.com
   - DOMAIN-SUFFIX,music.apple.com
   - DOMAIN-SUFFIX,mvod.itunes.apple.com
@@ -2042,13 +2167,35 @@ payload:
   - DOMAIN-SUFFIX,news-client.apple.com
   - DOMAIN-SUFFIX,news-edge.apple.com
   - DOMAIN-SUFFIX,news-events.apple.com
+  - DOMAIN-SUFFIX,next.hk
+  - DOMAIN-SUFFIX,nextdigital.com.hk
+  - DOMAIN-SUFFIX,nextdigital.com.tw
+  - DOMAIN-SUFFIX,nextfilm.com.hk
+  - DOMAIN-SUFFIX,nextmag.com.tw
+  - DOMAIN-SUFFIX,nextmedia.com
+  - DOMAIN-SUFFIX,nextmedia.com.tw
+  - DOMAIN-SUFFIX,nextmgz.com
+  - DOMAIN-SUFFIX,nextplus.com.hk
+  - DOMAIN-SUFFIX,nexttv.com.tw
+  - DOMAIN-SUFFIX,nextwork.com.hk
+  - DOMAIN-SUFFIX,nextwork.com.tw
+  - DOMAIN-SUFFIX,nextwork.hk
+  - DOMAIN-SUFFIX,nextwork.tw
+  - DOMAIN-SUFFIX,notary-submissions-prod.s3-accelerate.amazonaws.com
+  - DOMAIN-SUFFIX,notary-submissions-prod.s3.us-west-2.amazonaws.com
+  - DOMAIN-SUFFIX,nxtdig.com.hk
+  - DOMAIN-SUFFIX,nxtdig.com.tw
+  - DOMAIN-SUFFIX,ocsp-lb.apple.com.akadns.net
   - DOMAIN-SUFFIX,ocsp.apple.com
+  - DOMAIN-SUFFIX,ocsp.g.aaplimg.com
   - DOMAIN-SUFFIX,ocsp2.apple.com
+  - DOMAIN-SUFFIX,omoplanet.com
   - DOMAIN-SUFFIX,origin-apple.com.akadns.net
   - DOMAIN-SUFFIX,oscdn.apple.com
   - DOMAIN-SUFFIX,oscdn.origin-apple.com.akadns.net
   - DOMAIN-SUFFIX,osrecovery.apple.com
   - DOMAIN-SUFFIX,osxapps.itunes.g.aaplimg.com
+  - DOMAIN-SUFFIX,p-events-delivery.akamaized.net
   - DOMAIN-SUFFIX,pancake.apple.com
   - DOMAIN-SUFFIX,pba0.apple.com
   - DOMAIN-SUFFIX,phobos.apple.com
@@ -2056,6 +2203,8 @@ payload:
   - DOMAIN-SUFFIX,play.itunes.apple.com
   - DOMAIN-SUFFIX,playgrounds-cdn.apple.com
   - DOMAIN-SUFFIX,podcasts.apple.com
+  - DOMAIN-SUFFIX,privilege.hk
+  - DOMAIN-SUFFIX,privilege.tw
   - DOMAIN-SUFFIX,probe.siri.apple.com
   - DOMAIN-SUFFIX,prod-support.apple-support.akadns.net
   - DOMAIN-SUFFIX,publicassets.cdn-apple.com
@@ -2071,6 +2220,7 @@ payload:
   - DOMAIN-SUFFIX,seed.siri.apple.com
   - DOMAIN-SUFFIX,sequoia.apple.com
   - DOMAIN-SUFFIX,sh-pod2-smp-device.apple.com
+  - DOMAIN-SUFFIX,sharpdaily.tw
   - DOMAIN-SUFFIX,shazam-insights.cdn-apple.com
   - DOMAIN-SUFFIX,skl.apple.com
   - DOMAIN-SUFFIX,smp-device-content.apple.com
@@ -2098,7 +2248,9 @@ payload:
   - DOMAIN-SUFFIX,sylvan.apple.com
   - DOMAIN-SUFFIX,timestamp.apple.com
   - DOMAIN-SUFFIX,tj-pod1-smp-device.apple.com
+  - DOMAIN-SUFFIX,tomonews.net
   - DOMAIN-SUFFIX,tv.apple.com
+  - DOMAIN-SUFFIX,twnextdigital.com
   - DOMAIN-SUFFIX,updates-http.cdn-apple.com
   - DOMAIN-SUFFIX,updates-http.cdn-apple.com.akadns.net
   - DOMAIN-SUFFIX,updates.cdn-apple.com
@@ -2114,4 +2266,20 @@ payload:
   - DOMAIN-SUFFIX,www.apple.com
   - DOMAIN-SUFFIX,www.apple.com.edgekey.net.globalredir.akadns.net
   - DOMAIN-SUFFIX,xp.apple.com
+  - DOMAIN-WILDCARD,*-content.icloud.com.cn
+  - DOMAIN-WILDCARD,apple.*
+  - DOMAIN-WILDCARD,apple.com.*
+  - DOMAIN-WILDCARD,appleworldwidedeveloper.*.net
+  - DOMAIN-WILDCARD,imac.*
+  - DOMAIN-WILDCARD,init*.push-apple.com.akadns.net
+  - DOMAIN-WILDCARD,init*.push.apple.com
+  - DOMAIN-WILDCARD,ipad.*
+  - DOMAIN-WILDCARD,ipadair.*
+  - DOMAIN-WILDCARD,ipadmini.*
+  - DOMAIN-WILDCARD,iphone.*
+  - DOMAIN-WILDCARD,ipod.*
+  - DOMAIN-WILDCARD,macbook.*
+  - DOMAIN-WILDCARD,macbookair.*
+  - DOMAIN-WILDCARD,macbookpro.*
+  - IP-CIDR6,2a01:b747::/32,no-resolve
 # ===== END AUTO-MERGED =====

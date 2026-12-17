@@ -141,6 +141,7 @@
     "bibliotik.me",
     "bittorrent.com",
     "blutopia.cc",
+    "blutopia.xyz",
     "broadcasthe.net",
     "bt.byr.cn",
     "bt.neu6.edu.cn",
@@ -251,7 +252,8 @@
     "announce",
     "chdbits",
     "m-team",
-    "torrent"
+    "torrent",
+    "tracker"
    ],
    "ip_cidr": [
     "207.241.226.111/32",

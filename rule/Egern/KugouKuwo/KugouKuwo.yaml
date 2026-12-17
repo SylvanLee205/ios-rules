@@ -3,6 +3,7 @@
 no_resolve: true
 domain_suffix_set:
   - 2496.cn
+  - fanxingliveshow.com
   - gouwo.com
   - kgimg.com
   - kglink.cn
@@ -14,7 +15,15 @@ domain_suffix_set:
   - kugoo.com
   - kugou.com
   - kugou.net
+  - kugouaudio.com
   - kugouipv6.com
+  - kugoukid.com
+  - kugouliveshow.com
+  - kugouringtone.com
+  - kugousenior.com
+  - kugoustore.com
+  - kugouvoice.com
+  - kugouyouth.com
   - kumi.com
   - kuwo.cn
   - shuoba.com
@@ -37,6 +46,8 @@ ip_cidr_set:
   - 112.65.92.0/24
   - 112.84.104.0/24
   - 112.90.228.0/23
+  - 112.90.228.0/24
+  - 112.90.229.0/24
   - 112.91.129.0/24
   - 113.107.112.0/24
   - 113.200.121.0/24

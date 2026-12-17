@@ -273,6 +273,7 @@ HOST-SUFFIX,dml-lang.org,Intel
 HOST-SUFFIX,granulate.io,Intel
 HOST-SUFFIX,hackharassment.com,Intel
 HOST-SUFFIX,insight.tech,Intel
+HOST-SUFFIX,intel,Intel
 HOST-SUFFIX,intel.co,Intel
 HOST-SUFFIX,intel.dev,Intel
 HOST-SUFFIX,intel.gg,Intel
@@ -302,4 +303,5 @@ HOST-SUFFIX,storageclassmemory.io,Intel
 HOST-SUFFIX,storageclassmemory.org,Intel
 HOST-SUFFIX,threadingbuildingblocks.org,Intel
 HOST-SUFFIX,universalscalablefirmware.org,Intel
+HOST-SUFFIX,奔腾.cn,Intel
 # ===== END AUTO-MERGED =====

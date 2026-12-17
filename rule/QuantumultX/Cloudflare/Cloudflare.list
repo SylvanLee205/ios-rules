@@ -105,5 +105,6 @@ HOST-SUFFIX,foundationdns.net,Cloudflare
 HOST-SUFFIX,foundationdns.org,Cloudflare
 HOST-SUFFIX,imagedelivery.net,Cloudflare
 HOST-SUFFIX,isbgpsafeyet.com,Cloudflare
+HOST-SUFFIX,one.one.one.one,Cloudflare
 HOST-SUFFIX,r2.dev,Cloudflare
 # ===== END AUTO-MERGED =====

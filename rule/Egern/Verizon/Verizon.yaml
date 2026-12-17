@@ -11,16 +11,20 @@ domain_suffix_set:
   - autoblog.com
   - engadget.com
   - engagedaily.org
+  - flic.kr
+  - flickr
   - flickr.com
   - flickr.net
   - flurry.com
   - huffingtonpost.com
   - huffpost.com
   - intheknow.com
+  - maktoob.com
   - myguide.hk
   - oath.cloud
   - oath.com
   - ouroath.com
+  - ouryahoo.com
   - static-verizon.com
   - staticflickr.com
   - techcrunch.com
@@ -37,6 +41,7 @@ domain_suffix_set:
   - vidible.tv
   - vzw.com
   - xo.com
+  - yahoo
   - yahoo-news.com.hk
   - yahoo.ae
   - yahoo.am
@@ -85,10 +90,12 @@ domain_suffix_set:
   - yahoo.com.bo
   - yahoo.com.br
   - yahoo.com.bz
+  - yahoo.com.cn
   - yahoo.com.co
   - yahoo.com.do
   - yahoo.com.ec
   - yahoo.com.eg
+  - yahoo.com.es
   - yahoo.com.fj
   - yahoo.com.gi
   - yahoo.com.gt
@@ -140,6 +147,7 @@ domain_suffix_set:
   - yahoo.hu
   - yahoo.ie
   - yahoo.im
+  - yahoo.in
   - yahoo.is
   - yahoo.it
   - yahoo.je
@@ -181,7 +189,15 @@ domain_suffix_set:
   - yahoo.ws
   - yahooapis.com
   - yahoodns.net
+  - yahoofinance.com
+  - yahoohealth.com
+  - yahooinc.com
+  - yahoomusic.com
   - yahoosandbox.com
+  - yahoosportsbook.com
+  - yho.com
   - yimg.com
   - yimg.jp
+  - ymail.com
   - yourdigitalrebatecenter.com
+  - yusercontent.com

@@ -22,6 +22,7 @@
     "capcut.com",
     "capcutapi.com",
     "capcutapi.us",
+    "capcutcdn-us.com",
     "capcutstatic.com",
     "ibytedtos.com",
     "ibyteimg.com",
@@ -67,8 +68,10 @@
     "ttwstatic.com"
    ],
    "domain_keyword": [
+    "-tiktokcdn-com",
     "musical.ly",
-    "tiktok"
+    "tiktok",
+    "tiktokcdn"
    ]
   }
  ]

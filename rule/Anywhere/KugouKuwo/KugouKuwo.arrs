@@ -15,6 +15,8 @@ name = KugouKuwo
 0, 112.65.92.0/24
 0, 112.84.104.0/24
 0, 112.90.228.0/23
+0, 112.90.228.0/24
+0, 112.90.229.0/24
 0, 112.91.129.0/24
 0, 113.107.112.0/24
 0, 113.200.121.0/24
@@ -91,6 +93,7 @@ name = KugouKuwo
 0, 61.54.121.0/24
 0, 61.54.7.0/24
 2, 2496.cn
+2, fanxingliveshow.com
 2, gouwo.com
 2, kgimg.com
 2, kglink.cn
@@ -102,7 +105,15 @@ name = KugouKuwo
 2, kugoo.com
 2, kugou.com
 2, kugou.net
+2, kugouaudio.com
 2, kugouipv6.com
+2, kugoukid.com
+2, kugouliveshow.com
+2, kugouringtone.com
+2, kugousenior.com
+2, kugoustore.com
+2, kugouvoice.com
+2, kugouyouth.com
 2, kumi.com
 2, kuwo.cn
 2, shuoba.com

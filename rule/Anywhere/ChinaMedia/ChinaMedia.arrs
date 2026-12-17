@@ -38,6 +38,7 @@ name = ChinaMedia
 0, 210.201.32.8/32
 0, 210.71.227.200/32
 0, 210.71.227.202/32
+0, 223.119.62.225/28
 0, 223.252.199.66/31
 0, 23.211.15.99/32
 0, 23.40.241.251/32
@@ -169,6 +170,8 @@ name = ChinaMedia
 2, apd-pcdnvodstat.teg.tencent-cloud.net
 2, api.game.letvstore.com
 2, api.iplay.163.com
+2, api.mob.app.letv.com
+2, apiintl.biliapi.net
 2, aqqmusic.tc.qq.com
 2, b23.tv
 2, b82yxres.cn
@@ -269,6 +272,13 @@ name = ChinaMedia
 2, im9.com
 2, imgo.tv
 2, ins-eeww7kom.ias.tencent-cloud.net
+2, intel-cache.m.iqiyi.com
+2, intel-cache.video.iqiyi.com
+2, inter.iqiyi.com
+2, inter.ptqy.gitv.tv
+2, intl-rcd.iqiyi.com
+2, intl-subscription.iqiyi.com
+2, intl.iqiyi.com
 2, ios.video.mpush.qq.com
 2, ipanda.cn
 2, ipanda.com
@@ -368,6 +378,7 @@ name = ChinaMedia
 2, video-vip-1258344701.shiply-cdn.qq.com
 2, video.qq.com
 2, videojj.com
+2, vv.video.qq.com
 2, wenyupages.com
 2, wingsmobiletek.cn
 2, wwc.alicdn.com

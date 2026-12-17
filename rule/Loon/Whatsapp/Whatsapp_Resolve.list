@@ -35,4 +35,8 @@ DOMAIN-SUFFIX,whatsapp.info
 DOMAIN-SUFFIX,whatsapp.org
 DOMAIN-SUFFIX,whatsapp.tv
 DOMAIN-SUFFIX,whatsappbrand.com
+IP-CIDR,108.168.174.0/16,no-resolve
+IP-CIDR,174.37.243.0/16,no-resolve
+IP-CIDR,69.171.235.0/16,no-resolve
+IP-CIDR,75.126.150.0/16,no-resolve
 # ===== END AUTO-MERGED =====

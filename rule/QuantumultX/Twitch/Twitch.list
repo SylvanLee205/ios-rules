@@ -58,4 +58,15 @@ HOST,dqrpb9wgowsf5.cloudfront.net,Twitch
 HOST,ds0h3roq6wcgc.cloudfront.net,Twitch
 HOST,dykkng5hnh52u.cloudfront.net,Twitch
 HOST-SUFFIX,twitchcon.com,Twitch
+IP-CIDR,52.223.224.0/20,Twitch
+IP-CIDR,52.223.240.0/20,Twitch
+IP-CIDR,99.181.64.0/20,Twitch
+IP-CIDR,99.181.80.0/21,Twitch
+IP-CIDR,99.181.88.0/21,Twitch
+IP-CIDR,99.181.96.0/19,Twitch
+IP6-CIDR,2402:2a80:1000::/36,Twitch
+IP6-CIDR,2402:2a80:2000::/36,Twitch
+IP6-CIDR,2402:2a80:3000::/36,Twitch
+IP6-CIDR,2402:2a80:4000::/36,Twitch
+IP6-CIDR,2402:2a80:4200::/40,Twitch
 # ===== END AUTO-MERGED =====

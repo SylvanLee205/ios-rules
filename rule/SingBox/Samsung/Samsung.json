@@ -3,11 +3,23 @@
  "rules": [
   {
    "domain_suffix": [
+    "aibixby.com.cn",
     "anrdoezrs.net",
+    "aspserver.cn",
+    "bixbyai.cn",
+    "bixbydevelopers.cn",
+    "bixbyllm.com.cn",
+    "cloudpifarms.cn",
+    "coapciserver.cn",
+    "cspserver.cn",
     "galaxyappstore.com",
+    "galaxyclub.cn",
     "galaxymobile.jp",
     "game-platform.net",
     "knoxemm.com",
+    "mdc-dev.cn",
+    "mdc-prd.cn",
+    "mdc-stg.cn",
     "ospserver.net",
     "samsung",
     "samsung.com",
@@ -29,8 +41,19 @@
     "samsungosp.com",
     "samsungqbe.com",
     "samsungrs.com",
+    "secb2b.com.cn",
     "smartthings.com",
-    "xn--cg4bki"
+    "smartthingstlm.cn",
+    "srcbeijing.com",
+    "srcgsre.com",
+    "sreminder.cn",
+    "stadmin.cn",
+    "streleng.cn",
+    "xn--cg4bki",
+    "yogiio.cn"
+   ],
+   "domain_keyword": [
+    "samsung"
    ]
   }
  ]

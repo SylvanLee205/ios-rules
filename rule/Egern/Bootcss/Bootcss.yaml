@@ -3,5 +3,6 @@
 no_resolve: true
 domain_suffix_set:
   - bootcdn.cn
+  - bootcdn.net
   - bootcss.com
   - phpcomposer.com

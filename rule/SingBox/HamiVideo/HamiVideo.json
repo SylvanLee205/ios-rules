@@ -25,8 +25,13 @@
     "webvodad-hamivideo.cdn.hinet.net"
    ],
    "domain_suffix": [
+    "apl-hamivideo.cdn.hinet.net",
     "hamivideo.hinet.net",
-    "ott.hinet.net"
+    "mobilelive-hamivideo.cdn.hinet.net",
+    "ott.hinet.net",
+    "scc.ott.hinet.net",
+    "static-hamivideo.cdn.hinet.net",
+    "weblive-hamivideo.cdn.hinet.net"
    ],
    "domain_keyword": [
     "hamivideo.cdn.hinet.net"

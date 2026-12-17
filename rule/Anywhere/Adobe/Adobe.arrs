@@ -17,6 +17,7 @@ name = Adobe
 2, activate.wip3.adobe.com
 2, activate.wip4.adobe.com
 2, adbecrsl.com
+2, adbemdigitalmediarebootprod2.112.2o7.net
 2, adobe-aemassets-value.com
 2, adobe-audience-finder.com
 2, adobe-dns-1.adobe.com
@@ -81,9 +82,11 @@ name = Adobe
 2, creativecloud.com
 2, creativesdk.com
 2, crl.versign.net
+2, ctldl.windowsupdate.com
 2, demandbase.com
 2, demdex.net
 2, developria.com
+2, digicert.com
 2, dollarfotoclub.com
 2, dollarphotoclub.com
 2, dollarphotosclub.com
@@ -153,7 +156,11 @@ name = Adobe
 2, photolia.net
 2, photoshop.com
 2, placesdocs.com
+2, practivate.adobe
 2, practivate.adobe.com
+2, practivate.adobe.ipp
+2, practivate.adobe.newoa
+2, practivate.adobe.ntp
 2, revenue-performance-management.com
 2, s2stagehance.com
 2, scene7.com

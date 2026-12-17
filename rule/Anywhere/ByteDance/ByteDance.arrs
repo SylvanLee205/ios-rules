@@ -87,6 +87,8 @@ name = ByteDance
 2, bfcdnsc.com
 2, bhgslb.com
 2, bhgtm.com
+2, blkcan.cn
+2, blkcan.com
 2, blmpb.com
 2, boxdouyin.com
 2, bpgslbcn.com
@@ -193,6 +195,7 @@ name = ByteDance
 2, byteinspire.cn
 2, byteinspire.com
 2, byteintl.net
+2, byteintlapi.com
 2, bytelb.com
 2, bytelb.net
 2, bytelb000.net
@@ -246,7 +249,10 @@ name = ByteDance
 2, cache666.com
 2, capcut.cn
 2, capcut.com
+2, capcutapi.com
+2, capcutapi.us
 2, capcutcdn-us.com
+2, capcutstatic.com
 2, capturetheflag.fun
 2, cdn-build.com
 2, cdn-build.net
@@ -326,6 +332,7 @@ name = ByteDance
 2, douyinvideo.net
 2, douyinvod.com
 2, draftstatic.com
+2, dreamina.cn
 2, druid.vip
 2, duoshan.com
 2, dycloud.run
@@ -341,6 +348,8 @@ name = ByteDance
 2, ecombdvod.com
 2, edge-byted.com
 2, edgeceler.com
+2, editorjianying.com
+2, editorjianyingk.com
 2, emr-volces.com
 2, extlog.snssdk.com
 2, faceu.com
@@ -422,6 +431,11 @@ name = ByteDance
 2, hapipixia.com
 2, hapiyixia.com
 2, healthybaike.com
+2, heiguantou.cn
+2, hey-can.cn
+2, hey-can.com
+2, hey-creator.cn
+2, hey-creator.com
 2, heycan.com
 2, hi-butterfly.cn
 2, hijackorg.net
@@ -495,6 +509,7 @@ name = ByteDance
 2, inspirecloud.cn
 2, inspirecloud.com
 2, instreet.com
+2, ipstatp.com
 2, isealsuite.com
 2, itmanager.club
 2, itoutiaoliving.com
@@ -505,7 +520,11 @@ name = ByteDance
 2, ixigua.com
 2, ixiguavideo.com
 2, jianying.com
+2, jianyingmicro.com
+2, jimeng.cn
 2, jimeng.com
+2, jimeng.com.cn
+2, jimengai.com.cn
 2, jinritemai-inc.com
 2, jinritemai.com
 2, jinritoutiao.com
@@ -562,6 +581,10 @@ name = ByteDance
 2, larksuiteimg.com
 2, larkvc.com
 2, letsign.com
+2, lf-rc1.yhgfb-cn-static.com
+2, lf16-effectcdn.byteeffecttos-g.com
+2, lf16-pkgcdn.pitaya-clientai.com
+2, lf3-static.bytednsdoc.com
 2, lifexue.com
 2, lingovalley-cdn.cn
 2, livecdnstatic.com
@@ -695,6 +718,7 @@ name = ByteDance
 2, qznovelpic.com
 2, qznovelstatic.com
 2, qznovelvod.com
+2, retouchpics.com
 2, ribaoapi.com
 2, ribaocdn.com
 2, roovza-launches.appsflyersdk.com
@@ -716,6 +740,7 @@ name = ByteDance
 2, securityfs.cn
 2, semi.design
 2, sf3-ttcdn-tos.pstatp.com
+2, sgpstatp.com
 2, shidianguji.com
 2, shoppingads.cn
 2, sinf-test.net
@@ -770,6 +795,7 @@ name = ByteDance
 2, tiktokw.us
 2, tiquality.cn
 2, tiquality.com.cn
+2, tiquality.中国
 2, tlbapm.com
 2, toscdn.com
 2, toutiao.com
@@ -811,6 +837,7 @@ name = ByteDance
 2, tr-test-ali.net
 2, tr-test.net
 2, tr-testboe.net
+2, trae-api-sg.mchost.guru
 2, trae.ai
 2, trae.cn
 2, trae.com.cn
@@ -833,15 +860,19 @@ name = ByteDance
 2, ugshare-img.com
 2, ugurl.cc
 2, ugurl.cn
+2, ulikeapi.com
 2, ulikecam.cn
 2, ulikecam.com
 2, ulikecam.mobi
 2, ulikecam.net
+2, ulikepic.com
+2, ulikestatic.com
 2, ulpay.com
 2, ultracachenode.com
 2, v2ig.cn
 2, v2mg.cn
 2, v2xg.cn
+2, v5-dy-o-abtest.zjcdn.com
 2, varchserverqa.com
 2, vcloud-byte.com
 2, vcloudapi.com
@@ -1042,6 +1073,7 @@ name = ByteDance
 2, xiguavideo.cn
 2, xiguavideo.net
 2, xingtu.cn
+2, xingtupics.com
 2, xitu.io
 2, xsgtvacct.com
 2, xyf61.cn
@@ -1084,4 +1116,5 @@ name = ByteDance
 2, zlinkurl.com
 2, zml81.cn
 2, zvip.cn
+3, -tiktokcdn-com
 4, com.zhiliaoapp.musically

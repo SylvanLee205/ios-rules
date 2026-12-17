@@ -77,6 +77,7 @@ domain_suffix_set:
   - mi.cn
   - mi.com
   - mi.com.cn
+  - mi.中国
   - mi0.cc
   - mi1.cc
   - miaibox.com
@@ -148,6 +149,7 @@ domain_suffix_set:
   - xiaomi.net
   - xiaomi.open.qingting.fm
   - xiaomi.org
+  - xiaomiauto.com
   - xiaomicache.com
   - xiaomicorp.cn
   - xiaomicorp.com
@@ -179,13 +181,24 @@ domain_suffix_set:
   - youpin.com.cn
   - zhutidasai.com
   - zmifi.com
+  - 小米科技有限责任公司.中国
 ip_cidr_set:
   - 110.43.63.242/32
   - 111.205.195.120/30
+  - 111.205.195.120/32
+  - 111.205.195.121/32
+  - 111.205.195.122/32
+  - 111.205.195.123/32
   - 111.205.195.124/31
+  - 111.205.195.124/32
+  - 111.205.195.125/32
   - 114.247.175.210/31
+  - 114.247.175.210/32
+  - 114.247.175.211/32
   - 114.247.175.212/32
   - 120.133.33.222/32
   - 47.241.176.221/32
   - 58.220.58.152/31
+  - 58.220.58.152/32
+  - 58.220.58.153/32
   - 58.220.59.2/32
