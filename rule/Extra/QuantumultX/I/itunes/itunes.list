@@ -39,6 +39,7 @@ HOST,play-edge.itunes.apple.com,Proxy
 HOST,play.itunes.apple.com,Proxy
 HOST,podcasts.itunes.apple.com,Proxy
 HOST,radio.itunes.apple.com,Proxy
+HOST,sandbox.itunes.apple.com,Proxy
 HOST,se-edge.itunes.apple.com,Proxy
 HOST,se2.itunes.apple.com,Proxy
 HOST,search.itunes.apple.com,Proxy

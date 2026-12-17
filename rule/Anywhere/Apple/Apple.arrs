@@ -80,6 +80,7 @@ name = Apple
 2, amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 2, amp-api-edge-lb.itunes-apple.com.akadns.net
 2, amp-api-edge.apps.apple.com
+2, amp-api-edge.media.apple.com
 2, amp-api-edge.music.apple.com
 2, amp-api-search-edge.apps.apple.com
 2, amp-api-updates.apps.apple.com

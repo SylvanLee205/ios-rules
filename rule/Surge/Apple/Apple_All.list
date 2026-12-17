@@ -1,15 +1,15 @@
 # NAME: Apple
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:41
-# DOMAIN: 388
+# UPDATED: 2026-12-18 07:24:06
+# DOMAIN: 389
 # DOMAIN-KEYWORD: 9
 # DOMAIN-SUFFIX: 1831
 # IP-CIDR: 10
 # IP-CIDR6: 4
 # PROCESS-NAME: 13
 # USER-AGENT: 23
-# TOTAL: 2293
+# TOTAL: 2294
 DOMAIN,apple-events.akamaized.net
 DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net
 DOMAIN,appleworldwidedeveloper.sc.omtrdc.net
@@ -1637,6 +1637,7 @@ DOMAIN,adcdownload.apple.com.akadns.net
 DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
 DOMAIN,amp-api-edge.apps.apple.com
+DOMAIN,amp-api-edge.media.apple.com
 DOMAIN,amp-api-edge.music.apple.com
 DOMAIN,amp-api-search-edge.apps.apple.com
 DOMAIN,amp-api-updates.apps.apple.com

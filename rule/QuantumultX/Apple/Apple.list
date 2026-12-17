@@ -1,15 +1,15 @@
 # NAME: Apple
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:01
-# HOST: 388
+# UPDATED: 2026-12-18 07:23:36
+# HOST: 389
 # HOST-KEYWORD: 9
 # HOST-SUFFIX: 1831
 # HOST-WILDCARD: 15
 # IP-CIDR: 10
 # IP6-CIDR: 4
 # USER-AGENT: 23
-# TOTAL: 2280
+# TOTAL: 2281
 HOST,apps.apple.com,Apple
 HOST,a1.mzstatic.com,Apple
 HOST,a2.mzstatic.com,Apple
@@ -1895,6 +1895,7 @@ IP6-CIDR,2a01:b740::/32,Apple
 HOST,amp-api-edge-lb-cn.itunes-apple.com.akadns.net,Apple
 HOST,amp-api-edge-lb.itunes-apple.com.akadns.net,Apple
 HOST,amp-api-edge.apps.apple.com,Apple
+HOST,amp-api-edge.media.apple.com,Apple
 HOST,amp-api-edge.music.apple.com,Apple
 HOST,amp-api.music.apple.com,Apple
 HOST,amp-api.podcasts.apple.com,Apple
