@@ -562,6 +562,30 @@ def test_refinement_overlay():
         (sem / "Advertising.list").write_text(
             "HOST-SUFFIX,ads.example.com,Advertising\n",
             encoding="utf-8")
+        # AI batch: VPSDance surge list + all.list -> Copilot,
+        # jinxinkai YAML payload -> Gemini, fmz200 AI.list -> Ai.
+        for name in ("Copilot", "Gemini", "Ai"):
+            d = qx / name
+            d.mkdir(parents=True)
+            (d / (name + ".list")).write_text(
+                f"# NAME: {name}\nHOST-SUFFIX,example.com,{name}\n",
+                encoding="utf-8")
+        vps = upstream / "vpsdance" / "rules" / "surge"
+        vps.mkdir(parents=True)
+        (vps / "all.list").write_text(
+            "DOMAIN-SUFFIX,ai-aggregate.example.com\n",
+            encoding="utf-8")
+        (vps / "meta.list").write_text(
+            "DOMAIN-SUFFIX,facebook.example.com\n", encoding="utf-8")
+        jin = upstream / "jinxinkai"
+        jin.mkdir(parents=True)
+        (jin / "Gemini.yaml").write_text(
+            "payload:\n  - DOMAIN-SUFFIX,gemini.example.com\n",
+            encoding="utf-8")
+        fmz = upstream / "fmz200" / "Loon" / "rule"
+        fmz.mkdir(parents=True)
+        (fmz / "AI.list").write_text(
+            "DOMAIN-SUFFIX,fmz-ai.example.com\n", encoding="utf-8")
         stats = generate.merge_freshness(root, upstream,
                                          include_v2fly=False)
         tiktok = (qx / "TikTok" / "TikTok.list").read_text(
@@ -575,7 +599,16 @@ def test_refinement_overlay():
         ads = (qx / "Advertising" / "Advertising.list").read_text(
             encoding="utf-8")
         assert "ads.example.com" not in ads
-        assert stats["refinement_services"] == 2, stats
+        copilot = (qx / "Copilot" / "Copilot.list").read_text(
+            encoding="utf-8")
+        assert "ai-aggregate.example.com" in copilot
+        assert "facebook.example.com" not in copilot
+        gemini = (qx / "Gemini" / "Gemini.list").read_text(
+            encoding="utf-8")
+        assert "gemini.example.com" in gemini
+        ai = (qx / "Ai" / "Ai.list").read_text(encoding="utf-8")
+        assert "fmz-ai.example.com" in ai
+        assert stats["refinement_services"] == 5, stats
     print("test_refinement_overlay: PASS")
 
 
