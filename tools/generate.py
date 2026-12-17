@@ -66,6 +66,8 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import datetime
+import hashlib
 import io
 import json
 import re
@@ -122,25 +124,54 @@ CLONE_SOURCES = {
     # of geosite/surge + geosite/clash only (see ensure_upstream).
     "ddranic": "https://github.com/ddranic/ios-proxy-rules.git",
     # ZenmoFeiShi/Qx: ad-blocking/purification snippets only
-    # (allowlist below; check-in and unlock items never imported).
+    # (auto-discovered; check-in and unlock items never imported).
     "zenmo": "https://github.com/ZenmoFeiShi/Qx.git",
 }
 
-# ZenmoFeiShi/Qx allowlist: ad-blocking / purification snippets only.
-# Check-in (task_local) and unlock/VIP items are excluded by design;
-# KuAn is excluded too (it fakes level/fans counts). Output files get
-# a -ZenmoFeiShi suffix so same-app entries from fmz200/ddgksf2013
-# are never overwritten (automatic dedupe by source).
-ZENMO_SNIPPETS = [
-    "Didichuxing.snippet", "HP.snippet", "Keep.snippet", "MT.snippet",
-    "Pinduoduo.snippet", "SF.snippet", "Smzdm.snippet", "Soul.snippet",
-    "T3.snippet", "TB.snippet", "TH.snippet",
-    "TilingSales_ad_remove.snippet", "TxvideoAD.snippet", "WB.snippet",
-    "WxPureDominion.snippet", "Youtube.snippet",
-    "bili_view_ad_rewrite.snippet", "helloobike.snippet",
-    "hlwxx_remove_ads.snippet", "txsports-ad-clean.snippet",
-    "xhey-ad-clean.snippet",
-]
+# ZenmoFeiShi/Qx: ad-blocking / purification snippets only, auto-
+# discovered from the upstream clone so new snippets are picked up
+# by the daily job without a code change (自动追新). Check-in
+# (task_local) and unlock/VIP items are excluded by the heuristics
+# in zenmo_snippets(); KuAn is excluded too (it fakes level/fans
+# counts). Output files get a -ZenmoFeiShi suffix so same-app
+# entries from fmz200/ddgksf2013 are never overwritten; the site
+# dedupes same-app cards and shows only the newest variant
+# (see build_site.merge_flat + tools/freshness.json).
+ZENMO_EXCLUDE_STEMS = {"kuan"}
+_ZENMO_UNLOCK_RE = re.compile(
+    r"vip|unlock|解锁|无限|签到|check_?in|task_local", re.I)
+# Rule-body assignments that fake membership/level/fans, e.g.
+# jsonjq '.data.level = 20', '.info.VipLevel = 8'. Comment lines
+# are ignored so a desc like 会员领券横条 never trips this.
+_ZENMO_FAKE_RE = re.compile(
+    r"(?i)(vip|svip|premium|level|fans)[\w.]*\s*=\s*\d")
+
+
+def zenmo_snippets(zen_dir: Path) -> list:
+    """Auto-discover ZenmoFeiShi ad/purification snippets.
+
+    Every root *.snippet is a candidate; unlock/VIP, check-in and
+    level/fans-faking items are excluded. Sorted for determinism."""
+    out = []
+    if not zen_dir.is_dir():
+        return out
+    for p in sorted(zen_dir.glob("*.snippet")):
+        if p.stem.lower() in ZENMO_EXCLUDE_STEMS:
+            continue
+        text = p.read_text(encoding="utf-8", errors="replace")
+        head = "\n".join(text.splitlines()[:12])
+        name_m = re.search(r"^#!?\s*(?:name|Name)\s*[=:：]\s*(.+)$",
+                           head, re.M)
+        label = p.stem + " " + (name_m.group(1) if name_m else "")
+        if _ZENMO_UNLOCK_RE.search(label):
+            continue
+        body = "\n".join(
+            ln for ln in text.splitlines()
+            if not ln.lstrip().startswith(("#", "//")))
+        if _ZENMO_FAKE_RE.search(body):
+            continue
+        out.append(p.name)
+    return out
 
 # Platforms, in the order they are emitted.
 PLATFORMS = ["Surge", "QuantumultX", "Loon", "Clash", "Shadowrocket", "AdGuard"]
@@ -1486,7 +1517,7 @@ def build_rewrite(root: Path, upstream_dir: Path,
                         encoding="utf-8", errors="replace")
     zen = upstream_dir / "zenmo"
     if zen.is_dir():
-        for name in ZENMO_SNIPPETS:
+        for name in zenmo_snippets(zen):
             p = zen / name
             if p.is_file():
                 all_texts[f"zenmo/{name}"] = p.read_text(
@@ -1589,7 +1620,7 @@ def build_rewrite(root: Path, upstream_dir: Path,
         text_out = _ensure_mitm_section(text_out, hosts)
         _write_if_changed(rw_dir / fname, text_out)
         stats["ddgksf2013_files"] += 1
-    # -- ZenmoFeiShi per-app snippets (ad/purification allowlist) --
+    # -- ZenmoFeiShi per-app snippets (auto-discovered) --
     for key, text in sorted(all_texts.items()):
         if not key.startswith("zenmo/"):
             continue
@@ -1627,6 +1658,7 @@ def build_rewrite(root: Path, upstream_dir: Path,
         for h in sorted(all_mitm):
             lines.append(h)
         _write_if_changed(rw_dir / "mitm.list", "\n".join(lines) + "\n")
+    update_freshness(root)
     print(f"rewrite: {stats['fmz200_apps']} fmz200 apps, "
           f"{stats['ddgksf2013_files']} ddgksf2013 files, "
           f"{stats['urls_rewritten']} script URLs rewritten, "
@@ -1679,6 +1711,56 @@ def _ensure_mitm_section(text: str, hosts: set) -> str:
             chunk = merged[i:i + 8]
             out.append("hostname = " + ", ".join(chunk))
     return "\n".join(out) + "\n"
+
+
+def parse_update_date(text: str) -> str:
+    """#!update / #!date stamp from a snippet header, ISO date or ''."""
+    m = re.search(r"^#!?(?:update|date)\s*[=:]\s*(\d{4})[-.](\d{1,2})"
+                  r"[-.](\d{1,2})", text[:2000], re.M | re.I)
+    if not m:
+        return ""
+    y, mo, d = (int(x) for x in m.groups())
+    try:
+        return datetime.date(y, mo, d).isoformat()
+    except ValueError:
+        return ""
+
+
+def update_freshness(root: Path) -> dict:
+    """Maintain tools/freshness.json: rewrite file -> last-changed
+    date. A file whose content hash changed since the last run is
+    stamped today; unchanged files keep their date; new files use
+    their #!update stamp when present, else today. The site uses
+    these dates to show only the newest same-app variant across
+    upstreams (an upstream that updates faster wins the card)."""
+    path = root / "tools" / "freshness.json"
+    try:
+        old = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        old = {}
+    today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+    out = {}
+    rw = root / "rewrite"
+    if rw.is_dir():
+        for f in sorted(rw.iterdir()):
+            if not f.is_file() or f.suffix not in (".snippet", ".conf"):
+                continue
+            data = f.read_bytes()
+            digest = hashlib.sha256(data).hexdigest()
+            rel = f.relative_to(root).as_posix()
+            prev = old.get(rel) or {}
+            if prev.get("sha256") == digest and prev.get("date"):
+                date = prev["date"]
+            elif prev:
+                date = today
+            else:
+                date = parse_update_date(
+                    data.decode("utf-8", errors="replace")) or today
+            out[rel] = {"sha256": digest, "date": date}
+    text = json.dumps(out, ensure_ascii=False, indent=1,
+                      sort_keys=True) + "\n"
+    _write_if_changed(path, text)
+    return out
 
 
 def _write_if_changed(dest: Path, text: str) -> bool:
@@ -1746,11 +1828,11 @@ def build_scripts(root: Path, upstream_dir: Path,
     ddg = upstream_dir / "ddgksf2013-Scripts"
     if ddg.is_dir():
         collect_tree(ddg, "ddgksf2013/Scripts", "ddgksf2013")
-    # ZenmoFeiShi scripts referenced by the allowlisted snippets:
+    # ZenmoFeiShi scripts referenced by the discovered snippets:
     # mirror from the local clone (no per-file fetch).
     zen = upstream_dir / "zenmo"
     if zen.is_dir():
-        for name in ZENMO_SNIPPETS:
+        for name in zenmo_snippets(zen):
             p = zen / name
             if not p.is_file():
                 continue

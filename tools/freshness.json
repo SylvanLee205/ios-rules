@@ -1,0 +1,3114 @@
+{
+ "rewrite/12123.snippet": {
+  "date": "2026-12-12",
+  "sha256": "cb1459e2a0fa83cb4172f0c111836ee8d8f16593d3cf1a0e6df97b550e159237"
+ },
+ "rewrite/12306.snippet": {
+  "date": "2026-12-12",
+  "sha256": "fcc2efd7d81d44bd957b7b7bcd687ed13262f315e04399cb667b697002334415"
+ },
+ "rewrite/17173（网络游戏门户网站）.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ada974647bce25fb5b5d7e2614a3fef32f54be81cadfc51aca9d463ed39194e0"
+ },
+ "rewrite/178游戏网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1a6f09f55d2f5f578d8dae9fc3deb52c144143a8d904e29493d49e11793d7edf"
+ },
+ "rewrite/18183游戏网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d86b724648e56ebc71f5e98717020ba09111efab2979d25d25b2d3783bd2bd69"
+ },
+ "rewrite/1905电影网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9e6e8dc5f6bd7320b1d74f724759e8473add3fcada44537381a20976b44f4372"
+ },
+ "rewrite/21经济网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f2585bbebacf14e7c97f319c6fd66b42c4063d8a2b84ed7b9b9daeab9e29c2d8"
+ },
+ "rewrite/2345天气王.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b092ba3a644fdca4e0efbfd720aa88dca7b98860bc08dea3a7e785ccdcb2a48e"
+ },
+ "rewrite/2345网址导航.snippet": {
+  "date": "2026-12-12",
+  "sha256": "88a814f29a38eb94536b72ae4a0c22fa6162941d71f8f62bc11759777a4e4a98"
+ },
+ "rewrite/360.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1ba4367950146cf5b29d0c429694204def3987ecef39c367fe46dec20ec4dc0d"
+ },
+ "rewrite/360儿童卫士.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e10c1cd9c83ac37b4d52bc2465cb64a4c767d5adbe9828a53ccd1d220595c1c7"
+ },
+ "rewrite/365日历.snippet": {
+  "date": "2026-12-12",
+  "sha256": "42d6aa3d9dc7dae0279a8e8bd85e51750e18fe1d13875d587cbb56f695c8e3d9"
+ },
+ "rewrite/39健康网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a669ede7345796efa3af8194e016dd87a059a4b6bda37da56e2f2e514db59782"
+ },
+ "rewrite/500.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f7e13c52699d94cb5915ace6ad920b221aaafacbbe23b1bbb6dd92b0ec6ba013"
+ },
+ "rewrite/51CTO学堂.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ed9d8f2379ba0e1d214d4847d19bff5582c5383c76404a6d284f068c271e8a82"
+ },
+ "rewrite/51信用卡管家.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a77400f3f16a762146fab67d75b88dc68402f4734b59c1cef5f05c0c277f068b"
+ },
+ "rewrite/555影视.snippet": {
+  "date": "2026-12-12",
+  "sha256": "05daab07490fc26c2a89147d92e38a4f4c6540f88a0b96c31c6be4f31d79e886"
+ },
+ "rewrite/58同城.snippet": {
+  "date": "2026-12-12",
+  "sha256": "07d7b39d41cad66796d31793c035a5cf2d0ef63c8956f2258e9213a1dee3e9c6"
+ },
+ "rewrite/58汽车.snippet": {
+  "date": "2026-12-12",
+  "sha256": "4937b583fb84507bde00d3e44e942aaf030ce9138776202177203401cbce1631"
+ },
+ "rewrite/9to5Mac.snippet": {
+  "date": "2026-12-12",
+  "sha256": "92187780cd091f34d69e750e33ae178307e5edfd99e03c633c888168aeaca038"
+ },
+ "rewrite/AOL（美国在线）.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d958725ddc9a63f9156222709137d927e5cf254462017ee4d1aad116d1a36ff8"
+ },
+ "rewrite/AcFun.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ececf91cf3439e31ab3625c7243a735f0052574e0062195efeb9748050ca07ba"
+ },
+ "rewrite/Adobe.snippet": {
+  "date": "2026-12-12",
+  "sha256": "062d6c471297911bb8637b80760d1080e466fb67de105c1afb9f8391e04b19d3"
+ },
+ "rewrite/Adobe_Flash_China_Special_Edition.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f69c599cf6d4ff0fb9dace5b8b2d641f6f0e9dddd82ee19d5ad4d4d11119b067"
+ },
+ "rewrite/Akamai.snippet": {
+  "date": "2026-12-12",
+  "sha256": "4071831bb0061c33ce4c1e82cc410fba7ccb64c1388c17053810e328bc719953"
+ },
+ "rewrite/AmapAds.conf": {
+  "date": "2026-06-15",
+  "sha256": "e9bb3d8b2e83eb4be169a5816c4feec7e2ea86b3d93df2dfba1b611ac877e6f4"
+ },
+ "rewrite/Amazon.snippet": {
+  "date": "2026-12-12",
+  "sha256": "4b0bb27cf65bb9cb79aa850281ee3d2fbb5eecd39706885ef98ff65c6db5936d"
+ },
+ "rewrite/AppSo.snippet": {
+  "date": "2026-12-12",
+  "sha256": "58de13a9a99392f03dd9fa3ffbea91e54e58b667ea4797d19ab9013fd8f68403"
+ },
+ "rewrite/Apple.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a374071dc1372682383fe6feb63721e0afb366e82d30cffec7cb14832457ac2f"
+ },
+ "rewrite/Applet.conf": {
+  "date": "2026-06-15",
+  "sha256": "0799d6c5bb1336e64ea374490a0f20a2c92a874a7e82c3211508643448dff1bb"
+ },
+ "rewrite/BBC.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2d0d70ceb375f38ed6d50cbaebe768273035cb4805a0c13e3d803c796c56ff64"
+ },
+ "rewrite/BiliBiliComicsAds.conf": {
+  "date": "2026-06-15",
+  "sha256": "44fba17d03eccd32ee27c8300b5ced62a2018dfc347d938c23e182243c348633"
+ },
+ "rewrite/Bilibili_CC.conf": {
+  "date": "2026-06-15",
+  "sha256": "985a4f283df8a0e02a6d94269787eb1d275da749ed2ea17b4edaae5b5f84fa8b"
+ },
+ "rewrite/Bing.snippet": {
+  "date": "2026-12-12",
+  "sha256": "fe07230df5a72c31d40b5bd10d68c692d19e388e1072210ebdff93fd85c50a8f"
+ },
+ "rewrite/BingSimplify.conf": {
+  "date": "2026-06-15",
+  "sha256": "aa4850e27b2353aa3986c976f9e3d680cbf123eaad27c59d8566db089dd5b200"
+ },
+ "rewrite/Blued.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a930d219b311925357ec1079b81a3d3d28a4a33d8509e58145c0e5d62a2099fa"
+ },
+ "rewrite/Braze.snippet": {
+  "date": "2026-12-12",
+  "sha256": "0153b4801f36ee89a884b2a2cc319f73edcd9c6019820778a312e91ba108e43d"
+ },
+ "rewrite/C&J_Marketing.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f75e5d61e46262c8059bc00a5d5f961095edebd1ee98e66fa3eec7c3355acb18"
+ },
+ "rewrite/CNN.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a75f64b831ac01818d2b0473fdeb477c336fd65a82c166e293627dffc7143a87"
+ },
+ "rewrite/CSDN.snippet": {
+  "date": "2026-12-12",
+  "sha256": "718476ec53fcac21b14312e326c36bb4ee1382f1f671c2f9cfef0955175555a6"
+ },
+ "rewrite/CaiYunAds.conf": {
+  "date": "2026-06-15",
+  "sha256": "80ae47b85747649e2f6eecc5825d198690cab487dd13be2ef1dcbb3893d416ae"
+ },
+ "rewrite/CainiaoAds.conf": {
+  "date": "2026-06-15",
+  "sha256": "b99d5c1dababc7b3cb77cd5a9237a3cee5df4c2e86e88c41e8cd709ba6db6a9c"
+ },
+ "rewrite/Camera360.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1aff338f354df7169f477d6459627345225423997cff636a0a11994d7ac5bf23"
+ },
+ "rewrite/CheLaiLeAds.conf": {
+  "date": "2026-06-15",
+  "sha256": "0074a7eb7173a7d4e5beb6a6c2101a66c35eb86b0f434c34d60371430fe3930a"
+ },
+ "rewrite/ChinaUnicomAds.conf": {
+  "date": "2026-06-15",
+  "sha256": "6a249de857d586a6aaf3f57bd6b323aa3de789244a6de58c5a1f5a98faee7c7b"
+ },
+ "rewrite/Clubmed.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e0eae860cdf4acbcf2ca5873b402781eeb5276da5f7beaad932b0f8f974ac205"
+ },
+ "rewrite/DLabel云标签.snippet": {
+  "date": "2026-12-12",
+  "sha256": "4008a26a61a5a86d93a918af2db8edfe56e69c68114cae8e4e52b59e6358f1bf"
+ },
+ "rewrite/Didichuxing-ZenmoFeiShi.snippet": {
+  "date": "2026-06-13",
+  "sha256": "5b5803af9e50039967c640e80fcafaee937cff9b1acd41868764bbe5c41fbdd6"
+ },
+ "rewrite/Douban.conf": {
+  "date": "2026-06-15",
+  "sha256": "07740820db597c236b17554f1260f5eb6680932bd959498786fde1b217bd843e"
+ },
+ "rewrite/Dr.Peng.snippet": {
+  "date": "2026-12-12",
+  "sha256": "87ecf376de4d9491563bc22d91a62ec8868360d625fd296204d0f2133ad51289"
+ },
+ "rewrite/EMS微信小程序.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9c7330a12ce09c3fc2c9d09289219aa6fca4605a9d46bcc5ed3672b2567dd955"
+ },
+ "rewrite/EmbyPlugin.conf": {
+  "date": "2026-06-15",
+  "sha256": "dacea0c686c74a9baf3e22c103fb5ac1c40818981fbde64acd158a5bf3f0718c"
+ },
+ "rewrite/EndlessGoogle.conf": {
+  "date": "2026-06-15",
+  "sha256": "d8f2be28823b446b319bd0d0a78bb20ab35d61464f85143d0159d61b77098da4"
+ },
+ "rewrite/Facebook.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d0c1403d0e2612ad59e8fa55bebca520ae68c249b1806ff1d3236bed1c9dd8a8"
+ },
+ "rewrite/FakeiOSAds.conf": {
+  "date": "2026-06-15",
+  "sha256": "5b99ddd49e4c1c077289e5c7c9ac51a512c6588a6a3652391ede6d9b9a0c57d8"
+ },
+ "rewrite/ForceInstallTF.conf": {
+  "date": "2026-06-15",
+  "sha256": "919d745f80d675e7131ffbf99d10bee801701a43f09b6a13c9a75bc484314ec8"
+ },
+ "rewrite/General.conf": {
+  "date": "2026-06-15",
+  "sha256": "1673d563059229396e0e910631223f82d4db87162c22625bd52d71cad4ff3afd"
+ },
+ "rewrite/Go.com.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b6ab0abdae715c4ab58745a15b516a30d9fd93c8fadbd33838da58986a581b8f"
+ },
+ "rewrite/GoofishAds.conf": {
+  "date": "2026-06-15",
+  "sha256": "1b7d6e52e15938b827f397697cb26ceb856151b09d5167b56ecfaa1afc0d99af"
+ },
+ "rewrite/Google.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c1ce35064057e8577ebafe8a4b0e90b6fa398844a79de2e94bdc3578259c2887"
+ },
+ "rewrite/HP-ZenmoFeiShi.snippet": {
+  "date": "2026-04-14",
+  "sha256": "b104329103d7ba670c680c4acedb27c589bea9d58f3d27cc7dcce5dd37a53066"
+ },
+ "rewrite/Hao123.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8c320f8dca0438162f3453e6c5143dd7b1d317b312636df5f06e96fabc3c7015"
+ },
+ "rewrite/Huawei_AspiegelBot.snippet": {
+  "date": "2026-12-12",
+  "sha256": "197a90eea1697960118f1f8f337b086053854789f040d9d77f038ba8ad784800"
+ },
+ "rewrite/IT之家.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7872fbf105cc82aa5089ac242b4bf5ec9093c50b971da042d97b9aa639a05a7a"
+ },
+ "rewrite/Keep-ZenmoFeiShi.snippet": {
+  "date": "2026-04-14",
+  "sha256": "e038ba11f4529bf93a397fc04fbc3545650dfff17f7c371a3062eacbe602243e"
+ },
+ "rewrite/Keep.snippet": {
+  "date": "2026-12-12",
+  "sha256": "834759ac4bdf975ba2767b0d745c213c771e790a71cc221bfc37362ecf74919b"
+ },
+ "rewrite/KeepAds.conf": {
+  "date": "2026-06-15",
+  "sha256": "b9ace3df02d4301f0dc207c3c3ec71c24babeda4d0f6bc344f954084fa138292"
+ },
+ "rewrite/LING_Club-原菱菱邦.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d8a8fc4a8512792cd61fa9f6f302c0e5e907467c97e0c80b885fab4b13eb42b5"
+ },
+ "rewrite/Line.snippet": {
+  "date": "2026-12-12",
+  "sha256": "0a89f34ccb5c422e7feba2fa140943b679e8913d8978d3aab8169dce0f797475"
+ },
+ "rewrite/LinkWiFi.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e045e2094c932691286b5a3ea9d8bb25510a70e521b13e547bf2fb100a7cfe8c"
+ },
+ "rewrite/LinkedIn.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9993ce91f14c664b20bf4d49e30cf2036e0c4d2793c7029c233e8565faf8cbc4"
+ },
+ "rewrite/LocSim.snippet": {
+  "date": "2026-12-12",
+  "sha256": "aace89f47a44068020256f692ceb7d56dd1a672542e2e1018755275a3c9e834f"
+ },
+ "rewrite/Lycos.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e8d3e6c1557731a16f1fd3a2f8ab7ecd32b374d3b92c3758151f90125934a53c"
+ },
+ "rewrite/MIX.snippet": {
+  "date": "2026-12-12",
+  "sha256": "3ad8eec4ccf8d660b74d8b5e51e267e9d129ea7698cc2ce9e67e922c5af3aa09"
+ },
+ "rewrite/MT-ZenmoFeiShi.snippet": {
+  "date": "2026-10-25",
+  "sha256": "f0ecd2f6bc7c466484d8911dbcf8da51c36bbf1ad7da102b6d58b62d4a760e4a"
+ },
+ "rewrite/MacKeeper.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d78d900b319043305a73c4c168f1faf6a19f89bb06de4c9057dc9beda08ec500"
+ },
+ "rewrite/Makeding_(苏州思杰马克丁).snippet": {
+  "date": "2026-12-12",
+  "sha256": "a3c0cb1d28cf8f582a48a3370c2c14d47f42ef5c3b2ca17731d7824f3438e2aa"
+ },
+ "rewrite/Microsoft.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2e7f1665866d68a48de4d58729ac3a0fca7a0fedaa5ccc9f2e71beb39269169c"
+ },
+ "rewrite/MoJiWeatherAds.conf": {
+  "date": "2026-06-15",
+  "sha256": "894478e7d99712a6bdf4f99d86a353567cc3a0242e6d50e06a21f5c07ba02dd1"
+ },
+ "rewrite/NTPlay.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e76280a3687f98a2deb300be6627fd8857aa7086e4e74cd13bf74b009d80d821"
+ },
+ "rewrite/Naver.snippet": {
+  "date": "2026-12-12",
+  "sha256": "4441605c6c8d6fd85c6096089aa4878440b48e6792703d369cd999ea3f2cd535"
+ },
+ "rewrite/NeteaseAds.conf": {
+  "date": "2026-06-15",
+  "sha256": "69d16734150b39c5456ac9537c1b9a09a471d84d722b3ece0883863bc1d39038"
+ },
+ "rewrite/NeteaseMailAds.conf": {
+  "date": "2026-06-15",
+  "sha256": "79db32d5181f24e60894dd3f26bc2719a895ff7e4465c9287d14fb110d7fd86f"
+ },
+ "rewrite/New_Relic.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f10bbd031e6ea481cac248427ef8c110d558a3c536df67155cec76fc8baec3df"
+ },
+ "rewrite/ONE.snippet": {
+  "date": "2026-12-12",
+  "sha256": "4ba1afa28390e29371f9f8f8822152160bee3ced10c373f8f506a6f4b43851c6"
+ },
+ "rewrite/OPPO.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f6569efec0987eb274d648d3820ad31b481158551a2b4117c2cb7afe71656fb4"
+ },
+ "rewrite/Openmultimedia.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8da4efb9273700804a52c046abd09478ecf055629451d6c5dd27bdccb100de7d"
+ },
+ "rewrite/Optimix（奥迪美）.snippet": {
+  "date": "2026-12-12",
+  "sha256": "3d143f8580794063668921868d84cbb97902d165e6faec8bbd5a6c1c645099db"
+ },
+ "rewrite/Oray.snippet": {
+  "date": "2026-12-12",
+  "sha256": "5c82b0653807790cf53da193501e8d64ed30a4b439272d14b7b0f38f01aba466"
+ },
+ "rewrite/Oupeng_(欧朋).snippet": {
+  "date": "2026-12-12",
+  "sha256": "24736352993521c9f3a336ca077e46e756ef2386ef831ae43b72b8f97cd223da"
+ },
+ "rewrite/Outfit7（会说话的汤姆猫）.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7db9e5fd1564bf94111ba09b306da66261725d30ca8e30c5f166aef886f765c9"
+ },
+ "rewrite/Outlook.snippet": {
+  "date": "2026-12-12",
+  "sha256": "064784fb7f01ba684451a70accdfe65b3c5bf2cc5ac5a5d101dfee162136fd66"
+ },
+ "rewrite/PPTV.snippet": {
+  "date": "2026-12-12",
+  "sha256": "cbbf8144f952c155eea14ec8974eb014962564397c91350e453bfa0d69992f72"
+ },
+ "rewrite/PeanutWiFi.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e0cfdb5c0f4329c979672a2739df5979f086356a1a02935d24985aa278cde9e4"
+ },
+ "rewrite/Photoable.snippet": {
+  "date": "2026-12-12",
+  "sha256": "78e9bd98ebc7143d4f6f0a055f9ea7c94b2355537cc1675924f22f868c0dd257"
+ },
+ "rewrite/Pinduoduo-ZenmoFeiShi.snippet": {
+  "date": "2026-11-04",
+  "sha256": "67d9e0f079af47e21b299487182dc1df0457de0d3fe60579f0a0c9beb7d4165a"
+ },
+ "rewrite/PushPlus微信推送广告.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b50731bc0b3497b9999e11b5c6523ea7c96455a63685dc92476863b660bd4826"
+ },
+ "rewrite/Q-Search.conf": {
+  "date": "2026-06-15",
+  "sha256": "19b01a84be81cdbefab319678a0a484944a98288c04546f99ce31c5dcdcdb3d7"
+ },
+ "rewrite/QQ浏览器.snippet": {
+  "date": "2026-12-12",
+  "sha256": "95fd13c44b01eccf1d927af8940f1ac44ac5c0c0ea1741ca82ed57325d90c800"
+ },
+ "rewrite/QQ钱包.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b23906a8e3c9c36344f3da17d6eef0b4269eb9948895209797f3bab4ff5829aa"
+ },
+ "rewrite/QQ音乐.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e7f829ce326678ab7e75759c9980802ac1d3f510eda8dd671332afa1f82dca8d"
+ },
+ "rewrite/QiShuiMusicAds.conf": {
+  "date": "2026-06-15",
+  "sha256": "ea8e3d2c29c84d469f60ee8f8a795242d31a9b78f6e7911d3f3af6dca5f1dcc2"
+ },
+ "rewrite/RARBG.snippet": {
+  "date": "2026-12-12",
+  "sha256": "55c8bafd146c81e074ee969c544903b3c1b8d5ec3b5b0d273e1f2256f13b341d"
+ },
+ "rewrite/Reddit.snippet": {
+  "date": "2026-12-12",
+  "sha256": "554864de420b248e7832882c9f796c5d901a17646e7489e45397048d51127d30"
+ },
+ "rewrite/RedditAds.conf": {
+  "date": "2026-06-15",
+  "sha256": "f59c52f055195b26a323847bd6c64e691ee660190df664647d25502fe9824c05"
+ },
+ "rewrite/SF-ZenmoFeiShi.snippet": {
+  "date": "2024-02-01",
+  "sha256": "c3c86effc321540848533078a90522fcfbec8fec72745392fd84fc0cddf14c9e"
+ },
+ "rewrite/Sape.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b6618600b11e0ef5bbd87743386cfb6a872bc0f879fff70c2d350c133bc40cdf"
+ },
+ "rewrite/Smzdm-ZenmoFeiShi.snippet": {
+  "date": "2026-04-14",
+  "sha256": "22f742b3ec9dd09d7f3e5d851a8470d3321642d4438f84c0b097e68c84ae8a2a"
+ },
+ "rewrite/SmzdmAds.conf": {
+  "date": "2026-06-15",
+  "sha256": "9e613ecaa00b8df5fd1113ff3061d61a80509475d9c4380f4babef996bb7a073"
+ },
+ "rewrite/Snapchat.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2e6544ca00fbf26aab818ffe1c457eba19fee4407f6702e2a064b1be625b5f44"
+ },
+ "rewrite/Soul-ZenmoFeiShi.snippet": {
+  "date": "2026-04-14",
+  "sha256": "519ba91999e9696b5ff96ef92ccbf26036425f39328da5483c4d1155eb5a567a"
+ },
+ "rewrite/Soul.snippet": {
+  "date": "2026-12-12",
+  "sha256": "83ac841f816c1db63691d58389d9a684d52001dc8da12ed3d805c606a4e0c3ad"
+ },
+ "rewrite/Spotify.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c8ac4d50d1b43dcdf18b6aa33c18fb0aba7067e59e2563e4bc5d2faff44945b9"
+ },
+ "rewrite/T3-ZenmoFeiShi.snippet": {
+  "date": "2026-04-14",
+  "sha256": "d177aca014e7bce000b2f37b0c0db4dea3d9d3d8a4d6fe939809d37f3d0c34d8"
+ },
+ "rewrite/TB-ZenmoFeiShi.snippet": {
+  "date": "2026-04-14",
+  "sha256": "1f056c079fddb9f68ae8c2d9ddf7060ed98153128bcad7888881152c5836dcc6"
+ },
+ "rewrite/TFDownload.conf": {
+  "date": "2026-06-15",
+  "sha256": "5a030e76522da6a0c7372f1773d0d6dab5af17c1907b6954305f393ed9b74800"
+ },
+ "rewrite/TH-ZenmoFeiShi.snippet": {
+  "date": "2026-04-14",
+  "sha256": "430b9ee034f8a12e1c980c66c9379205c8aa8d9d883f1a132119ff26e8157768"
+ },
+ "rewrite/TT语音.snippet": {
+  "date": "2026-12-12",
+  "sha256": "edf3329d6bab9fe5b08fb600fe1b87ddd98504c25eadc068a28c933e30ca8906"
+ },
+ "rewrite/Talkatone.snippet": {
+  "date": "2026-12-12",
+  "sha256": "edd7428091e8b780b3ed496729f0a99201626722250674e6db27baf7df6b6287"
+ },
+ "rewrite/Tanwan_(贪玩).snippet": {
+  "date": "2026-12-12",
+  "sha256": "bec71033c226c3d093b4dc34a7a5effdaef8e077d20aa8fd3a18b0ed4afcd8ef"
+ },
+ "rewrite/TaoPiaoPiaoAds.conf": {
+  "date": "2026-06-15",
+  "sha256": "963fab0a834f42f49ea8270fab0bdc9a576d40106007754ac35f63adaf2e16ad"
+ },
+ "rewrite/TapTap.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e57c11b356fcf8c029d336c97de756b6479ee53a854009217ad103cc588ec9ca"
+ },
+ "rewrite/TieBaAds.conf": {
+  "date": "2026-06-15",
+  "sha256": "c36a2cee5532a4cf29183dbb0c34af30590e3e91ca198a3ac4ce0d30aa5d4f7e"
+ },
+ "rewrite/TilingSales_ad_remove-ZenmoFeiShi.snippet": {
+  "date": "2026-08-11",
+  "sha256": "3cb88276b2ebf964955f00b4369c634c71784213165db4df5c0cf7dfab75d3b7"
+ },
+ "rewrite/Top_Widgets.snippet": {
+  "date": "2026-12-12",
+  "sha256": "30603f5d09103e59d34e5f1a106ec790ef48ccd786bd568fe92fbed704359c06"
+ },
+ "rewrite/TruthSocial.snippet": {
+  "date": "2026-12-12",
+  "sha256": "50a85ef1c8ee00bd9924e33b539b5a058bffb95a19d3330317ddf05b2f514324"
+ },
+ "rewrite/TubeMax.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ae192e5a8c1d325cad29ff90d3ee66a84cff1686bf1405f65342632074e36211"
+ },
+ "rewrite/Tumblr.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8b3e8a618a11404b43a859adc94c5c70f263cae11882d9df1c89ddb1325094cf"
+ },
+ "rewrite/Turn.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8c5813672ea6f53a5adf9bbe3b9bf609256a6f88a265a2716daa3878dc73a237"
+ },
+ "rewrite/Twitch.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9a1210a301ca0217fef18f809a60cff12b46d11e00a5cbafafcddac66e045a55"
+ },
+ "rewrite/Twitter.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9a7dab3783f90438caef28264a6dd0bc77a25ecfb0aac50da3f5284a6e047212"
+ },
+ "rewrite/TxvideoAD-ZenmoFeiShi.snippet": {
+  "date": "2026-11-03",
+  "sha256": "fc156f1bc0fee77a5e93a783791bc840191f9d6478e013b787fcd576a6f9795b"
+ },
+ "rewrite/UC浏览器.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d4054b15240fe9533498c3ac920d46262c168f3f7066ffd8e1f98814772d1b93"
+ },
+ "rewrite/UnblockURLinWeChat.conf": {
+  "date": "2026-06-15",
+  "sha256": "31ae9aacee17cbb48332f095aae5d069bff0211c5ef5fa5e644bcfc2bcea72db"
+ },
+ "rewrite/Unity_Ads.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a0e036876d330dabf20b9b996536503d97121e346a77a53f9cc03bcf69ba0e1e"
+ },
+ "rewrite/UposRedirect.conf": {
+  "date": "2026-06-15",
+  "sha256": "f69ee565f2fd1c16096e9ef83cdebfa388720ee3e66e1b915e7cb7679e4149d4"
+ },
+ "rewrite/Urban_Airship.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c16799462aa202df86885c9ca2f0d8a2e295e3aa844fefa6a0302d6490e87666"
+ },
+ "rewrite/U净.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e5209e20493513b220153db40f74c863880aeeda969f86c8173c5573ffa2c0e5"
+ },
+ "rewrite/VIVO商城.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ed36613a1aa56f6d5144d7ed2e0b664e03651226424851174f653cbdf13f5d41"
+ },
+ "rewrite/Vista看天下.snippet": {
+  "date": "2026-12-12",
+  "sha256": "85ef65b9435891449665c0b4b0757f8a95490b32d4459a13fd1ee9e138829752"
+ },
+ "rewrite/Vivo.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a753b226177bffe957674797725cc74c5bb0901cc2ccee84bba1932e95079234"
+ },
+ "rewrite/WB-ZenmoFeiShi.snippet": {
+  "date": "2026-01-22",
+  "sha256": "6b1635531543dddbea886887e484872d0fe131369360235c31f30766292ef551"
+ },
+ "rewrite/WPS.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c3e43508548eb3db0058773ae93fa5abd1cb4b205af0b0585a1b1718719b4703"
+ },
+ "rewrite/Waps（无线广告交易中心）.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7f6fb6c35f0c4b84f8d35c5f97727dc0c1e669aedfe90898b2574a668ec3e4af"
+ },
+ "rewrite/WeChat.conf": {
+  "date": "2026-06-15",
+  "sha256": "90edc56a90570d5d7af1050fe4aa32c3710979795da79ef4131226dcc05350fb"
+ },
+ "rewrite/WeiboAds.conf": {
+  "date": "2026-06-15",
+  "sha256": "0fc849911a5fcda9562507d8d466a52337c6c96649fa9791158490387b1ade4f"
+ },
+ "rewrite/Weico(微博客户端).snippet": {
+  "date": "2026-12-12",
+  "sha256": "0eddd48d18cff03c6afa8cef9c3a0eae477c7c757b0d5fb0e841996175db4670"
+ },
+ "rewrite/Whale_Cloud_(鲸云).snippet": {
+  "date": "2026-12-12",
+  "sha256": "1d38d40c4eef7f28aa263c438010d9d0f976cbff585e3ca188c715c2db9c07c7"
+ },
+ "rewrite/WiFi万能钥匙.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f93da82318d13a0b515b2a76cd6993249ff579568b06c720672ac3e5bb9ff673"
+ },
+ "rewrite/Wostore_(联通沃商店).snippet": {
+  "date": "2026-12-12",
+  "sha256": "e3b70b106df6a7a01d94e2c0d3815da3530666e3ac54dfa116060b70015cb538"
+ },
+ "rewrite/WxPureDominion-ZenmoFeiShi.snippet": {
+  "date": "2026-12-16",
+  "sha256": "7c50cd8cf94ea5d518edae92b593bf73a81147c089a6068de428159a3df663ca"
+ },
+ "rewrite/X(Twitter)网页版去广告.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e263f508c866d346880d3cf092e2102d15aa1b04551cb370e24e1b11113778c8"
+ },
+ "rewrite/XWebAds.snippet": {
+  "date": "2026-12-12",
+  "sha256": "14a37c191b14a0e2b94172adc1548c963eccc2503f43d162ab1bed5f4c30ec76"
+ },
+ "rewrite/XiaoYuZhouAds.conf": {
+  "date": "2026-06-15",
+  "sha256": "502f7d9c052bc2de8d8105762ca990ad460ea03e470b48806d31dbbfb2875ce4"
+ },
+ "rewrite/Ximalaya.conf": {
+  "date": "2026-06-15",
+  "sha256": "f584385ea5c0f791e2a005f9f6d8796fa9d14621589cd8429b74ae5269eaf785"
+ },
+ "rewrite/YY直播平台.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2e89151306ea3850909cc10daaeede836f084612b5d35535a46b1218b9e7b2b4"
+ },
+ "rewrite/Yahoo.snippet": {
+  "date": "2026-12-12",
+  "sha256": "6946db9e94dc03af34cbeb3adb8589e7a3751397fb622efe2f994c6b33a1942f"
+ },
+ "rewrite/YouTube.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b82adb8d9d4a0c1c6e1b8f1910e32ae8eaabbef8eeb9f2216f1abfa2f817242e"
+ },
+ "rewrite/Youtube-ZenmoFeiShi.snippet": {
+  "date": "2026-12-16",
+  "sha256": "9cf2eb0e377121430099e1b3ce5e4e69baa11d2ca4cd12527cc97eb84a372c9c"
+ },
+ "rewrite/YoutubeAds.conf": {
+  "date": "2026-06-15",
+  "sha256": "184e00fe4e17bc8ac250bb430f9bd9ebb8594e55603dba5442f72c0e0dabf371"
+ },
+ "rewrite/ZAKER新闻.snippet": {
+  "date": "2026-12-12",
+  "sha256": "6392daafe80f4433e8b0cc0bb568f80018c8f31ad20de450a01cf8222b1b3497"
+ },
+ "rewrite/bili_view_ad_rewrite-ZenmoFeiShi.snippet": {
+  "date": "2026-05-14",
+  "sha256": "838a05eb396b6f906368ac049bdad72ac2c699589f99e880e2da70439c603210"
+ },
+ "rewrite/bshare.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f1ad8d3c799bd3d0141ca82e561cfee6136115ff75657bcb62188a377d0a793f"
+ },
+ "rewrite/cleanup.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f21d8dd699a978091c27a198250c3d35c5a2b8478ccbd83d6e0d8dfa694cfebb"
+ },
+ "rewrite/clicli.snippet": {
+  "date": "2026-12-12",
+  "sha256": "224737d6152d8751c7fabd40fa4a45dc7a8b062ed686b8b6fa2eda700ca35efb"
+ },
+ "rewrite/cookies.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7424fe8976721573747407aed7fb3c9bc160defa66496aa07e082fd7a2e9cbe3"
+ },
+ "rewrite/crunchyroll.snippet": {
+  "date": "2026-12-12",
+  "sha256": "0136200903ca42db848ba3267395635cf26ce6cea6d27be4453e6edacc91c584"
+ },
+ "rewrite/e代驾.snippet": {
+  "date": "2026-12-12",
+  "sha256": "0688f0bc02443cf34bfec15da1c4253b303bbeca993c86670cc6394cc0f8ce8f"
+ },
+ "rewrite/e充电.snippet": {
+  "date": "2026-12-12",
+  "sha256": "3fa2f35c07795d8404a9302061cbcdeabb5520c570bb07e14cefe3b85b9612d5"
+ },
+ "rewrite/helloobike-ZenmoFeiShi.snippet": {
+  "date": "2026-11-06",
+  "sha256": "a34e5ff64b31dfa27d013c637e832c6d5b0a8f32885c33261249efcaa6194e65"
+ },
+ "rewrite/hlwxx_remove_ads-ZenmoFeiShi.snippet": {
+  "date": "2026-10-02",
+  "sha256": "a302738eac673dbd636c07485962f02346932383f48ea72c94e5e0632f19c005"
+ },
+ "rewrite/i3.snippet": {
+  "date": "2026-12-12",
+  "sha256": "12ff60b4e53c155cdcac230c5d7a522f14bf9dd2962c9ab5135370ee9a2f6f7f"
+ },
+ "rewrite/linxi.snippet": {
+  "date": "2026-12-12",
+  "sha256": "eae2973a5d031bd7bf27111b1231d3d5ece8074b3f340e71d26a51ebe61079fc"
+ },
+ "rewrite/lofter.snippet": {
+  "date": "2026-12-12",
+  "sha256": "23694c0dc0b0a4424af46b4db9c5607e7356ff7c40a75406bae0dfd8c7ee733c"
+ },
+ "rewrite/ofo共享单车.snippet": {
+  "date": "2026-12-12",
+  "sha256": "30f0ee7de1efdafec0522c0c4df4b64fcee5b8ee85296dd934962e72309cca30"
+ },
+ "rewrite/omofun.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e9573b3d4dbac91890d268472e2f389cc3e34db33a4d44b5fc20fbe3c2982184"
+ },
+ "rewrite/pikpak.snippet": {
+  "date": "2026-12-12",
+  "sha256": "004ce3aeeca91f76bc072bb3356d20b7cd74aa7be5e560fefdaeef9548a50f1f"
+ },
+ "rewrite/txsports-ad-clean-ZenmoFeiShi.snippet": {
+  "date": "2026-11-01",
+  "sha256": "d684630305f8760effbaf3c105f784b3d595dd76a3c5a5e8c43286401a4ede71"
+ },
+ "rewrite/udn_news.snippet": {
+  "date": "2026-12-12",
+  "sha256": "428ba113fc8e52b9ac01788d6996d0b93b449608b7767d083d6e0aeafa7fd643"
+ },
+ "rewrite/vgTime.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ddfa6f31cbad0b6394bf06a115baa96f1aa7f174a766a1122a50e37843f3fc14"
+ },
+ "rewrite/weibo.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b1cd6c6af6f554b006ec65a3918df0ab42fd701a726048db78f7d5fbf09c21d0"
+ },
+ "rewrite/xhey-ad-clean-ZenmoFeiShi.snippet": {
+  "date": "2026-12-16",
+  "sha256": "59a799b9ba5a5f90203583f1c1a90503db23f7b4963ac640efbadae0ad102dda"
+ },
+ "rewrite/一刻相册.snippet": {
+  "date": "2026-12-12",
+  "sha256": "38ffd51d09a1153194ad49e32df7efbae83d6469682221915a353e541a37ba55"
+ },
+ "rewrite/一号店.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f04af01a0749cdff60db41bf3c6afa0dcf7512627194ec8bc764c8892f49595b"
+ },
+ "rewrite/一汽大众.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8a324f58f0930432b219eaa48c25d049309d202f4959f133568022223d6e0969"
+ },
+ "rewrite/一淘.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c90d846709ebd02f76c9c284e2a96b9efa9fef48bf5f7c1b1a7778a642dfce17"
+ },
+ "rewrite/一点资讯.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e3da1a4b5ef6915d6af813ea437218272325c6700966b12532de414899cb093d"
+ },
+ "rewrite/一起考教师.snippet": {
+  "date": "2026-12-12",
+  "sha256": "dc7778a9aa5546ae8adf6085033903bb45b1b120cb4f3f3160e16255b125bd87"
+ },
+ "rewrite/丁香医生.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7a4271cce75f91e11d838bd93c2ffbada58482d3b89734f434d59b10798c1f74"
+ },
+ "rewrite/丁香园.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9a89886dc2c28b6000d7c80f6cab1910aa79d4704779c2f6bc539de45b156b6f"
+ },
+ "rewrite/七猫小说.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e6c9d1b638c5300db7d368124faee4f3f3818ffeade7ed414409f4a67b37fdcb"
+ },
+ "rewrite/万词王.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ab103cd1ca542f3d0cd9717a8174c1dd6d76e28f97f39e81dfe2dfb57911f284"
+ },
+ "rewrite/万达电影.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b106f0af090532c88ba51ca416c9cb56e89c92d3986281218c32269bf2bdf677"
+ },
+ "rewrite/三联中读.snippet": {
+  "date": "2026-12-12",
+  "sha256": "85f10d66b819b90ae581a7b9c86512b89b4753f3d2b62327b071e46be37c9f65"
+ },
+ "rewrite/下厨房.snippet": {
+  "date": "2026-12-12",
+  "sha256": "525185c16cba1c0b98e7e9622332f40186fd47b9812fbee4dc35a120149f0bd9"
+ },
+ "rewrite/世纪佳缘.snippet": {
+  "date": "2026-12-12",
+  "sha256": "bf8e6faf5c43128892f6405a17a72097d26c15124693e871813d8f0d4fe0db44"
+ },
+ "rewrite/东方网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2f6bedc8a63aad5267cc07460a698ca7b31a992bc3a8da8b4b63bf5e1cda12e6"
+ },
+ "rewrite/东方航空.snippet": {
+  "date": "2026-12-12",
+  "sha256": "5e928e8c4e664413cde6b9b3d65b43faaf87f342d80ee110a9130a5ad1907af9"
+ },
+ "rewrite/东方财富.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c11c471b970ea8937a9bd34f99322fc8b374f222ddd59022313f087b9c8443d7"
+ },
+ "rewrite/两步路.snippet": {
+  "date": "2026-12-12",
+  "sha256": "4ae3bf5613cce93bc0ba421989fbef20de91ca85eca608eb0698ed545c61148a"
+ },
+ "rewrite/中信银行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "6d44fd9b439fe976d81f53181c95aa79015c7c70957a5fd209fb18d1bc1387a3"
+ },
+ "rewrite/中关村.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8dabe165484bcc4de145a781fc85ca62ff7ca0adc25caa1703fab6b92860bf2a"
+ },
+ "rewrite/中关村在线.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8fa2aa792495147fdcb70a683bb9bc382b07b9adc0dec3e0b07b8ed8c80f27d9"
+ },
+ "rewrite/中华万年历.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b5d1ff79edbf10e72334d6bf32286b5ab1542d0bf8c7f2c2031c2da70f131eec"
+ },
+ "rewrite/中华网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a0902f037db14a0561c2acce4c68f247e00d12638ea9147d2a9a79da9603220e"
+ },
+ "rewrite/中国人保.snippet": {
+  "date": "2026-12-12",
+  "sha256": "56149ca91212c9de59e11b6ada267118fbb6ef65a3b1c1144813fb9898cf0695"
+ },
+ "rewrite/中国人寿.snippet": {
+  "date": "2026-12-12",
+  "sha256": "68f13114dbe5652d8af02231fdd08f3e918a7dc760b4d889a0ff26dcbcc45d48"
+ },
+ "rewrite/中国国际航空.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9b7760c64b8d3134af16dd39ba3fc6ef8857436bc1b3307bd7b6b54ef3b25206"
+ },
+ "rewrite/中国天气网小程序.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8a8a9083836d4d3032da6a33e19564f96ce6f79999050baed457299ff156ceaf"
+ },
+ "rewrite/中国平安.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d08e001c9e9c05928961ece629d1310b98b1d8bcc1d6a13a4a38b1407db4ba69"
+ },
+ "rewrite/中国广电.snippet": {
+  "date": "2026-12-12",
+  "sha256": "33933ff355798a9899f2053e4b3fc98eb5de2fafb0335048e4764a2a0bae7a88"
+ },
+ "rewrite/中国日报.snippet": {
+  "date": "2026-12-12",
+  "sha256": "5b56c423274be0a1a5a87d1d3a0ebf4829f8f24c119aefd78f37d33ec227012c"
+ },
+ "rewrite/中国电信.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d9f8b6e9e967a9bcb64ae3f53835c842dfc1f41fecc4c5348e699bc8e69d48a3"
+ },
+ "rewrite/中国知网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c4358eee9ecd20743ce87bd13559f04229692949a02ea17d03bad26bb8834b27"
+ },
+ "rewrite/中国移动.snippet": {
+  "date": "2026-12-12",
+  "sha256": "6d0d33683b586d40c05e1833dee6367b3c581dd85d9a813b1a9e1ee18bb63ce2"
+ },
+ "rewrite/中国移动云盘.snippet": {
+  "date": "2026-12-12",
+  "sha256": "484e6b3d39833b2f9844e3c209b699cd11e1843f3ddbb3bef0c6a851c99acef0"
+ },
+ "rewrite/中国联通.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2368c07ea687b499c135406e4ade54c06409a248c3483528fa562fa3c70a6636"
+ },
+ "rewrite/中国银行_缤纷生活.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1aa0abe314faae2d6c0f3b0742e78f96536028d7812e2000f3d8cdf497aee2b5"
+ },
+ "rewrite/中油优途.snippet": {
+  "date": "2026-12-12",
+  "sha256": "44b465ab1571f8b696b93e2fe59e79f751270bee899fff80e9000868ee0b7353"
+ },
+ "rewrite/中油好客e站小程序.snippet": {
+  "date": "2026-12-12",
+  "sha256": "5b3d100780fc1b6f8953f835053bbb955b4818659ea434b4de86a0ec41dcfcc2"
+ },
+ "rewrite/中羽在线.snippet": {
+  "date": "2026-12-12",
+  "sha256": "01c52450731c4ed4e298fd8b4c6d529ee1337c3f879074f62ab80cf6095c068e"
+ },
+ "rewrite/中通快递.snippet": {
+  "date": "2026-12-12",
+  "sha256": "abc293bfe7ebee7699e824413e581c084c9bb663e66c53e7d22050c75cda7370"
+ },
+ "rewrite/中银跨境GO.snippet": {
+  "date": "2026-12-12",
+  "sha256": "219f667e819a220dc619e60879299d6bff25faac585c8c991b758c46ce9f64a8"
+ },
+ "rewrite/丰巢.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c000a1987e59477f8fee573107ca046eb843abc013b153f17b8a00344a9bb1d0"
+ },
+ "rewrite/乐刻.snippet": {
+  "date": "2026-12-12",
+  "sha256": "4735be7c255c57c2a665aef19f4c3151886a17a18ba4e831b204d9a78dbec0ed"
+ },
+ "rewrite/乐堡潮玩馆小程序.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9ce7e95e50557944a7acf48048356b566ac18756bac0d0e60f8ae357151f05a8"
+ },
+ "rewrite/乐居.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9357f3555e04809aacf9482aa1bb4bb4882325d42c47bf101b421d0e6d9b7221"
+ },
+ "rewrite/乐播投屏.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e126869a0f86d653920a4b59fa1dd804d2b6522055b634425e13a9e2af8e325a"
+ },
+ "rewrite/乐橙.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f2207b88194e59b21739302241ca5f499703694be862d956556ec28f66bf3f04"
+ },
+ "rewrite/乐视.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c59e7ae340f87bb41b61fe61a3d6ffca8380765798807037673615b8b9923437"
+ },
+ "rewrite/九游.snippet": {
+  "date": "2026-12-12",
+  "sha256": "be6d122cd727e69e81a70b7c21c29c7f4c9ec1f6c6969ebd537766bb33ca664f"
+ },
+ "rewrite/书旗小说.snippet": {
+  "date": "2026-12-12",
+  "sha256": "adc1ebb7ef245f42c480b540c6f04e20eb1449722ddc3b8e8d5201b313538236"
+ },
+ "rewrite/买单吧.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c3b7859599711826deb073c9f89e8699ed3e6894da7b9618a7db5141620767f8"
+ },
+ "rewrite/云之家.snippet": {
+  "date": "2026-12-12",
+  "sha256": "afa71220b91482132ce83bbf2f324b7746431a90eb7c6b3c54b67168eb74f767"
+ },
+ "rewrite/云宝宝大数据.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2117080a3f1f0c898dc723a3d6ae757784521038e122f2558417ed21541de5d3"
+ },
+ "rewrite/云快充.snippet": {
+  "date": "2026-12-12",
+  "sha256": "36eadea9b51ce250da0ab482854e8d0a1b218234122d98bfed4db6ffe41ed1d8"
+ },
+ "rewrite/云闪付.snippet": {
+  "date": "2026-12-12",
+  "sha256": "cb04007ba183caebf0fab22e9b4bc424528517c193156df19e77a46cf5c312f9"
+ },
+ "rewrite/云麦.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c3f33764e84c300a82569f2173c2891dbff62a95dad766a71f8ba2812788aadc"
+ },
+ "rewrite/互传.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c028795a3a1bec7773a685e47e0c9e46bff1401b175f7e0e54479d6417f7c152"
+ },
+ "rewrite/亚信科技.snippet": {
+  "date": "2026-12-12",
+  "sha256": "01c93fe38d8cbf0379b76cbf9cefb6b96955c414928ef4a4f8733a723bf1cfdf"
+ },
+ "rewrite/亚朵开屏.snippet": {
+  "date": "2026-12-12",
+  "sha256": "cc1a691b969b44a6f5ecabb7563ad45ef041378cba98e20c8e432f7be79897b9"
+ },
+ "rewrite/京东.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e6d0cf9d5d001dd4ca8d2167db7564bcd726fc74d8ba72de53c6e2a6e7e17a4b"
+ },
+ "rewrite/京东云无线宝.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f49cde631488de91a729abcbacfee9e9700500f55191dbca9a4d6402423f32f7"
+ },
+ "rewrite/京东健康.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1cec3d394b976e7619c4876442078ebe5acc898bc6e2a046e434c28f19169313"
+ },
+ "rewrite/京东读书.snippet": {
+  "date": "2026-12-12",
+  "sha256": "cdf2c5b11e4213f4895eeed41cbca7826d3343285e19c0ccf5f1c3e20434b675"
+ },
+ "rewrite/京东金融.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b4efdec1f37dd4d19689b8715c0d4f47af35cab5499f6423226e9d7a4ccb4266"
+ },
+ "rewrite/京喜.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c641b528fc12bae1bc2baa9e988d256f4f8874064d75a59b3aac4d510e8569a3"
+ },
+ "rewrite/亲宝宝.snippet": {
+  "date": "2026-12-12",
+  "sha256": "32681d9d48d5c4da59ffcdc2481b942bbcfd424f0ec4ee8334e397d751433df7"
+ },
+ "rewrite/人人视频.snippet": {
+  "date": "2026-12-12",
+  "sha256": "aa6cf464332a9e9db3028f7fa81748665ca794c6aa8b8185a4998c5617f38686"
+ },
+ "rewrite/人民日报.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c5630cd6e4c99be25a90bc4333b35fa91724e0cff628df2b6d58dddca748e284"
+ },
+ "rewrite/人民网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "60383de8b7b691ba517e134ecb19fe36547f0e11ff2fe14bf22dc7157de86409"
+ },
+ "rewrite/什么值得买.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b644137be4392ac666bc5026a86faf69ec396002cacf0d48aadc9da0de261457"
+ },
+ "rewrite/今日头条.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b6cd3b65d12e85bd41dc3862572ebf3d2414219d173dc579e91eeba71a21b7a5"
+ },
+ "rewrite/今日水印相机.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c9d73b0d106dda4d345a59c2d0273b9f24caefe898e3bafacc96555508ca673b"
+ },
+ "rewrite/企迈_-_QMAI(包含_挪瓦咖啡、林里柠檬茶、霸王茶姬、陈香贵).snippet": {
+  "date": "2026-12-12",
+  "sha256": "25c21b1006ea54fa27f660d7d8081a383a73b1e8bf58d37cdd85170137417a70"
+ },
+ "rewrite/众邦银行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "dd236cc9a20b4d5201d94bf5fd3a59f5d1cd4c3555f23a7359188c28551440f6"
+ },
+ "rewrite/优书.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f0290e814aa474e5a96a95c4580c0c598e990451153f07485e02a29cab45dd76"
+ },
+ "rewrite/优酷.snippet": {
+  "date": "2026-12-12",
+  "sha256": "6cb6ba8b3c17760812c70ab910e893d194404748d8c359a43684c0af4bc8e405"
+ },
+ "rewrite/会声会影.snippet": {
+  "date": "2026-12-12",
+  "sha256": "05ca90df040c6db8797c5c6eaf639144bebd369a6e8054a42bed561ff4ac72fb"
+ },
+ "rewrite/低端影视.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7168be9591d77fc435bc6ef8daa989b06db7d020b538d775c3ba53f1040bf449"
+ },
+ "rewrite/住这儿.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f7a1edc87f96c2b04cea6494dd3b32363c427adc6a4ab0a9bd05dbb68bd810c4"
+ },
+ "rewrite/作业帮.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a5e348df9968b37603f9c8e124198ae136be4ee51b31284a3b26fe331d4ebbda"
+ },
+ "rewrite/元聚网络（漫画岛，追书神器，甜瓜小说）.snippet": {
+  "date": "2026-12-12",
+  "sha256": "cc5bca310655cfd2825b92c7cfce8027a60b1b9d1c2b9182208d0eb6145e0691"
+ },
+ "rewrite/光大银行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7cc81e97ba1fcf10a3f69d555926bb211b115ce974e12789ab1dacad4e6c60c8"
+ },
+ "rewrite/光大银行_阳光惠生活.snippet": {
+  "date": "2026-12-12",
+  "sha256": "bd00d7e0fce8ec4e727977b0ec249dc14fa0ace5096ec3318010039781c6313d"
+ },
+ "rewrite/全家便利店.snippet": {
+  "date": "2026-12-12",
+  "sha256": "521969463636f26b881af8041e3c645df87fac6ff56fabb569f239013e7a0b6f"
+ },
+ "rewrite/全民K歌.snippet": {
+  "date": "2026-12-12",
+  "sha256": "40e95042cca16c406329df5c4586a2d8c20eb1e80c0b1b492115189de10d8091"
+ },
+ "rewrite/全民生活.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7480845b81f36cdae3020a08c5c8f2ccaf79356cd7dee3aab1d225eb951524c4"
+ },
+ "rewrite/全球购骑士卡.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f9a731a6462c9692cd27f946870d0e58e42def58cc6c41aa6f21550b3057971e"
+ },
+ "rewrite/全能浏览器.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1149596f975b90bbab2688d7895020845846f5b5609823fc0f9fd537e764becf"
+ },
+ "rewrite/公考雷达.snippet": {
+  "date": "2026-12-12",
+  "sha256": "5d76991c79ec67599d09f255e245f597eb74d5fbc5c68268c7e4bad2699f2954"
+ },
+ "rewrite/兴业生活.snippet": {
+  "date": "2026-12-12",
+  "sha256": "209dc20c8f56657dbed8b73adb72e1664775396e3867d6dc25aa2f73e32db996"
+ },
+ "rewrite/兴业证券.snippet": {
+  "date": "2026-12-12",
+  "sha256": "5a2f754675f341afa00a7f493dfb5a8c9fdfd0443becb7ab848dd9dd0b17de4e"
+ },
+ "rewrite/兴业银行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2f93ac1fe26e13d85c4feb21f5e0a65e1fd0742a0643406ab5cb8f449e32bd3c"
+ },
+ "rewrite/农业银行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "279033d93fa968d201549b25052be65a61be66450e240af5eed56b9bd4748f70"
+ },
+ "rewrite/冠寓.snippet": {
+  "date": "2026-12-12",
+  "sha256": "16d93af4e2d046bbce49f48ccea0de5f0b2a26615e0e799c91cc1eed2af9b21c"
+ },
+ "rewrite/凤凰新媒体.snippet": {
+  "date": "2026-12-12",
+  "sha256": "64e342fa6294a072050b8d4d073b49206f705c418ccbad755595e11467ef4330"
+ },
+ "rewrite/凤凰秀.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1252bbaa80755de214cb173a7f9ba0b29dee39faee31eb4a2df74e9090c7a94e"
+ },
+ "rewrite/分期乐.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b1acaa21f6958640bf01ac1923bc1eba4b56a00a91bc961c9a6f0594d6565110"
+ },
+ "rewrite/创客贴设计.snippet": {
+  "date": "2026-12-12",
+  "sha256": "0d72fc82ef9d6ea0a059a240d07c6274f6c16a8102154fb620db2cefd87497ca"
+ },
+ "rewrite/创维.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c64b2d392e6453128bf926cef1a25ac17cd52ad7cfccb440ac1fcb1f749d2b53"
+ },
+ "rewrite/到梦空间.snippet": {
+  "date": "2026-12-12",
+  "sha256": "725e61c4b7fa8ece0f845d4deb2d4693234e7d20d63e444aa30b6167aa5e4c21"
+ },
+ "rewrite/刺猬猫阅读.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7b1afcea2150de2d8bc59b1e9d873b3a7ded3dded53625e5bc4edcd2e6a545a5"
+ },
+ "rewrite/前程无忧_51Job.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ba5aac8aac6995786483b0fb46548d237a2139771b0c1b0555869eac26c54f4b"
+ },
+ "rewrite/加油广东.snippet": {
+  "date": "2026-12-12",
+  "sha256": "75633fd8ad6acdfe6f784c6a01ef9a9f9e60ef5bee8507613b0e71d5f3623703"
+ },
+ "rewrite/动卡空间.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b70f4bcf4dd5df51ed78bea1dfbaab672d9c61ee836b2d4c46a235e1cb61287a"
+ },
+ "rewrite/动画疯.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ead58212fa4d97af920b10aae315fa6575124e5dec011fb82fdf2f2a768ebe40"
+ },
+ "rewrite/勾正数据（GozenData）.snippet": {
+  "date": "2026-12-12",
+  "sha256": "dc9df2ec03dbeb1a10bbe5469852c3dfa7bbc4664ca39b01a07595c215755797"
+ },
+ "rewrite/北京银行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9fc8adffffab4eda38bc23216f09afd6f14bf5dfbc2123b9e66db2ed01086372"
+ },
+ "rewrite/北京首汽.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f6768948efcd6284d57de46defaa8bec4572f0f5a466e9e1fd6604da3d61feec"
+ },
+ "rewrite/医考帮.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b1d658e605611dde05673193202a5969d5c91c4e884e6a9a3190768af2dfa12a"
+ },
+ "rewrite/半月谈.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f46e29c2253e2fbda2bd91c02bfe68946188911475e02b28acaa1c35e572f0f3"
+ },
+ "rewrite/华为商城.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ba2a4ae90eb37383ae2d916f3a1963423ab8a42428db3f9a39562e970dc2104a"
+ },
+ "rewrite/华住会.snippet": {
+  "date": "2026-12-12",
+  "sha256": "80535db3fc06a357484331a5f45ca3b7f5d7fe22cb51d24150b273800bf756b7"
+ },
+ "rewrite/华宝智投.snippet": {
+  "date": "2026-12-12",
+  "sha256": "fd250a945349cb97b45314d6780b9fd0c7dfcad0e7f461ce9f24775b53024d5f"
+ },
+ "rewrite/华尔街见闻.snippet": {
+  "date": "2026-12-12",
+  "sha256": "710a969bed96e41e75a490a3c5258a0c73a84da0aea4a6b203bdafad4caca8c1"
+ },
+ "rewrite/华彩生活.snippet": {
+  "date": "2026-12-12",
+  "sha256": "24eaa597da137cce755be00d48e850115372c10faa1380880443e0ef784d0683"
+ },
+ "rewrite/华数TV.snippet": {
+  "date": "2026-12-12",
+  "sha256": "14845080cf299dbaa8d7f1b874c08ddd43115ba95cbf7489cdfe0682e0cc339a"
+ },
+ "rewrite/华盛通.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8f8821bfaad326fd026d067353feab5fa69fe43ac177894c291e9c9519b966b7"
+ },
+ "rewrite/南方航空.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b116baae2e5921ceb8b675581e094084e8d69bb24e89da8cec0c0f89c209b676"
+ },
+ "rewrite/印象笔记.snippet": {
+  "date": "2026-12-12",
+  "sha256": "460575dc78c853f5b069a6318c5ddab9797aee06b4ead54271594f043897ad40"
+ },
+ "rewrite/厦门航空.snippet": {
+  "date": "2026-12-12",
+  "sha256": "bf67967e7aa972ec70154a67ad1929c71c7c2588f55f376b53a8d7a158b4901f"
+ },
+ "rewrite/去哒.snippet": {
+  "date": "2026-12-12",
+  "sha256": "5d7043e1a8f253fae5277f63bcd795d3f86e94b56ce7767e1f0e6945dee22830"
+ },
+ "rewrite/去哪儿.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7c5944561b3674e3302079e74e05122519cf5eefd99f3a7b06fcc1393ee2be0e"
+ },
+ "rewrite/友邦.snippet": {
+  "date": "2026-12-12",
+  "sha256": "614767cb6dea6cd4e5692471e4a66df259702f501a4dd594446282c215661791"
+ },
+ "rewrite/友邻优课.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9b59da9ca227b3839f3681b844ffbb92a601452f253022681e85469d95b870f7"
+ },
+ "rewrite/发现精彩.snippet": {
+  "date": "2026-12-12",
+  "sha256": "69054831fe35cd93b2f92203ac54d76729bd5c77068dd0cf1503312e5bc3fda7"
+ },
+ "rewrite/口袋校园.snippet": {
+  "date": "2026-12-12",
+  "sha256": "df41939e1b49a80f4071e6ad0cfcb8b0b045a074fbbdc5396844c60e1b499780"
+ },
+ "rewrite/叮咚买菜.snippet": {
+  "date": "2026-12-12",
+  "sha256": "6d697eb5da12dd86135f9e4e824b9e61722c9b8e2408ba33e2b578c4042d644e"
+ },
+ "rewrite/叮嗒出行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8e19c42053e53b633540d6d7383a6af14f66bd341e54e5af4491cfe2ea18b5ca"
+ },
+ "rewrite/台铃智能.snippet": {
+  "date": "2026-12-12",
+  "sha256": "57c2952fbf33f9f910f91fa4c281f9f79ab4bf430d8b143505c9b00d50ac23e6"
+ },
+ "rewrite/合利宝展业通.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2fb19fcc0f80ee268e8948b3a5841cd15bca21f8366e61552d59d4d17dfaf0fa"
+ },
+ "rewrite/吉林银行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "89f9ecb25790667211273815ceb9d7212103595b7393e97ee3098895d48f7ac7"
+ },
+ "rewrite/同盾.snippet": {
+  "date": "2026-12-12",
+  "sha256": "39caf9c8f4bb0e2cd0650611a987e142830e4b62584f28f4897b11682d6ac398"
+ },
+ "rewrite/同程旅行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "291451c8dacdda85c0e7d84f04772f926b66389c60e9a7a57cf4dff7fbc8c953"
+ },
+ "rewrite/同花顺.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9069951dbc4c6c05a967ea73592528e5fc38753a88946dfe7dec1dffbf9d9f80"
+ },
+ "rewrite/向日葵.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ad1e3b2f93c05a2b1a1019cefd51840c30f15ef8dceef2aeb15f495d29d4342a"
+ },
+ "rewrite/和讯网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "37489895cc3c49914e03c3aa2fc39eb30fb0cea1e5ab2a544ca87b24956bc9e5"
+ },
+ "rewrite/和风天气.snippet": {
+  "date": "2026-12-12",
+  "sha256": "130b68b61b1472921287f7bd68b1aa02d987af862a462ec155065899ad74e16e"
+ },
+ "rewrite/咪咕视频.snippet": {
+  "date": "2026-12-12",
+  "sha256": "668595a4ab2ebc400bbe0eb54344beb31d1cc68a4cdde2b21f91fa5189e3f987"
+ },
+ "rewrite/哈富证券.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a8e27aeea0f60602896e520d1d72ff76d1260e17643a6af9f6f9f4ec81a64978"
+ },
+ "rewrite/哔哩哔哩漫画.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ad97f8f8fbb10efca6a83d93c1668e21d01a5be07ea6774c7eb43af1aa802fb2"
+ },
+ "rewrite/唯品会.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ec0de068e8b18871d5a84104cb29d35e69c9afac11f41f3e9743408586a49085"
+ },
+ "rewrite/喜马拉雅.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7b1be0107537f7702c7afc0d3e30a9a4ea54550b6e5036ef22c0abaa1d5f9e2e"
+ },
+ "rewrite/嗨学.snippet": {
+  "date": "2026-12-12",
+  "sha256": "db0adf46ddfc7c48c034403e26b51e09151c4ef87fcd030821a52917a3cf9abc"
+ },
+ "rewrite/嘀嗒出行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e9c2fae98c33cce3a53eccf183621ecfeef87cee75a65465f412df81b3417df6"
+ },
+ "rewrite/四季線上影視.snippet": {
+  "date": "2026-12-12",
+  "sha256": "5e8fa5d5172b10286e16b37d71e49c2c685bd5ef4be287f9ae02da2d04aab37c"
+ },
+ "rewrite/团油.snippet": {
+  "date": "2026-12-12",
+  "sha256": "5193d7b13e294210039dc2c5a8c432e67a5d3c5b77aa241277456f5301790aff"
+ },
+ "rewrite/国双_(Gridsum).snippet": {
+  "date": "2026-12-12",
+  "sha256": "8ad94fbe649a05399ee1a799f65093bb635ab647bc929d05c1e2b703f9feafd6"
+ },
+ "rewrite/国家医保服务平台.snippet": {
+  "date": "2026-12-12",
+  "sha256": "0b0448b72fb0b40a030a0d77c20e715867d6f8522fa65c37a6edd0d198744267"
+ },
+ "rewrite/国泰君安.snippet": {
+  "date": "2026-12-12",
+  "sha256": "4c541696bb04d339db965f1c42dd97fab6561f313406f4fe9e9bb3867faa8261"
+ },
+ "rewrite/国美电器.snippet": {
+  "date": "2026-12-12",
+  "sha256": "051488355d0cefcb1b31e225aec266f75d1cfc2d83fb35a968979c3209a33626"
+ },
+ "rewrite/埋堆堆.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f24a2a893093b64308f9c5c256fc7c3d8a8ae7d1b0e897301215e4363588298f"
+ },
+ "rewrite/墨迹天气.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f3bed6b52b847a589d8d854769ecb63d981c21b70f215b24f47bb8f15808e99f"
+ },
+ "rewrite/复游会微信小程序.snippet": {
+  "date": "2026-12-12",
+  "sha256": "4a75717296c39d292fcab78b7e91ca3b64de0d7e0aa7eae9494c26017b0cffad"
+ },
+ "rewrite/多多视频.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1295b05c1a2058b59673432b2a1bd96611f6f17b28c429fce77f73ca411dd10f"
+ },
+ "rewrite/大众点评.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7131f14ba363552d69317bad0d848d9c3ae5e83948007e06f0069452a56e66ea"
+ },
+ "rewrite/大师兄.snippet": {
+  "date": "2026-12-12",
+  "sha256": "5f5572c61e36afe7da14ce0db2b68ea166374bb6b7d5c2e0f71b1f660b4ebdc7"
+ },
+ "rewrite/大智慧.snippet": {
+  "date": "2026-12-12",
+  "sha256": "769a5e142d57b881b94beccfddd429905fad3a5b5cd5a11b3c9f21de40549b8e"
+ },
+ "rewrite/大疆商城.snippet": {
+  "date": "2026-12-12",
+  "sha256": "0c0bf074468d8b46d5d41c08c8d2bfaf7476683a68a6d864386a5209b50b8b53"
+ },
+ "rewrite/大麦.snippet": {
+  "date": "2026-12-12",
+  "sha256": "0ffbe0c964333648a9f2568a583b7655401fca2e29bca169d2c4a2de7333c315"
+ },
+ "rewrite/天天基金.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c1ad46bc010dd15fc3e9db19dcb3e15fb1b3ef99ddc783dba000ed7395e0e4c7"
+ },
+ "rewrite/天天看看.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ec58099af5180091702c8141f10d812e3b1213c6bb70501e2d1cbedf4497657f"
+ },
+ "rewrite/天山云TV.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e1382264c78c46e1e343c727774b52208f80ff61ebf1bd33a4189ee7c0ec49e9"
+ },
+ "rewrite/天府市民云.snippet": {
+  "date": "2026-12-12",
+  "sha256": "140b486a7c9e3306a12dc96841e464f8d0f107fd4ab1abe51aa3796a654da310"
+ },
+ "rewrite/天府手机银行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ff934ea09ff9cdfc851fe12f2b16631159aafb55143f5f7a25137806ee9218f8"
+ },
+ "rewrite/天府通.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d24b2a7777ade85a474a27cf64af839cf1af20c6efabccf3d5c8c36f9c863fbd"
+ },
+ "rewrite/天府银行小程序.snippet": {
+  "date": "2026-12-12",
+  "sha256": "5c3c8b7f82db36fce41dea37c33ede5bab506909c49cc49fdd5567dce34bd5ea"
+ },
+ "rewrite/天星金融.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d643d80966a2f8420a288b4a78ec59510975f4cec60e90170726d91cd932e400"
+ },
+ "rewrite/天猫养车.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a65ce9545e6f17b2d64c9490e90f3a62a9f0753c25699370eda32d64a769fecd"
+ },
+ "rewrite/天猫精灵.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a85198ff08ab23038903ecbedf32202e5cdffd42185767adb8fde6f28b4d2eaa"
+ },
+ "rewrite/天神.snippet": {
+  "date": "2026-12-12",
+  "sha256": "20b4685fb35ce3dda391b84532b0d150bae3b8ee1b2ec2ffa9ae5b1f6bb9f970"
+ },
+ "rewrite/天翼云盘.snippet": {
+  "date": "2026-12-12",
+  "sha256": "057b0305b026fc4c1bd787735234b0cc3dbbb97a4f4b72d7fb8e30c6fcf2d5cb"
+ },
+ "rewrite/太平洋电脑.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8af15287dc6e9da212eff50fa47725f05f1cc2555b135e9c84ea320774ebee37"
+ },
+ "rewrite/太平洋知科技.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8735bf00786921c6fed9ffac4ce3f228acc04250d3e0709f6731b51c6a6456f4"
+ },
+ "rewrite/央视影音_(CBox).snippet": {
+  "date": "2026-12-12",
+  "sha256": "059b90c772b3e7de79505ef9c5055065f226d944e9ad0a75b71d8b306fdb6027"
+ },
+ "rewrite/央视网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f3f1a3d0d2c5fe2747acdea58da35e0f74c807f283e8ffd4b3c2d6d3bf70e3d8"
+ },
+ "rewrite/央视频.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ed020efe07433288372bc7cd29e79d6491b6d327b582797463e8bd3a5e714eb1"
+ },
+ "rewrite/夸克.snippet": {
+  "date": "2026-12-12",
+  "sha256": "05aaa77b92d1ec9795ca289c0fb48505769c5b4ab31e60104e48a165b111243d"
+ },
+ "rewrite/奇瑞汽车.snippet": {
+  "date": "2026-12-12",
+  "sha256": "dc1b64c16f35453e8a698ee26c5540ecbf29ccca157869919900fa2ddee255b0"
+ },
+ "rewrite/奈菲影视.snippet": {
+  "date": "2026-12-12",
+  "sha256": "419926387f6184485a8e8c1199f9895f268a4f54ad54379fd4010af3c5787cd0"
+ },
+ "rewrite/奔图.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c7fd94c4bac5f6dbb86a3ec8e09487cbfbb573171ad2b9c36f0f3041effa00db"
+ },
+ "rewrite/好型体重秤.snippet": {
+  "date": "2026-12-12",
+  "sha256": "5a5b0e045326766bd0729f2b6b8e6dc8e6232d4b3a1e7dda34d2441015dd6dfa"
+ },
+ "rewrite/好奇心日报.snippet": {
+  "date": "2026-12-12",
+  "sha256": "037b40ecd7d05057e7b2ca6112a33a48308174d69f127a3fa7913cf19e4232c7"
+ },
+ "rewrite/好好住.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c6f5aefa2076ba8944f27e7afa3ee42355722ac1b5c267f6b85188d03811ebbd"
+ },
+ "rewrite/好游快爆.snippet": {
+  "date": "2026-12-12",
+  "sha256": "3c467697182debfa41af55c655e16e52fdc81c4ad499e57d02e695539da45777"
+ },
+ "rewrite/妈妈网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "6b863fa7a2db6a92ab766d263940d498e57bce38f362d56c0e64d7b85efc279d"
+ },
+ "rewrite/妈妈网孕育.snippet": {
+  "date": "2026-12-12",
+  "sha256": "938d23bfb4491f8ea17c152caa2e1f5a17043bd5cd4b9ae557b616cd14076578"
+ },
+ "rewrite/威锋.snippet": {
+  "date": "2026-12-12",
+  "sha256": "44fa24667fcd3ec2bb328020d7bef47a8fd226f0d352ca9288cada7ec1c04934"
+ },
+ "rewrite/字节跳动.snippet": {
+  "date": "2026-12-12",
+  "sha256": "0fddaf6a7d20d0238a315ef466acdaf43144c0626690b8c869ed92e6f29f5c02"
+ },
+ "rewrite/宁聚.snippet": {
+  "date": "2026-12-12",
+  "sha256": "0fd07d4a6d492bb0884cdffb808c0a8ca7c54caaacbad4b17bc7aa50228af01b"
+ },
+ "rewrite/安吉星.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e7c02023857bad0b80d1046753e054f4a9900a1e5a2069b90e73d089e38bed99"
+ },
+ "rewrite/安徽掌上10000.snippet": {
+  "date": "2026-12-12",
+  "sha256": "0696bce99b2296f4e01337d7d3370d0613c7e8c5d132bfc3f41e9ef64f50a5b0"
+ },
+ "rewrite/完美世界电竞.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a467ee61808d3689091cc95db4a377d2c7dda85339f2f0d5439e26a21fbd941d"
+ },
+ "rewrite/宝宝树.snippet": {
+  "date": "2026-12-12",
+  "sha256": "aad44dc4dde1934f603d5518506c265be0dddf0e936cd1ae9dee2b7e11ebc016"
+ },
+ "rewrite/宝宝树孕育.snippet": {
+  "date": "2026-12-12",
+  "sha256": "570b50c4f14efae425bac4a35b610d3b2f3ec9ee30f291f135dbaab639a8cc15"
+ },
+ "rewrite/富途牛牛.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1ca994eab34359406f9fadf88a3d78e13c75ad9f3b14eb58d76ffef1a5e011b4"
+ },
+ "rewrite/寻医问药.snippet": {
+  "date": "2026-12-12",
+  "sha256": "bf32f6528e63d66fdc242419db1e8f41339675301226f3d9f98ade4870585dca"
+ },
+ "rewrite/小Biu智家.snippet": {
+  "date": "2026-12-12",
+  "sha256": "982fe77220a5048d6a53a555760ac5aaa40d8f559c99144f42237f5d6eafff15"
+ },
+ "rewrite/小佩宠物.snippet": {
+  "date": "2026-12-12",
+  "sha256": "610e82a0e11338ccb986997392007074eeae5df4b4f510d387f5e0eaddf8e5fe"
+ },
+ "rewrite/小兔充充.snippet": {
+  "date": "2026-12-12",
+  "sha256": "bb0f20ee6723748d909bab0dba4f6e1004905d4a2e4b307f76b1d48cde945fd7"
+ },
+ "rewrite/小利生活.snippet": {
+  "date": "2026-12-12",
+  "sha256": "aebf2ffb41801bf1d7d1d5ae51594a5a2816ebaa83240369e74ab8dfac3a0706"
+ },
+ "rewrite/小合拓展.snippet": {
+  "date": "2026-12-12",
+  "sha256": "fae5ed703f4186cc54ef7faec4c453d839f85fb4060802e43f9d81f6ce78326d"
+ },
+ "rewrite/小宇宙.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f5d418f5584816be0fb3ded5cd704925f70930882bcfbbcb317c73af66243af8"
+ },
+ "rewrite/小小影视.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2cfb22c548988434837d3c33adaee723333ca2deb1766186cb155c1f77de5601"
+ },
+ "rewrite/小桔科技.snippet": {
+  "date": "2026-12-12",
+  "sha256": "93710c4f2d763fae9f4f81bfc1051d4d35b06cd677ea75d00487d86c9c6a8185"
+ },
+ "rewrite/小熊拦截.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e3bcc6245bf57c27a5c74763853cb3d9da01dbabe4cb3fcc121bf06e0449a5a1"
+ },
+ "rewrite/小熊艺术.snippet": {
+  "date": "2026-12-12",
+  "sha256": "0d1e5e0297edfcc627cd02a60e205be647ca78df0e0a69a49fd99fe504605b36"
+ },
+ "rewrite/小爱音箱.snippet": {
+  "date": "2026-12-12",
+  "sha256": "94a18abe9012f2d1a9f1fb75cda27dae3e4442a4c8e86af4470aa7b820fbdda3"
+ },
+ "rewrite/小牛.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e1702bcb249582c014aef4a6e40b871ddadac409e41efae986acb4e93616a567"
+ },
+ "rewrite/小特_-_首选特斯拉中文社区.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c376f24db188f0783ab85dce23e5ef0ef45fbac4c58c892f4565531df859f118"
+ },
+ "rewrite/小电充电.snippet": {
+  "date": "2026-12-12",
+  "sha256": "eafa21ac16c8928b66b08df088dc52bb8a4a31c8a5856e774fb778e1e24530d5"
+ },
+ "rewrite/小白学习打印机.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1ec2bc932696792f791fe9cc7ed3b83a7f3974eefb67da18b6e6f1f74e43b4c0"
+ },
+ "rewrite/小睡眠.snippet": {
+  "date": "2026-12-12",
+  "sha256": "bd8056b7816cb22c9d96e0ddb027cb9425a3e683ee84f84d125fb29e5d943f2a"
+ },
+ "rewrite/小米.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d89a7ecdc5c4b07e8442d6b3d419cbb84c209c5af6df637fef6db8f3771bb762"
+ },
+ "rewrite/小米商城.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e1e25453a851c6763ada118e7ba519fc42ba7bd8e3404930f3d70a21c2c13eec"
+ },
+ "rewrite/小米打印.snippet": {
+  "date": "2026-12-12",
+  "sha256": "6bea2d4ccfc2056cbcc90f0023c89e74d33c9d55969902b1f7dba11dc351db2a"
+ },
+ "rewrite/小米有品.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8e20f1eb0d6f3b883a504c32ec58853a7f0fa76487cb4aaed849a3d539d539b5"
+ },
+ "rewrite/小米运动.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1c729f2199630222091e63f14592d919ab0c53cf492c4d673b869d0df457f46c"
+ },
+ "rewrite/小米金融.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e2eabbe19825fd7aec3688c04b5f8ef78198ba3d1faaf5ca8c31a37b1ab05087"
+ },
+ "rewrite/小红书.snippet": {
+  "date": "2026-12-12",
+  "sha256": "261a95a1943011986cc6054c0cd93a4389a3ef66c730a0e70badd32c07f354ae"
+ },
+ "rewrite/小艺.snippet": {
+  "date": "2026-12-12",
+  "sha256": "996485e6024a88024198ce58b6934b294bc40ebb0b8bbe085b09a4b6dbceb645"
+ },
+ "rewrite/小芒.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2cb7907363ecb6b980855d0e61d6c7a7d4e49267ea0829e4baf8519d9c5a7542"
+ },
+ "rewrite/小蚕霸王餐.snippet": {
+  "date": "2026-12-12",
+  "sha256": "bf04f733341ca0f049a61aa56240d60a868c6f0748c545f639ab7993cb19a616"
+ },
+ "rewrite/小象超市.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d9e34fabd2de3febb09e03af8e5e0237593cd339e1dfeb1f9d5ddb297bd1de90"
+ },
+ "rewrite/少数派.snippet": {
+  "date": "2026-12-12",
+  "sha256": "0827522a2e216363f894c5e81e5bc3b903f264984a14cae4b376e7893f39a3f4"
+ },
+ "rewrite/山姆会员商店.snippet": {
+  "date": "2026-12-12",
+  "sha256": "be32a79667fa9d09fa9dd1815603632f61b9442b31137d8a2eb0651c9fdf5b7b"
+ },
+ "rewrite/崩坏3.snippet": {
+  "date": "2026-12-12",
+  "sha256": "66141d0209d4d83c9c9f68824c2c2ff7c5cd1c25abeae728c6eec5c59a064507"
+ },
+ "rewrite/工商银行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c469ed75f8cfc538562ccd6608bf8882f6491074cf19195fdc949ca7bdb0cc39"
+ },
+ "rewrite/工时记录.snippet": {
+  "date": "2026-12-12",
+  "sha256": "70b846a47dcdadee86c5895eeee47adcd678f690bb5b218690fe6c6253fb2135"
+ },
+ "rewrite/工银E生活.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9925cfaa4c79548cb6fa9416c8f6cd771dccab1294df14c76933333642321988"
+ },
+ "rewrite/工银e生活小程序.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1e33158b215587aac733e127c5cc07f4bf78082cf09244664746fc21b0d6bcab"
+ },
+ "rewrite/巨潮资讯.snippet": {
+  "date": "2026-12-12",
+  "sha256": "cf5d2ba77ccc4d792b6f4041a61f0e262993cc87665e275d13060f7058cf658f"
+ },
+ "rewrite/币世界.snippet": {
+  "date": "2026-12-12",
+  "sha256": "365b9f968bea5c3115babdf8ef7e4d57eaa3430ee0f2d56741413b3971a9cc75"
+ },
+ "rewrite/币安.snippet": {
+  "date": "2026-12-12",
+  "sha256": "da314f78b2634c9a9c2573836298e15ce3ccf12b3ac574beba7e36c884c304db"
+ },
+ "rewrite/希尔顿.snippet": {
+  "date": "2026-12-12",
+  "sha256": "43bad7c232e182ea1dfab747850b5d6eb1f1a171bbe2de4f76e762e34214c3cb"
+ },
+ "rewrite/希沃白板5.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8ded1e70422d860896c7016c68d65a08f0924c76f67239854a1c696d7fa0503e"
+ },
+ "rewrite/平安口袋银行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "0c8c3dc372e862af17b3e5f4d60ac837f7f2192edd2d31324ffc5ad3443e9d38"
+ },
+ "rewrite/平安壹钱包.snippet": {
+  "date": "2026-12-12",
+  "sha256": "da5d435c4c369d8b1d4b4606bc5a02e0b2344f784a1dd329bf65a66cf702dd28"
+ },
+ "rewrite/平安好车主.snippet": {
+  "date": "2026-12-12",
+  "sha256": "66a5b04fff4997bc5a2eaf62e11a430e62ec8dc294713b646bf55a8689466563"
+ },
+ "rewrite/平安证券.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8889bd540cfc481fab0b75f9653c6576bb12c603ecd38a0fcf9c1d187e24c55f"
+ },
+ "rewrite/广发银行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "50ce1d9d9c51543c2c1280ab9b1df9b51da9682400941773fb1c99853052c7cc"
+ },
+ "rewrite/广告联盟.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b4bc67831d79d1f6e4937d5c9713222f1b0f5f3252053e1237195f08d87f6699"
+ },
+ "rewrite/广州农商银行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "defde1aae16c3e7f1872668661fe9d4172d24c3b6ce98b8dd3f39472a980b491"
+ },
+ "rewrite/广州地铁乘车码.snippet": {
+  "date": "2026-12-12",
+  "sha256": "6395ff59e8605216ebc3bcce265e2ff4841b6a050208dd940494c56ffc98625c"
+ },
+ "rewrite/广汽传祺.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c33fe3238dd081073a2eb90f92fc6e77b67c34d9c59885d84d37e3b6a3cb60be"
+ },
+ "rewrite/建行生活.snippet": {
+  "date": "2026-12-12",
+  "sha256": "3a92c3b0c375a115f7aa2a86083aa5c5803dd3044842c4632c8a212bffa4301a"
+ },
+ "rewrite/开源中国.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e805022edbc1420aede534a4b5145d19d88ede397de4bc37547b19333beac425"
+ },
+ "rewrite/当当网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7ae7a4f109c335f6475698f85cc9c9dc3ecc98dcd970436396ebe023d83b21d5"
+ },
+ "rewrite/当当阅读.snippet": {
+  "date": "2026-12-12",
+  "sha256": "722da7361243e4a83018531f8242f546dde2491786d053506c224d6152fb61a0"
+ },
+ "rewrite/彩云天气.snippet": {
+  "date": "2026-12-12",
+  "sha256": "30f41f21d246ec48d64aa5a7df0349d5017c256c4b49608327345241d91de036"
+ },
+ "rewrite/得物.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c4314b7b13470687c0dd12e8652bbd16f20d8428e2959378bc9d5e8091d0e9f4"
+ },
+ "rewrite/微信公众号.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8f4f546f1e9e20d7649e13e028a0e5e661d094539be0e0ee82f1211d8bb9281f"
+ },
+ "rewrite/微信解除链接限制.snippet": {
+  "date": "2026-12-12",
+  "sha256": "3b66b7661e3e931ff91924517f568d9c146e667d80c73e586fa8cb11b1e073b7"
+ },
+ "rewrite/微博去广告&净化.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b8548659695edd698a8acdaf6681fc4811eb4f8546e678ad61efc6348a031e2f"
+ },
+ "rewrite/微店.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e881496b374ddb38aa9dc2773a812941183cf1ffb887e63674d2143fbf2b8879"
+ },
+ "rewrite/心悦俱乐部.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9cf235de13b842dc7c7c98de07d5e794213bfc7ba00a953845a03ca96a680e37"
+ },
+ "rewrite/必胜客.snippet": {
+  "date": "2026-12-12",
+  "sha256": "89e6ce66051f0b996d13ecefba3f596b84f34a635722424a676abeb8a507f0bf"
+ },
+ "rewrite/快乐广播.snippet": {
+  "date": "2026-12-12",
+  "sha256": "3fe2f15d7879b2755315b0a1157a745126d6ce9aa64a24e3e2421f15cbc93748"
+ },
+ "rewrite/快压zip.snippet": {
+  "date": "2026-12-12",
+  "sha256": "929cc3e71a85d160f640f149e3719d62f426d502e9c3053b4c71fe44027c1f58"
+ },
+ "rewrite/快懂百科.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7862404dd474465657a6d3465b6b7243f1033dcd094acaa91c0b19c65bf44e47"
+ },
+ "rewrite/快手.snippet": {
+  "date": "2026-12-12",
+  "sha256": "227e31af4c79a8d5d9c3831be7c0de9f39a9a1b9fe29b4ed81f48e4c9671ccb4"
+ },
+ "rewrite/快手联盟,优量汇,穿山甲「广告联盟」.snippet": {
+  "date": "2026-12-12",
+  "sha256": "932339d7ccd682c585f71c36e8fd608ce93fcc1065af1a4869464cf2af62a7f5"
+ },
+ "rewrite/快看.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a5bb8a7b70b661f929128b2ae520b581604d417bb43b52e84149233048c7cdc3"
+ },
+ "rewrite/快递100.snippet": {
+  "date": "2026-12-12",
+  "sha256": "80d8b713cff6dc60fb6ee822bd7e5d7cebf215a7f73caee5e8c3ee106c582b0a"
+ },
+ "rewrite/快速问医生.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9a603f5c75ce45a83f0aefdddeda21adb5a510e374a8c30b7931f3ff653fb0b0"
+ },
+ "rewrite/怪兽充电.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e885574d9e0c2c6749cb2d8b22e30308d2993b05af0d988a0e32f69e370d99ef"
+ },
+ "rewrite/悟空遥控器.snippet": {
+  "date": "2026-12-12",
+  "sha256": "45a7965b2c463e4da89c02a3cfb1b9f4271bc9950ae0013e72c32c7c5b0f27f9"
+ },
+ "rewrite/悠易互通.snippet": {
+  "date": "2026-12-12",
+  "sha256": "fa3a3a8ab36f4e35bf7bd5fd9995fda5db418e624bf7302cd49cb258b9282984"
+ },
+ "rewrite/悠洗APP.snippet": {
+  "date": "2026-12-12",
+  "sha256": "64763335ed44eee010283dd013f2039169c12a0e44478254368d4efc1e518e0a"
+ },
+ "rewrite/悠视网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8dfb5111d01ceb65a5e22e4e0bbdc1dd745a34608e579370bf7067b380447e6c"
+ },
+ "rewrite/懂球帝.snippet": {
+  "date": "2026-12-12",
+  "sha256": "59bedc4ddc5b56b8ffc671c8bea1f5765759f8564e3a4edae82c3934f17aa7bd"
+ },
+ "rewrite/懂车帝.snippet": {
+  "date": "2026-12-12",
+  "sha256": "36f036fa293544a2d0cb2bbb2b99ee3ce3b644ae14e39409ba665a5a06b6bef2"
+ },
+ "rewrite/懒人听书.snippet": {
+  "date": "2026-12-12",
+  "sha256": "4071f1298fe4ea239367265e0f1912738ab11edf6af1dbfcc10e14382eb2297b"
+ },
+ "rewrite/懒投资.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a8e5fe6258f9aff2ed91ff235fedc488322dfce664e3d6059f192ad79595597a"
+ },
+ "rewrite/我爱卡社区管家.snippet": {
+  "date": "2026-12-12",
+  "sha256": "97ef86fea6c4f64f1539973d8ec817d9e89cf2fdc3443cac6a20e63fe795583a"
+ },
+ "rewrite/房天下_(Soufun).snippet": {
+  "date": "2026-12-12",
+  "sha256": "e41c205654d5fb0455a45b4c7ec1defded5ad9c0ffcade017a9a10c6c7e55a23"
+ },
+ "rewrite/手机中国.snippet": {
+  "date": "2026-12-12",
+  "sha256": "94a0dced35790774994e5a36cc845a15568ec73ce1333fdedd33f9717fa4fd53"
+ },
+ "rewrite/抖音.snippet": {
+  "date": "2026-12-12",
+  "sha256": "743c815b1989ef8d5a17b2213bb3c23919660a77745656f03f6e04d5c7a75247"
+ },
+ "rewrite/拉卡拉.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b29b2af1a150ff27ba68d40d062f05b40b5a2a8c2ebf7c1df72d32674ecee928"
+ },
+ "rewrite/招商证券.snippet": {
+  "date": "2026-12-12",
+  "sha256": "924512e7d2016e8f2adb2642ccd08bea78bee93b2700963d2ec27a41ac45b7b6"
+ },
+ "rewrite/招商银行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c22eaa7680c98e864aebfb257039d655737d551654cb6cdd2cdeb205533da3c2"
+ },
+ "rewrite/招财猫直聘.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ca5a6f523eef61a095d24d936b4e05da1eb2ee8bd12b210ee8cefaf1a74991be"
+ },
+ "rewrite/拦截100.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a2575150a1dd656693acc6335ad080fa1f334d4df356993f63e07b1b33fd6376"
+ },
+ "rewrite/拼多多.snippet": {
+  "date": "2026-12-12",
+  "sha256": "82cf9b3741c0446eeb98e87570671fae6a39b0a249b06c2d329903d1a9e14723"
+ },
+ "rewrite/挂号网（微医）.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f8894fe18455e1ac55168ae49dd6c006c820c91011f621ec88d185feddf8420e"
+ },
+ "rewrite/指点天下.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7684aafdd229c007711a0f6b84b0e1644794b4c1a447b55ef82ae90b498d4341"
+ },
+ "rewrite/掌上京彩.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1d059c905bde8ea4865eb4634ec3fe7c2ccd456fd7577dae34f8b432842618e6"
+ },
+ "rewrite/掌上公交.snippet": {
+  "date": "2026-12-12",
+  "sha256": "89f8adc8fb55ad78074ca4d7fa0ad789d705f2151e2fe9bd383727b3b48ba5c1"
+ },
+ "rewrite/掌上生活.snippet": {
+  "date": "2026-12-12",
+  "sha256": "3609928c2fc32b2e83d693a77fea67e0f7745e52653509ffdc50f0e7298a2a2a"
+ },
+ "rewrite/掌上英雄联盟.snippet": {
+  "date": "2026-12-12",
+  "sha256": "cdf46b33751ec15e2e477e99a8c3fc7bb3fc012831461f9196a582606f87916c"
+ },
+ "rewrite/掌上道具城.snippet": {
+  "date": "2026-12-12",
+  "sha256": "20193d08d0c26c13d8afffff2506448024628c505e23ad90c076e467eb7d8681"
+ },
+ "rewrite/掌上鹿城.snippet": {
+  "date": "2026-12-12",
+  "sha256": "4e7e17f808cf9087e8d14551579097936eeb69429eca5df035a1abe843543b30"
+ },
+ "rewrite/掌阅.snippet": {
+  "date": "2026-12-12",
+  "sha256": "49b76a908c5f37f5acb8e014c09da95fa9c417d953082ef0bf5f1934c99c06e2"
+ },
+ "rewrite/推栏.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7fd6186c568138dc8d49cd7119ff3622d8f390c5661a6522d8cd95bfb7297a8c"
+ },
+ "rewrite/搜狐.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9e752c9067aa11740db8bb38eb7efe64520b917af09632de25fedada83332adc"
+ },
+ "rewrite/搜狗.snippet": {
+  "date": "2026-12-12",
+  "sha256": "62238a2629d08839f9dda87661bb06258f71613e2731cc61408c5c36039626eb"
+ },
+ "rewrite/搜狗输入法.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1878c7f653ead09caa017f8853e06f7017ebcba8ea45d0d4423100ebd9974285"
+ },
+ "rewrite/搜电充电.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ec6ed1f7b7fad951e8db1aa2ef6d30d9fd104f4cebd2809ec2beec17f6f1e635"
+ },
+ "rewrite/携程.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c042a194179b35e20a59bfd7acbcadfcadd2e685cd0fef9cf2f1b84f3eb83d09"
+ },
+ "rewrite/收钱吧.snippet": {
+  "date": "2026-12-12",
+  "sha256": "35da8dc837a15f5cc56017235f4a409fea55fe4949036ebf157592ebc8c8a245"
+ },
+ "rewrite/故宫博物馆小程序.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8b236a61eb5019f5060f3fe31e3fb95e8ebbc20fc2bc888d8b3e04ffdbe64488"
+ },
+ "rewrite/数盟_(Shuzilm).snippet": {
+  "date": "2026-12-12",
+  "sha256": "7182e514e1186e9d0770319d0349506483344ef71d987db66ad6e5c0db91facc"
+ },
+ "rewrite/斗鱼直播.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1c7d258f6b3ea8b71ba24c4a65b267b24a52c5e32606e31af989c2c5fdf5bea0"
+ },
+ "rewrite/新华网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8a0e70d7a68a6f3178e53b61e58202e39bdc7e3bfa6cbfdc257ca7374c9c5717"
+ },
+ "rewrite/新民网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1172181a9837f456c2913a32acbe1a756bd3126b8e2e72b52a97382d2fde31e5"
+ },
+ "rewrite/新浪.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9091859ffdce82fc209a5a4d51cfb9d4050a5f15a7f4308ee3a86ca8a1323896"
+ },
+ "rewrite/新浪新闻.snippet": {
+  "date": "2026-12-12",
+  "sha256": "48332052df6911db6f2f19cc07a876af11c93295477234a112fe4c88925ffd39"
+ },
+ "rewrite/新片场.snippet": {
+  "date": "2026-12-12",
+  "sha256": "cc53c316ed505a2ac226f1083ddb71ed393d829dd31ea5db66b48e9d2feba0ff"
+ },
+ "rewrite/旅法师营地.snippet": {
+  "date": "2026-12-12",
+  "sha256": "13038e062fc2d767504a313b3eae6e16e66f2653122e7ef62d9584d8ed3d2d60"
+ },
+ "rewrite/旅途随身听.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7f3349e17540a03bb016e7896ad49ef30c03cbdaf277aebfe6c7cffdd7363cd4"
+ },
+ "rewrite/无他相机.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e0fc08099fee3f239afe8f3d32fa870fac3fcc50b4509dcffec2e34e42cdf349"
+ },
+ "rewrite/日产智联.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a78a77753f0b2a03ee3a76a263a346857c151d0ab011a6112c79b885933ca584"
+ },
+ "rewrite/日日煮.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9a5da4ee27e2555af5031695f38f49a063cbc3cddf49f433f291f5c66eea1832"
+ },
+ "rewrite/日淘任意门.snippet": {
+  "date": "2026-12-12",
+  "sha256": "897b7e07d95b9abdd7d7b9e58535e9ec2dda6357c75c6c27963e75306f48fce0"
+ },
+ "rewrite/易捷加油.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2f964a83f35ec5a4a1c215373861719905c58bd18ba41c4b6db16c01fe41f677"
+ },
+ "rewrite/易查.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f981e2873ec168aeb30f22ef6ce48718c9f2c96e4d1bf90227b1efb1fd927e2c"
+ },
+ "rewrite/易校园.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1890b0adf357907fe30cf1181337ebace3b0a6f85d766c179dfdd9ad76d451cd"
+ },
+ "rewrite/易车.snippet": {
+  "date": "2026-12-12",
+  "sha256": "095c10fc8841635da0cffffe5fbd2554c9f0840c5ad7d8bfedb68d2c676a4088"
+ },
+ "rewrite/星火英语.snippet": {
+  "date": "2026-12-12",
+  "sha256": "384b98f5d00c6b7cce074edd3f000b4eece94131b09d8d2d44434632f208cd50"
+ },
+ "rewrite/星财富.snippet": {
+  "date": "2026-12-12",
+  "sha256": "be83805ed32f9d05ca53e7e87d2bb7444b7deab2f28eea97d48af19517383bcb"
+ },
+ "rewrite/星途_starway.snippet": {
+  "date": "2026-12-12",
+  "sha256": "5ec5a34590f6957c21032d181aa536c91ba3205bd30de78c1b1af4e80f9b6b88"
+ },
+ "rewrite/映客直播.snippet": {
+  "date": "2026-12-12",
+  "sha256": "80021d6bf4ec6e9d817f84910bc2781dd6b8fb88bb3058ce26d0c02fa09789ff"
+ },
+ "rewrite/晓晓优选.snippet": {
+  "date": "2026-12-12",
+  "sha256": "fafe784275827b3a7e0a40b9db30c8ebf7d90ff4e870ad6251342c87bcbb9d6c"
+ },
+ "rewrite/智行APP.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d0d648f54b724ce078690dba5ad71e6cecfde359846d23ad24e4ede7380ff048"
+ },
+ "rewrite/暴风影音.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d141ddaed88fbccf16202d663cc6a69be3b245b47c0c795e2ddce344f75f0f27"
+ },
+ "rewrite/曜影医疗.snippet": {
+  "date": "2026-12-12",
+  "sha256": "80afe597f0650186f8b2e397be01cc7b462c427dc2a9df1fabad17b782ca536b"
+ },
+ "rewrite/曹操专车.snippet": {
+  "date": "2026-12-12",
+  "sha256": "6154999f30fd378e9355d0544a219027be26f1b667a92bc682a960a99983b5d8"
+ },
+ "rewrite/最右.snippet": {
+  "date": "2026-12-12",
+  "sha256": "46b1ef60091c6390e415176d851626415e9986556d1ac19e9dd967c05a59738b"
+ },
+ "rewrite/有兔阅读(米兔).snippet": {
+  "date": "2026-12-12",
+  "sha256": "6dada9248ce7d8ed499c82a268810f3c31a5cd0e5e6f618cd3c6686f8c89c402"
+ },
+ "rewrite/有米.snippet": {
+  "date": "2026-12-12",
+  "sha256": "863f80e8b45225b5a2414ac07f21ace85f039c58c4d834d41a3d327f825b244f"
+ },
+ "rewrite/本来生活.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ca02325b753c654aa6c4e871acb9d331398ab0d1f8cc817985f49897de338b24"
+ },
+ "rewrite/朴朴超市.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1662ad6f213fc0fc275e4b8c160799fc0a86eb9849d2790990c855feb3c37511"
+ },
+ "rewrite/朵朵校友圈.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f351564fe2ec0e0cd9ad8390da6940b69b85a400e8e111de154f411434030197"
+ },
+ "rewrite/机核网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c0f95ec2fc02ea994e371ec924fcc6ce00df3b7a872f38817c0762f89b49921f"
+ },
+ "rewrite/来电.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ab4633783e0bd903403b2d75789879be83dd0a071229ac16f594382decd2a25c"
+ },
+ "rewrite/来疯.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8587663ff3c19cb79267bcdaf5a539f1e9cde981aa2649064454eb6adffc9bec"
+ },
+ "rewrite/杭州公交.snippet": {
+  "date": "2026-12-12",
+  "sha256": "fbd9d03964dcac10a54f87627d640e35852067f2ebc22f996674d445fd69ccde"
+ },
+ "rewrite/杭州市民.snippet": {
+  "date": "2026-12-12",
+  "sha256": "cf2f67994302e6ad3489e8aae96749f4c96e0e3565b4d189f2af3f4fa82757c6"
+ },
+ "rewrite/极简汇率.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8833e068ba3dbdd6c7b5e348fe3f735afd697cd33ac8dca1c2d3081519ee043e"
+ },
+ "rewrite/樊登读书.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d15fd28a86bea4af4a08ac60bd2b7f025e1fa6456f9ba046c0c7350abe3247c5"
+ },
+ "rewrite/横店电影小程序.snippet": {
+  "date": "2026-12-12",
+  "sha256": "eb171f584e4fbc89df89d2c63436b429ec1134b22ecce8aaf1164710c58cc1f7"
+ },
+ "rewrite/正气助手.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e91b2ce667ae855edc3b118f764f4f6ad13770da373a6c7ced5b15b95a663b89"
+ },
+ "rewrite/歪麦霸王餐.snippet": {
+  "date": "2026-12-12",
+  "sha256": "3c5a7a598d79693101c639491fcf29cc08de61c151b78e634d49ff890dad25b1"
+ },
+ "rewrite/每日优鲜.snippet": {
+  "date": "2026-12-12",
+  "sha256": "5ed2dc2c89f4dc7b151ff73b7d422bc1b95e6a1e09aa0b5ca7ebae0ce32f8784"
+ },
+ "rewrite/每日精选.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8a63d3b9ff2055bf719bb3b20187dbd703dedf61f5278d0900365f31b21bdec3"
+ },
+ "rewrite/比亚迪王朝.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1b560da22d633961d70f467dad7c79bd2aa544d6d9f10ce5e87ca405def05adc"
+ },
+ "rewrite/比特球云盘.snippet": {
+  "date": "2026-12-12",
+  "sha256": "06f9b77d4e34e042f03735753467f7c82dd078079ddf5b757eba4675ae4116aa"
+ },
+ "rewrite/民生银行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "4fea24e30862ee6584cfc01520675e3821b20e8a708d2ec27af5e6b877e1608f"
+ },
+ "rewrite/永安行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2cd0851a72a5e7e5f21eda13a83622cad921f00e29a4644f60b19952de91f9c5"
+ },
+ "rewrite/永辉.snippet": {
+  "date": "2026-12-12",
+  "sha256": "5cd7433067a963595eebeccce36215cbe40f059efae2ec5016a967b5eb86a391"
+ },
+ "rewrite/汇丰汇选.snippet": {
+  "date": "2026-12-12",
+  "sha256": "26ea647cdc2a391af545eee524ccebbb018e55ddbf4d6dc3d5964ba31765a93f"
+ },
+ "rewrite/汇付天下.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ef6358c3f11bb2debef325deff54caff76ec4bff9fa98876c094ae89a9a1a40a"
+ },
+ "rewrite/江苏银行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b78e5292f07796615d0cca988b6b0cfd01ecb2a2992f5ef5a70d836dd1380ec8"
+ },
+ "rewrite/汽水音乐.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d2aef7edc9422f763c8f4958f1697fc6167e76a1681eda2e919777a8090c0d6d"
+ },
+ "rewrite/汽车之家.snippet": {
+  "date": "2026-12-12",
+  "sha256": "205ce7eab7a3c40a64bd9360dc41fcbb53d5f98412dfe6d9933806b0b106968c"
+ },
+ "rewrite/沪江网校.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a6b4ff4a019c70a3051aec792426589a740960966e769c97a7b336fb1c72f049"
+ },
+ "rewrite/波点音乐.snippet": {
+  "date": "2026-12-12",
+  "sha256": "461dce369aeec931f48c4b8de8b51013d5af5b1c2c1dfcf5ce637ddb6cdfbb2f"
+ },
+ "rewrite/浙里办.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e6a986f3b197b8945da7075c68c7f610efd35fcfe8835ba0210a0b3869fab495"
+ },
+ "rewrite/浦发银行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8d06ef85bb5b7d1e34de24d1c9877c87881e11f1a957f9962842031a823eccef"
+ },
+ "rewrite/浦大喜奔.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ce5aa413d2f77c53d07b18778019476afb99900a0b73c761781d4765921c0f0b"
+ },
+ "rewrite/海尔服务小程序.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ac5c7ebf0354988b70c220c3b3f7b71bb5fce755479612b493875fac6b5eecc8"
+ },
+ "rewrite/海豚优惠.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7a9ea99a2caa03ef448f9a1f7259d7a2b1ac6f552dc6fc3f0d82de329089ca81"
+ },
+ "rewrite/海马爸比.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c111dc40a0e55cf9cd3ea4a4bb34f7c9292a672e986ef2cec6edb0fafc86172f"
+ },
+ "rewrite/涨乐财富通.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ba7ca2eae6dafe4fe741731c7ef3c6dac5e37c64c06cc6e0cb5e78a6cde4ceaa"
+ },
+ "rewrite/淘宝.snippet": {
+  "date": "2026-12-12",
+  "sha256": "902628e755a3d54820da2b547463d610fde12ea1590ee9826bcc53e15179cdfd"
+ },
+ "rewrite/淘淘搜.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2454cecca71b0c61175a4e22eab050bd50fa713af8f9dc0f603f29929bf3ddef"
+ },
+ "rewrite/淘淘阅读.snippet": {
+  "date": "2026-12-12",
+  "sha256": "289a2777227425e7bf8da0f4977a42426ee21f0484b7a100c753af3c229ae9a3"
+ },
+ "rewrite/淘票票.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a0a201acfc1b730145ae534b0eaa4752879555bb881f90b5e252262078e8eb9f"
+ },
+ "rewrite/深圳通.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2ef288d4cb900525dd511ba8af3ef8a9b9bd4cfb167064b097781b345da6aab1"
+ },
+ "rewrite/温尼伯站.snippet": {
+  "date": "2026-12-12",
+  "sha256": "bb8947831b9ced4ed10a499496afb65ae1d9a7c4845a0d0cca21030bb5b59c22"
+ },
+ "rewrite/游久网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "44492f43182999680937179f7cc5a898cc40a899a22b5cde624937f5b55a9a71"
+ },
+ "rewrite/游戏时光.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b5ad7a0398ab77fdeada7704014bbc4fdc4ea5061e7d9c735e94085f6ba62642"
+ },
+ "rewrite/游民星空.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8d9acd6e693f37de18701a73b73746119ccae41d5404d87bb30555029e7ee7a3"
+ },
+ "rewrite/游迅网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "380178f760d0558d1be6af11481c38204965d7b639fe2b08f6a1e1992263bedd"
+ },
+ "rewrite/湖南卫视.snippet": {
+  "date": "2026-12-12",
+  "sha256": "5c996a7c4c0b92a480e0e83a474012e63274142414cb59e0c534fa4a43bb0e71"
+ },
+ "rewrite/滴滴代驾.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1f486b963e73c9e21ac99cc97c51e86d36ef3b2bee55247d13237eba69560246"
+ },
+ "rewrite/滴滴出行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9ff5816db2641c9f95a734b68ad6d0b177171562c6defd30e9f825545f9cf74f"
+ },
+ "rewrite/滴滴青桔.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b0800af918d2345e05d1be7d0b61bc383d67323bc34c3c6b9202032295f6b6e2"
+ },
+ "rewrite/漫画人.snippet": {
+  "date": "2026-12-12",
+  "sha256": "075ec17f6e46ee379d165ef17145b3125b3e663655d1f2e745cd0e79e81446ba"
+ },
+ "rewrite/潮玩宇宙.snippet": {
+  "date": "2026-12-12",
+  "sha256": "40bf89d6bab19b47ee9abebd1da957cb7e5ee036243cc036fe04441605dc560a"
+ },
+ "rewrite/澎湃新闻.snippet": {
+  "date": "2026-12-12",
+  "sha256": "978b7e036f3bd9830c234de46db1f1bb22f59dbc73784df23576ae275c79ca06"
+ },
+ "rewrite/澳觅.snippet": {
+  "date": "2026-12-12",
+  "sha256": "5e2b8edc369fa5831b8a0a13235cc4fbe14b05941aa0df2245b91088b7e87614"
+ },
+ "rewrite/火猫.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ae2e693d8b2a8f889d4ea765b6ccdad5ba11c32133a9ef7455864ecaa7227b07"
+ },
+ "rewrite/熊猫直播.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b0439d51124ea0bb76aa672cdedc13e1ca0a5e9baeccabb0cfe85b79244fc71f"
+ },
+ "rewrite/爆米花.snippet": {
+  "date": "2026-12-12",
+  "sha256": "12e1a96adf7800e80105c0a2005e4ad163a3a9e8b6100372c7a02eb61dcc5e51"
+ },
+ "rewrite/爱企查.snippet": {
+  "date": "2026-12-12",
+  "sha256": "26285c84c6413951143255737c0bc6371dd34b1cae31a7e9b03c364a58d9d266"
+ },
+ "rewrite/爱卡汽车网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "49c26f0a8ff386f58b72ca88a2a9ee8ea8d3c3c8a0d01712a700eec5bfcd3817"
+ },
+ "rewrite/爱回收.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7d8bd86b3f497757528e3382fab8d39fff3a5205ad2e197ea28339018d1ee220"
+ },
+ "rewrite/爱奇艺.snippet": {
+  "date": "2026-12-12",
+  "sha256": "857341a31a9963cb565a0c63dbd2868051a23065c5155380fee274d4dd4234ec"
+ },
+ "rewrite/爱思助手.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ff76b9c8a56b4e9b216151280087fca21dd54621eeac0eafc7da234090130c09"
+ },
+ "rewrite/爱拍.snippet": {
+  "date": "2026-12-12",
+  "sha256": "62f8546a4c59bb19130fddf190dfa0d729a61f44973eb2fb690eed7f2881a096"
+ },
+ "rewrite/爱桐乡.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2eb5996e7b71359f3d597ab9351e36898f7dc859d3b559c305076bb3c2db1a82"
+ },
+ "rewrite/爱牵挂care.snippet": {
+  "date": "2026-12-12",
+  "sha256": "4a4ac70b6e0c5c0524422e598996856a8aea10f0bdcdfdb26c91de33a066bded"
+ },
+ "rewrite/爱美剧.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2cce1853b42b7f601f8cca13ecc384381f81d45da7fab61a8da6fb5b97312e3e"
+ },
+ "rewrite/爱阅书香.snippet": {
+  "date": "2026-12-12",
+  "sha256": "0f0b1b5dc02352d71adea9febe30845c9b511b2a8e301cc5e20ed5e9f9b86a3c"
+ },
+ "rewrite/牛听听.snippet": {
+  "date": "2026-12-12",
+  "sha256": "28e0f3aca337e727d590413ab40be65f306b1757cf2e78a07be3478e07147224"
+ },
+ "rewrite/牛津高阶词典第十版.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ccdf6f22d4ef81cf2516d2c73d9a5ac2ed905fbaf041065f88f949b9e6b3a901"
+ },
+ "rewrite/猎聘.snippet": {
+  "date": "2026-12-12",
+  "sha256": "27be55295730fc5718c8aa7b38a0b0612f30a1edce4cd06c1148af4b840c21ea"
+ },
+ "rewrite/猪八戒.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d8593187e1f7d1affeea6c7edd8cd6b57d203adaa5748222f91a780316eee9a3"
+ },
+ "rewrite/猫扑_(Mop).snippet": {
+  "date": "2026-12-12",
+  "sha256": "5721f78ffeb34d347af3c3cc53997f0c28cc642f286804db9b81baeda46cf39f"
+ },
+ "rewrite/猫眼.snippet": {
+  "date": "2026-12-12",
+  "sha256": "4ea89b343818e06f23dcce9994ba33722ca539aba793b9831cf82f3240e66e3a"
+ },
+ "rewrite/猫耳FM.snippet": {
+  "date": "2026-12-12",
+  "sha256": "616f5717b2531a123c05eb571cbc62e656815eaf0f7148788366ba507229b4be"
+ },
+ "rewrite/猿辅导.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d911d0a4443d5184b63a9b12123cbb17fb7694ca090fe22f54bf3963acdc1698"
+ },
+ "rewrite/环球网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a79d1a975b9fe4b6263becf545868946ccaab5693d3c9deef3299748a0140cfc"
+ },
+ "rewrite/球迷报.snippet": {
+  "date": "2026-12-12",
+  "sha256": "41d2c071f84305a695e250244b6636cf439127eb2af5c6d030fb1005311fe9ee"
+ },
+ "rewrite/瑞幸咖啡.snippet": {
+  "date": "2026-12-12",
+  "sha256": "27017e779ca4b37c17a32436cbd6b3b5866fa9aca5368ff4739f6c4acc197311"
+ },
+ "rewrite/电E宝.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1bce203dcb0f9e34814a6ef3526d7e10d062d2951395ef8524a8152359c1c214"
+ },
+ "rewrite/电影猎手.snippet": {
+  "date": "2026-12-12",
+  "sha256": "522a5f654dee7951ea8448b19929980fa1db4bc7f64059b23b3135002f21edf6"
+ },
+ "rewrite/电脑之家.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a42d3d91893d776d8d3dd79414c740aaa596d205fa1c2981db3c1c505c669813"
+ },
+ "rewrite/电视家.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f76ea69ed20b627b60c1b09ef87509870238c20acc0d95819f51ca7ce25d3dec"
+ },
+ "rewrite/界面新闻.snippet": {
+  "date": "2026-12-12",
+  "sha256": "3880403d6c41dad35e49cac8fd10f53bf24d6b791a982a5d4f2753cb2dc987c2"
+ },
+ "rewrite/番茄小说.snippet": {
+  "date": "2026-12-12",
+  "sha256": "579a84d02ca6c84b10768d4d2c69e93ab1af914aba14192c4108a54b54ea2814"
+ },
+ "rewrite/百信银行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e03338aa977226d524fb04dcd7d6f9c649d0ae7814a5c86d3adb23d369d37950"
+ },
+ "rewrite/百姓网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1b0c0c15065c5a124a82d437dcdf8b623bec95d99a094caaa34985d4a2330026"
+ },
+ "rewrite/百度.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8002413dd929db30db1b86e4e988622e0453e50e4f1aa884c1268e582149bd05"
+ },
+ "rewrite/百度地图.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2daba4f93646a7dea15d290b60e2dc13884d52a74bffe78748fa9a92fe0631af"
+ },
+ "rewrite/百度文库.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f45ed1d8f58496cadb2c508dcece5b8e2149df036bdadededc2caedbc09bba96"
+ },
+ "rewrite/百度网盘.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f0e16b099569e6b7e6638b82b308c24131181a91afbd6e66237059f8d3bec181"
+ },
+ "rewrite/百度翻译.snippet": {
+  "date": "2026-12-12",
+  "sha256": "315a2bca467f09e20cf5e4282e86578bed4181631ee27292e2cce991be764159"
+ },
+ "rewrite/百度贴吧.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b75b30808ca39c797cd386dc17bd217f1a8d1998c666cdc6f6be6392911f967d"
+ },
+ "rewrite/百度输入法.snippet": {
+  "date": "2026-12-12",
+  "sha256": "462e3949f91d7e434d2f98a82e14512f0f136b655d3bc1beab5b4d69c8cc89e0"
+ },
+ "rewrite/百意.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8ab558646fedfdb3a8326279cf59e25c60afb51d1e25093299ed32680d6e3c5c"
+ },
+ "rewrite/百词斩.snippet": {
+  "date": "2026-12-12",
+  "sha256": "6d831dfeae97bb6ea40c27e4451b55fa18f6cffcbee180b9035cbeeebdaec1d7"
+ },
+ "rewrite/皮皮搞笑.snippet": {
+  "date": "2026-12-12",
+  "sha256": "3492b6ca10b88440c0d8f677eb87a461a5e74f787b734e3d6ce6e251f74fff50"
+ },
+ "rewrite/皮皮虾.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7ab42a3d2786254bfc8db7d55dc9e33f86286f26a1831588d6643124103ce353"
+ },
+ "rewrite/盈宝证券.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d52a3c84cd42f399d489766e8e98492b35b5c6aa8eeee097786d951fd4634691"
+ },
+ "rewrite/盈立智投.snippet": {
+  "date": "2026-12-12",
+  "sha256": "4c054e8dbd779be7f682dff72ed9fd6078df8e2c0f26e96021b42fa4b6fd2560"
+ },
+ "rewrite/盒马.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7ce711a152d2763774ee3ed7794c09f7f91df067c2cd682788f90451a9db1e1c"
+ },
+ "rewrite/盖得排行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "862a306aaaf7ab4d5e59220dacffde555cee406094cfad48b0d1dedc13ebac96"
+ },
+ "rewrite/盛趣游戏.snippet": {
+  "date": "2026-12-12",
+  "sha256": "cce62cde215fa126596dbe81a6f7fd93a8b5dc0a81af08ec1e4fc7ad7a0ce44d"
+ },
+ "rewrite/盯盯拍.snippet": {
+  "date": "2026-12-12",
+  "sha256": "aecc2e9f1cf04965336d7894d32a2f4c73d08704959376b6b4e6112073ec373f"
+ },
+ "rewrite/省省回头车.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ca2985ede52c5bd20cad5784d2db77a3693ec6e9e24cafdfe0ddfd268de43e0a"
+ },
+ "rewrite/看东方（百视TV）.snippet": {
+  "date": "2026-12-12",
+  "sha256": "64cc4e10e5023ff6da951d6a01b4ec2f044b5a0dcff9902561cebd1e365f9eea"
+ },
+ "rewrite/看天下.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7c276d52b386bec9d821485612ceead9c4e451c58daf53d29654d3750f7e9da3"
+ },
+ "rewrite/看理想.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2aff0cda6867ca40a99d06f76ccd55f19a15f39fd01246990df9af32b6e97a33"
+ },
+ "rewrite/真不卡.snippet": {
+  "date": "2026-12-12",
+  "sha256": "4ddb4e431970de77a5ed73bec7f36a8976f3ad2c1f6e36de70134094f3095b3e"
+ },
+ "rewrite/知乎.snippet": {
+  "date": "2026-12-12",
+  "sha256": "24db62a560f92b0f299f6ddb7c1d736719c05673f0cd81d110a13438bb56f2e7"
+ },
+ "rewrite/神舟汽车.snippet": {
+  "date": "2026-12-12",
+  "sha256": "5e7f810d38b54106972af5868b14089b317ec5c6a60e0b2122c84f85b0bfbda4"
+ },
+ "rewrite/神马.snippet": {
+  "date": "2026-12-12",
+  "sha256": "39c13d31457f255ca54b49af785598fd1bf8ff6cab1cbf346166c46ad73f9898"
+ },
+ "rewrite/票星球.snippet": {
+  "date": "2026-12-12",
+  "sha256": "27de2cac5a635ec3c8134d20a2f5ed3cf6d44fd3bcafafee4eea6e9a5c0ee8e6"
+ },
+ "rewrite/票根.snippet": {
+  "date": "2026-12-12",
+  "sha256": "555054cb52cb4b9e0241c456042ac663ca0fab6e3dd2ac50ed80f012c031eb2e"
+ },
+ "rewrite/福享太平.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a63505bfc32581d634fc01bca3ab1d10a8121110819d5fe0df1db62f90fa1499"
+ },
+ "rewrite/秒拍.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1cec42a11b4678fec07eebc4e7a507667fee9ea3224dfc358db78efccb632985"
+ },
+ "rewrite/稀饭动漫.snippet": {
+  "date": "2026-12-12",
+  "sha256": "26d8f49faf48e626689d9ed242f987e9390ae2daf673a20353a09552f6f39bab"
+ },
+ "rewrite/稿定设计.snippet": {
+  "date": "2026-12-12",
+  "sha256": "42c72996cec6fc506612457635b4759c748a20390b8130f181bc30833bf4b592"
+ },
+ "rewrite/穷游.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b3118772090e8776acfde5c50d36fdca056977ca5aa12cf4a6d9c73746b9abe8"
+ },
+ "rewrite/笑容加.snippet": {
+  "date": "2026-12-12",
+  "sha256": "4fb1c4bb896d90a9d0eb9c265246545f138e334a70620d1f41fa08d205f88046"
+ },
+ "rewrite/笔趣阁.snippet": {
+  "date": "2026-12-12",
+  "sha256": "411e22c6d5e0928b1f07b94c23c0aa57b62672deec8d9b2b4dd084374d5095ad"
+ },
+ "rewrite/简讯.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9524570b3d91f9391558fc667e9683835aa6df444e673f089fb7e8ea70405bf3"
+ },
+ "rewrite/米家.snippet": {
+  "date": "2026-12-12",
+  "sha256": "98354593025684d1f52b05e27c6c68b0a59cd19c52bdd456697735123d06544f"
+ },
+ "rewrite/米游社.snippet": {
+  "date": "2026-12-12",
+  "sha256": "286d3ebb846d75a4be3ab8fa647c13f44d3c5e03f2b7674237292638a3f8688f"
+ },
+ "rewrite/米读.snippet": {
+  "date": "2026-12-12",
+  "sha256": "eb0e71d5d152edcaaf689c29495326211d064e2eeecfa6976f03690ad46c6b22"
+ },
+ "rewrite/粉笔.snippet": {
+  "date": "2026-12-12",
+  "sha256": "fd24ca24a265fcf360952c23f1c18b7ceae8d4c5d575f6836076ef027b79daf4"
+ },
+ "rewrite/红版报.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a751ebba29acb644ee0f3c98c716d1692892e63a1f48f161601ac0557dd6e13b"
+ },
+ "rewrite/网上国网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e1e268f02fca01517bd1cdffb7ff473915e8c05f903f1fa61fa9ddc2e75dbdd4"
+ },
+ "rewrite/网易.snippet": {
+  "date": "2026-12-12",
+  "sha256": "73013337defdccf33296ce764a19222c33734aa93eddbacc8a288ef0c3c67055"
+ },
+ "rewrite/网易严选.snippet": {
+  "date": "2026-12-12",
+  "sha256": "08baeb1851e6ba5bec1b059abf84f24db466b062781e94a15f7c663d886841fa"
+ },
+ "rewrite/网易云音乐.snippet": {
+  "date": "2026-12-12",
+  "sha256": "0b4451f8fdebf980da983f67b68e3cd8cc6ba74b1e530654654655ad2085a2b5"
+ },
+ "rewrite/网易大神.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c0290ba8071329a15e7fc5a2bdb6fb941f39c6a80d9c6f5c96cf9c238e26374d"
+ },
+ "rewrite/网易新闻.snippet": {
+  "date": "2026-12-12",
+  "sha256": "83c47d79827ac08f3ef9fd7bcf4eae2a7659833edc9ebedbda35b5f1e5da76b9"
+ },
+ "rewrite/网易有道词典.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d592467a312a38c953fb2144b6a833d688eb5affccde5746b80807955d6fdae0"
+ },
+ "rewrite/网易有钱.snippet": {
+  "date": "2026-12-12",
+  "sha256": "84a800aa0e84ee5572cd94deb304b9469ebaf4b6aad529588123cacd968fec4b"
+ },
+ "rewrite/网易考拉.snippet": {
+  "date": "2026-12-12",
+  "sha256": "5cc85f35046a6fa68b28010a9ac3391c01ce8138330a8583c1f989af6c9b7787"
+ },
+ "rewrite/网易蜗牛读书.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f30e1040daed87324272b6d7f6aa629729ac50de246359c2b0a9fe8c6aab761b"
+ },
+ "rewrite/网易邮箱.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a42cb929062c913665aa5a7704b074c3d363f4a2d40c60c3e33841d3baf2fdd2"
+ },
+ "rewrite/罗森点点.snippet": {
+  "date": "2026-12-12",
+  "sha256": "77ef3433497a9032de0bbea7ae6968f21f01422a3657c71083b969dac3ffdfbd"
+ },
+ "rewrite/美丽修行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f4c8ceeccdc3f2bff7aa8c05706338236dff0dce3f0f6d419e5d7cf9846df376"
+ },
+ "rewrite/美味不用等.snippet": {
+  "date": "2026-12-12",
+  "sha256": "48c3443f95c7812e8bd6429fd757f076e24e4b85322fa1fe445a405181f3a493"
+ },
+ "rewrite/美团.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1eb9f0b73dce24a7553997e194103db9b00ee89e9f94e8e262fb92962d26ef08"
+ },
+ "rewrite/美团_&_美团外卖.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9385e91744bb88a3eb0c3cbdab4096263f6d3bd9302e48271a8b67ccf3e210ac"
+ },
+ "rewrite/美团众包.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d5a999fc5a97ab4c5ab7d385022565bbaa083989c1da6db1572d47236bcfa4bf"
+ },
+ "rewrite/美团充电宝小程序.snippet": {
+  "date": "2026-12-12",
+  "sha256": "483650dcb19d505af35fe16bdfd074979ec0b3c44d7a45c29b4f3da678297058"
+ },
+ "rewrite/美图秀秀.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1a102228319787af714ccf7da6bee7de085137a23a8219e268d975bb9214cf59"
+ },
+ "rewrite/美柚.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2f6c7192ca57681d2dba42419bc929fd4ae183247f61126f59e809ac7914ff66"
+ },
+ "rewrite/美颜相机.snippet": {
+  "date": "2026-12-12",
+  "sha256": "93b6b7447a20da1a081d8a40395c71ba6b308a5f4838cb6939e53a049b30ccf7"
+ },
+ "rewrite/翼支付.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ab2148c398d0aba4a10db62383af4c9f2756d9097e919eafdb80d78e5638117f"
+ },
+ "rewrite/职工普惠.snippet": {
+  "date": "2026-12-12",
+  "sha256": "92c3e9e5b6324b9bc4ff7939454ba5b7c4f83965bc40bd0db6e580bef97cde6e"
+ },
+ "rewrite/联想.snippet": {
+  "date": "2026-12-12",
+  "sha256": "374b276c56bcc17522d49684785915b8172771dd5113d909f920661ab7df295e"
+ },
+ "rewrite/联想至像打印.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2ebf3e6c5d2bb08d732d1ff54dda72a1e7b5b06da51fde525963e862901db4ba"
+ },
+ "rewrite/肯德基.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9922ce7d20173952e9274ef1d5cf16947133db7264ef18eb6ff7cf81f7d62503"
+ },
+ "rewrite/育学园.snippet": {
+  "date": "2026-12-12",
+  "sha256": "6552de125cb6ec4b258640d8a34d3a8033d7fe036126588d0b2881e430b3f5c5"
+ },
+ "rewrite/脉脉.snippet": {
+  "date": "2026-12-12",
+  "sha256": "49c6496fa916e3d8426a51a9009e94d7209cf818defbcd4e265f40d4ff7ce3c0"
+ },
+ "rewrite/腾讯乘车码.snippet": {
+  "date": "2026-12-12",
+  "sha256": "934ee3c6549a30672c887b0badc3336fb55b6b82abe37423d0000b619a01aa45"
+ },
+ "rewrite/腾讯体育.snippet": {
+  "date": "2026-12-12",
+  "sha256": "77450b9f6233a07baa93fa209140d671d5d526dfe54c341599890b196f138fb5"
+ },
+ "rewrite/腾讯地图.snippet": {
+  "date": "2026-12-12",
+  "sha256": "37799338c53650c468f190e3996ad96a798bb8621bd5ce079176a1830980a200"
+ },
+ "rewrite/腾讯广告.snippet": {
+  "date": "2026-12-12",
+  "sha256": "563850dd0cd9dbea6a6fb6375fc85b281b685f5adbf845d271899db505450c73"
+ },
+ "rewrite/腾讯手机管家.snippet": {
+  "date": "2026-12-12",
+  "sha256": "3f3babcf17e60887107fdc3b2eadd03ec25f3af2955d1a67f8b900d146626334"
+ },
+ "rewrite/腾讯新闻.snippet": {
+  "date": "2026-12-12",
+  "sha256": "0cb820c7cfb879cdbc57d6f5cb4d6f3ae6f0aaa598c9a47b54070af95dfab9ce"
+ },
+ "rewrite/腾讯智慧.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a09ac7b95057917e748876636fb19d9eef29c17881fa4d390885b79cf9c39577"
+ },
+ "rewrite/腾讯游戏.snippet": {
+  "date": "2026-12-12",
+  "sha256": "48231dd1560e78c19ea6fc3307b35630a7d2da200b2b5b6d924d2fc65ed86837"
+ },
+ "rewrite/腾讯游戏社区.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c51bc2655aaa756f8d9ed518e4702550b7a9d39b8a1a90b04fbc9433063cb588"
+ },
+ "rewrite/腾讯系.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ff3167deb5be08d62909db4751313e65d2c3757e9c7ce25132c67f19d463ce6c"
+ },
+ "rewrite/自如.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f5760faf19298114da89a3d3b1b501f4650b5871474a4eeea41bd6a9c5f298a5"
+ },
+ "rewrite/航旅纵横.snippet": {
+  "date": "2026-12-12",
+  "sha256": "4e9f6f722b336ea686f864f4eb1620bc33d8446e1cd732affdb23232767fe309"
+ },
+ "rewrite/艺龙.snippet": {
+  "date": "2026-12-12",
+  "sha256": "0d13b1086f87e48433bb1bac9df7eb6bde5d7c3b094faff058184f000fd33f57"
+ },
+ "rewrite/艺龙旅行网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "cf7870293ac17ccfe87834f5dac6f42a69442eba3e77949ca761231bbaa4f120"
+ },
+ "rewrite/芒果TV.snippet": {
+  "date": "2026-12-12",
+  "sha256": "076a9234141b7db7c4b63a613836d32bbe324b0f3aff6e97a199c0605478f06e"
+ },
+ "rewrite/花小猪.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f3164b7acb26c788bd99fda648ffac0fcb3f18c302d048ffb9833dcd6a4c9c67"
+ },
+ "rewrite/花生地铁.snippet": {
+  "date": "2026-12-12",
+  "sha256": "19142908ea04f305551e520c01028a5a38b9b9c3bb1527bb1acd2a293327acf2"
+ },
+ "rewrite/苏e行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2e92d98348182d3bf69571c411ab39b5d0af5bae52da03335bda7308cac244aa"
+ },
+ "rewrite/苏周到.snippet": {
+  "date": "2026-12-12",
+  "sha256": "2abac8676f4fd7cec82a57c6772906a440bc9ce18cc5979c2b0dcca256d9484a"
+ },
+ "rewrite/苏宁易购.snippet": {
+  "date": "2026-12-12",
+  "sha256": "bfd54ef1135fc864d07635988d710ca4b974796554b273985cbd34ad17f83b3d"
+ },
+ "rewrite/苏打校园APP.snippet": {
+  "date": "2026-12-12",
+  "sha256": "43482c50d1961454feb95b87fac46097ac24dda9f04fa1d715785d6d268f827e"
+ },
+ "rewrite/莱充.snippet": {
+  "date": "2026-12-12",
+  "sha256": "abe267a2a7b22808461dc8392792e5547757b6b95eacee203345d0ce85e0caee"
+ },
+ "rewrite/菜鸟裹裹.snippet": {
+  "date": "2026-12-12",
+  "sha256": "487defe3982c2ad3ea29af2ace55367e69b4b6864a4f83c86e82aa3f43e3e3a6"
+ },
+ "rewrite/菠萝包轻小说.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f5e4bcdea256df80b4021326b8876ffe9b64711e7a692b78c41711bdc336ba4c"
+ },
+ "rewrite/萤石.snippet": {
+  "date": "2026-12-12",
+  "sha256": "732a6d5bc13bbd93c6632dedae695542fad05103998f5dbe27c3b56cadfd90dd"
+ },
+ "rewrite/蓝基因.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7804656bcdd8b8339025b3c3addfeb987a16d20ee10126be49c0fc3f5c1b6994"
+ },
+ "rewrite/薄荷健康.snippet": {
+  "date": "2026-12-12",
+  "sha256": "411c84f906b848dca46a40e240ae2db4400b67083c85623cc3ae4d32f5ea00a6"
+ },
+ "rewrite/蘑菇租房.snippet": {
+  "date": "2026-12-12",
+  "sha256": "57ee32ea3f3c8e7c10470d280b8eaa727d79996cdb38491ad0bc63fe76500614"
+ },
+ "rewrite/蘑菇街.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8f326dedbaf1e8c40845e8571651e836957240fde43e3f309672f06dd05dc1b1"
+ },
+ "rewrite/虎嗅.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b3c108f32eeeee66a2d8963c8d85157ffefa256d763fc78547a8dde383761618"
+ },
+ "rewrite/虎扑.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ca2449ad90c8b175e6f1a33b226ef2bfc7b9332dac6ba12f577c3497ee414da2"
+ },
+ "rewrite/虎牙直播.snippet": {
+  "date": "2026-12-12",
+  "sha256": "fbf550408711744072a2b0ca5a140e7549c415f9f103991ec5919fb7b2b55234"
+ },
+ "rewrite/虾米音乐.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9bc1328fc3ea33ac2b41892f6b211e204cdddb47ccf9bce11b6ee72053fe4ba6"
+ },
+ "rewrite/蜗牛睡眠.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1bf3b65167fab966ca4f527b31d9f0724829d778efdd95cb8dd5c1e58996edda"
+ },
+ "rewrite/蜻蜓FM.snippet": {
+  "date": "2026-12-12",
+  "sha256": "12d4f1ab94ced7b77caf08c1a2f52774c86db8a70174e5e1a1fa79606e2c3eb7"
+ },
+ "rewrite/街电.snippet": {
+  "date": "2026-12-12",
+  "sha256": "cfdf077b0aedda9ab3b12963bbc7c38800c7da6a1d416c4257091cb6e1703750"
+ },
+ "rewrite/西施眼.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7e8167439f845762e9ca1dca0ca9b981a9798ed7c5b6db421f1d44892ba43c2d"
+ },
+ "rewrite/西窗烛.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7087392bd9aa72253937c748846d2243b9c69aff0ee1040442793b3880ba057e"
+ },
+ "rewrite/讯飞.snippet": {
+  "date": "2026-12-12",
+  "sha256": "574c4d18684ae36fa532223595dfe0fbac17436a2a9473f74a83a03cc89f7fcf"
+ },
+ "rewrite/讯飞输入法.snippet": {
+  "date": "2026-12-12",
+  "sha256": "84af84ca33c53ac54b9a26d52494dc1d2e82d340f8bfb072e437df2f9fe11c72"
+ },
+ "rewrite/识货.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1a16a37f0a83d1e3f41941e14c2dfcfece391d00418c0e55f65012eae781b209"
+ },
+ "rewrite/豆瓣.snippet": {
+  "date": "2026-12-12",
+  "sha256": "6efcb3c14f9653fad861a422ded521bc34fbbe3c3224ab74c58800eb0b9d8a94"
+ },
+ "rewrite/豌豆荚.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c6883aef683da23727f4a72fefbc5f5239d3109e71edebdf1293e83b3db306e3"
+ },
+ "rewrite/贝壳找房.snippet": {
+  "date": "2026-12-12",
+  "sha256": "6c452baf1a8260d6de64a29c9981941adf4f651a400c79a510f8bcf10a187606"
+ },
+ "rewrite/贝太厨房.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7ca610acf051ac85a0ae838c4596e2a3169fbaa12e240a72d3bc2eeb1ec1b585"
+ },
+ "rewrite/财新网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a7552e5aad205816a00310d3efd08399457f487e4dce4d331a4b4677bf72bbf5"
+ },
+ "rewrite/财经杂志.snippet": {
+  "date": "2026-12-12",
+  "sha256": "efd2001a8ba1bcdc0d549a94ac36536ddb715c0d307d8be66d5e37dda87c0c7f"
+ },
+ "rewrite/财联社.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f67d923c80acb760fb69c56452589f2bf1ede36966a0e221b30a90129401c890"
+ },
+ "rewrite/购物党.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8fa906557cf38706adefc78e895df22da52b15ff4cee3d22f5200fada21bc4cf"
+ },
+ "rewrite/赶集网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7858eb762e9e072acd70c96d64462b7fa44ab71081eb9a9fced0266e3308e6ed"
+ },
+ "rewrite/起点读书.snippet": {
+  "date": "2026-12-12",
+  "sha256": "3bd9db85dd85647a5e8d1d6fed19647c9325e436252dc6500ccfa64e52ea2dd7"
+ },
+ "rewrite/超星学习通.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a8e6926673977d490b11b989cd64c2e479d9ca0ba934bee7c3ba69e004c3e76f"
+ },
+ "rewrite/超级课程表.snippet": {
+  "date": "2026-12-12",
+  "sha256": "47592631adbdcb48998b6c06f17faf1a8a6eeff281dd8e605cbfc4003e462ab6"
+ },
+ "rewrite/车来了.snippet": {
+  "date": "2026-12-12",
+  "sha256": "0e69202b813e089fdc5cf498f09cb137e4b6de201ddceebec520b9bb63a41d5a"
+ },
+ "rewrite/转转.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7024c5c3ec16b5b394dffee9ef619c794b1f33da86d8063c8883b5df4dcd8d61"
+ },
+ "rewrite/达达骑士版.snippet": {
+  "date": "2026-12-12",
+  "sha256": "5d987668468cef80d60e9bda9c77c276bde7d15acbc01059e15024226111e759"
+ },
+ "rewrite/迅游加速器.snippet": {
+  "date": "2026-12-12",
+  "sha256": "506995701d999eb39e0820e2cab74ca3ad848808b348d0b3123b0e0c890aedd2"
+ },
+ "rewrite/迅雷.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e11189716ce90471c08ad6423c79d84a4160fc31084946fcbbd3ef4f1089042d"
+ },
+ "rewrite/返利网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "5f2d5e4111e30ae025a98c0b4f8d0204102e2d232f4c4afca54c9e63991e86ba"
+ },
+ "rewrite/追书神器.snippet": {
+  "date": "2026-12-12",
+  "sha256": "3c9cedb4ad142680a52c03e7e90eabf70d4c9cbccc0a559db530249a48f2a4e4"
+ },
+ "rewrite/追剧达人.snippet": {
+  "date": "2026-12-12",
+  "sha256": "07648838e5c8d09f72840cb74c8ac31dde2e4635497e4bcfdbdc9dd091197b9d"
+ },
+ "rewrite/途家民宿.snippet": {
+  "date": "2026-12-12",
+  "sha256": "db44888e281e1382c96b9819e7692690ab85770d1f0a157587967e67d72457c9"
+ },
+ "rewrite/途牛.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1101ec804c77cdababd2fddcb6215c56f936cde18bd1b7aa5026e80e767b965d"
+ },
+ "rewrite/途虎养车.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d76f6cdc9d93161cd62e39274a4a679cebb4181095bc6bc49146a3deea9c4062"
+ },
+ "rewrite/邮储银行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "722ee9173ef3a49b24e4ec8dfa9f15b1cd5e6ee622a76884398bc3153b334e46"
+ },
+ "rewrite/郑好办.snippet": {
+  "date": "2026-12-12",
+  "sha256": "04b4df9c8fe80bf7e4893415ac1e7caf305d02f0dd84bc0dae2e93764c8c772b"
+ },
+ "rewrite/酷6网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "9b0e7f1741f62b29a71180cedcfbcdcbc22a367a2bb847234bfe81c42e05a851"
+ },
+ "rewrite/酷安.snippet": {
+  "date": "2026-12-12",
+  "sha256": "aad5395d0c683e6cfd007cc6304ba6763ceaab9a80653825e0e0ebe83d18a446"
+ },
+ "rewrite/酷我音乐.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ef792cc423854e6ceea40f7edf3c1b3c6ecea0c63ae499af1b67f2744febc1c7"
+ },
+ "rewrite/酷狗音乐.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b368598c169cb598666ff8e3acd80413df6666d43ab5f57240f1533fecd61361"
+ },
+ "rewrite/金十数据.snippet": {
+  "date": "2026-12-12",
+  "sha256": "5382d7785a17de986f7877c100067d4c6b08e1bf628118fcc5417b7f0dbbda4d"
+ },
+ "rewrite/金山系_(Kingsoft).snippet": {
+  "date": "2026-12-12",
+  "sha256": "7c030093112163a676b70a98578816b5bdf697bca460e78d663b3f7af722c5f4"
+ },
+ "rewrite/金山词霸.snippet": {
+  "date": "2026-12-12",
+  "sha256": "65b6906f10f31ec32765307020fa98062bd3b81f5b7d3f7217f2897842875d88"
+ },
+ "rewrite/金立_(Gionee).snippet": {
+  "date": "2026-12-12",
+  "sha256": "f9c3c423cfc93e2d36bcd6f066992ce73113585bca3dca4fb723259f76ae08df"
+ },
+ "rewrite/金融界.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d147b6af0251a58718f260c511f965c8d95c530e62324e2e74f9ed83d135e373"
+ },
+ "rewrite/钉钉.snippet": {
+  "date": "2026-12-12",
+  "sha256": "12b8b89f93b5b6e8581baa129b4129c5a85949ee0d0a2b745eaf1b072131fd80"
+ },
+ "rewrite/银盛小Y管家.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b6af82f2d8364b30f01863e00d42d7220f04d5c6d403e6afbd0420623a9516d4"
+ },
+ "rewrite/银盛通.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8fb60f6b47ce59c2a9de5073d84f0a05fe613262be9fc16f2ff1c4b177eb91f4"
+ },
+ "rewrite/锦江荟APP.snippet": {
+  "date": "2026-12-12",
+  "sha256": "94ebb51b3b9dd7f1f79f52080b73e8788edc137fc5a4ad0a3905a7667794c607"
+ },
+ "rewrite/长城炼金术.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7b39f1588936f6ea788a219b1e3b201d85f54427db14c0efb23dd1884e6b1c02"
+ },
+ "rewrite/闪动校园.snippet": {
+  "date": "2026-12-12",
+  "sha256": "82cadf84b8ddb1a994bb486a33724f6776b0ca92d1efdf4ba764748fd1256366"
+ },
+ "rewrite/闪现一下.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b5bc377f46b830c110ae27732a362ce985f266d6489feeff1b115c275723dc6d"
+ },
+ "rewrite/闪萌.snippet": {
+  "date": "2026-12-12",
+  "sha256": "fb5e03014e0363f68f34d32484feb2cb44f0cb6abef6d531994448ce5f9fec64"
+ },
+ "rewrite/闲鱼.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d0e4a88faf500b24bd079b0609733406d6a5b2332ef5b8746497036e6f647483"
+ },
+ "rewrite/阿里云.snippet": {
+  "date": "2026-12-12",
+  "sha256": "09b44e581d5bf7bf0f0365c2ee0ed33a9c68f60c8a589b4c61f9d7a867451127"
+ },
+ "rewrite/阿里云盘.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8b27719f44e0d2b1e51473847462ae434acaf5e64a2f084f81a78153ea41c9ba"
+ },
+ "rewrite/阿里巴巴.snippet": {
+  "date": "2026-12-12",
+  "sha256": "307ce13ba58f2d45012039116417f04885d14b601de90027d7c26a75e2fade5f"
+ },
+ "rewrite/雪球.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a9a583038d9c3e7364f7ca69886a9ac6d0d287796b826a178a12619d40b76f20"
+ },
+ "rewrite/韩剧TV.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f57655b704d4c77de213ffdf444ca74e9de82ad622bc11ceed10457e22b8847b"
+ },
+ "rewrite/音悦Tai.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b6f1385944733cafec454c07c4618961b298f71198ecfe3ac5e779c2d5c4b202"
+ },
+ "rewrite/顺丰优选.snippet": {
+  "date": "2026-12-12",
+  "sha256": "dcff3593b52c415d4860daf3f5fe681d2147613fbd51f6cb3fffd57c50cb5e74"
+ },
+ "rewrite/顺丰快递.snippet": {
+  "date": "2026-12-12",
+  "sha256": "736c1a6d9d12dc5a1a01c7b0b0b8e8699cad45b8b966e484bda3754ba6c30474"
+ },
+ "rewrite/顺丰快递小程序.snippet": {
+  "date": "2026-12-12",
+  "sha256": "33ca9a9101d8da19503ad2c3bcac2ec1fb2a17e9e8778a9c729fecf280d5187e"
+ },
+ "rewrite/风行网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "05a3537d7c9c0c08549bea75993fbb555b855b07c0eca0c21b022fcbdc7dab70"
+ },
+ "rewrite/飞客茶馆.snippet": {
+  "date": "2026-12-12",
+  "sha256": "53e6b3aa5e08c1678e4bc99e17b32ffc11180cfc31c069f02abb48c1bc50fdc0"
+ },
+ "rewrite/飞常准.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e045b774d6688af5bd745c78b6f8cad6f2998549e92edd0f87b35c8769996ef9"
+ },
+ "rewrite/飞猪.snippet": {
+  "date": "2026-12-12",
+  "sha256": "7c7a126e74eb9bd2716a300dcad684798533c7197de5c3ddee74c25a3c4db1cd"
+ },
+ "rewrite/飞猫管家.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f0c55f2907beba2c86a9ef6f7810c18ed7d72f2bbc3bc29398bdeaacff1e07ec"
+ },
+ "rewrite/饿了么.snippet": {
+  "date": "2026-12-12",
+  "sha256": "b0f092f464df745991f9bfb8148441af7d6a8e766a16902fda1d976a8ad745f1"
+ },
+ "rewrite/首旅如家.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f1de800e30dc3119611841cc888903d845a0b44a6bd030a3908625dc37b289a2"
+ },
+ "rewrite/首汽约车.snippet": {
+  "date": "2026-12-12",
+  "sha256": "80153e109d734bd1f04bc8780cda44152eca9edfa4d7dcecefb1655c4e38a1a8"
+ },
+ "rewrite/香蕉是一种水果.snippet": {
+  "date": "2026-12-12",
+  "sha256": "dfe5a3e3a9800e1d3115802f538a5f04de74f79de34992a9c00004a9f9b79382"
+ },
+ "rewrite/马卡龙玩图.snippet": {
+  "date": "2026-12-12",
+  "sha256": "d5c3b975daef3fa956867eeab074820931d62671a353b3d4ff211eeee4c63cde"
+ },
+ "rewrite/马蜂窝.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ef6b7ec6d30e76292899dd3c6ba3b482413eda388212b6250cdf1967f449c5d9"
+ },
+ "rewrite/马达出行.snippet": {
+  "date": "2026-12-12",
+  "sha256": "577847a15f417dd4e006a67e547b06149c06df4b3035b521cb0db4a92dff818c"
+ },
+ "rewrite/驾校一点通.snippet": {
+  "date": "2026-12-12",
+  "sha256": "1c099e92ace145308679bf1a91a73edbf76c877d4bfdd0842eb6a035fc668bba"
+ },
+ "rewrite/驾考宝典.snippet": {
+  "date": "2026-12-12",
+  "sha256": "8ca8f7972399e7564a2b14c6cfe23916956296cfdabb75349da713ef01d4884c"
+ },
+ "rewrite/高德地图.snippet": {
+  "date": "2026-12-12",
+  "sha256": "f40fa4eedf6c002b80934fb4f0d9ebcca764ab76d06eefe9c538ac1697e00599"
+ },
+ "rewrite/高铁管家.snippet": {
+  "date": "2026-12-12",
+  "sha256": "a31ad7ba3bae33ae7e199c2a8a26372b90c6979533b8959bd14247ca99be1034"
+ },
+ "rewrite/魅族_(Meizu).snippet": {
+  "date": "2026-12-12",
+  "sha256": "9acae9be281ed7b3b4d4d7490f7c6e6cbc07202d44e5c477135992342ac06d93"
+ },
+ "rewrite/鲁班到家用户版.snippet": {
+  "date": "2026-12-12",
+  "sha256": "ecf49960ee4f6de6833987d25c107e3974c82341443b1d796866ce4b7d14d40d"
+ },
+ "rewrite/鸭奈飞.snippet": {
+  "date": "2026-12-12",
+  "sha256": "e927a4e44f8b523a9992e1ba0cbb8f9d8c19dd0eed3763c9d2bada2177a204d8"
+ },
+ "rewrite/麦当劳.snippet": {
+  "date": "2026-12-12",
+  "sha256": "fc758b099bf906861b487b593b560ef7a099b13990c1f7dcc210fb1b0adc77f2"
+ },
+ "rewrite/黄油相机.snippet": {
+  "date": "2026-12-12",
+  "sha256": "22edffe6058e820511c4425fbec0aeb733a7cdf24f36716cde733306a68ff236"
+ },
+ "rewrite/齐鲁网.snippet": {
+  "date": "2026-12-12",
+  "sha256": "c8a2115928d8cd7ea5f7f90e25fc7454d1694acad008460457a774ae99c5064b"
+ }
+}

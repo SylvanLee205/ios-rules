@@ -1574,7 +1574,8 @@ def _compact(index: dict) -> dict:
                         code = "f"
                     elif path == f"rewrite/{it['name']}.{ext}":
                         code = "r"
-                    elif path.startswith(f"rewrite/{entry}/"):
+                    elif path == (f"rewrite/{entry}/{it['name']}"
+                                  + REWRITE_EXT.get(entry, "")):
                         code = "n"
                     elif "/AdBlock." in path:
                         code = "a"
@@ -1596,41 +1597,123 @@ def _compact(index: dict) -> dict:
             "filter": flat(index["filter"], "filter")}
 
 
-def merge_flat(entries: list) -> list:
-    """Merge same-name flat entries into one multi-variant card.
+# Same-app aliases across upstreams: normalized stem -> display
+# name. fmz200 splits by Chinese app name, ddgksf2013 ships
+# English *Ads.conf, ZenmoFeiShi ships pinyin/English stems with a
+# -ZenmoFeiShi suffix; without this map the same app shows as
+# two/three cards. Display name is the card name.
+APP_ALIASES = {
+    "didichuxing": "滴滴出行", "滴滴出行": "滴滴出行",
+    "hp": "虎扑", "虎扑": "虎扑",
+    "mt": "美团", "美团": "美团",
+    "pinduoduo": "拼多多", "拼多多": "拼多多",
+    "sf": "顺丰快递", "顺丰快递": "顺丰快递",
+    "smzdm": "什么值得买", "什么值得买": "什么值得买",
+    "tb": "百度贴吧", "tieba": "百度贴吧", "百度贴吧": "百度贴吧",
+    "th": "途虎养车", "途虎养车": "途虎养车",
+    "wb": "微博", "weibo": "微博", "微博去广告净化": "微博",
+    "youtube": "YouTube",
+    "keep": "Keep", "soul": "Soul", "reddit": "Reddit",
+    "amap": "高德地图", "高德地图": "高德地图",
+    "caiyun": "彩云天气", "彩云天气": "彩云天气",
+    "cainiao": "菜鸟裹裹", "菜鸟裹裹": "菜鸟裹裹",
+    "chelaile": "车来了", "车来了": "车来了",
+    "chinaunicom": "中国联通", "中国联通": "中国联通",
+    "goofish": "闲鱼", "闲鱼": "闲鱼",
+    "mojiweather": "墨迹天气", "墨迹天气": "墨迹天气",
+    "qishuiMusic".lower(): "汽水音乐", "汽水音乐": "汽水音乐",
+    "taopiaopiao": "淘票票", "淘票票": "淘票票",
+    "xiaoyuzhou": "小宇宙", "小宇宙": "小宇宙",
+    "bilibilicomics": "哔哩哔哩漫画", "哔哩哔哩漫画": "哔哩哔哩漫画",
+    "bing": "Bing", "bingsimplify": "Bing",
+    "netease": "网易云音乐", "网易云音乐": "网易云音乐",
+    "neteasemail": "网易邮箱", "网易邮箱": "网易邮箱",
+    "ximalaya": "喜马拉雅", "喜马拉雅": "喜马拉雅",
+    "wechat": "微信公众号", "微信公众号": "微信公众号",
+    # ZenmoFeiShi-only apps: readable card names.
+    "txvideoad": "腾讯视频", "biliviewadrewrite": "哔哩哔哩",
+    "helloobike": "哈啰", "hlwxxremoveads": "黑料不打烊",
+    "txsportsadclean": "腾讯体育", "xheyadclean": "今日水印相机",
+    "tilingsalesadremove": "瓜子影视", "wxpuredominion": "微信小程序净化",
+    "t3": "T3出行",
+}
 
-    去广告 had 252 same-name pairs: filter/<name>.list (QX domain
-    intercept, ddgksf2013) + rewrite/<name>.snippet (script
-    purification, fmz200, with native modules for other clients).
-    Two identical-looking cards; now one card whose per-client
-    file list carries both variants as chips. files[platform]
-    becomes a list of variants for every flat entry."""
-    by_name: dict = {}
+
+def _app_key(name: str) -> str:
+    """Canonical same-app key for a flat entry name."""
+    stem = re.sub(r"-ZenmoFeiShi$", "", name)
+    stem = re.sub(r"(Ads|Ad)$", "", stem)
+    norm = re.sub(r"[^0-9a-z\u4e00-\u9fff]", "", stem.lower())
+    return APP_ALIASES.get(norm, norm)
+
+
+def _freshness_dates(root) -> dict:
+    if root is None:
+        return {}
+    try:
+        data = json.loads((Path(root) / "tools" / "freshness.json")
+                          .read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return {k: (v.get("date") or "") for k, v in data.items()
+            if isinstance(v, dict)}
+
+
+def merge_flat(entries: list, root=None) -> list:
+    """Merge same-app flat entries into one card, newest wins.
+
+    去广告 had same-name pairs (filter/<name>.list domain intercept
+    + rewrite/<name>.snippet script purification) and same-app
+    duplicates across the three upstreams (fmz200 / ddgksf2013 /
+    ZenmoFeiShi, often under different names). One card per app:
+    the QX snippet/conf variant shown is the newest by
+    tools/freshness.json (last content change; an upstream that
+    updates faster wins, a stale duplicate is hidden from the
+    site but stays in the repo). The .list domain-intercept chip
+    is complementary, not a duplicate, and is kept. Non-QX native
+    modules (fmz200 split, the only upstream originals) are kept
+    from whichever entry carries them. files[platform] is a list
+    of variants for every flat entry."""
+    dates = _freshness_dates(root)
+    by_app: dict = {}
     for e in entries:
-        by_name.setdefault(e["name"].lower(), []).append(e)
+        by_app.setdefault(_app_key(e["name"]), []).append(e)
     out = []
-    for group in by_name.values():
-        # Snippet (rewrite-sourced) entry is primary: richer desc,
-        # native files for non-QX clients.
-        group.sort(key=lambda e: 0 if e["path"].startswith("rewrite/")
-                   else 1)
-        primary = dict(group[0])
+    for key, group in by_app.items():
+        rewrite_entries = [e for e in group
+                           if e["path"].startswith("rewrite/")]
+        # Newest rewrite variant is primary; ties keep fmz200-style
+        # plain names over suffixed/Ads names for stability.
+        def rank(e):
+            return (dates.get(e["path"], ""),
+                    0 if e["name"].endswith("-ZenmoFeiShi") else 1,
+                    0 if e["name"].endswith("Ads") else 1)
+        primary_src = (max(rewrite_entries, key=rank)
+                       if rewrite_entries else group[0])
+        primary = dict(primary_src)
+        if key in APP_ALIASES.values():
+            primary["name"] = key
         files: dict = {}
         types: list = []
         for e in group:
-            for t in e.get("types", []):
-                if t not in types:
-                    types.append(t)
+            is_primary = e is primary_src
             for platform, f in e.get("files", {}).items():
+                if platform == "QuantumultX" and not is_primary \
+                        and e["path"].startswith("rewrite/"):
+                    continue  # stale duplicate snippet/conf: hidden
                 variants = files.setdefault(platform, [])
                 if all(v["path"] != f["path"] for v in variants):
                     variants.append(f)
-        # QX variant order: snippet first (card click), list chip.
+                    if is_primary or e["path"].startswith("filter/"):
+                        for t in e.get("types", []):
+                            if t not in types:
+                                types.append(t)
         for variants in files.values():
             variants.sort(key=lambda f: 0 if f["path"].startswith(
                 "rewrite/") else 1)
         primary["files"] = files
         primary["types"] = types
+        primary["zh"] = subtitle(primary["name"])
         mitms = [int(e.get("mitm") or 0) for e in group]
         primary["mitm"] = 1 if 1 in mitms else (2 if 2 in mitms else 0)
         if not primary.get("desc"):
@@ -1639,7 +1722,6 @@ def merge_flat(entries: list) -> list:
         out.append(primary)
     out.sort(key=lambda e: e["name"].lower())
     return out
-
 
 def build_site(root: Path, icons_cap: int = 120) -> dict:
     rule = scan_rules(root)
@@ -1660,8 +1742,8 @@ def build_site(root: Path, icons_cap: int = 120) -> dict:
         if not e.get("desc"):
             e["desc"] = ("去广告域名集" if e["name"] == "adblock"
                          else "拦截广告域名")
-    filter_ = merge_flat(filter_ + ad_rewrite)
-    rewrite = merge_flat(rewrite)
+    filter_ = merge_flat(filter_ + ad_rewrite, root)
+    rewrite = merge_flat(rewrite, root)
     _main = sorted({s["name"] for s in rule if not s["extra"]})
     _flat = sorted({_clean(s["name"]) for s in rewrite + filter_})
     _extra = sorted({s["name"] for s in rule if s["extra"]})

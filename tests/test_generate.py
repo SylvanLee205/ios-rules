@@ -488,6 +488,55 @@ def test_convert_filter_render():
     assert dropped == 0
 
 
+def test_zenmo_auto_discovery():
+    with tempfile.TemporaryDirectory() as td:
+        zen = Path(td)
+        (zen / "NewApp.snippet").write_text(
+            "#!name = 新App净化\n^https://a\\.example\\.com/ad "
+            "url reject\n", encoding="utf-8")
+        (zen / "foo_vip.snippet").write_text(
+            "#!name = Foo解锁会员\n^https://a\\.example\\.com "
+            "url reject\n", encoding="utf-8")
+        (zen / "Bar.snippet").write_text(
+            "#!name = Bar\n^https://a\\.example\\.com url "
+            "jsonjq-response-body '.data.level = 20'\n",
+            encoding="utf-8")
+        (zen / "KuAn.snippet").write_text(
+            "#!name = 酷安净化\n^https://a\\.example\\.com/ad "
+            "url reject\n", encoding="utf-8")
+        assert generate.zenmo_snippets(zen) == ["NewApp.snippet"]
+
+
+def test_merge_flat_newest_wins():
+    import build_site as bs
+    import json as _json
+    with tempfile.TemporaryDirectory() as td:
+        root = Path(td)
+        (root / "tools").mkdir()
+        (root / "tools" / "freshness.json").write_text(_json.dumps({
+            "rewrite/YouTube.snippet": {"date": "2026-12-12"},
+            "rewrite/Youtube-ZenmoFeiShi.snippet":
+                {"date": "2026-12-16"},
+            "rewrite/YoutubeAds.conf": {"date": "2026-06-15"},
+        }), encoding="utf-8")
+        def entry(name, path):
+            return {"name": name, "path": path, "rules": 1,
+                    "desc": "", "types": [], "mitm": 1,
+                    "files": {"QuantumultX": {"path": path,
+                                               "rules": 1}}}
+        merged = bs.merge_flat([
+            entry("YouTube", "rewrite/YouTube.snippet"),
+            entry("Youtube-ZenmoFeiShi",
+                  "rewrite/Youtube-ZenmoFeiShi.snippet"),
+            entry("YoutubeAds", "rewrite/YoutubeAds.conf"),
+        ], root)
+        assert len(merged) == 1
+        assert merged[0]["name"] == "YouTube"
+        qx = merged[0]["files"]["QuantumultX"]
+        assert [v["path"] for v in qx] == [
+            "rewrite/Youtube-ZenmoFeiShi.snippet"]
+
+
 if __name__ == "__main__":
     test_parse_and_emit_all_platforms()
     test_qx_and_clash_parsers()
@@ -505,5 +554,7 @@ if __name__ == "__main__":
     test_secret_exclusion()
     test_convert_clients()
     test_convert_filter_render()
+    test_zenmo_auto_discovery()
+    test_merge_flat_newest_wins()
     print("ALL TESTS PASSED")
 
