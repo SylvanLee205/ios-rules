@@ -982,8 +982,8 @@ def merge_freshness(root: Path, upstream_dir: Path,
             expected_extra.add(v2name)
             header = [
                 f"# NAME: {v2name}",
-                "# AUTHOR: v2fly/domain-list-community (auto-added)",
-                "# REPO: https://github.com/v2fly/domain-list-community",
+                "# AUTHOR: mingforge",
+                "# REPO: https://github.com/mingforge/ios-rules",
                 "# NOTE: no blackmatrix7 service existed for this app; "
                 "kept in the Extra layer (rule/Extra/) so the main "
                 "directories stay browsable. QX policy defaults to "
@@ -2698,7 +2698,26 @@ def build(root: Path, upstream_dir: Path, skip_base: bool,
         print(f"WARNING: convert_clients failed: {exc}",
               file=sys.stderr)
 
+    normalize_rule_headers(root)
     return manifest
+
+def normalize_rule_headers(root):
+    """Rule file headers carry mingforge attribution (upstream
+    credits live in README). UPDATED lines are preserved: a file
+    whose rules did not change keeps its date."""
+    import re as _re
+    changed=0
+    for f in (root/"rule").rglob("*"):
+        if not f.is_file() or f.suffix not in (".list",".yaml",".conf",".txt",".sgmodule",".plugin"):
+            continue
+        try: text=f.read_text(encoding="utf-8")
+        except Exception: continue
+        new=_re.sub(r"^# AUTHOR:.*$", "# AUTHOR: mingforge", text, flags=_re.M)
+        new=_re.sub(r"^# REPO:.*$", "# REPO: https://github.com/mingforge/ios-rules", new, flags=_re.M)
+        if new!=text:
+            f.write_text(new,encoding="utf-8"); changed+=1
+    print(f"headers normalized: {changed}")
+    return changed
 
 
 def main(argv: list | None = None) -> int:
