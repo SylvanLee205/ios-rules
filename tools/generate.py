@@ -2708,12 +2708,21 @@ def normalize_rule_headers(root):
     import re as _re
     changed=0
     for f in (root/"rule").rglob("*"):
-        if not f.is_file() or f.suffix not in (".list",".yaml",".conf",".txt",".sgmodule",".plugin"):
+        if not f.is_file() or f.suffix not in (".list",".yaml",".conf",".txt",".sgmodule",".plugin",".md"):
             continue
         try: text=f.read_text(encoding="utf-8")
         except Exception: continue
         new=_re.sub(r"^# AUTHOR:.*$", "# AUTHOR: mingforge", text, flags=_re.M)
         new=_re.sub(r"^# REPO:.*$", "# REPO: https://github.com/mingforge/ios-rules", new, flags=_re.M)
+        # Service README rule links point at this repo (main), not
+        # the blackmatrix7 base (master/release). Upstream credits
+        # in the root README are untouched; issue references stay.
+        new=_re.sub(r"raw\.githubusercontent\.com/blackmatrix7/ios_rule_script/(?:master|release)/",
+                    "raw.githubusercontent.com/mingforge/ios-rules/main/", new)
+        new=_re.sub(r"cdn\.jsdelivr\.net/gh/blackmatrix7/ios_rule_script@(?:master|release)/",
+                    "cdn.jsdelivr.net/gh/mingforge/ios-rules@main/", new)
+        new=_re.sub(r"github\.com/blackmatrix7/ios_rule_script/(tree|blob)/(?:master|release)/",
+                    r"github.com/mingforge/ios-rules/\1/main/", new)
         if new!=text:
             f.write_text(new,encoding="utf-8"); changed+=1
     print(f"headers normalized: {changed}")
