@@ -1,9 +1,9 @@
 # NAME: GitLab
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:44
-# HOST-SUFFIX: 6
-# TOTAL: 6
+# UPDATED: 2026-12-17 13:34:03
+# HOST-SUFFIX: 7
+# TOTAL: 8
 HOST-SUFFIX,gitlab-assets.oss-cn-hongkong.aliyuncs.com,GitLab
 HOST-SUFFIX,gitlab-static.net,GitLab
 HOST-SUFFIX,gitlab.com,GitLab

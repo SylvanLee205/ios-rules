@@ -1,9 +1,9 @@
 # NAME: 36kr
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:30
-# HOST-SUFFIX: 4
-# TOTAL: 4
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 6
+# TOTAL: 6
 HOST-SUFFIX,36dianping.com,36kr
 HOST-SUFFIX,36kr.com,36kr
 HOST-SUFFIX,36krcdn.com,36kr

@@ -1,11 +1,11 @@
 # NAME: LineTV
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-01-26 02:08:21
-# DOMAIN: 3
-# DOMAIN-SUFFIX: 5
+# UPDATED: 2026-12-17 13:34:46
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 6
 # USER-AGENT: 1
-# TOTAL: 9
+# TOTAL: 11
 DOMAIN,d17lx9ucc6k9fc.cloudfront.net
 DOMAIN,d3pgb93pk7bvxj.cloudfront.net
 DOMAIN,d3vm9lcxb6xcm4.cloudfront.net

@@ -1,12 +1,12 @@
 # NAME: MEGA
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:45
-# DOMAIN-SUFFIX: 3
-# IP-CIDR: 3
-# IP-CIDR6: 7
+# UPDATED: 2026-12-17 13:34:36
+# DOMAIN-SUFFIX: 7
+# IP-CIDR: 9
+# IP-CIDR6: 9
 # PROCESS-NAME: 1
-# TOTAL: 14
+# TOTAL: 26
 DOMAIN-SUFFIX,mega.co.nz
 DOMAIN-SUFFIX,mega.io
 DOMAIN-SUFFIX,mega.nz

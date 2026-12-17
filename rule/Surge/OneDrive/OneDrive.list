@@ -1,11 +1,11 @@
 # NAME: OneDrive
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-01-26 02:06:39
+# UPDATED: 2026-12-17 13:34:36
 # DOMAIN-KEYWORD: 3
-# DOMAIN-SUFFIX: 13
+# DOMAIN-SUFFIX: 19
 # PROCESS-NAME: 2
-# TOTAL: 18
+# TOTAL: 24
 DOMAIN-SUFFIX,1drv.com
 DOMAIN-SUFFIX,livefilestore.com
 DOMAIN-SUFFIX,microsoftpersonalcontent.com

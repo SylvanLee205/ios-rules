@@ -1,10 +1,10 @@
 # NAME: LiTV
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:59
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 1
-# TOTAL: 2
+# UPDATED: 2026-12-17 13:34:20
+# DOMAIN: 9
+# DOMAIN-SUFFIX: 3
+# TOTAL: 12
 payload:
   - DOMAIN,litvfreemobile-hichannel.cdn.hinet.net
   - DOMAIN-SUFFIX,litv.tv

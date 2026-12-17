@@ -1,9 +1,9 @@
 # NAME: Mozilla
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:45
-# HOST-SUFFIX: 21
-# TOTAL: 21
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 81
+# TOTAL: 88
 HOST-SUFFIX,bugzilla.org,Mozilla
 HOST-SUFFIX,crates.io,Mozilla
 HOST-SUFFIX,docs.rs,Mozilla

@@ -1,11 +1,11 @@
 # NAME: iCloud
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-06-30 02:43:26
+# UPDATED: 2026-12-17 13:33:58
 # HOST: 1
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 60
-# TOTAL: 62
+# HOST-SUFFIX: 65
+# TOTAL: 67
 HOST,www-cdn.icloud.com.akadns.net,iCloud
 HOST-SUFFIX,apple-cloudkit.com,iCloud
 HOST-SUFFIX,apple-icloud.cn,iCloud

@@ -1,11 +1,11 @@
 # NAME: HamiVideo
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:18:49
-# DOMAIN: 1
+# UPDATED: 2026-12-17 13:34:11
+# DOMAIN: 20
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 2
-# TOTAL: 4
+# DOMAIN-SUFFIX: 7
+# TOTAL: 28
 payload:
   - DOMAIN,hls-hichannel.cdn.hinet.net
   - DOMAIN-SUFFIX,hamivideo.hinet.net

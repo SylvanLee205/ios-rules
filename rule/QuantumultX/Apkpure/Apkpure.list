@@ -1,9 +1,9 @@
 # NAME: Apkpure
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:42
-# HOST-SUFFIX: 4
-# TOTAL: 4
+# UPDATED: 2026-12-17 13:34:00
+# HOST-SUFFIX: 6
+# TOTAL: 6
 HOST-SUFFIX,apkpure.com,Apkpure
 HOST-SUFFIX,cdnpure.com,Apkpure
 HOST-SUFFIX,pureapk.com,Apkpure

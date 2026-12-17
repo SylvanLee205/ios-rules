@@ -1,10 +1,10 @@
 # NAME: Yandex
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:49
-# DOMAIN-SUFFIX: 34
-# IP-CIDR: 18
-# TOTAL: 52
+# UPDATED: 2026-12-17 13:34:51
+# DOMAIN-SUFFIX: 140
+# IP-CIDR: 46
+# TOTAL: 220
 DOMAIN-SUFFIX,xn--d1acpjx3f.xn--p1ai
 DOMAIN-SUFFIX,ya.ru
 DOMAIN-SUFFIX,yadi.sk

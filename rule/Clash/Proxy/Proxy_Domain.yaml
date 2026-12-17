@@ -1,13 +1,13 @@
 # NAME: Proxy
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-10-26 04:16:32
-# DOMAIN: 9
-# DOMAIN-KEYWORD: 26
-# DOMAIN-SUFFIX: 6850
-# IP-CIDR: 96
-# IP-CIDR6: 4
-# TOTAL: 6985
+# UPDATED: 2026-12-17 13:34:06
+# DOMAIN: 0
+# DOMAIN-KEYWORD: 0
+# DOMAIN-SUFFIX: 0
+# IP-CIDR: 0
+# IP-CIDR6: 0
+# TOTAL: 0
 payload:
   - 'api.waqi.info'
   - 'aqi.aqicn.org'

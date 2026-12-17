@@ -1,11 +1,11 @@
 # NAME: Adobe
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:57
-# HOST: 1
+# UPDATED: 2026-12-17 13:33:58
+# HOST: 140
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 135
-# TOTAL: 137
+# HOST-SUFFIX: 140
+# TOTAL: 281
 HOST,cc-ext-prod-pkgs.s3.amazonaws.com,Adobe
 HOST-SUFFIX,10xfotolia.com,Adobe
 HOST-SUFFIX,2o7.net,Adobe

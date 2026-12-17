@@ -1,9 +1,9 @@
 # NAME: SFExpress
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:37
-# HOST-SUFFIX: 20
-# TOTAL: 20
+# UPDATED: 2026-12-17 13:34:00
+# HOST-SUFFIX: 22
+# TOTAL: 22
 HOST-SUFFIX,feng1.com,SFExpress
 HOST-SUFFIX,fslinker.com,SFExpress
 HOST-SUFFIX,hbjia.net,SFExpress

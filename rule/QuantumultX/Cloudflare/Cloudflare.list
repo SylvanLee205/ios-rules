@@ -1,11 +1,11 @@
 # NAME: Cloudflare
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:55
-# HOST-SUFFIX: 43
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 77
 # IP-CIDR: 15
 # IP6-CIDR: 7
-# TOTAL: 65
+# TOTAL: 99
 HOST-SUFFIX,cf-ipfs.com,Cloudflare
 HOST-SUFFIX,cf-ns.com,Cloudflare
 HOST-SUFFIX,cf-ns.net,Cloudflare

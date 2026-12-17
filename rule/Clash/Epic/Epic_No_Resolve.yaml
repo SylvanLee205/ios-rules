@@ -1,9 +1,9 @@
 # NAME: Epic
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:15:09
-# DOMAIN-SUFFIX: 15
-# TOTAL: 15
+# UPDATED: 2026-12-17 13:34:15
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
 payload:
   - DOMAIN-SUFFIX,battlebreakers.com
   - DOMAIN-SUFFIX,eac-cdn.com

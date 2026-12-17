@@ -20495,7 +20495,7 @@ host-suffix,click.mail.thecarousell.com,REJECT
 host-suffix,click.mail.theknot.com,REJECT
 host-suffix,click.marketing.carousell.com,REJECT
 host-suffix,click.moselo.com,REJECT
-host-suffix,click.mz.simba.taobao.com,REJECT
+host-suffix,click.mz.simba.taobao.com,reject
 host-suffix,click.nudevista.com,REJECT
 host-suffix,click.oneplus.cn,REJECT
 host-suffix,click.pockee.com,REJECT
@@ -20519,7 +20519,7 @@ host-suffix,click.transactional.carousell.com,REJECT
 host-suffix,click.trycaviar.com,REJECT
 host-suffix,click.trycobble.com,REJECT
 host-suffix,click.tv.repubblica.it,REJECT
-host-suffix,click.tz.simba.taobao.com,REJECT
+host-suffix,click.tz.simba.taobao.com,reject
 host-suffix,click.union.vip.com,REJECT
 host-suffix,click.uol.com.br,REJECT
 host-suffix,click.uve.mobile.sina.cn,REJECT
@@ -59723,7 +59723,7 @@ host-suffix,mcjwsxoodhyxo.site,REJECT
 host-suffix,mckbpe.united-arrows.co.jp,REJECT
 host-suffix,mckiey.thun.com,REJECT
 host-suffix,mclean.f.360.cn,REJECT
-host-suffix,mclick.simba.taobao.com,REJECT
+host-suffix,mclick.simba.taobao.com,reject
 host-suffix,mcloudglobal.com,REJECT
 host-suffix,mcmxgnbkvyypp.online,REJECT
 host-suffix,mcnfmjecjemgh.site,REJECT

@@ -1,11 +1,11 @@
 # NAME: XiaoMi
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-06-16 03:24:05
-# DOMAIN-SUFFIX: 148
-# IP-CIDR: 9
+# UPDATED: 2026-12-17 13:34:12
+# DOMAIN-SUFFIX: 180
+# IP-CIDR: 19
 # PROCESS-NAME: 2
-# TOTAL: 159
+# TOTAL: 201
 payload:
   - DOMAIN-SUFFIX,408399.com
   - DOMAIN-SUFFIX,408399.net

@@ -1,9 +1,9 @@
 # NAME: Developer
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:56
-# HOST-SUFFIX: 70
-# TOTAL: 70
+# UPDATED: 2026-12-17 13:34:00
+# HOST-SUFFIX: 640
+# TOTAL: 736
 HOST-SUFFIX,apple-cloudkit.com,Developer
 HOST-SUFFIX,apple-mapkit.com,Developer
 HOST-SUFFIX,apple.com.akadns.net,Developer

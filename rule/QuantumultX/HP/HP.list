@@ -1,9 +1,9 @@
 # NAME: HP
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:44
-# HOST-SUFFIX: 4
-# TOTAL: 4
+# UPDATED: 2026-12-17 13:33:59
+# HOST-SUFFIX: 158
+# TOTAL: 159
 HOST-SUFFIX,hp.com,HP
 HOST-SUFFIX,hpstore-china.com,HP
 HOST-SUFFIX,hpstore.com,HP

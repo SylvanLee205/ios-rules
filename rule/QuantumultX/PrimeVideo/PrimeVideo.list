@@ -1,12 +1,12 @@
 # NAME: PrimeVideo
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:50
-# HOST: 9
+# UPDATED: 2026-12-17 13:33:58
+# HOST: 14
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 6
+# HOST-SUFFIX: 16
 # USER-AGENT: 2
-# TOTAL: 18
+# TOTAL: 33
 HOST,atv-ps.amazon.com,PrimeVideo
 HOST,avodmp4s3ww-a.akamaihd.net,PrimeVideo
 HOST,d1v5ir2lpwr8os.cloudfront.net,PrimeVideo

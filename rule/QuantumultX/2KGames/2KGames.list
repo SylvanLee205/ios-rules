@@ -1,9 +1,9 @@
 # NAME: 2KGames
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2024-01-08 16:02:56
-# HOST-SUFFIX: 4
-# TOTAL: 4
+# UPDATED: 2026-12-17 13:33:59
+# HOST-SUFFIX: 7
+# TOTAL: 7
 HOST-SUFFIX,2k.com,2KGames
 HOST-SUFFIX,2kcoretech.online,2KGames
 HOST-SUFFIX,2kgames.com,2KGames

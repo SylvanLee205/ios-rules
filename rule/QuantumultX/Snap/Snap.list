@@ -1,9 +1,9 @@
 # NAME: Snap
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:47
-# HOST-SUFFIX: 6
-# TOTAL: 6
+# UPDATED: 2026-12-17 13:34:00
+# HOST-SUFFIX: 8
+# TOTAL: 9
 HOST-SUFFIX,sc-cdn.net,Snap
 HOST-SUFFIX,snap-dev.net,Snap
 HOST-SUFFIX,snap.com,Snap

@@ -1,10 +1,10 @@
 # NAME: HunanTV
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:34
-# HOST-SUFFIX: 7
+# UPDATED: 2026-12-17 13:34:00
+# HOST-SUFFIX: 14
 # USER-AGENT: 1
-# TOTAL: 8
+# TOTAL: 15
 HOST-SUFFIX,hifuntv.com,HunanTV
 HOST-SUFFIX,hitv.com,HunanTV
 HOST-SUFFIX,hunaniptv.com,HunanTV

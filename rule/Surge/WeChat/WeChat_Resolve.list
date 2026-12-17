@@ -1,15 +1,15 @@
 # NAME: WeChat
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:18:25
-# DOMAIN: 7
+# UPDATED: 2026-12-17 13:34:35
+# DOMAIN: 18
 # DOMAIN-KEYWORD: 233
 # DOMAIN-SUFFIX: 22
 # IP-ASN: 1
-# IP-CIDR: 3
+# IP-CIDR: 12
 # IP-CIDR6: 64
 # USER-AGENT: 2
-# TOTAL: 332
+# TOTAL: 352
 DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net
 DOMAIN,dldir1.qq.com
 DOMAIN,slife.xy-asia.com

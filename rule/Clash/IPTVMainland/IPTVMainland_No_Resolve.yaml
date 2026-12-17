@@ -1,10 +1,10 @@
 # NAME: IPTVMainland
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:19:58
+# UPDATED: 2026-12-17 13:34:04
 # DOMAIN: 990
-# IP-CIDR: 1307
-# TOTAL: 2297
+# IP-CIDR: 0
+# TOTAL: 990
 payload:
   - DOMAIN,1-fss24-s0.streamhoster.com
   - DOMAIN,1.cache.applinzi.com

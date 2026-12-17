@@ -1,11 +1,11 @@
 # NAME: NaSDDNS
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:20:00
+# UPDATED: 2026-12-17 13:34:47
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 32
+# DOMAIN-SUFFIX: 33
 # IP-CIDR: 13
-# TOTAL: 46
+# TOTAL: 47
 DOMAIN-SUFFIX,3322.net
 DOMAIN-SUFFIX,3322.org
 DOMAIN-SUFFIX,account.synology.com

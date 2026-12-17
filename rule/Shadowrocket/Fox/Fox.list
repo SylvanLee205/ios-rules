@@ -1,10 +1,10 @@
 # NAME: Fox
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:58
-# DOMAIN-SUFFIX: 256
+# UPDATED: 2026-12-17 13:34:51
+# DOMAIN-SUFFIX: 260
 # USER-AGENT: 1
-# TOTAL: 257
+# TOTAL: 262
 DOMAIN-SUFFIX,afewmomentswith.com
 DOMAIN-SUFFIX,anidom.com
 DOMAIN-SUFFIX,bentobox.tv

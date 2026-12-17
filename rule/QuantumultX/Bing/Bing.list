@@ -1,9 +1,9 @@
 # NAME: Bing
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:20:00
-# HOST-SUFFIX: 9
-# TOTAL: 9
+# UPDATED: 2026-12-17 13:33:59
+# HOST-SUFFIX: 39
+# TOTAL: 41
 HOST-SUFFIX,bing.com,Bing
 HOST-SUFFIX,bing.com.cn,Bing
 HOST-SUFFIX,bing.net,Bing

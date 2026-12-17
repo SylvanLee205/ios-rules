@@ -1,10 +1,10 @@
 # NAME: GitHub
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-12 02:06:19
+# UPDATED: 2026-12-17 13:34:12
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 30
-# TOTAL: 31
+# DOMAIN-SUFFIX: 40
+# TOTAL: 74
 DOMAIN-SUFFIX,atom.io
 DOMAIN-SUFFIX,dependabot.com
 DOMAIN-SUFFIX,ghcr.io

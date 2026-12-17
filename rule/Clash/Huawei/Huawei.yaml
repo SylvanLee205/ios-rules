@@ -1,9 +1,9 @@
 # NAME: Huawei
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:29
-# DOMAIN-SUFFIX: 160
-# TOTAL: 160
+# UPDATED: 2026-12-17 13:34:04
+# DOMAIN-SUFFIX: 402
+# TOTAL: 402
 payload:
   - DOMAIN-SUFFIX,abhouses.com
   - DOMAIN-SUFFIX,agconnect.link

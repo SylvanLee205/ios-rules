@@ -1,15 +1,15 @@
 # NAME: Apple
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-10-28 05:41:06
-# HOST: 272
-# HOST-KEYWORD: 7
-# HOST-SUFFIX: 1550
+# UPDATED: 2026-12-17 13:34:01
+# HOST: 388
+# HOST-KEYWORD: 9
+# HOST-SUFFIX: 1831
 # HOST-WILDCARD: 15
 # IP-CIDR: 10
-# IP6-CIDR: 3
+# IP6-CIDR: 4
 # USER-AGENT: 23
-# TOTAL: 1880
+# TOTAL: 2280
 HOST,apps.apple.com,Apple
 HOST,a1.mzstatic.com,Apple
 HOST,a2.mzstatic.com,Apple

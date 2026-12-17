@@ -1,9 +1,9 @@
 # NAME: Kingsoft
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:35
-# DOMAIN-SUFFIX: 256
-# TOTAL: 256
+# UPDATED: 2026-12-17 13:34:05
+# DOMAIN-SUFFIX: 264
+# TOTAL: 264
 payload:
   - DOMAIN-SUFFIX,35go.cn
   - DOMAIN-SUFFIX,35go.net

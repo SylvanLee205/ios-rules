@@ -1,9 +1,9 @@
 # NAME: Starbucks
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:48
-# DOMAIN-SUFFIX: 32
-# TOTAL: 32
+# UPDATED: 2026-12-17 13:34:34
+# DOMAIN-SUFFIX: 67
+# TOTAL: 67
 DOMAIN-SUFFIX,sbux.com.my
 DOMAIN-SUFFIX,sbuxcard.com
 DOMAIN-SUFFIX,starbucks-stars.com

@@ -1,14 +1,14 @@
 # NAME: Netflix
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:54
+# UPDATED: 2026-12-17 13:34:11
 # DOMAIN: 3
 # DOMAIN-KEYWORD: 4
 # DOMAIN-SUFFIX: 30
-# IP-CIDR: 1115
-# IP-CIDR6: 4
+# IP-CIDR: 1388
+# IP-CIDR6: 199
 # PROCESS-NAME: 1
-# TOTAL: 1157
+# TOTAL: 1626
 payload:
   - DOMAIN,e13252.dscg.akamaiedge.net
   - DOMAIN,h-netflix.online-metrix.net

@@ -1,13 +1,13 @@
 # NAME: China
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-06-22 02:36:19
-# DOMAIN: 17
-# DOMAIN-KEYWORD: 9
-# DOMAIN-SUFFIX: 3674
-# IP-CIDR: 17
-# IP-CIDR6: 4
-# TOTAL: 3721
+# UPDATED: 2026-12-17 13:34:05
+# DOMAIN: 0
+# DOMAIN-KEYWORD: 0
+# DOMAIN-SUFFIX: 0
+# IP-CIDR: 0
+# IP-CIDR6: 0
+# TOTAL: 0
 payload:
   - 'analytics.strava.com'
   - 'blzddist1-a.akamaihd.net'

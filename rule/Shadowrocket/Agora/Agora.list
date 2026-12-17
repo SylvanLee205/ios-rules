@@ -1,9 +1,9 @@
 # NAME: Agora
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:31
-# DOMAIN-SUFFIX: 3
-# TOTAL: 3
+# UPDATED: 2026-12-17 13:34:54
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
 DOMAIN-SUFFIX,agora.io
 DOMAIN-SUFFIX,agoraio.cn
 DOMAIN-SUFFIX,agoralab.co

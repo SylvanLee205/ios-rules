@@ -1,9 +1,9 @@
 # NAME: Nikkei
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:59
-# HOST-SUFFIX: 3
-# TOTAL: 3
+# UPDATED: 2026-12-17 13:34:00
+# HOST-SUFFIX: 6
+# TOTAL: 6
 HOST-SUFFIX,nikkei.co.jp,Nikkei
 HOST-SUFFIX,nikkei.com,Nikkei
 HOST-SUFFIX,nikkei.jp,Nikkei

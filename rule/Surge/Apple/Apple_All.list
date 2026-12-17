@@ -1,15 +1,15 @@
 # NAME: Apple
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-10-28 05:41:06
-# DOMAIN: 9
-# DOMAIN-KEYWORD: 7
-# DOMAIN-SUFFIX: 1550
+# UPDATED: 2026-12-17 13:34:41
+# DOMAIN: 388
+# DOMAIN-KEYWORD: 9
+# DOMAIN-SUFFIX: 1831
 # IP-CIDR: 10
-# IP-CIDR6: 3
+# IP-CIDR6: 4
 # PROCESS-NAME: 13
 # USER-AGENT: 23
-# TOTAL: 1615
+# TOTAL: 2293
 DOMAIN,apple-events.akamaized.net
 DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net
 DOMAIN,appleworldwidedeveloper.sc.omtrdc.net

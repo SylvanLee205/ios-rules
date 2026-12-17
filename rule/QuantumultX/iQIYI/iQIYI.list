@@ -1,12 +1,12 @@
 # NAME: iQIYI
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:29
+# UPDATED: 2026-12-17 13:33:58
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 34
-# IP-CIDR: 21
+# HOST-SUFFIX: 47
+# IP-CIDR: 23
 # USER-AGENT: 6
-# TOTAL: 62
+# TOTAL: 82
 HOST-SUFFIX,71.am,iQIYI
 HOST-SUFFIX,71.am.com,iQIYI
 HOST-SUFFIX,71edge.com,iQIYI

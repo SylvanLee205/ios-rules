@@ -1,9 +1,9 @@
 # NAME: CableTV
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:57
-# HOST-SUFFIX: 2
-# TOTAL: 2
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 5
+# TOTAL: 5
 HOST-SUFFIX,cabletv.com.hk,CableTV
 HOST-SUFFIX,i-cable.com,CableTV
 

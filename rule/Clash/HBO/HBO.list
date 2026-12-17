@@ -1,10 +1,10 @@
 # NAME: HBO
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:58
-# DOMAIN-SUFFIX: 47
+# UPDATED: 2026-12-17 13:34:06
+# DOMAIN-SUFFIX: 92
 # PROCESS-NAME: 1
-# TOTAL: 48
+# TOTAL: 93
 DOMAIN-SUFFIX,bcbolthboa-a.akamaihd.net
 DOMAIN-SUFFIX,cf-images.ap-southeast-1.prod.boltdns.net
 DOMAIN-SUFFIX,cinemax.com

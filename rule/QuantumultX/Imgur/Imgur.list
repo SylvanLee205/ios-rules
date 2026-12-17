@@ -1,9 +1,9 @@
 # NAME: Imgur
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:44
-# HOST-SUFFIX: 2
-# TOTAL: 2
+# UPDATED: 2026-12-17 13:33:59
+# HOST-SUFFIX: 3
+# TOTAL: 3
 HOST-SUFFIX,imgur.com,Imgur
 HOST-SUFFIX,imgurinc.com,Imgur
 

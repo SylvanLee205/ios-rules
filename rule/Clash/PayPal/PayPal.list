@@ -1,10 +1,10 @@
 # NAME: PayPal
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:55
+# UPDATED: 2026-12-17 13:34:12
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 246
-# TOTAL: 247
+# DOMAIN-SUFFIX: 247
+# TOTAL: 249
 DOMAIN-SUFFIX,account-paypal.info
 DOMAIN-SUFFIX,account-paypal.net
 DOMAIN-SUFFIX,account-paypal.org

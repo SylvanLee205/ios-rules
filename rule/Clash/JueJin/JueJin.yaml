@@ -1,9 +1,9 @@
 # NAME: JueJin
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:35
-# DOMAIN-SUFFIX: 12
-# TOTAL: 12
+# UPDATED: 2026-12-17 13:34:11
+# DOMAIN-SUFFIX: 14
+# TOTAL: 23
 payload:
   - DOMAIN-SUFFIX,b-gold-cdn.xitu.io
   - DOMAIN-SUFFIX,juejin.im

@@ -1,9 +1,9 @@
 # NAME: Mailru
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:45
-# DOMAIN-SUFFIX: 3
-# TOTAL: 3
+# UPDATED: 2026-12-17 13:34:46
+# DOMAIN-SUFFIX: 253
+# TOTAL: 301
 DOMAIN-SUFFIX,imgsmail.ru
 DOMAIN-SUFFIX,mail.ru
 DOMAIN-SUFFIX,mycdn.me

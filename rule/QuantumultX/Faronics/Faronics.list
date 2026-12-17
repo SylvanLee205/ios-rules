@@ -1,9 +1,9 @@
 # NAME: Faronics
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:18:24
+# UPDATED: 2026-12-17 13:33:58
 # HOST-SUFFIX: 18
-# TOTAL: 18
+# TOTAL: 19
 HOST-SUFFIX,clickedu.co.uk,Faronics
 HOST-SUFFIX,deepfreeze.co.uk,Faronics
 HOST-SUFFIX,deepfreeze.com,Faronics

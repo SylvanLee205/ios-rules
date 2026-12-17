@@ -1,9 +1,9 @@
 # NAME: Nvidia
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:46
-# DOMAIN-SUFFIX: 62
-# TOTAL: 62
+# UPDATED: 2026-12-17 13:34:12
+# DOMAIN-SUFFIX: 65
+# TOTAL: 68
 DOMAIN-SUFFIX,geforce.cn
 DOMAIN-SUFFIX,geforce.co.kr
 DOMAIN-SUFFIX,geforce.co.uk

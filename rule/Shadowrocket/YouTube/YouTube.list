@@ -1,12 +1,12 @@
 # NAME: YouTube
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:15:10
+# UPDATED: 2026-12-17 13:34:52
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 179
+# DOMAIN-SUFFIX: 181
 # IP-CIDR: 3
 # USER-AGENT: 7
-# TOTAL: 190
+# TOTAL: 200
 DOMAIN-SUFFIX,ggpht.cn
 DOMAIN-SUFFIX,ggpht.com
 DOMAIN-SUFFIX,googlevideo.com

@@ -1,9 +1,9 @@
 # NAME: DigitalOcean
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:18:54
-# HOST-SUFFIX: 4
-# TOTAL: 4
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 6
+# TOTAL: 6
 HOST-SUFFIX,digitalocean.com,DigitalOcean
 HOST-SUFFIX,digitaloceanspaces.com,DigitalOcean
 HOST-SUFFIX,do.co,DigitalOcean

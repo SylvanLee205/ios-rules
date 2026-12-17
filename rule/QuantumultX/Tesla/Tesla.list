@@ -1,9 +1,9 @@
 # NAME: Tesla
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:52
-# HOST-SUFFIX: 12
-# TOTAL: 12
+# UPDATED: 2026-12-17 13:34:03
+# HOST-SUFFIX: 13
+# TOTAL: 13
 HOST-SUFFIX,solarcity.com,Tesla
 HOST-SUFFIX,tesla-cdn.thron.cn,Tesla
 HOST-SUFFIX,tesla-cdn.thron.com,Tesla

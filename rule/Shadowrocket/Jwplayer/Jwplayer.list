@@ -1,9 +1,9 @@
 # NAME: Jwplayer
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:45
-# DOMAIN-SUFFIX: 5
-# TOTAL: 5
+# UPDATED: 2026-12-17 13:34:52
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
 DOMAIN-SUFFIX,jwpcdn.com
 DOMAIN-SUFFIX,jwplatform.com
 DOMAIN-SUFFIX,jwplayer.com

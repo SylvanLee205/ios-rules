@@ -1,9 +1,9 @@
 # NAME: AppleDev
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:18:50
+# UPDATED: 2026-12-17 13:34:28
 # DOMAIN-SUFFIX: 40
-# TOTAL: 40
+# TOTAL: 55
 DOMAIN-SUFFIX,apple-cloudkit.com
 DOMAIN-SUFFIX,apple-mapkit.com
 DOMAIN-SUFFIX,apple.com.akadns.net

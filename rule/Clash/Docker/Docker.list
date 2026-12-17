@@ -1,10 +1,10 @@
 # NAME: Docker
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:43
-# DOMAIN: 3
-# DOMAIN-SUFFIX: 4
-# TOTAL: 7
+# UPDATED: 2026-12-17 13:34:05
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 5
+# TOTAL: 10
 DOMAIN,d1q6f0aelx0por.cloudfront.net
 DOMAIN,d2wy8f7a9ursnm.cloudfront.net
 DOMAIN,d36jcksde1wxzq.cloudfront.net

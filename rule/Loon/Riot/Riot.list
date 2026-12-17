@@ -1,9 +1,9 @@
 # NAME: Riot
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:15:09
+# UPDATED: 2026-12-17 13:34:47
 # DOMAIN-SUFFIX: 55
-# TOTAL: 55
+# TOTAL: 56
 DOMAIN-SUFFIX,championshipseriesleague.com
 DOMAIN-SUFFIX,convrgencegame.com
 DOMAIN-SUFFIX,historyofdota.com

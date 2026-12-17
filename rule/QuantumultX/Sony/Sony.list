@@ -1,10 +1,10 @@
 # NAME: Sony
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:56
+# UPDATED: 2026-12-17 13:33:59
 # HOST: 1
-# HOST-SUFFIX: 115
-# TOTAL: 116
+# HOST-SUFFIX: 127
+# TOTAL: 128
 HOST,sonyliveevents-nonssai.akamaized.net,Sony
 HOST-SUFFIX,cn-playnow.com.cn,Sony
 HOST-SUFFIX,ginzasonypark.jp,Sony

@@ -1,9 +1,9 @@
 # NAME: Eleme
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:33
-# DOMAIN-SUFFIX: 13
-# TOTAL: 13
+# UPDATED: 2026-12-17 13:34:20
+# DOMAIN-SUFFIX: 18
+# TOTAL: 18
 payload:
   - DOMAIN-SUFFIX,ele.me
   - DOMAIN-SUFFIX,ele.to

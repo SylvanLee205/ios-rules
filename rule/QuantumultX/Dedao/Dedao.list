@@ -1,9 +1,9 @@
 # NAME: Dedao
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:33
-# HOST-SUFFIX: 8
-# TOTAL: 8
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 10
+# TOTAL: 10
 HOST-SUFFIX,biji.com,Dedao
 HOST-SUFFIX,ddmogo.com,Dedao
 HOST-SUFFIX,igetget.cn,Dedao

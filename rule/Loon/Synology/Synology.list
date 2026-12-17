@@ -1,11 +1,11 @@
 # NAME: Synology
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:51
+# UPDATED: 2026-12-17 13:34:46
 # DOMAIN: 1
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 17
-# TOTAL: 19
+# DOMAIN-SUFFIX: 30
+# TOTAL: 32
 DOMAIN,d2f0395ykn6hxb.cloudfront.net
 DOMAIN-SUFFIX,diskstation.me
 DOMAIN-SUFFIX,dscloud.biz

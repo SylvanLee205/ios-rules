@@ -1,10 +1,10 @@
 # NAME: NivodTV
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:20:01
+# UPDATED: 2026-12-17 13:33:59
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 7
-# TOTAL: 8
+# HOST-SUFFIX: 10
+# TOTAL: 11
 HOST-SUFFIX,biggggg.com,NivodTV
 HOST-SUFFIX,mudvod.tv,NivodTV
 HOST-SUFFIX,nbys.tv,NivodTV

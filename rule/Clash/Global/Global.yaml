@@ -1,14 +1,14 @@
 # NAME: Global
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-10-28 05:42:04
-# DOMAIN: 129
+# UPDATED: 2026-12-17 13:34:20
+# DOMAIN: 0
 # DOMAIN-KEYWORD: 36
-# DOMAIN-SUFFIX: 34993
+# DOMAIN-SUFFIX: 0
 # IP-CIDR: 115
 # IP-CIDR6: 4
 # PROCESS-NAME: 1
-# TOTAL: 35278
+# TOTAL: 156
 payload:
   - DOMAIN-KEYWORD,amazon
   - DOMAIN-KEYWORD,avoddashs

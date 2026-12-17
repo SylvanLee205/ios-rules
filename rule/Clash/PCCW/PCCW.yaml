@@ -1,9 +1,9 @@
 # NAME: PCCW
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:46
-# DOMAIN-SUFFIX: 25
-# TOTAL: 25
+# UPDATED: 2026-12-17 13:34:26
+# DOMAIN-SUFFIX: 29
+# TOTAL: 33
 payload:
   - DOMAIN-SUFFIX,1010.com.hk
   - DOMAIN-SUFFIX,d1k2us671qcoau.cloudfront.net

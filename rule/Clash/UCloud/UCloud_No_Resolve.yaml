@@ -1,9 +1,9 @@
 # NAME: UCloud
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:39
-# DOMAIN-SUFFIX: 37
-# TOTAL: 37
+# UPDATED: 2026-12-17 13:34:20
+# DOMAIN-SUFFIX: 59
+# TOTAL: 59
 payload:
   - DOMAIN-SUFFIX,cdndo.com
   - DOMAIN-SUFFIX,ecloud-gdu.com

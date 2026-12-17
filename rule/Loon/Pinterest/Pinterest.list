@@ -1,9 +1,9 @@
 # NAME: Pinterest
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:46
-# DOMAIN-SUFFIX: 23
-# TOTAL: 23
+# UPDATED: 2026-12-17 13:34:47
+# DOMAIN-SUFFIX: 52
+# TOTAL: 52
 DOMAIN-SUFFIX,pinimg.com
 DOMAIN-SUFFIX,pinterest.at
 DOMAIN-SUFFIX,pinterest.ca

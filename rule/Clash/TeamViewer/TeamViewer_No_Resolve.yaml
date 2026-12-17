@@ -1,11 +1,11 @@
 # NAME: TeamViewer
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:56
-# DOMAIN-SUFFIX: 1
-# IP-CIDR: 3
+# UPDATED: 2026-12-17 13:34:06
+# DOMAIN-SUFFIX: 3
+# IP-CIDR: 4
 # IP-CIDR6: 4
-# TOTAL: 8
+# TOTAL: 13
 payload:
   - DOMAIN-SUFFIX,teamviewer.com
   - IP-CIDR,139.220.243.27/32,no-resolve

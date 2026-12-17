@@ -1,10 +1,10 @@
 # NAME: AdGuardSDNSFilter
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:18:35
-# DOMAIN: 62
-# DOMAIN-SUFFIX: 108988
-# TOTAL: 109050
+# UPDATED: 2026-12-17 13:34:28
+# DOMAIN: 0
+# DOMAIN-SUFFIX: 0
+# TOTAL: 0
 payload:
   - '103.224.182.210'
   - '109.123.233.251'

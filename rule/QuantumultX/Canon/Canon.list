@@ -1,9 +1,9 @@
 # NAME: Canon
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:43
-# HOST-SUFFIX: 70
-# TOTAL: 70
+# UPDATED: 2026-12-17 13:33:59
+# HOST-SUFFIX: 71
+# TOTAL: 71
 HOST-SUFFIX,c-ij.com,Canon
 HOST-SUFFIX,canon-cee.com,Canon
 HOST-SUFFIX,canon-cmos-sensors.com,Canon

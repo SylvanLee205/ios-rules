@@ -1,9 +1,9 @@
 # NAME: 6park
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2024-01-08 16:02:56
-# DOMAIN-SUFFIX: 4
-# TOTAL: 4
+# UPDATED: 2026-12-17 13:34:05
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
 payload:
   - DOMAIN-SUFFIX,6park.com
   - DOMAIN-SUFFIX,6parkbbs.com

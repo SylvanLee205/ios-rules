@@ -1,11 +1,11 @@
 # NAME: Adobe
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:57
-# DOMAIN: 1
+# UPDATED: 2026-12-17 13:34:33
+# DOMAIN: 140
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 135
-# TOTAL: 137
+# DOMAIN-SUFFIX: 140
+# TOTAL: 281
 DOMAIN,cc-ext-prod-pkgs.s3.amazonaws.com
 DOMAIN-SUFFIX,10xfotolia.com
 DOMAIN-SUFFIX,2o7.net

@@ -1,12 +1,12 @@
 # NAME: iQIYIIntl
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:18:24
+# UPDATED: 2026-12-17 13:34:12
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 5
-# IP-CIDR: 13
+# IP-CIDR: 14
 # PROCESS-NAME: 2
-# TOTAL: 21
+# TOTAL: 22
 DOMAIN,cache.video.iqiyi.com
 DOMAIN-SUFFIX,inter.iqiyi.com
 DOMAIN-SUFFIX,intl-rcd.iqiyi.com

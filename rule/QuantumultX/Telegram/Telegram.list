@@ -1,14 +1,14 @@
 # NAME: Telegram
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-09-10 02:08:26
-# HOST: 2
-# HOST-KEYWORD: 1
-# HOST-SUFFIX: 22
+# UPDATED: 2026-12-17 13:34:01
+# HOST: 3
+# HOST-KEYWORD: 2
+# HOST-SUFFIX: 27
 # IP-ASN: 5
-# IP-CIDR: 6
-# IP6-CIDR: 4
-# TOTAL: 40
+# IP-CIDR: 18
+# IP6-CIDR: 8
+# TOTAL: 63
 HOST,api.imem.app,Telegram
 HOST,api.swiftgram.app,Telegram
 HOST-SUFFIX,cdn-telegram.org,Telegram

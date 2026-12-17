@@ -1,12 +1,12 @@
 # NAME: Twitch
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:48
+# UPDATED: 2026-12-17 13:33:58
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 8
-# IP-CIDR: 11
-# IP6-CIDR: 1
-# TOTAL: 21
+# HOST-SUFFIX: 9
+# IP-CIDR: 17
+# IP6-CIDR: 6
+# TOTAL: 60
 HOST-SUFFIX,ext-twitch.tv,Twitch
 HOST-SUFFIX,jtvnw.net,Twitch
 HOST-SUFFIX,live-video.net,Twitch

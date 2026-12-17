@@ -1,9 +1,9 @@
 # NAME: Atlassian
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:42
-# HOST-SUFFIX: 5
-# TOTAL: 5
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 11
+# TOTAL: 11
 HOST-SUFFIX,atlassian.com,Atlassian
 HOST-SUFFIX,bitbucket.org,Atlassian
 HOST-SUFFIX,statuspage.io,Atlassian

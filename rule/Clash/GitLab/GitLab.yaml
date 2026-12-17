@@ -1,9 +1,9 @@
 # NAME: GitLab
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:44
-# DOMAIN-SUFFIX: 6
-# TOTAL: 6
+# UPDATED: 2026-12-17 13:34:28
+# DOMAIN-SUFFIX: 7
+# TOTAL: 8
 payload:
   - DOMAIN-SUFFIX,gitlab-assets.oss-cn-hongkong.aliyuncs.com
   - DOMAIN-SUFFIX,gitlab-static.net

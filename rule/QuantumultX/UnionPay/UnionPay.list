@@ -1,9 +1,9 @@
 # NAME: UnionPay
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:39
-# HOST-SUFFIX: 16
-# TOTAL: 16
+# UPDATED: 2026-12-17 13:34:02
+# HOST-SUFFIX: 53
+# TOTAL: 53
 HOST-SUFFIX,95516.com,UnionPay
 HOST-SUFFIX,95516.net,UnionPay
 HOST-SUFFIX,airepay.net,UnionPay

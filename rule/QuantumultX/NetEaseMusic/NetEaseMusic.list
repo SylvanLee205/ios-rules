@@ -1,12 +1,12 @@
 # NAME: NetEaseMusic
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:29
+# UPDATED: 2026-12-17 13:33:58
 # HOST: 1
-# HOST-SUFFIX: 9
-# IP-CIDR: 18
+# HOST-SUFFIX: 13
+# IP-CIDR: 35
 # USER-AGENT: 2
-# TOTAL: 30
+# TOTAL: 51
 HOST,netease.ugcvideoss.ourdvs.com,NetEaseMusic
 HOST-SUFFIX,163yun.com,NetEaseMusic
 HOST-SUFFIX,api.iplay.163.com,NetEaseMusic

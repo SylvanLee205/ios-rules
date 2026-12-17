@@ -1,12 +1,12 @@
 # NAME: Amazon
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:56
-# DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 186
-# IP-CIDR: 15
+# UPDATED: 2026-12-17 13:34:28
+# DOMAIN-KEYWORD: 2
+# DOMAIN-SUFFIX: 257
+# IP-CIDR: 28
 # PROCESS-NAME: 1
-# TOTAL: 203
+# TOTAL: 317
 payload:
   - DOMAIN-SUFFIX,a2z.com
   - DOMAIN-SUFFIX,aboutamazon.cn

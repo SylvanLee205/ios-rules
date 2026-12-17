@@ -1,12 +1,12 @@
 # NAME: Game
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-10-26 04:14:56
-# HOST: 8
-# HOST-KEYWORD: 4
-# HOST-SUFFIX: 542
+# UPDATED: 2026-12-17 13:33:59
+# HOST: 119
+# HOST-KEYWORD: 16
+# HOST-SUFFIX: 1198
 # IP-CIDR: 58
-# TOTAL: 612
+# TOTAL: 1393
 HOST,eaasserts-a.akamaihd.net,Game
 HOST,originasserts.akamaized.net,Game
 HOST,gog.salesmanago.com,Game

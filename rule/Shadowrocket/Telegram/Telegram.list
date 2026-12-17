@@ -1,13 +1,13 @@
 # NAME: Telegram
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-09-10 02:08:26
-# DOMAIN: 2
-# DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 22
+# UPDATED: 2026-12-17 13:34:53
+# DOMAIN: 3
+# DOMAIN-KEYWORD: 2
+# DOMAIN-SUFFIX: 27
 # IP-ASN: 5
-# IP-CIDR: 10
-# TOTAL: 40
+# IP-CIDR: 22
+# TOTAL: 67
 DOMAIN,api.imem.app
 DOMAIN,api.swiftgram.app
 DOMAIN-SUFFIX,cdn-telegram.org

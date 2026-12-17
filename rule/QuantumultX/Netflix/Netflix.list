@@ -1,15 +1,15 @@
 # NAME: Netflix
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:54
+# UPDATED: 2026-12-17 13:33:59
 # HOST: 3
 # HOST-KEYWORD: 4
 # HOST-SUFFIX: 30
 # HOST-WILDCARD: 1
-# IP-CIDR: 1115
-# IP6-CIDR: 4
+# IP-CIDR: 1388
+# IP6-CIDR: 199
 # USER-AGENT: 1
-# TOTAL: 1158
+# TOTAL: 1626
 HOST,e13252.dscg.akamaiedge.net,Netflix
 HOST,h-netflix.online-metrix.net,Netflix
 HOST,netflix.com.edgesuite.net,Netflix

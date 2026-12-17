@@ -1,9 +1,9 @@
 # NAME: Nike
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:46
-# HOST-SUFFIX: 11
-# TOTAL: 11
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 196
+# TOTAL: 196
 HOST-SUFFIX,nike.com,Nike
 HOST-SUFFIX,nike.com.br,Nike
 HOST-SUFFIX,nike.com.hk,Nike

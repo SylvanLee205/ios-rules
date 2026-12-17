@@ -1,10 +1,10 @@
 # NAME: GitHub
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-12 02:06:19
+# UPDATED: 2026-12-17 13:33:59
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 30
-# TOTAL: 31
+# HOST-SUFFIX: 40
+# TOTAL: 74
 HOST-SUFFIX,atom.io,GitHub
 HOST-SUFFIX,dependabot.com,GitHub
 HOST-SUFFIX,ghcr.io,GitHub

@@ -1,9 +1,9 @@
 # NAME: DingTalk
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:33
-# DOMAIN-SUFFIX: 11
-# TOTAL: 11
+# UPDATED: 2026-12-17 13:34:34
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
 DOMAIN-SUFFIX,ddurl.to
 DOMAIN-SUFFIX,dg-work.cn
 DOMAIN-SUFFIX,dingding.xin

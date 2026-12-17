@@ -1,10 +1,10 @@
 # NAME: ChinaIPsTest
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-10-28 05:43:16
+# UPDATED: 2026-12-17 13:34:46
 # IP-CIDR: 16177
-# IP-CIDR6: 6847
-# TOTAL: 23024
+# IP-CIDR6: 0
+# TOTAL: 16177
 IP-CIDR,1.0.1.0/24,no-resolve
 IP-CIDR,1.0.2.0/23,no-resolve
 IP-CIDR,1.0.32.0/19,no-resolve

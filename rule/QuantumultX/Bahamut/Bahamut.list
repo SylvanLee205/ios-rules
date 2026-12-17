@@ -1,11 +1,11 @@
 # NAME: Bahamut
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:56
-# HOST: 1
-# HOST-SUFFIX: 6
+# UPDATED: 2026-12-17 13:33:58
+# HOST: 3
+# HOST-SUFFIX: 7
 # USER-AGENT: 1
-# TOTAL: 8
+# TOTAL: 11
 HOST,bahamut.akamaized.net,Bahamut
 HOST-SUFFIX,bahamut.com.tw,Bahamut
 HOST-SUFFIX,digicert.com,Bahamut

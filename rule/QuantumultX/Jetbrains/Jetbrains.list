@@ -1,9 +1,9 @@
 # NAME: Jetbrains
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:44
-# HOST-SUFFIX: 14
-# TOTAL: 14
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 26
+# TOTAL: 26
 HOST-SUFFIX,datalore.io,Jetbrains
 HOST-SUFFIX,grazie.ai,Jetbrains
 HOST-SUFFIX,intellij.com,Jetbrains

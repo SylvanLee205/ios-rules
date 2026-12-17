@@ -1,9 +1,9 @@
 # NAME: Binance
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:18:53
-# HOST-SUFFIX: 12
-# TOTAL: 12
+# UPDATED: 2026-12-17 13:34:03
+# HOST-SUFFIX: 47
+# TOTAL: 49
 HOST-SUFFIX,appsflayer.com,Binance
 HOST-SUFFIX,binance.cloud,Binance
 HOST-SUFFIX,binance.com,Binance

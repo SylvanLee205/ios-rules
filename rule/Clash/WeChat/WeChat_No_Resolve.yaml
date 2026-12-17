@@ -1,11 +1,11 @@
 # NAME: WeChat
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:18:25
-# DOMAIN: 8
+# UPDATED: 2026-12-17 13:34:09
+# DOMAIN: 18
 # DOMAIN-SUFFIX: 22
 # IP-ASN: 1
-# TOTAL: 31
+# TOTAL: 50
 payload:
   - DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net
   - DOMAIN,btrace.qq.com

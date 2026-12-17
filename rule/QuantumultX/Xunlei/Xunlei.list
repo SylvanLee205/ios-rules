@@ -1,9 +1,9 @@
 # NAME: Xunlei
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:29
-# HOST-SUFFIX: 31
-# TOTAL: 31
+# UPDATED: 2026-12-17 13:34:03
+# HOST-SUFFIX: 35
+# TOTAL: 35
 HOST-SUFFIX,00cdn.com,Xunlei
 HOST-SUFFIX,155.com,Xunlei
 HOST-SUFFIX,2sonar.com,Xunlei

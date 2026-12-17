@@ -1,9 +1,9 @@
 # NAME: Epic
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:15:09
-# HOST-SUFFIX: 15
-# TOTAL: 15
+# UPDATED: 2026-12-17 13:34:00
+# HOST-SUFFIX: 16
+# TOTAL: 16
 HOST-SUFFIX,battlebreakers.com,Epic
 HOST-SUFFIX,eac-cdn.com,Epic
 HOST-SUFFIX,easy.ac,Epic

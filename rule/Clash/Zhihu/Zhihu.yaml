@@ -1,11 +1,11 @@
 # NAME: Zhihu
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:18:49
-# DOMAIN-SUFFIX: 2
+# UPDATED: 2026-12-17 13:34:20
+# DOMAIN-SUFFIX: 6
 # IP-CIDR: 4
 # IP-CIDR6: 1
-# TOTAL: 7
+# TOTAL: 11
 payload:
   - DOMAIN-SUFFIX,zhihu.com
   - DOMAIN-SUFFIX,zhimg.com

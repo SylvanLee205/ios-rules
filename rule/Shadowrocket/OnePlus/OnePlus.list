@@ -1,9 +1,9 @@
 # NAME: OnePlus
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:37
+# UPDATED: 2026-12-17 13:34:51
 # DOMAIN-SUFFIX: 7
-# TOTAL: 7
+# TOTAL: 8
 DOMAIN-SUFFIX,h2os.com
 DOMAIN-SUFFIX,oneplus.cn
 DOMAIN-SUFFIX,oneplus.com

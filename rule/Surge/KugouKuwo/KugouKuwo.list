@@ -1,10 +1,10 @@
 # NAME: KugouKuwo
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:36
-# DOMAIN-SUFFIX: 19
-# IP-CIDR: 90
-# TOTAL: 109
+# UPDATED: 2026-12-17 13:34:34
+# DOMAIN-SUFFIX: 28
+# IP-CIDR: 92
+# TOTAL: 120
 DOMAIN-SUFFIX,2496.cn
 DOMAIN-SUFFIX,gouwo.com
 DOMAIN-SUFFIX,kgimg.com

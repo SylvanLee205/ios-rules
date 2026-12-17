@@ -1,14 +1,14 @@
 # NAME: Proxy
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-10-26 04:16:32
-# DOMAIN: 9
-# DOMAIN-KEYWORD: 26
-# DOMAIN-SUFFIX: 6850
-# IP-CIDR: 96
-# IP-CIDR6: 4
-# USER-AGENT: 8
-# TOTAL: 6993
+# UPDATED: 2026-12-17 13:34:34
+# DOMAIN: 0
+# DOMAIN-KEYWORD: 0
+# DOMAIN-SUFFIX: 0
+# IP-CIDR: 0
+# IP-CIDR6: 0
+# USER-AGENT: 0
+# TOTAL: 0
 .000webhost.com
 .030buy.com
 .0rz.tw

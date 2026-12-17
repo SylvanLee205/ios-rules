@@ -1,9 +1,9 @@
 # NAME: WangSuKeJi
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:39
-# DOMAIN-SUFFIX: 189
-# TOTAL: 189
+# UPDATED: 2026-12-17 13:34:06
+# DOMAIN-SUFFIX: 193
+# TOTAL: 193
 payload:
   - DOMAIN-SUFFIX,51cdn.com
   - DOMAIN-SUFFIX,8686c.com

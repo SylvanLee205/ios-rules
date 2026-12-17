@@ -1,14 +1,14 @@
 # NAME: Spotify
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:55
-# DOMAIN: 6
-# DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 20
+# UPDATED: 2026-12-17 13:34:34
+# DOMAIN: 11
+# DOMAIN-KEYWORD: 4
+# DOMAIN-SUFFIX: 24
 # IP-CIDR: 2
 # PROCESS-NAME: 1
 # USER-AGENT: 1
-# TOTAL: 31
+# TOTAL: 43
 DOMAIN,audio4-ak-spotify-com.akamaized.net
 DOMAIN,cdn-spotify-experiments.conductrics.com
 DOMAIN,heads-ak-spotify-com.akamaized.net

@@ -1,12 +1,12 @@
 # NAME: DiscoveryPlus
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:52
+# UPDATED: 2026-12-17 13:34:34
 # DOMAIN: 3
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 11
+# DOMAIN-SUFFIX: 12
 # USER-AGENT: 2
-# TOTAL: 17
+# TOTAL: 18
 DOMAIN,discovery-us.conax.cloud
 DOMAIN,dplus-northamerica-cloudfront-gcs.prod-vod.h264.io
 DOMAIN,dplus-northamerica.media-edge.prod-vod.h264.io

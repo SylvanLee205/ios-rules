@@ -1,9 +1,9 @@
 # NAME: Vercel
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:48
-# DOMAIN-SUFFIX: 27
-# TOTAL: 27
+# UPDATED: 2026-12-17 13:34:40
+# DOMAIN-SUFFIX: 30
+# TOTAL: 30
 DOMAIN-SUFFIX,err.sh
 DOMAIN-SUFFIX,hyper.is
 DOMAIN-SUFFIX,nextjs.org

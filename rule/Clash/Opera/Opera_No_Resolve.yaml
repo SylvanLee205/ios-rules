@@ -1,11 +1,11 @@
 # NAME: Opera
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:46
+# UPDATED: 2026-12-17 13:34:12
 # DOMAIN-SUFFIX: 14
-# IP-CIDR: 7
-# IP-CIDR6: 1
-# TOTAL: 22
+# IP-CIDR: 18
+# IP-CIDR6: 5
+# TOTAL: 37
 payload:
   - DOMAIN-SUFFIX,1npq4.tk
   - DOMAIN-SUFFIX,coastbyopera.com

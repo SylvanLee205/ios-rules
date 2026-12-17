@@ -1,10 +1,10 @@
 # NAME: EA
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:15:09
-# DOMAIN: 2
+# UPDATED: 2026-12-17 13:34:15
+# DOMAIN: 8
 # DOMAIN-SUFFIX: 163
-# TOTAL: 165
+# TOTAL: 171
 payload:
   - DOMAIN,eaasserts-a.akamaihd.net
   - DOMAIN,originasserts.akamaized.net

@@ -1,10 +1,10 @@
 # NAME: DAZN
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:57
+# UPDATED: 2026-12-17 13:34:05
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 17
-# TOTAL: 18
+# DOMAIN-SUFFIX: 23
+# TOTAL: 26
 DOMAIN-SUFFIX,control.kochava.com
 DOMAIN-SUFFIX,d151l6v8er5bdm.cloudfront.net
 DOMAIN-SUFFIX,d1sgwhnao7452x.cloudfront.net

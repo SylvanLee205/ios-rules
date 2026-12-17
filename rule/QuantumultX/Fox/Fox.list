@@ -1,10 +1,10 @@
 # NAME: Fox
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:58
-# HOST-SUFFIX: 256
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 260
 # USER-AGENT: 1
-# TOTAL: 257
+# TOTAL: 262
 HOST-SUFFIX,afewmomentswith.com,Fox
 HOST-SUFFIX,anidom.com,Fox
 HOST-SUFFIX,bentobox.tv,Fox

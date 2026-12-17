@@ -1,12 +1,12 @@
 # NAME: Speedtest
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-09-28 04:43:02
-# HOST: 1
-# HOST-KEYWORD: 1
-# HOST-SUFFIX: 7
+# UPDATED: 2026-12-17 13:33:59
+# HOST: 5
+# HOST-KEYWORD: 7
+# HOST-SUFFIX: 59
 # USER-AGENT: 1
-# TOTAL: 10
+# TOTAL: 72
 HOST,speed.dler.io,Speedtest
 HOST-SUFFIX,fast.com,Speedtest
 HOST-SUFFIX,ooklaserver.net,Speedtest

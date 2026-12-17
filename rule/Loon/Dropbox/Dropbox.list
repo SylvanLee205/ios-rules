@@ -1,9 +1,9 @@
 # NAME: Dropbox
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:43
-# DOMAIN-SUFFIX: 17
-# TOTAL: 17
+# UPDATED: 2026-12-17 13:34:46
+# DOMAIN-SUFFIX: 25
+# TOTAL: 27
 DOMAIN-SUFFIX,db.tt
 DOMAIN-SUFFIX,dropbox-dns.com
 DOMAIN-SUFFIX,dropbox.com

@@ -1,14 +1,14 @@
 # NAME: China
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-06-22 02:36:19
-# DOMAIN: 17
-# DOMAIN-KEYWORD: 9
-# DOMAIN-SUFFIX: 3674
-# IP-CIDR: 17
-# IP-CIDR6: 4
-# USER-AGENT: 31
-# TOTAL: 3752
+# UPDATED: 2026-12-17 13:34:33
+# DOMAIN: 0
+# DOMAIN-KEYWORD: 0
+# DOMAIN-SUFFIX: 0
+# IP-CIDR: 0
+# IP-CIDR6: 0
+# USER-AGENT: 0
+# TOTAL: 0
 .00cdn.com
 .0123456789.com
 .0379home.com

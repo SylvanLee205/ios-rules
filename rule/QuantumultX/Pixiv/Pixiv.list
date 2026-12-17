@@ -1,9 +1,9 @@
 # NAME: Pixiv
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:46
-# HOST-SUFFIX: 8
-# TOTAL: 8
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 12
+# TOTAL: 12
 HOST-SUFFIX,booth.pm,Pixiv
 HOST-SUFFIX,fanbox.cc,Pixiv
 HOST-SUFFIX,pixiv.cat,Pixiv

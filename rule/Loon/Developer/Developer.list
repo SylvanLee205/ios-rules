@@ -1,9 +1,9 @@
 # NAME: Developer
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:56
-# DOMAIN-SUFFIX: 70
-# TOTAL: 70
+# UPDATED: 2026-12-17 13:34:48
+# DOMAIN-SUFFIX: 640
+# TOTAL: 736
 DOMAIN-SUFFIX,apple-cloudkit.com
 DOMAIN-SUFFIX,apple-mapkit.com
 DOMAIN-SUFFIX,apple.com.akadns.net

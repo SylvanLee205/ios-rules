@@ -1,10 +1,10 @@
 # NAME: ChinaUnicom
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:32
-# HOST-SUFFIX: 33
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 47
 # IP-CIDR: 1
-# TOTAL: 34
+# TOTAL: 48
 HOST-SUFFIX,10010.cn,ChinaUnicom
 HOST-SUFFIX,10010.com,ChinaUnicom
 HOST-SUFFIX,10010.com.cn,ChinaUnicom

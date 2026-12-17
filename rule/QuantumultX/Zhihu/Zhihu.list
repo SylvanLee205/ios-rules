@@ -1,11 +1,11 @@
 # NAME: Zhihu
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:18:49
-# HOST-SUFFIX: 2
+# UPDATED: 2026-12-17 13:34:01
+# HOST-SUFFIX: 6
 # IP-CIDR: 4
 # IP6-CIDR: 1
-# TOTAL: 7
+# TOTAL: 11
 HOST-SUFFIX,zhihu.com,Zhihu
 HOST-SUFFIX,zhimg.com,Zhihu
 IP-CIDR,103.41.167.226/32,Zhihu

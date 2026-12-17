@@ -1,9 +1,9 @@
 # NAME: TaiKang
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:38
-# DOMAIN-SUFFIX: 38
-# TOTAL: 38
+# UPDATED: 2026-12-17 13:34:12
+# DOMAIN-SUFFIX: 59
+# TOTAL: 59
 payload:
   - DOMAIN-SUFFIX,12333tc.com
   - DOMAIN-SUFFIX,95522.cn

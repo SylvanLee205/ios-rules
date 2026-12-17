@@ -1,9 +1,9 @@
 # NAME: Unity
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:50
-# HOST-SUFFIX: 9
-# TOTAL: 9
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 18
+# TOTAL: 18
 HOST-SUFFIX,multiplay.cn,Unity
 HOST-SUFFIX,unity.cn,Unity
 HOST-SUFFIX,unity.com,Unity

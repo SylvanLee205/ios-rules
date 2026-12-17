@@ -1,9 +1,9 @@
 # NAME: Qualcomm
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:47
-# DOMAIN-SUFFIX: 45
-# TOTAL: 45
+# UPDATED: 2026-12-17 13:34:05
+# DOMAIN-SUFFIX: 49
+# TOTAL: 50
 payload:
   - DOMAIN-SUFFIX,airgonetworks.com
   - DOMAIN-SUFFIX,berkanawireless.com

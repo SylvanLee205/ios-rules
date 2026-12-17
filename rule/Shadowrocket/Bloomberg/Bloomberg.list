@@ -1,9 +1,9 @@
 # NAME: Bloomberg
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:42
-# DOMAIN-SUFFIX: 22
-# TOTAL: 22
+# UPDATED: 2026-12-17 13:34:51
+# DOMAIN-SUFFIX: 61
+# TOTAL: 61
 DOMAIN-SUFFIX,bloomberg.co.kr
 DOMAIN-SUFFIX,bloomberg.com
 DOMAIN-SUFFIX,bloomberg.com.br

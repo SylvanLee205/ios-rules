@@ -1,9 +1,9 @@
 # NAME: McDonalds
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:45
-# HOST-SUFFIX: 25
-# TOTAL: 25
+# UPDATED: 2026-12-17 13:34:00
+# HOST-SUFFIX: 47
+# TOTAL: 47
 HOST-SUFFIX,4008-517-517.cn,McDonalds
 HOST-SUFFIX,aboutmcdonalds.com,McDonalds
 HOST-SUFFIX,happymeal.co.nz,McDonalds

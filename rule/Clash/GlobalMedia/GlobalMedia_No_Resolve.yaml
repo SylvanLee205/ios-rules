@@ -1,14 +1,14 @@
 # NAME: GlobalMedia
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-12-08 02:08:06
-# DOMAIN: 37
+# UPDATED: 2026-12-17 13:34:28
+# DOMAIN: 0
 # DOMAIN-KEYWORD: 26
-# DOMAIN-SUFFIX: 1275
+# DOMAIN-SUFFIX: 0
 # IP-CIDR: 918
 # IP-CIDR6: 6
 # PROCESS-NAME: 3
-# TOTAL: 2265
+# TOTAL: 953
 payload:
   - DOMAIN-KEYWORD,abematv.akamaized.net
   - DOMAIN-KEYWORD,anthropic

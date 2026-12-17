@@ -1,11 +1,11 @@
 # NAME: CloudGlobal
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:18:52
+# UPDATED: 2026-12-17 13:34:31
 # DOMAIN-SUFFIX: 19
-# IP-CIDR: 1983
-# IP-CIDR6: 859
-# TOTAL: 2861
+# IP-CIDR: 0
+# IP-CIDR6: 0
+# TOTAL: 19
 payload:
   - DOMAIN-SUFFIX,1fhjlv1.oloadcdn.net
   - DOMAIN-SUFFIX,a.o333o.com

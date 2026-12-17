@@ -1,12 +1,12 @@
 # NAME: Privacy
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-12-08 02:06:17
-# DOMAIN: 19
+# UPDATED: 2026-12-17 13:34:52
+# DOMAIN: 0
 # DOMAIN-KEYWORD: 9
-# DOMAIN-SUFFIX: 39897
+# DOMAIN-SUFFIX: 0
 # IP-CIDR: 11
-# TOTAL: 39936
+# TOTAL: 20
 DOMAIN-KEYWORD,analytics.
 DOMAIN-KEYWORD,app-analytics
 DOMAIN-KEYWORD,app-log.

@@ -1,9 +1,9 @@
 # NAME: Reddit
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:47
-# HOST-SUFFIX: 8
-# TOTAL: 8
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 15
+# TOTAL: 15
 HOST-SUFFIX,redd.it,Reddit
 HOST-SUFFIX,reddit.com,Reddit
 HOST-SUFFIX,redditmail.com,Reddit

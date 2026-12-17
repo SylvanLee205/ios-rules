@@ -1,10 +1,10 @@
 # NAME: HBO
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:58
-# HOST-SUFFIX: 47
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 92
 # USER-AGENT: 2
-# TOTAL: 49
+# TOTAL: 94
 HOST-SUFFIX,bcbolthboa-a.akamaihd.net,HBO
 HOST-SUFFIX,cf-images.ap-southeast-1.prod.boltdns.net,HBO
 HOST-SUFFIX,cinemax.com,HBO

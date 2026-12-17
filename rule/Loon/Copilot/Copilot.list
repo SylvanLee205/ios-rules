@@ -1,13 +1,13 @@
 # NAME: Copilot
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:20:02
-# DOMAIN: 20
-# DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 26
+# UPDATED: 2026-12-17 13:34:48
+# DOMAIN: 101
+# DOMAIN-KEYWORD: 6
+# DOMAIN-SUFFIX: 318
 # IP-ASN: 2
-# IP-CIDR: 2
-# TOTAL: 51
+# IP-CIDR: 4
+# TOTAL: 433
 DOMAIN,api.msn.com
 DOMAIN,api.statsig.com
 DOMAIN,assets.msn.com

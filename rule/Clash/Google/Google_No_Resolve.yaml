@@ -1,14 +1,14 @@
 # NAME: Google
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-05-12 02:38:11
-# DOMAIN: 1
-# DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 684
+# UPDATED: 2026-12-17 13:34:05
+# DOMAIN: 252
+# DOMAIN-KEYWORD: 10
+# DOMAIN-SUFFIX: 1079
 # IP-CIDR: 4
 # IP-CIDR6: 1
 # PROCESS-NAME: 6
-# TOTAL: 701
+# TOTAL: 1352
 payload:
   - DOMAIN,voice.telephony.goog
   - DOMAIN-SUFFIX,0emm.com

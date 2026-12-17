@@ -1,12 +1,12 @@
 # NAME: PrivateTracker
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-06-04 03:21:05
+# UPDATED: 2026-12-17 13:34:54
 # DOMAIN: 118
-# DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 123
+# DOMAIN-KEYWORD: 5
+# DOMAIN-SUFFIX: 124
 # IP-CIDR: 3
-# TOTAL: 248
+# TOTAL: 250
 DOMAIN,004430.xyz
 DOMAIN,021912.xyz
 DOMAIN,1337.abcvg.info

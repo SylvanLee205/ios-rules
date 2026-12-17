@@ -1,13 +1,13 @@
 # NAME: Naver
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:45
+# UPDATED: 2026-12-17 13:34:48
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 24
-# IP-CIDR: 32
-# IP-CIDR6: 1
+# DOMAIN-SUFFIX: 52
+# IP-CIDR: 150
+# IP-CIDR6: 50
 # USER-AGENT: 1
-# TOTAL: 60
+# TOTAL: 255
 DOMAIN,d17lx9ucc6k9fc.cloudfront.net
 DOMAIN,d3c7rimkq79yfu.cloudfront.net
 DOMAIN-SUFFIX,chocotv.com.tw

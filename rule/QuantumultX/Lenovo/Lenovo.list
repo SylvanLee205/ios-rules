@@ -1,9 +1,9 @@
 # NAME: Lenovo
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:36
-# HOST-SUFFIX: 32
-# TOTAL: 32
+# UPDATED: 2026-12-17 13:34:01
+# HOST-SUFFIX: 63
+# TOTAL: 63
 HOST-SUFFIX,blurdev.com,Lenovo
 HOST-SUFFIX,cftsupport.com,Lenovo
 HOST-SUFFIX,fm365.com,Lenovo

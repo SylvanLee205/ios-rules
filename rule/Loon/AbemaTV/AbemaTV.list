@@ -1,11 +1,11 @@
 # NAME: AbemaTV
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:57
+# UPDATED: 2026-12-17 13:34:46
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 22
+# DOMAIN-SUFFIX: 23
 # USER-AGENT: 1
-# TOTAL: 24
+# TOTAL: 25
 DOMAIN-SUFFIX,abema-tv.com
 DOMAIN-SUFFIX,abema.io
 DOMAIN-SUFFIX,abema.tv

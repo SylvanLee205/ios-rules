@@ -1,10 +1,10 @@
 # NAME: iCloud
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-06-30 02:43:26
+# UPDATED: 2026-12-17 13:34:06
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 60
-# TOTAL: 61
+# DOMAIN-SUFFIX: 65
+# TOTAL: 66
 payload:
   - DOMAIN-SUFFIX,apple-cloudkit.com
   - DOMAIN-SUFFIX,apple-icloud.cn

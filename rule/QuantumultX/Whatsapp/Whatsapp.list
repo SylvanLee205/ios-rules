@@ -1,12 +1,12 @@
 # NAME: Whatsapp
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:56
+# UPDATED: 2026-12-17 13:33:59
 # HOST: 1
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 4
-# IP-CIDR: 11
-# TOTAL: 17
+# HOST-SUFFIX: 13
+# IP-CIDR: 15
+# TOTAL: 30
 HOST,graph.facebook.com,Whatsapp
 HOST-SUFFIX,bintray.com,Whatsapp
 HOST-SUFFIX,whatsapp.biz,Whatsapp

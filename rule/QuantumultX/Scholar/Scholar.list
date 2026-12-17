@@ -1,10 +1,10 @@
 # NAME: Scholar
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-05-28 02:48:40
+# UPDATED: 2026-12-17 13:34:00
 # HOST: 1
-# HOST-SUFFIX: 230
-# TOTAL: 231
+# HOST-SUFFIX: 282
+# TOTAL: 283
 HOST,scholar.google.com,Scholar
 HOST-SUFFIX,1lib.cloud,Scholar
 HOST-SUFFIX,1lib.domains,Scholar

@@ -1,13 +1,13 @@
 # NAME: Amazon
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:56
-# HOST-KEYWORD: 1
-# HOST-SUFFIX: 186
+# UPDATED: 2026-12-17 13:34:03
+# HOST-KEYWORD: 2
+# HOST-SUFFIX: 257
 # HOST-WILDCARD: 5
-# IP-CIDR: 15
+# IP-CIDR: 28
 # USER-AGENT: 2
-# TOTAL: 209
+# TOTAL: 319
 HOST-SUFFIX,a2z.com,Amazon
 HOST-SUFFIX,aboutamazon.cn,Amazon
 HOST-SUFFIX,aboutamazon.co.uk,Amazon

@@ -1,9 +1,9 @@
 # NAME: Jwplayer
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:45
-# HOST-SUFFIX: 5
-# TOTAL: 5
+# UPDATED: 2026-12-17 13:33:59
+# HOST-SUFFIX: 6
+# TOTAL: 6
 HOST-SUFFIX,jwpcdn.com,Jwplayer
 HOST-SUFFIX,jwplatform.com,Jwplayer
 HOST-SUFFIX,jwplayer.com,Jwplayer

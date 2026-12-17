@@ -1,10 +1,10 @@
 # NAME: AMP
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2024-01-08 16:02:59
-# HOST: 1
+# UPDATED: 2026-12-17 13:33:58
+# HOST: 2
 # HOST-SUFFIX: 4
-# TOTAL: 5
+# TOTAL: 6
 HOST,amp.akamaized.net,AMP
 HOST-SUFFIX,amp.dev,AMP
 HOST-SUFFIX,ampproject.com,AMP

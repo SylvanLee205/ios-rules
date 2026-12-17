@@ -1,10 +1,10 @@
 # NAME: IPTVOther
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:20:00
-# DOMAIN: 2299
+# UPDATED: 2026-12-17 13:34:06
+# DOMAIN: 0
 # IP-CIDR: 515
-# TOTAL: 2814
+# TOTAL: 515
 payload:
   - IP-CIDR,1.222.207.80/32,no-resolve
   - IP-CIDR,1.245.74.5/32,no-resolve

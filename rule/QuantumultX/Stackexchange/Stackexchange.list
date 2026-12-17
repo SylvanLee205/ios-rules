@@ -1,9 +1,9 @@
 # NAME: Stackexchange
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:47
-# HOST-SUFFIX: 20
-# TOTAL: 20
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 25
+# TOTAL: 25
 HOST-SUFFIX,askubuntu.com,Stackexchange
 HOST-SUFFIX,blogoverflow.com,Stackexchange
 HOST-SUFFIX,codeforaliving.io,Stackexchange

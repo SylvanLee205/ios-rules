@@ -1,10 +1,10 @@
 # NAME: Line
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:54
-# DOMAIN-SUFFIX: 8
-# IP-CIDR: 16
-# TOTAL: 24
+# UPDATED: 2026-12-17 13:34:28
+# DOMAIN-SUFFIX: 21
+# IP-CIDR: 20
+# TOTAL: 41
 payload:
   - DOMAIN-SUFFIX,lin.ee
   - DOMAIN-SUFFIX,line-apps.com

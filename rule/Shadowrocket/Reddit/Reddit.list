@@ -1,9 +1,9 @@
 # NAME: Reddit
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:47
-# DOMAIN-SUFFIX: 8
-# TOTAL: 8
+# UPDATED: 2026-12-17 13:34:51
+# DOMAIN-SUFFIX: 15
+# TOTAL: 15
 DOMAIN-SUFFIX,redd.it
 DOMAIN-SUFFIX,reddit.com
 DOMAIN-SUFFIX,redditmail.com

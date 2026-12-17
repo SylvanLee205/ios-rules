@@ -1,15 +1,15 @@
 # NAME: ChinaMaxNoMedia
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-10-28 05:43:47
-# DOMAIN: 270
+# UPDATED: 2026-12-17 13:34:14
+# DOMAIN: 0
 # DOMAIN-KEYWORD: 11
-# DOMAIN-SUFFIX: 109773
-# IP-ASN: 1
-# IP-CIDR: 8244
-# IP-CIDR6: 4312
+# DOMAIN-SUFFIX: 0
+# IP-ASN: 0
+# IP-CIDR: 0
+# IP-CIDR6: 0
 # PROCESS-NAME: 14
-# TOTAL: 122625
+# TOTAL: 25
 payload:
   - DOMAIN-KEYWORD,.tmall.com
   - DOMAIN-KEYWORD,alicdn

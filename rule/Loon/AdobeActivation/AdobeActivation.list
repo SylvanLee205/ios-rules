@@ -1,10 +1,10 @@
 # NAME: AdobeActivation
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:20:01
-# DOMAIN: 88
+# UPDATED: 2026-12-17 13:34:46
+# DOMAIN: 185
 # IP-CIDR: 30
-# TOTAL: 118
+# TOTAL: 215
 DOMAIN,1b9khekel6.adobe.io
 DOMAIN,3dns-1.adobe.com
 DOMAIN,3dns-2.adobe.com

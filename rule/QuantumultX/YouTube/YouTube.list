@@ -1,15 +1,15 @@
 # NAME: YouTube
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:15:10
-# HOST: 3
+# UPDATED: 2026-12-17 13:33:59
+# HOST: 4
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 179
+# HOST-SUFFIX: 181
 # HOST-WILDCARD: 3
 # IP-CIDR: 2
 # IP6-CIDR: 1
 # USER-AGENT: 7
-# TOTAL: 196
+# TOTAL: 199
 HOST,music.youtube.com,YouTube
 HOST,youtubei.googleapis.com,YouTube
 HOST,yt3.ggpht.com,YouTube

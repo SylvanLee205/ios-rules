@@ -1,9 +1,9 @@
 # NAME: CNNIC
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:32
-# HOST-SUFFIX: 33
-# TOTAL: 33
+# UPDATED: 2026-12-17 13:34:01
+# HOST-SUFFIX: 50
+# TOTAL: 50
 HOST-SUFFIX,6pilot.cn,CNNIC
 HOST-SUFFIX,apac.cn,CNNIC
 HOST-SUFFIX,apac.org.cn,CNNIC

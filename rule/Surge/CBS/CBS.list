@@ -1,11 +1,11 @@
 # NAME: CBS
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:57
-# DOMAIN-SUFFIX: 34
+# UPDATED: 2026-12-17 13:34:36
+# DOMAIN-SUFFIX: 35
 # PROCESS-NAME: 2
 # USER-AGENT: 1
-# TOTAL: 37
+# TOTAL: 42
 DOMAIN-SUFFIX,amlg.io
 DOMAIN-SUFFIX,cbs.com
 DOMAIN-SUFFIX,cbsaavideo.com

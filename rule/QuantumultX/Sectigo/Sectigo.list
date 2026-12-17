@@ -1,9 +1,9 @@
 # NAME: Sectigo
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:47
-# HOST-SUFFIX: 7
-# TOTAL: 7
+# UPDATED: 2026-12-17 13:34:03
+# HOST-SUFFIX: 21
+# TOTAL: 21
 HOST-SUFFIX,enterprisessl.com,Sectigo
 HOST-SUFFIX,hackerguardian.com,Sectigo
 HOST-SUFFIX,instantssl.com,Sectigo

@@ -1,13 +1,13 @@
 # NAME: Microsoft
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-12-08 02:06:20
-# HOST: 41
+# UPDATED: 2026-12-17 13:33:58
+# HOST: 142
 # HOST-KEYWORD: 4
-# HOST-SUFFIX: 663
+# HOST-SUFFIX: 782
 # HOST-WILDCARD: 1
 # USER-AGENT: 3
-# TOTAL: 712
+# TOTAL: 932
 HOST,bg.v4.a.dl.ws.microsoft.com,Microsoft
 HOST,bg4.v4.a.dl.ws.microsoft.com,Microsoft
 HOST,bj1.api.bing.com,Microsoft

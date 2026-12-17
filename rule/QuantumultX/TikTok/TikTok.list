@@ -1,12 +1,12 @@
 # NAME: TikTok
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-10-16 04:51:01
-# HOST: 4
-# HOST-KEYWORD: 2
-# HOST-SUFFIX: 28
+# UPDATED: 2026-12-17 13:34:01
+# HOST: 9
+# HOST-KEYWORD: 4
+# HOST-SUFFIX: 52
 # USER-AGENT: 1
-# TOTAL: 35
+# TOTAL: 66
 HOST,lf16-effectcdn.byteeffecttos-g.com,TikTok
 HOST,lf16-pkgcdn.pitaya-clientai.com,TikTok
 HOST,p16-tiktokcdn-com.akamaized.net,TikTok

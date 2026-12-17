@@ -1,13 +1,13 @@
 # NAME: ChinaMedia
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:29
-# DOMAIN: 67
+# UPDATED: 2026-12-17 13:34:52
+# DOMAIN: 73
 # DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 252
-# IP-CIDR: 84
+# DOMAIN-SUFFIX: 257
+# IP-CIDR: 85
 # USER-AGENT: 35
-# TOTAL: 440
+# TOTAL: 453
 DOMAIN,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
 DOMAIN,0gr4uqmtt8y41hcjsgrzdrc3s.ourdvsss.com
 DOMAIN,0gr4uqmtt8y41hcjsgrzdrc3z.ourdvsss.com

@@ -1,11 +1,11 @@
 # NAME: NetEase
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-12-10 02:08:50
+# UPDATED: 2026-12-17 13:34:02
 # HOST: 1
-# HOST-SUFFIX: 117
-# IP-CIDR: 28
-# TOTAL: 146
+# HOST-SUFFIX: 159
+# IP-CIDR: 32
+# TOTAL: 192
 HOST,netease.ugcvideoss.ourdvs.com,NetEase
 HOST-SUFFIX,126.am,NetEase
 HOST-SUFFIX,126.com,NetEase

@@ -1,9 +1,9 @@
 # NAME: Tmdb
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2024-01-08 16:02:54
+# UPDATED: 2026-12-17 13:34:04
 # DOMAIN-SUFFIX: 2
-# TOTAL: 2
+# TOTAL: 4
 DOMAIN-SUFFIX,themoviedb.org
 DOMAIN-SUFFIX,tmdb.org
 

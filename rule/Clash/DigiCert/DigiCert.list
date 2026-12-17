@@ -1,9 +1,9 @@
 # NAME: DigiCert
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:43
-# DOMAIN-SUFFIX: 14
-# TOTAL: 14
+# UPDATED: 2026-12-17 13:34:04
+# DOMAIN-SUFFIX: 74
+# TOTAL: 74
 DOMAIN-SUFFIX,dcocsp.cn
 DOMAIN-SUFFIX,digicert-cn.com
 DOMAIN-SUFFIX,digicert-validation.com

@@ -1,15 +1,15 @@
 # NAME: GlobalMedia
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-10-12 05:22:09
+# UPDATED: 2026-12-17 13:34:54
 # DESCRIPTION: 分流规则中含有URL-REGEX类型，建议搭配MITM使用
-# DOMAIN: 37
+# DOMAIN: 0
 # DOMAIN-KEYWORD: 26
-# DOMAIN-SUFFIX: 1275
+# DOMAIN-SUFFIX: 1
 # IP-CIDR: 924
 # URL-REGEX: 1
 # USER-AGENT: 69
-# TOTAL: 2332
+# TOTAL: 1021
 DOMAIN-SUFFIX,youtube
 DOMAIN-KEYWORD,abematv.akamaized.net
 DOMAIN-KEYWORD,anthropic

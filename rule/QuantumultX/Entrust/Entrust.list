@@ -1,9 +1,9 @@
 # NAME: Entrust
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2024-01-08 16:02:54
-# HOST-SUFFIX: 7
-# TOTAL: 7
+# UPDATED: 2026-12-17 13:33:59
+# HOST-SUFFIX: 9
+# TOTAL: 10
 HOST-SUFFIX,affirmtrust.com,Entrust
 HOST-SUFFIX,atos.net,Entrust
 HOST-SUFFIX,certificat2.com,Entrust

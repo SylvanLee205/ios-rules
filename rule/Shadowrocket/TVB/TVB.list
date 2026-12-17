@@ -1,11 +1,11 @@
 # NAME: TVB
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:00
+# UPDATED: 2026-12-17 13:34:53
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 18
+# DOMAIN-SUFFIX: 19
 # USER-AGENT: 2
-# TOTAL: 23
+# TOTAL: 24
 DOMAIN,bcbolt446c5271-a.akamaihd.net
 DOMAIN,edge.api.brightcove.com
 DOMAIN,tvbtracking.azurewebsites.net

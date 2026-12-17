@@ -1,9 +1,9 @@
 # NAME: Wordpress
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:48
-# HOST-SUFFIX: 8
-# TOTAL: 8
+# UPDATED: 2026-12-17 13:34:00
+# HOST-SUFFIX: 10
+# TOTAL: 10
 HOST-SUFFIX,videopress.com,Wordpress
 HOST-SUFFIX,w.org,Wordpress
 HOST-SUFFIX,wordpress.com,Wordpress

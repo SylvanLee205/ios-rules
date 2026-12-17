@@ -1,9 +1,9 @@
 # NAME: CHT
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:42
-# HOST-SUFFIX: 7
-# TOTAL: 7
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 13
+# TOTAL: 14
 HOST-SUFFIX,cht.com.tw,CHT
 HOST-SUFFIX,chtf.org.tw,CHT
 HOST-SUFFIX,emome.net,CHT

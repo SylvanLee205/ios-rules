@@ -1,9 +1,9 @@
 # NAME: Rarbg
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:47
-# DOMAIN-SUFFIX: 22
-# TOTAL: 22
+# UPDATED: 2026-12-17 13:34:20
+# DOMAIN-SUFFIX: 23
+# TOTAL: 23
 payload:
   - DOMAIN-SUFFIX,dyncdn.me
   - DOMAIN-SUFFIX,proxyrarbg.org

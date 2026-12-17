@@ -1,11 +1,11 @@
 # NAME: Alibaba
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-08-12 02:08:43
-# HOST-SUFFIX: 1266
-# IP-CIDR: 53
-# IP6-CIDR: 1
-# TOTAL: 1320
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 1537
+# IP-CIDR: 139
+# IP6-CIDR: 9
+# TOTAL: 1692
 HOST-SUFFIX,10029.com,Alibaba
 HOST-SUFFIX,1688.com,Alibaba
 HOST-SUFFIX,17lai.org,Alibaba

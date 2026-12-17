@@ -1,9 +1,9 @@
 # NAME: Verizon
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:48
-# DOMAIN-SUFFIX: 183
-# TOTAL: 183
+# UPDATED: 2026-12-17 13:34:20
+# DOMAIN-SUFFIX: 199
+# TOTAL: 199
 payload:
   - DOMAIN-SUFFIX,advertising.com
   - DOMAIN-SUFFIX,aol.co.uk

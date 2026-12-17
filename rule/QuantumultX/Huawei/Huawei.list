@@ -1,9 +1,9 @@
 # NAME: Huawei
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:29
-# HOST-SUFFIX: 160
-# TOTAL: 160
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 402
+# TOTAL: 402
 HOST-SUFFIX,abhouses.com,Huawei
 HOST-SUFFIX,agconnect.link,Huawei
 HOST-SUFFIX,aicccloud.com,Huawei

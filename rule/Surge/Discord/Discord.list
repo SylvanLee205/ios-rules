@@ -1,9 +1,9 @@
 # NAME: Discord
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:55
+# UPDATED: 2026-12-17 13:34:44
 # DOMAIN-SUFFIX: 29
-# TOTAL: 29
+# TOTAL: 31
 DOMAIN-SUFFIX,airhorn.solutions
 DOMAIN-SUFFIX,airhornbot.com
 DOMAIN-SUFFIX,bigbeans.solutions

@@ -1,9 +1,9 @@
 # NAME: Logitech
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:45
-# HOST-SUFFIX: 9
-# TOTAL: 9
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 13
+# TOTAL: 13
 HOST-SUFFIX,logi.com,Logitech
 HOST-SUFFIX,logicool.co.jp,Logitech
 HOST-SUFFIX,logicoolg.com,Logitech

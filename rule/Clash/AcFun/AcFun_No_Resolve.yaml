@@ -1,9 +1,9 @@
 # NAME: AcFun
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:32
-# DOMAIN-SUFFIX: 4
-# TOTAL: 4
+# UPDATED: 2026-12-17 13:34:26
+# DOMAIN-SUFFIX: 9
+# TOTAL: 10
 payload:
   - DOMAIN-SUFFIX,acfun.cn
   - DOMAIN-SUFFIX,acfun.com

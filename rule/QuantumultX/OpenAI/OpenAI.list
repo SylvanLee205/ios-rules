@@ -1,13 +1,13 @@
 # NAME: OpenAI
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:20:00
-# HOST: 7
-# HOST-KEYWORD: 1
-# HOST-SUFFIX: 24
+# UPDATED: 2026-12-17 13:33:58
+# HOST: 15
+# HOST-KEYWORD: 4
+# HOST-SUFFIX: 39
 # IP-ASN: 1
-# IP-CIDR: 2
-# TOTAL: 35
+# IP-CIDR: 3
+# TOTAL: 63
 HOST,browser-intake-datadoghq.com,OpenAI
 HOST,chat.openai.com.cdn.cloudflare.net,OpenAI
 HOST,openai-api.arkoselabs.com,OpenAI

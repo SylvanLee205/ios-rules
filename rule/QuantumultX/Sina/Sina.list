@@ -1,10 +1,10 @@
 # NAME: Sina
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:01
+# UPDATED: 2026-12-17 13:34:03
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 107
-# TOTAL: 108
+# HOST-SUFFIX: 143
+# TOTAL: 144
 HOST-SUFFIX,001wifi.com,Sina
 HOST-SUFFIX,1kapp.com,Sina
 HOST-SUFFIX,4sender.com,Sina

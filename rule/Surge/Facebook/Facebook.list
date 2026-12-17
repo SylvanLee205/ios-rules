@@ -1,12 +1,12 @@
 # NAME: Facebook
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:55
+# UPDATED: 2026-12-17 13:34:34
 # DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 544
+# DOMAIN-SUFFIX: 551
 # IP-ASN: 1
-# IP-CIDR: 23
-# TOTAL: 570
+# IP-CIDR: 37
+# TOTAL: 592
 DOMAIN-SUFFIX,aboutfacebook.com
 DOMAIN-SUFFIX,accessfacebookfromschool.com
 DOMAIN-SUFFIX,accountkit.com

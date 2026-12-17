@@ -1,9 +1,9 @@
 # NAME: 6park
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2024-01-08 16:02:56
-# HOST-SUFFIX: 4
-# TOTAL: 4
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 7
+# TOTAL: 7
 HOST-SUFFIX,6park.com,6park
 HOST-SUFFIX,6parkbbs.com,6park
 HOST-SUFFIX,6parknews.com,6park

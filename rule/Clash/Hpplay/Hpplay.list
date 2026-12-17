@@ -1,9 +1,9 @@
 # NAME: Hpplay
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:41
-# DOMAIN-SUFFIX: 5
-# TOTAL: 5
+# UPDATED: 2026-12-17 13:34:12
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
 DOMAIN-SUFFIX,hpplay.cn
 DOMAIN-SUFFIX,hpplay.com.cn
 DOMAIN-SUFFIX,mirrorcast.cn

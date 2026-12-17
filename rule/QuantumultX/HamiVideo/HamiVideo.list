@@ -1,11 +1,11 @@
 # NAME: HamiVideo
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:18:49
-# HOST: 1
+# UPDATED: 2026-12-17 13:33:59
+# HOST: 20
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 2
-# TOTAL: 4
+# HOST-SUFFIX: 7
+# TOTAL: 28
 HOST,hls-hichannel.cdn.hinet.net,HamiVideo
 HOST-SUFFIX,hamivideo.hinet.net,HamiVideo
 HOST-SUFFIX,ott.hinet.net,HamiVideo

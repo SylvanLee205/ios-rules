@@ -1,9 +1,9 @@
 # NAME: VK
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:48
-# HOST-SUFFIX: 7
-# TOTAL: 7
+# UPDATED: 2026-12-17 13:33:59
+# HOST-SUFFIX: 43
+# TOTAL: 52
 HOST-SUFFIX,mvk.com,VK
 HOST-SUFFIX,userapi.com,VK
 HOST-SUFFIX,vk-cdn.me,VK

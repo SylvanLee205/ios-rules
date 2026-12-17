@@ -1,9 +1,9 @@
 # NAME: LeTV
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:36
-# HOST-SUFFIX: 13
-# TOTAL: 13
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 17
+# TOTAL: 17
 HOST-SUFFIX,le.com,LeTV
 HOST-SUFFIX,lecloud.com,LeTV
 HOST-SUFFIX,lelecdn.com,LeTV

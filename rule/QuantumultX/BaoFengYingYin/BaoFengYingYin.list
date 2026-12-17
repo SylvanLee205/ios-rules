@@ -1,9 +1,9 @@
 # NAME: BaoFengYingYin
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:31
-# HOST-SUFFIX: 8
-# TOTAL: 8
+# UPDATED: 2026-12-17 13:34:00
+# HOST-SUFFIX: 16
+# TOTAL: 16
 HOST-SUFFIX,baofeng.com,BaoFengYingYin
 HOST-SUFFIX,baofeng.mobi,BaoFengYingYin
 HOST-SUFFIX,baofeng.net,BaoFengYingYin

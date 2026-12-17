@@ -1,9 +1,9 @@
 # NAME: Baidu
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:01
-# HOST-SUFFIX: 251
-# TOTAL: 251
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 372
+# TOTAL: 431
 HOST-SUFFIX,17swan.com,Baidu
 HOST-SUFFIX,37swan.com,Baidu
 HOST-SUFFIX,91.com,Baidu

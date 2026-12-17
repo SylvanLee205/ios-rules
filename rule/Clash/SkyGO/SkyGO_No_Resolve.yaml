@@ -1,11 +1,11 @@
 # NAME: SkyGO
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-10-08 06:32:03
-# DOMAIN: 3
+# UPDATED: 2026-12-17 13:34:05
+# DOMAIN: 4
 # DOMAIN-KEYWORD: 3
 # DOMAIN-SUFFIX: 10
-# TOTAL: 16
+# TOTAL: 17
 payload:
   - DOMAIN,7d1732c7c34624df5f1270e29cf8d1ea78695fd5.cws.conviva.com
   - DOMAIN,clientstream.launchdarkly.com

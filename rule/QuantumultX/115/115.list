@@ -1,10 +1,10 @@
-# NAME: 115
+# NAME: 0
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:12:33
+# UPDATED: 2026-12-17 13:33:58
 # HOST: 1
-# HOST-SUFFIX: 9
-# TOTAL: 10
+# HOST-SUFFIX: 14
+# TOTAL: 15
 HOST,fhnfile.oss-cn-shenzhen.aliyuncs.com,115
 HOST-SUFFIX,115.com,115
 HOST-SUFFIX,115cdn.com,115

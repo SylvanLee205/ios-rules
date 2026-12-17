@@ -1,10 +1,10 @@
 # NAME: AcFun
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:32
-# HOST-SUFFIX: 4
+# UPDATED: 2026-12-17 13:34:02
+# HOST-SUFFIX: 9
 # USER-AGENT: 1
-# TOTAL: 5
+# TOTAL: 11
 HOST-SUFFIX,acfun.cn,AcFun
 HOST-SUFFIX,acfun.com,AcFun
 HOST-SUFFIX,acfun.tv,AcFun

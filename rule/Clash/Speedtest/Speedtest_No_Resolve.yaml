@@ -1,10 +1,10 @@
 # NAME: Speedtest
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-09-28 04:43:02
-# DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 7
-# TOTAL: 8
+# UPDATED: 2026-12-17 13:34:12
+# DOMAIN-KEYWORD: 7
+# DOMAIN-SUFFIX: 59
+# TOTAL: 71
 payload:
   - DOMAIN-SUFFIX,fast.com
   - DOMAIN-SUFFIX,ooklaserver.net

@@ -1,10 +1,10 @@
 # NAME: GoogleFCM
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:18:26
-# DOMAIN: 15
+# UPDATED: 2026-12-17 13:34:36
+# DOMAIN: 24
 # IP-CIDR: 26
-# TOTAL: 41
+# TOTAL: 50
 DOMAIN,alt1-mtalk.google.com
 DOMAIN,alt2-mtalk.google.com
 DOMAIN,alt3-mtalk.google.com

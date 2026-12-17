@@ -1,11 +1,11 @@
 # NAME: TVB
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:00
+# UPDATED: 2026-12-17 13:34:01
 # HOST: 3
-# HOST-SUFFIX: 18
+# HOST-SUFFIX: 19
 # USER-AGENT: 2
-# TOTAL: 23
+# TOTAL: 24
 HOST,bcbolt446c5271-a.akamaihd.net,TVB
 HOST,edge.api.brightcove.com,TVB
 HOST,tvbtracking.azurewebsites.net,TVB

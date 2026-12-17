@@ -1,10 +1,10 @@
 # NAME: GoogleFCM
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:18:26
-# HOST: 15
+# UPDATED: 2026-12-17 13:33:59
+# HOST: 24
 # IP-CIDR: 26
-# TOTAL: 41
+# TOTAL: 50
 HOST,alt1-mtalk.google.com,GoogleFCM
 HOST,alt2-mtalk.google.com,GoogleFCM
 HOST,alt3-mtalk.google.com,GoogleFCM

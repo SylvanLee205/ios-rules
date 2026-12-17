@@ -1,10 +1,10 @@
 # NAME: Abema
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2024-01-08 16:02:56
+# UPDATED: 2026-12-17 13:33:58
 # HOST: 5
-# HOST-SUFFIX: 15
-# TOTAL: 20
+# HOST-SUFFIX: 16
+# TOTAL: 21
 HOST,abematv.akamaized.net,Abema
 HOST,ds-linear-abematv.akamaized.net,Abema
 HOST,ds-vod-abematv.akamaized.net,Abema

@@ -1,10 +1,10 @@
 # NAME: ChinaMobile
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-09-22 05:33:45
-# DOMAIN-SUFFIX: 37
+# UPDATED: 2026-12-17 13:34:34
+# DOMAIN-SUFFIX: 55
 # IP-CIDR: 1
-# TOTAL: 38
+# TOTAL: 56
 DOMAIN-SUFFIX,10086.cn
 DOMAIN-SUFFIX,10086kuaixiu.com
 DOMAIN-SUFFIX,12530.com

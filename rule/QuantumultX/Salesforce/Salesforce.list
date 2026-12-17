@@ -1,9 +1,9 @@
 # NAME: Salesforce
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:18:24
-# HOST-SUFFIX: 13
-# TOTAL: 13
+# UPDATED: 2026-12-17 13:34:02
+# HOST-SUFFIX: 49
+# TOTAL: 49
 HOST-SUFFIX,force.com,Salesforce
 HOST-SUFFIX,heroku.com,Salesforce
 HOST-SUFFIX,herokuapp.com,Salesforce

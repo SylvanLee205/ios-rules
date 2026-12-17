@@ -1,10 +1,10 @@
 # NAME: AmazonCloud
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:18:53
-# IP-CIDR: 1552
-# IP-CIDR6: 400
-# TOTAL: 1952
+# UPDATED: 2026-12-17 13:34:31
+# IP-CIDR: 0
+# IP-CIDR6: 0
+# TOTAL: 0
 payload:
   - '100.20.0.0/14'
   - '100.24.0.0/13'

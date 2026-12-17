@@ -1,13 +1,13 @@
 # NAME: Advertising
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-10-28 05:39:09
-# DOMAIN: 16436
-# DOMAIN-KEYWORD: 278
-# DOMAIN-SUFFIX: 273956
-# IP-CIDR: 486
-# IP-CIDR6: 3
-# TOTAL: 291159
+# UPDATED: 2026-12-17 13:34:16
+# DOMAIN: 0
+# DOMAIN-KEYWORD: 0
+# DOMAIN-SUFFIX: 0
+# IP-CIDR: 0
+# IP-CIDR6: 0
+# TOTAL: 0
 payload:
   - '0.code.cotsta.ru'
   - '03.lzzncm.com'

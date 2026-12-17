@@ -1,13 +1,13 @@
 # NAME: Copilot
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:20:02
-# HOST: 20
-# HOST-KEYWORD: 1
-# HOST-SUFFIX: 26
+# UPDATED: 2026-12-17 13:34:00
+# HOST: 101
+# HOST-KEYWORD: 6
+# HOST-SUFFIX: 318
 # IP-ASN: 2
-# IP-CIDR: 2
-# TOTAL: 51
+# IP-CIDR: 4
+# TOTAL: 433
 HOST,api.msn.com,Copilot
 HOST,api.statsig.com,Copilot
 HOST,assets.msn.com,Copilot

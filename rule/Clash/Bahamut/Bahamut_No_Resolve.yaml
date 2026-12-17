@@ -1,10 +1,10 @@
 # NAME: Bahamut
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:56
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 6
-# TOTAL: 7
+# UPDATED: 2026-12-17 13:34:05
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 7
+# TOTAL: 10
 payload:
   - DOMAIN,bahamut.akamaized.net
   - DOMAIN-SUFFIX,bahamut.com.tw

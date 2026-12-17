@@ -1,9 +1,9 @@
 # NAME: CNN
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:57
-# HOST-SUFFIX: 6
-# TOTAL: 6
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 9
+# TOTAL: 9
 HOST-SUFFIX,cnn.com,CNN
 HOST-SUFFIX,cnn.io,CNN
 HOST-SUFFIX,cnn.it,CNN

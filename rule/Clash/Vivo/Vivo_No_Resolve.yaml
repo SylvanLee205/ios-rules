@@ -1,9 +1,9 @@
 # NAME: Vivo
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:39
-# DOMAIN-SUFFIX: 14
-# TOTAL: 14
+# UPDATED: 2026-12-17 13:34:12
+# DOMAIN-SUFFIX: 17
+# TOTAL: 17
 payload:
   - DOMAIN-SUFFIX,bbk.com
   - DOMAIN-SUFFIX,bbktel.com.cn

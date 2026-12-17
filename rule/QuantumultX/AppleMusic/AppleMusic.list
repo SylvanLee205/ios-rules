@@ -1,11 +1,11 @@
 # NAME: AppleMusic
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:15:11
-# HOST: 6
-# HOST-SUFFIX: 3
+# UPDATED: 2026-12-17 13:34:03
+# HOST: 13
+# HOST-SUFFIX: 12
 # USER-AGENT: 1
-# TOTAL: 10
+# TOTAL: 26
 HOST,aod-ssl.itunes.apple.com,AppleMusic
 HOST,aod.itunes.apple.com,AppleMusic
 HOST,audio-ssl.itunes.apple.com,AppleMusic

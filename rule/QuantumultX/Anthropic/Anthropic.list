@@ -1,10 +1,10 @@
 # NAME: Anthropic
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2024-01-08 16:02:59
-# HOST: 1
-# HOST-SUFFIX: 2
-# TOTAL: 3
+# UPDATED: 2026-12-17 13:34:01
+# HOST: 10
+# HOST-SUFFIX: 33
+# TOTAL: 48
 HOST,servd-anthropic-website.b-cdn.net,Anthropic
 HOST-SUFFIX,anthropic.com,Anthropic
 HOST-SUFFIX,claude.ai,Anthropic

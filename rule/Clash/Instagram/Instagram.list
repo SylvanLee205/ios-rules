@@ -1,10 +1,10 @@
 # NAME: Instagram
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:56
+# UPDATED: 2026-12-17 13:34:15
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 3
-# TOTAL: 4
+# DOMAIN-SUFFIX: 75
+# TOTAL: 76
 DOMAIN-SUFFIX,cdninstagram.com
 DOMAIN-SUFFIX,instagr.am
 DOMAIN-SUFFIX,instagram.com

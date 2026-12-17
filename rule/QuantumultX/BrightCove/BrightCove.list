@@ -1,9 +1,9 @@
 # NAME: BrightCove
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:42
+# UPDATED: 2026-12-17 13:33:58
 # HOST-SUFFIX: 14
-# TOTAL: 14
+# TOTAL: 17
 HOST-SUFFIX,bcove.video,BrightCove
 HOST-SUFFIX,bcovlive-a.akamaihd.net,BrightCove
 HOST-SUFFIX,bcovlive.io,BrightCove

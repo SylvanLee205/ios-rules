@@ -1,9 +1,9 @@
 # NAME: Dandanplay
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:33
-# HOST-SUFFIX: 3
-# TOTAL: 3
+# UPDATED: 2026-12-17 13:33:59
+# HOST-SUFFIX: 4
+# TOTAL: 4
 HOST-SUFFIX,acplay.net,Dandanplay
 HOST-SUFFIX,dandanplay.com,Dandanplay
 HOST-SUFFIX,dandanplayer.com,Dandanplay

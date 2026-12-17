@@ -1,9 +1,9 @@
 # NAME: Qualcomm
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:46
-# HOST-SUFFIX: 45
-# TOTAL: 45
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 49
+# TOTAL: 50
 HOST-SUFFIX,airgonetworks.com,Qualcomm
 HOST-SUFFIX,berkanawireless.com,Qualcomm
 HOST-SUFFIX,brewmp.com,Qualcomm

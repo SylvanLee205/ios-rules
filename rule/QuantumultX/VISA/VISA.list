@@ -1,9 +1,9 @@
 # NAME: VISA
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:48
-# HOST-SUFFIX: 99
-# TOTAL: 99
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 160
+# TOTAL: 160
 HOST-SUFFIX,visa.be,VISA
 HOST-SUFFIX,visa.ca,VISA
 HOST-SUFFIX,visa.cl,VISA

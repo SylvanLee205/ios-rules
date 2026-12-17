@@ -1,10 +1,10 @@
 # NAME: DMM
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:18:49
-# HOST-SUFFIX: 18
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 30
 # IP-CIDR: 2
-# TOTAL: 20
+# TOTAL: 33
 HOST-SUFFIX,akabeesoft2.com,DMM
 HOST-SUFFIX,akabeesoft3.com,DMM
 HOST-SUFFIX,akatsukiworks.com,DMM

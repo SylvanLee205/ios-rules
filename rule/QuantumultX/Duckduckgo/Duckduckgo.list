@@ -1,9 +1,9 @@
 # NAME: Duckduckgo
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:43
-# HOST-SUFFIX: 43
-# TOTAL: 43
+# UPDATED: 2026-12-17 13:34:03
+# HOST-SUFFIX: 44
+# TOTAL: 44
 HOST-SUFFIX,cispaletter.com,Duckduckgo
 HOST-SUFFIX,cispaletter.org,Duckduckgo
 HOST-SUFFIX,cometotheduckside.com,Duckduckgo

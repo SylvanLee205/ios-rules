@@ -1,11 +1,11 @@
 # NAME: Crypto
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:20:01
-# DOMAIN: 1
+# UPDATED: 2026-12-17 13:34:51
+# DOMAIN: 4
 # DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 196
-# TOTAL: 201
+# DOMAIN-SUFFIX: 291
+# TOTAL: 299
 DOMAIN,token-api.metaswap.codefi.network
 DOMAIN-SUFFIX,1inch.io
 DOMAIN-SUFFIX,1ml.com

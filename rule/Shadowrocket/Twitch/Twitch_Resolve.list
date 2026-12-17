@@ -1,11 +1,11 @@
 # NAME: Twitch
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:48
+# UPDATED: 2026-12-17 13:34:51
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 8
-# IP-CIDR: 12
-# TOTAL: 21
+# DOMAIN-SUFFIX: 9
+# IP-CIDR: 18
+# TOTAL: 61
 DOMAIN-SUFFIX,ext-twitch.tv
 DOMAIN-SUFFIX,jtvnw.net
 DOMAIN-SUFFIX,live-video.net

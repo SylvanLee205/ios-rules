@@ -1,9 +1,9 @@
 # NAME: Jfrog
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:45
+# UPDATED: 2026-12-17 13:34:12
 # DOMAIN-SUFFIX: 3
-# TOTAL: 3
+# TOTAL: 4
 DOMAIN-SUFFIX,bintray.com
 DOMAIN-SUFFIX,jfrog.com
 DOMAIN-SUFFIX,jfrog.org

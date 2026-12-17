@@ -1,11 +1,11 @@
 # NAME: Gemini
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:20:02
-# HOST: 3
+# UPDATED: 2026-12-17 13:33:58
+# HOST: 23
 # HOST-KEYWORD: 3
-# HOST-SUFFIX: 7
-# TOTAL: 13
+# HOST-SUFFIX: 38
+# TOTAL: 64
 HOST,ai.google.dev,Gemini
 HOST,alkalimakersuite-pa.clients6.google.com,Gemini
 HOST,makersuite.google.com,Gemini

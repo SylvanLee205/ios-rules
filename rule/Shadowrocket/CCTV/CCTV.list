@@ -1,9 +1,9 @@
 # NAME: CCTV
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:29
-# DOMAIN-SUFFIX: 37
-# TOTAL: 37
+# UPDATED: 2026-12-17 13:34:51
+# DOMAIN-SUFFIX: 52
+# TOTAL: 52
 DOMAIN-SUFFIX,cctv.cn
 DOMAIN-SUFFIX,cctv.com
 DOMAIN-SUFFIX,cctvlib.cn

@@ -1,11 +1,11 @@
 # NAME: Synology
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:51
+# UPDATED: 2026-12-17 13:33:58
 # HOST: 1
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 17
-# TOTAL: 19
+# HOST-SUFFIX: 30
+# TOTAL: 32
 HOST,d2f0395ykn6hxb.cloudfront.net,Synology
 HOST-SUFFIX,diskstation.me,Synology
 HOST-SUFFIX,dscloud.biz,Synology

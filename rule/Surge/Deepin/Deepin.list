@@ -1,9 +1,9 @@
 # NAME: Deepin
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:33
-# DOMAIN-SUFFIX: 7
-# TOTAL: 7
+# UPDATED: 2026-12-17 13:34:34
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
 DOMAIN-SUFFIX,chinauos.com
 DOMAIN-SUFFIX,deepin.cn
 DOMAIN-SUFFIX,deepin.com

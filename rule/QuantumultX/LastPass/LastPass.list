@@ -1,10 +1,10 @@
 # NAME: LastPass
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:56
-# HOST-SUFFIX: 1
+# UPDATED: 2026-12-17 13:33:59
+# HOST-SUFFIX: 3
 # USER-AGENT: 1
-# TOTAL: 2
+# TOTAL: 4
 HOST-SUFFIX,lastpass.com,LastPass
 USER-AGENT,LastPass*,LastPass
 

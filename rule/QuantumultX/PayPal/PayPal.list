@@ -1,11 +1,11 @@
 # NAME: PayPal
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-08 02:07:37
+# UPDATED: 2026-12-17 13:33:59
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 246
+# HOST-SUFFIX: 247
 # USER-AGENT: 1
-# TOTAL: 248
+# TOTAL: 250
 HOST-SUFFIX,account-paypal.info,PayPal
 HOST-SUFFIX,account-paypal.net,PayPal
 HOST-SUFFIX,account-paypal.org,PayPal

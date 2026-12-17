@@ -1,13 +1,13 @@
 # NAME: AdvertisingLite
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-12-08 02:03:38
-# DOMAIN: 23753
+# UPDATED: 2026-12-17 13:34:05
+# DOMAIN: 0
 # DOMAIN-KEYWORD: 187
-# DOMAIN-SUFFIX: 13939
+# DOMAIN-SUFFIX: 0
 # IP-CIDR: 186
 # IP-CIDR6: 1
-# TOTAL: 38066
+# TOTAL: 374
 payload:
   - DOMAIN-KEYWORD,112wan
   - DOMAIN-KEYWORD,789htbet

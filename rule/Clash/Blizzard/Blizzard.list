@@ -1,10 +1,10 @@
 # NAME: Blizzard
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-10-26 04:14:58
-# DOMAIN-SUFFIX: 39
+# UPDATED: 2026-12-17 13:34:05
+# DOMAIN-SUFFIX: 41
 # IP-CIDR: 23
-# TOTAL: 62
+# TOTAL: 73
 DOMAIN-SUFFIX,battle.net
 DOMAIN-SUFFIX,battlenet.com.cn
 DOMAIN-SUFFIX,blizzard.com

@@ -1,12 +1,12 @@
 # NAME: BiliBili
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:01
-# HOST: 53
-# HOST-SUFFIX: 62
+# UPDATED: 2026-12-17 13:33:58
+# HOST: 55
+# HOST-SUFFIX: 67
 # IP-CIDR: 8
 # USER-AGENT: 4
-# TOTAL: 127
+# TOTAL: 134
 HOST,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com,BiliBili
 HOST,0gr4uqmtt8y41hcjsgrzdrc3s.ourdvsss.com,BiliBili
 HOST,0gr4uqmtt8y41hcjsgrzdrc3z.ourdvsss.com,BiliBili

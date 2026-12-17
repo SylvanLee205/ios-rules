@@ -1,10 +1,10 @@
 # NAME: iCloudPrivateRelay
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2024-01-08 16:01:33
+# UPDATED: 2026-12-17 13:34:47
 # DOMAIN: 4
-# DOMAIN-SUFFIX: 2
-# TOTAL: 6
+# DOMAIN-SUFFIX: 3
+# TOTAL: 7
 DOMAIN,mask-api.fe.apple-dns.net
 DOMAIN,mask-api.icloud.com
 DOMAIN,mask-t.apple-dns.net

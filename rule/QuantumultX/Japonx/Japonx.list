@@ -1,10 +1,10 @@
 # NAME: Japonx
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:58
+# UPDATED: 2026-12-17 13:33:59
 # HOST-KEYWORD: 2
-# HOST-SUFFIX: 8
-# TOTAL: 10
+# HOST-SUFFIX: 12
+# TOTAL: 14
 HOST-SUFFIX,japonx.com,Japonx
 HOST-SUFFIX,japonx.net,Japonx
 HOST-SUFFIX,japonx.tv,Japonx

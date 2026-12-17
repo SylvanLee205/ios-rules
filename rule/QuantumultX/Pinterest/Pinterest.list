@@ -1,9 +1,9 @@
 # NAME: Pinterest
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:46
-# HOST-SUFFIX: 23
-# TOTAL: 23
+# UPDATED: 2026-12-17 13:33:59
+# HOST-SUFFIX: 52
+# TOTAL: 52
 HOST-SUFFIX,pinimg.com,Pinterest
 HOST-SUFFIX,pinterest.at,Pinterest
 HOST-SUFFIX,pinterest.ca,Pinterest

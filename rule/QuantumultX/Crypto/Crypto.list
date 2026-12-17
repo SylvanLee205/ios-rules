@@ -1,11 +1,11 @@
 # NAME: Crypto
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:20:01
-# HOST: 1
+# UPDATED: 2026-12-17 13:33:58
+# HOST: 4
 # HOST-KEYWORD: 4
-# HOST-SUFFIX: 196
-# TOTAL: 201
+# HOST-SUFFIX: 291
+# TOTAL: 299
 HOST,token-api.metaswap.codefi.network,Crypto
 HOST-SUFFIX,1inch.io,Crypto
 HOST-SUFFIX,1ml.com,Crypto

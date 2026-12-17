@@ -1,9 +1,9 @@
 # NAME: PChome
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:51
-# HOST-SUFFIX: 5
-# TOTAL: 5
+# UPDATED: 2026-12-17 13:34:02
+# HOST-SUFFIX: 12
+# TOTAL: 14
 HOST-SUFFIX,ecapi-pchome.cdn.hinet.net,PChome
 HOST-SUFFIX,ecimg.tw,PChome
 HOST-SUFFIX,pchome.com.tw,PChome

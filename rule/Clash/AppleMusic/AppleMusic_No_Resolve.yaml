@@ -1,11 +1,11 @@
 # NAME: AppleMusic
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:15:11
-# DOMAIN: 6
-# DOMAIN-SUFFIX: 3
+# UPDATED: 2026-12-17 13:34:28
+# DOMAIN: 13
+# DOMAIN-SUFFIX: 12
 # PROCESS-NAME: 1
-# TOTAL: 10
+# TOTAL: 26
 payload:
   - DOMAIN,aod-ssl.itunes.apple.com
   - DOMAIN,aod.itunes.apple.com

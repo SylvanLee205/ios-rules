@@ -1,9 +1,9 @@
 # NAME: TCL
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:38
-# DOMAIN-SUFFIX: 7
-# TOTAL: 7
+# UPDATED: 2026-12-17 13:34:06
+# DOMAIN-SUFFIX: 30
+# TOTAL: 30
 payload:
   - DOMAIN-SUFFIX,alcatel-home.com
   - DOMAIN-SUFFIX,alcatelmobile.com

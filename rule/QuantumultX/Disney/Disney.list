@@ -1,11 +1,11 @@
 # NAME: Disney
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-07-30 02:08:19
-# HOST: 1
-# HOST-SUFFIX: 172
+# UPDATED: 2026-12-17 13:33:59
+# HOST: 8
+# HOST-SUFFIX: 253
 # USER-AGENT: 1
-# TOTAL: 174
+# TOTAL: 262
 HOST,cdn.registerdisney.go.com,Disney
 HOST-SUFFIX,20thcenturystudios.com.au,Disney
 HOST-SUFFIX,20thcenturystudios.com.br,Disney

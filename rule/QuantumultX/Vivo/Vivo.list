@@ -1,9 +1,9 @@
 # NAME: Vivo
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:39
-# HOST-SUFFIX: 14
-# TOTAL: 14
+# UPDATED: 2026-12-17 13:33:59
+# HOST-SUFFIX: 17
+# TOTAL: 17
 HOST-SUFFIX,bbk.com,Vivo
 HOST-SUFFIX,bbktel.com.cn,Vivo
 HOST-SUFFIX,funtouchos.com,Vivo

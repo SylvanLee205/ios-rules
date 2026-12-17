@@ -1,12 +1,12 @@
 # NAME: Game
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-10-26 04:14:56
-# DOMAIN: 8
-# DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 542
+# UPDATED: 2026-12-17 13:34:36
+# DOMAIN: 119
+# DOMAIN-KEYWORD: 16
+# DOMAIN-SUFFIX: 1198
 # IP-CIDR: 58
-# TOTAL: 612
+# TOTAL: 1393
 DOMAIN,eaasserts-a.akamaihd.net
 DOMAIN,originasserts.akamaized.net
 DOMAIN,gog.salesmanago.com

@@ -1,10 +1,10 @@
 # NAME: LiTV
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:58
-# HOST: 1
-# HOST-SUFFIX: 1
-# TOTAL: 2
+# UPDATED: 2026-12-17 13:34:01
+# HOST: 9
+# HOST-SUFFIX: 3
+# TOTAL: 12
 HOST,litvfreemobile-hichannel.cdn.hinet.net,LiTV
 HOST-SUFFIX,litv.tv,LiTV
 

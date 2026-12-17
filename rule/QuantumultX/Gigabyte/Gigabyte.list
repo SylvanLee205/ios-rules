@@ -1,9 +1,9 @@
 # NAME: Gigabyte
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:44
+# UPDATED: 2026-12-17 13:33:58
 # HOST-SUFFIX: 7
-# TOTAL: 7
+# TOTAL: 10
 HOST-SUFFIX,aorus.com,Gigabyte
 HOST-SUFFIX,aoruszone.cn,Gigabyte
 HOST-SUFFIX,gigabyte.cn,Gigabyte

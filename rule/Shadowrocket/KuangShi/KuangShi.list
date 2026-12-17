@@ -1,10 +1,10 @@
 # NAME: KuangShi
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:36
+# UPDATED: 2026-12-17 13:34:52
 # DOMAIN-SUFFIX: 23
-# IP-CIDR: 2
-# TOTAL: 25
+# IP-CIDR: 4
+# TOTAL: 27
 DOMAIN-SUFFIX,brainplusplus.com.cn
 DOMAIN-SUFFIX,brainpp.cn
 DOMAIN-SUFFIX,datafun.vip

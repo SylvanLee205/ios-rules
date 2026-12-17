@@ -1,9 +1,9 @@
 # NAME: Cloudflarecn
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2024-01-08 16:02:53
-# DOMAIN-SUFFIX: 14
-# TOTAL: 14
+# UPDATED: 2026-12-17 13:34:36
+# DOMAIN-SUFFIX: 19
+# TOTAL: 19
 DOMAIN-SUFFIX,cf-ns.com
 DOMAIN-SUFFIX,cf-ns.net
 DOMAIN-SUFFIX,cf-ns.site

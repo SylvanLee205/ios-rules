@@ -1,9 +1,9 @@
 # NAME: VISA
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:48
-# DOMAIN-SUFFIX: 99
-# TOTAL: 99
+# UPDATED: 2026-12-17 13:34:04
+# DOMAIN-SUFFIX: 160
+# TOTAL: 160
 payload:
   - DOMAIN-SUFFIX,visa.be
   - DOMAIN-SUFFIX,visa.ca

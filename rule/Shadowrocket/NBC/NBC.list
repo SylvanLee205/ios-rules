@@ -1,10 +1,10 @@
 # NAME: NBC
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:53
+# UPDATED: 2026-12-17 13:34:51
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 21
-# TOTAL: 22
+# DOMAIN-SUFFIX: 44
+# TOTAL: 45
 DOMAIN,nbcstreaming.sc.omtrdc.net
 DOMAIN-SUFFIX,bravotv.com
 DOMAIN-SUFFIX,cnbc.com

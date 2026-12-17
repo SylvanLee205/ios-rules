@@ -1,12 +1,12 @@
 # NAME: Steam
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-10-24 04:55:18
-# HOST: 8
+# UPDATED: 2026-12-17 13:33:59
+# HOST: 19
 # HOST-KEYWORD: 3
-# HOST-SUFFIX: 54
+# HOST-SUFFIX: 63
 # IP-CIDR: 12
-# TOTAL: 77
+# TOTAL: 97
 HOST,steambroadcast.akamaized.net,Steam
 HOST,steamcdn-a.akamaihd.net,Steam
 HOST,steamcommunity-a.akamaihd.net,Steam

@@ -1,9 +1,9 @@
 # NAME: BaiShanYunKeJi
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:50
-# DOMAIN-SUFFIX: 59
-# TOTAL: 59
+# UPDATED: 2026-12-17 13:34:20
+# DOMAIN-SUFFIX: 60
+# TOTAL: 60
 payload:
   - DOMAIN-SUFFIX,5gcdnx.com
   - DOMAIN-SUFFIX,baicdnx.com

@@ -1,10 +1,10 @@
 # NAME: Tencent
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-10-20 02:09:09
-# DOMAIN-SUFFIX: 2498
-# IP-CIDR: 20
-# TOTAL: 2518
+# UPDATED: 2026-12-17 13:34:11
+# DOMAIN-SUFFIX: 2753
+# IP-CIDR: 24
+# TOTAL: 2778
 payload:
   - DOMAIN-SUFFIX,001dl.cn
   - DOMAIN-SUFFIX,002dl.cn

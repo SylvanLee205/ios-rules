@@ -1,9 +1,9 @@
 # NAME: DingTalk
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:33
-# HOST-SUFFIX: 11
-# TOTAL: 11
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 14
+# TOTAL: 14
 HOST-SUFFIX,ddurl.to,DingTalk
 HOST-SUFFIX,dg-work.cn,DingTalk
 HOST-SUFFIX,dingding.xin,DingTalk

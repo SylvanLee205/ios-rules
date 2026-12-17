@@ -1,9 +1,9 @@
 # NAME: Tesla
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:52
-# DOMAIN-SUFFIX: 12
-# TOTAL: 12
+# UPDATED: 2026-12-17 13:34:28
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
 payload:
   - DOMAIN-SUFFIX,solarcity.com
   - DOMAIN-SUFFIX,tesla-cdn.thron.cn

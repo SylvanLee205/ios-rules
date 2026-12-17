@@ -1,9 +1,9 @@
 # NAME: TCL
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:38
-# HOST-SUFFIX: 7
-# TOTAL: 7
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 30
+# TOTAL: 30
 HOST-SUFFIX,alcatel-home.com,TCL
 HOST-SUFFIX,alcatelmobile.com,TCL
 HOST-SUFFIX,blackberry.com,TCL

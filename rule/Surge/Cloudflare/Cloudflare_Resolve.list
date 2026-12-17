@@ -1,11 +1,11 @@
 # NAME: Cloudflare
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:55
-# DOMAIN-SUFFIX: 43
+# UPDATED: 2026-12-17 13:34:33
+# DOMAIN-SUFFIX: 77
 # IP-CIDR: 15
 # IP-CIDR6: 7
-# TOTAL: 65
+# TOTAL: 99
 DOMAIN-SUFFIX,cf-ipfs.com
 DOMAIN-SUFFIX,cf-ns.com
 DOMAIN-SUFFIX,cf-ns.net

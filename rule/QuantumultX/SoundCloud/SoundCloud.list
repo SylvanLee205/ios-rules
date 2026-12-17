@@ -1,10 +1,10 @@
 # NAME: SoundCloud
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:17:00
-# HOST-SUFFIX: 3
+# UPDATED: 2026-12-17 13:33:58
+# HOST-SUFFIX: 4
 # USER-AGENT: 1
-# TOTAL: 4
+# TOTAL: 5
 HOST-SUFFIX,p-cdn.us,SoundCloud
 HOST-SUFFIX,sndcdn.com,SoundCloud
 HOST-SUFFIX,soundcloud.com,SoundCloud

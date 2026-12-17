@@ -1,12 +1,12 @@
 # NAME: BBC
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:16:56
-# DOMAIN: 11
+# UPDATED: 2026-12-17 13:34:51
+# DOMAIN: 21
 # DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 15
+# DOMAIN-SUFFIX: 17
 # USER-AGENT: 1
-# TOTAL: 29
+# TOTAL: 41
 DOMAIN,aod-dash-uk-live.akamaized.net
 DOMAIN,aod-hls-uk-live.akamaized.net
 DOMAIN,as-dash-uk-live.akamaized.net

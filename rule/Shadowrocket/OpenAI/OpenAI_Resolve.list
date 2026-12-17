@@ -1,13 +1,13 @@
 # NAME: OpenAI
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2025-06-06 09:20:00
-# DOMAIN: 7
-# DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 24
+# UPDATED: 2026-12-17 13:34:51
+# DOMAIN: 15
+# DOMAIN-KEYWORD: 4
+# DOMAIN-SUFFIX: 39
 # IP-ASN: 1
-# IP-CIDR: 2
-# TOTAL: 35
+# IP-CIDR: 3
+# TOTAL: 63
 DOMAIN,browser-intake-datadoghq.com
 DOMAIN,chat.openai.com.cdn.cloudflare.net
 DOMAIN,openai-api.arkoselabs.com
