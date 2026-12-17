@@ -1,6 +1,6 @@
 # NAME: Ai
-# AUTHOR: ddgksf2013 (https://ddgksf2013.top/filter/Ai.yaml)
-# REPO: https://ddgksf2013.top/filter/Ai.yaml
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
 # NOTE: AI services (OpenAI/ChatGPT, Anthropic/Claude,
 # Gemini, Cursor, Perplexity, xAI/Grok, ...). Policy Ai.
 DOMAIN,ai.google.dev
