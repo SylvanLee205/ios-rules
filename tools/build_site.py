@@ -1196,6 +1196,15 @@ flex-wrap:wrap;margin-top:auto;font-variant-numeric:tabular-nums}
 color:var(--muted);background:none;cursor:pointer;transition:.15s}
 .chip:hover{color:var(--accent);border-color:var(--accent)}
 .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:80px 0;font-size:15px}
+.credits{grid-column:1/-1;border:1px solid var(--line);border-radius:18px;padding:22px 24px;margin-top:6px}
+.credits h2{font-size:17px;margin:0 0 4px}
+.credits p{color:var(--muted);font-size:13px;margin:0 0 14px}
+.credits ul{list-style:none;margin:0;padding:0}
+.credits li{padding:9px 0;border-top:1px solid var(--line);font-size:13.5px}
+.credits li:first-child{border-top:none}
+.credits .who{font-weight:650}
+.credits a{color:var(--accent);text-decoration:none;word-break:break-all}
+.credits a:hover{text-decoration:underline}
 #toast{position:fixed;left:50%;bottom:calc(32px + env(safe-area-inset-bottom));
 transform:translate(-50%,14px) scale(.97);background:rgba(10,24,30,.90);color:#e8f2f4;
 -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);padding:12px 24px;border-radius:999px;
@@ -1386,6 +1395,13 @@ function currentItems(){
  scored.sort((a,b)=>a[0]-b[0]||a[1]-b[1]||
   a[2].name.localeCompare(b[2].name));
  return scored.map(s=>s[2]);}
+function creditsHTML(){
+ const rows=(DATA.icons||[]).filter(i=>i.upstream).map(i=>
+  '<li><span class="who">'+esc(i.name)+'</span> · '+esc(i.author)+
+  '<br><a href="'+esc(i.upstream)+'" target="_blank" rel="noopener">'+
+  esc(i.upstream)+'</a></li>').join("");
+ return '<section class="credits"><h2>致谢</h2>'+
+  '<p>感谢以下公开图标源的维护者与贡献者。</p><ul>'+rows+'</ul></section>';}
 function render(reset){
  if(reset){results=currentItems();shown=0;$("list").innerHTML="";}
  const next=results.slice(shown,shown+96);
@@ -1393,6 +1409,8 @@ function render(reset){
   next.map(cardHTML).join("")||
   (shown?"":'<div class="empty">没有匹配的规则</div>'));
  shown+=next.length;
+ if(tab==="icons"&&shown>=results.length&&results.length&&!$("list").querySelector(".credits"))
+  $("list").insertAdjacentHTML("beforeend",creditsHTML());
  $("meta").textContent=results.length.toLocaleString()+" 个"+
   (tab==="rule"?"服务":tab==="icons"?"合集":"文件")+
   "（"+platformLabel()+"）";}
