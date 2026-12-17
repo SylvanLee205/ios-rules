@@ -2699,7 +2699,44 @@ def build(root: Path, upstream_dir: Path, skip_base: bool,
               file=sys.stderr)
 
     normalize_rule_headers(root)
+    manifest["icons"]=sync_icons(root)
     return manifest
+
+ICON_MIRROR = [('QureColor-All.json', 'https://raw.githubusercontent.com/Koolson/Qure/master/Other/QureColor-All.json'), ('Quremini.json', 'https://raw.githubusercontent.com/Koolson/Qure/master/Other/Quremini.json'), ('miniColor.json', 'https://raw.githubusercontent.com/Orz-3/mini/master/miniColor.json'), ('mini.json', 'https://raw.githubusercontent.com/Orz-3/mini/master/mini.json'), ('face.json', 'https://raw.githubusercontent.com/Orz-3/face/master/face.json'), ('Semporia.json', 'https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Semporia.json'), ('icons-all.json', 'https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/icons-all.json'), ('Shin-icons.json', 'https://raw.githubusercontent.com/Toperlock/Quantumult/main/Shin-icons.json'), ('Wolffy-icons.json', 'https://raw.githubusercontent.com/Toperlock/Quantumult/main/Wolffy-icons.json'), ('D-icons.json', 'https://raw.githubusercontent.com/Toperlock/Quantumult/main/D-icons.json'), ('PVSZ.json', 'https://raw.githubusercontent.com/shoujiqiyuan/PVSZforQuanX/master/PVSZ.json'), ('Digimon.json', 'https://raw.githubusercontent.com/shoujiqiyuan/DigimonforQuanX/master/Digimon.json'), ('PokemonGo.json', 'https://raw.githubusercontent.com/shoujiqiyuan/PokemonGOforQuanX/master/PokemonGo.json'), ('Catcat.json', 'https://raw.githubusercontent.com/Yuanxsxs/QtumultX/master/Icon/Catcat.json'), ('ligeicon.json', 'https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/ligeicon.json'), ('zishi-cs.json', 'https://raw.githubusercontent.com/LovedGM/Quantumult-X-TuBiao/main/zishi-cs.json'), ('edc-country-icon-gallery.json', 'https://raw.githubusercontent.com/erdongchanyo/icon/main/edc-country-icon-gallery.json'), ('chxm1023-icons.json', 'https://raw.githubusercontent.com/chxm1023/Script_X/main/icon/icons.json')]
+
+def sync_icons(root):
+    """Mirror icon gallery JSONs under icons/ + aggregated catalog.
+    Daily sync from upstream; failure keeps previous mirror."""
+    import json as _json, re as _re, urllib.request as _u
+    dest=root/"icons"; dest.mkdir(exist_ok=True)
+    icons=[]; seen=set(); ok=0
+    for fname,url in ICON_MIRROR:
+        try:
+            data=_u.urlopen(url,timeout=30).read().decode("utf-8","replace")
+            fixed=_re.sub(r",(\s*[}\]])",r"\1",data)
+            doc=_json.loads(fixed)
+        except Exception as exc:
+            print(f"WARNING: icon mirror {fname} failed: {exc}")
+            p=dest/fname
+            if not p.exists(): continue
+            doc=_json.loads(p.read_text(encoding="utf-8"))
+        else:
+            p=dest/fname
+            if not p.exists() or p.read_text(encoding="utf-8")!=fixed:
+                p.write_text(fixed,encoding="utf-8")
+            ok+=1
+        for ic in doc.get("icons",[]):
+            u=ic.get("url","")
+            if u and u not in seen:
+                seen.add(u); icons.append({"name":ic.get("name",""),"url":u})
+    cat={"name":"RuleHub 图标聚合","description":"18 个图标合集聚合订阅","icons":icons}
+    text=_json.dumps(cat,ensure_ascii=False,separators=(",",":"))
+    p=dest/"catalog.json"
+    if icons and (not p.exists() or p.read_text(encoding="utf-8")!=text):
+        p.write_text(text,encoding="utf-8")
+    print(f"icons mirror: {ok}/{len(ICON_MIRROR)} synced, catalog {len(icons)}")
+    return {"synced":ok,"catalog":len(icons)}
+
 
 def normalize_rule_headers(root):
     """Rule file headers carry mingforge attribution (upstream
