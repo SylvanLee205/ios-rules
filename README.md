@@ -18,6 +18,7 @@
 - [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)
 - [ddranic/ios-proxy-rules](https://github.com/ddranic/ios-proxy-rules)
 - [fmz200/wool_scripts](https://github.com/fmz200/wool_scripts)
+- [ZenmoFeiShi/Qx](https://github.com/ZenmoFeiShi/Qx)（去广告/净化）
 - [ddgksf2013](https://github.com/ddgksf2013)（[Filter](https://github.com/ddgksf2013/Filter) / [Rewrite](https://github.com/ddgksf2013/Rewrite) / [Scripts](https://github.com/ddgksf2013/Scripts) / [Profile](https://github.com/ddgksf2013/Profile) / [ddgksf2013.top](https://ddgksf2013.top/)）
 - [privacy-protection-tools/anti-AD](https://github.com/privacy-protection-tools/anti-AD)
 - [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR)
