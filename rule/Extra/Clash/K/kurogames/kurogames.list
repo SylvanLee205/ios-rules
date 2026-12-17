@@ -1,7 +1,7 @@
 # NAME: kurogames
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
 DOMAIN-SUFFIX,aki-game.com
 DOMAIN-SUFFIX,aki-game.net
 DOMAIN-SUFFIX,aki-game2.com

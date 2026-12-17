@@ -1,7 +1,7 @@
 # NAME: wistia
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
 DOMAIN-SUFFIX,embedwistia-a.akamaihd.net
 DOMAIN-SUFFIX,wistia.com
 DOMAIN-SUFFIX,wistia.net

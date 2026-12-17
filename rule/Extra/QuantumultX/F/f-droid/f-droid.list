@@ -1,7 +1,7 @@
 # NAME: f-droid
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
 HOST-SUFFIX,f-dro1d.org,Proxy
 HOST-SUFFIX,f-droid.com,Proxy
 HOST-SUFFIX,f-droid.org,Proxy

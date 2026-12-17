@@ -1,7 +1,7 @@
 # NAME: bilibili-cdn
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# NOTE: no blackmatrix7 service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
 HOST,upos-hz-mirrorakam.akamaized.net,Proxy
 HOST-SUFFIX,bilicdn1.com,Proxy
 HOST-SUFFIX,bilicdn2.com,Proxy
