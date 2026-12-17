@@ -2928,6 +2928,32 @@ def normalize_rule_headers(root):
                     "cdn.jsdelivr.net/gh/mingforge/ios-rules@main/", new)
         new=_re.sub(r"github\.com/blackmatrix7/ios_rule_script/(tree|blob)/(?:master|release)/",
                     r"github.com/mingforge/ios-rules/\1/main/", new)
+        # Recompute header counts from actual rules: overlay merges
+        # append rules without touching bm7 header counts/dates, so
+        # TOTAL/type lines went stale (TikTok TOTAL 35 vs 66 rules).
+        # UPDATED moves only when counts actually differ.
+        if "# TOTAL:" in new and f.suffix in (".list",".yaml",".conf",".txt"):
+            import collections as _c, datetime as _dt
+            counts=_c.Counter()
+            for line in new.splitlines():
+                s=line.strip()
+                if s.startswith("- "): s=s[2:].strip()
+                if not s or s.startswith("#") or s=="payload:": continue
+                head=s.split(",",1)[0].strip().upper()
+                if head and all(ch.isalnum() or ch in "-_" for ch in head):
+                    counts[head]+=1
+            total=sum(counts.values())
+            stale=False
+            def _fix(m):
+                nonlocal stale
+                key=m.group(1); val=int(m.group(2))
+                real=total if key=="TOTAL" else counts.get(key,0)
+                if real!=val: stale=True
+                return f"# {key}: {real}"
+            new=_re.sub(r"^# ([A-Z][A-Z0-9_-]*): (\d+)$", _fix, new, flags=_re.M)
+            if stale:
+                today=_dt.datetime.now(_dt.timezone(_dt.timedelta(hours=8))).strftime("%Y-%m-%d %H:%M:%S")
+                new=_re.sub(r"^# UPDATED:.*$", f"# UPDATED: {today}", new, flags=_re.M)
         if new!=text:
             f.write_text(new,encoding="utf-8"); changed+=1
     print(f"headers normalized: {changed}")
