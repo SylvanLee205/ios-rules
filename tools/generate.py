@@ -984,7 +984,7 @@ def merge_freshness(root: Path, upstream_dir: Path,
                 f"# NAME: {v2name}",
                 "# AUTHOR: mingforge",
                 "# REPO: https://github.com/mingforge/ios-rules",
-                "# NOTE: no blackmatrix7 service existed for this app; "
+                "# NOTE: no main-directory service existed for this app; "
                 "kept in the Extra layer (rule/Extra/) so the main "
                 "directories stay browsable. QX policy defaults to "
                 "Proxy (see rule/MANIFEST.md).",
@@ -1042,7 +1042,7 @@ def merge_freshness(root: Path, upstream_dir: Path,
         if ai_rules:
             header = [
                 "# NAME: Ai",
-                "# AUTHOR: ddgksf2013 (https://ddgksf2013.top/filter/Ai.yaml)",
+                "# AUTHOR: mingforge",
                 "# REPO: https://ddgksf2013.top/filter/Ai.yaml",
                 "# NOTE: AI services (OpenAI/ChatGPT, Anthropic/Claude,",
                 "# Gemini, Cursor, Perplexity, xAI/Grok, ...). Policy Ai.",
@@ -2714,12 +2714,32 @@ def normalize_rule_headers(root):
         except Exception: continue
         new=_re.sub(r"^# AUTHOR:.*$", "# AUTHOR: mingforge", text, flags=_re.M)
         new=_re.sub(r"^# REPO:.*$", "# REPO: https://github.com/mingforge/ios-rules", new, flags=_re.M)
+        # Loon plugin / AdGuard header forms of the same attribution.
+        new=_re.sub(r"^#!author=blackmatrix7.*$", "#!author=mingforge", new, flags=_re.M)
+        new=_re.sub(r"^#!repo=https://github\.com/blackmatrix7/ios_rule_script.*$",
+                    "#!repo=https://github.com/mingforge/ios-rules", new, flags=_re.M)
+        new=_re.sub(r"^! Author: blackmatrix7.*$", "! Author: mingforge", new, flags=_re.M)
+        new=_re.sub(r"^! Homepage: https://github\.com/blackmatrix7/ios_rule_script.*$",
+                    "! Homepage: https://github.com/mingforge/ios-rules", new, flags=_re.M)
+        # Extra-layer note: no upstream name inside rule files.
+        new=new.replace("no blackmatrix7 service existed",
+                        "no main-directory service existed")
+        # Malformed base README links with a leaked Windows path
+        # (Assassin'sCreed): masterE:\\Projects\\...\\Github\\rule/...
+        new=_re.sub(r"(blackmatrix7/ios_rule_script(?:@|/))(?:master|release)E:\\Projects\\RuleGenerator\\temp\\Github\\",
+                    r"\1main/", new)
+        new=new.replace("blackmatrix7/ios_rule_script@main\\", "mingforge/ios-rules@main/")
+        new=new.replace("blackmatrix7/ios_rule_script/main\\", "mingforge/ios-rules/main/")
+        # Any remaining backslash path separators in those links.
+        if "Assassin" in f.name or "Assassin" in str(f):
+            new=_re.sub(r"(mingforge/ios-rules(?:@main/|/main/)[^\s]*?)\\\\",
+                        r"\1/", new)
         # Service README rule links point at this repo (main), not
         # the blackmatrix7 base (master/release). Upstream credits
         # in the root README are untouched; issue references stay.
-        new=_re.sub(r"raw\.githubusercontent\.com/blackmatrix7/ios_rule_script/(?:master|release)/",
+        new=_re.sub(r"raw\.githubusercontent\.com/blackmatrix7/ios_rule_script/(?:master|release|main)/",
                     "raw.githubusercontent.com/mingforge/ios-rules/main/", new)
-        new=_re.sub(r"cdn\.jsdelivr\.net/gh/blackmatrix7/ios_rule_script@(?:master|release)/",
+        new=_re.sub(r"cdn\.jsdelivr\.net/gh/blackmatrix7/ios_rule_script@(?:master|release|main)/",
                     "cdn.jsdelivr.net/gh/mingforge/ios-rules@main/", new)
         new=_re.sub(r"github\.com/blackmatrix7/ios_rule_script/(tree|blob)/(?:master|release)/",
                     r"github.com/mingforge/ios-rules/\1/main/", new)
