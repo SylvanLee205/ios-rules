@@ -387,6 +387,8 @@ ICON_OVERRIDES = {
     "mailcom": "",
     "iCloudPrivateRelay": "https://www.icloud.com/favicon.ico",
     "apple-intelligence": "https://www.apple.com/favicon.ico",
+    # Own YouTube enhancement card -> official YouTube artwork.
+    "RuleHub-YouTube": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/77/e7/0177e7c3-4911-c8e3-3a9f-c3b4c25ccad0/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/100x100bb.jpg",
 }
 
 _TYPE_MAP = {"DOMAIN": "HOST", "DOMAIN-SUFFIX": "HOST-SUFFIX",
