@@ -53,6 +53,9 @@ DOMAIN,openai.qualtrics.com
 DOMAIN,openaiapi-site.azureedge.net
 DOMAIN,openaiassets.blob.core.windows.net
 DOMAIN,openaicom.imgix.net
+DOMAIN-KEYWORD,chatgpt
+DOMAIN-KEYWORD,chatgpt-async-webps-prod
+DOMAIN-KEYWORD,codex
 DOMAIN-SUFFIX,challenges.cloudflare.com
 DOMAIN-SUFFIX,chat.com
 DOMAIN-SUFFIX,chatgpt.site
@@ -67,4 +70,7 @@ DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,production-openaicom-storage.azureedge.net
 DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,statsigapi.net
+IP-CIDR,199.47.142.0/23,no-resolve
+IP-CIDR6,2604:f20::/32,no-resolve
 # ===== END AUTO-MERGED =====

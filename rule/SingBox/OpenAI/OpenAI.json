@@ -56,15 +56,21 @@
     "segment.io",
     "sentry.io",
     "sora.com",
+    "statsigapi.net",
     "stripe.com",
     "turn.livekit.cloud"
    ],
    "domain_keyword": [
+    "chatgpt",
+    "chatgpt-async-webps-prod",
+    "codex",
     "openai"
    ],
    "ip_cidr": [
+    "199.47.142.0/23",
     "24.199.123.28/32",
-    "64.23.132.171/32"
+    "64.23.132.171/32",
+    "2604:f20::/32"
    ]
   }
  ]

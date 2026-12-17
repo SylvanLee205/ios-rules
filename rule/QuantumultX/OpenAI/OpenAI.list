@@ -53,6 +53,9 @@ HOST,openai.qualtrics.com,OpenAI
 HOST,openaiapi-site.azureedge.net,OpenAI
 HOST,openaiassets.blob.core.windows.net,OpenAI
 HOST,openaicom.imgix.net,OpenAI
+HOST-KEYWORD,chatgpt,OpenAI
+HOST-KEYWORD,chatgpt-async-webps-prod,OpenAI
+HOST-KEYWORD,codex,OpenAI
 HOST-SUFFIX,challenges.cloudflare.com,OpenAI
 HOST-SUFFIX,chat.com,OpenAI
 HOST-SUFFIX,chatgpt.site,OpenAI
@@ -67,4 +70,7 @@ HOST-SUFFIX,openaimerge.com,OpenAI
 HOST-SUFFIX,production-openaicom-storage.azureedge.net,OpenAI
 HOST-SUFFIX,searchgpt.com,OpenAI
 HOST-SUFFIX,sora.com,OpenAI
+HOST-SUFFIX,statsigapi.net,OpenAI
+IP-CIDR,199.47.142.0/23,OpenAI
+IP6-CIDR,2604:f20::/32,OpenAI
 # ===== END AUTO-MERGED =====
