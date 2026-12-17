@@ -144,9 +144,20 @@ flex-wrap:wrap;margin-top:auto;font-variant-numeric:tabular-nums}
 color:var(--muted);background:none;cursor:pointer;transition:.15s}
 .chip:hover{color:var(--accent);border-color:var(--accent)}
 .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:80px 0;font-size:15px}
-.credits{grid-column:1/-1;border:1px solid var(--line);border-radius:18px;padding:22px 24px;margin-top:6px}
+.iconhero{grid-column:1/-1;border:1px solid var(--line);border-radius:22px;padding:28px 30px;
+background:linear-gradient(135deg,var(--card),transparent 70%)}
+.iconhero h2{font-size:24px;margin:0 0 8px;letter-spacing:.01em}
+.iconhero p{color:var(--muted);font-size:14px;line-height:1.75;margin:0;max-width:640px}
+.iconhero .sub{display:flex;gap:12px;align-items:center;margin-top:20px;flex-wrap:wrap}
+.iconhero .url{flex:1;min-width:240px;font-size:12.5px;color:var(--accent);word-break:break-all;
+border:1px dashed var(--line);border-radius:12px;padding:11px 14px}
+.iconhero .copybtn{border:none;border-radius:12px;padding:12px 22px;font-size:14px;font-weight:650;
+background:var(--accent);color:#fff;cursor:pointer;transition:.15s}
+.iconhero .copybtn:hover{opacity:.88}
+.iconhero .stats{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.credits{grid-column:1/-1;border:1px solid var(--line);border-radius:18px;padding:22px 24px}
 .credits h2{font-size:17px;margin:0 0 4px}
-.credits p{color:var(--muted);font-size:13px;margin:0 0 14px}
+.credits p{color:var(--muted);font-size:13px;line-height:1.7;margin:0 0 14px}
 .credits ul{list-style:none;margin:0;padding:0}
 .credits li{padding:9px 0;border-top:1px solid var(--line);font-size:13.5px}
 .credits li:first-child{border-top:none}
@@ -343,24 +354,44 @@ function currentItems(){
  scored.sort((a,b)=>a[0]-b[0]||a[1]-b[1]||
   a[2].name.localeCompare(b[2].name));
  return scored.map(s=>s[2]);}
-function creditsHTML(){
- const rows=(DATA.icons||[]).filter(i=>i.upstream).map(i=>
+function iconsHTML(){
+ const all=DATA.icons||[],agg=all.find(i=>!i.upstream)||all[0]||{};
+ const sets=all.filter(i=>i.upstream);
+ const q=norm(queries.icons);
+ const shownSets=q?sets.filter(i=>norm(i.name).includes(q)||
+  norm(i.author).includes(q)):sets;
+ const rows=shownSets.map(i=>
   '<li><span class="who">'+esc(i.name)+'</span> · '+esc(i.author)+
+  ' · '+i.count.toLocaleString()+' 个'+
   '<br><a href="'+esc(i.upstream)+'" target="_blank" rel="noopener">'+
   esc(i.upstream)+'</a></li>').join("");
- return '<section class="credits"><h2>致谢</h2>'+
-  '<p>感谢以下公开图标源的维护者与贡献者。</p><ul>'+rows+'</ul></section>';}
+ return '<section class="iconhero"><h2>一处订阅，整套图标</h2>'+
+  '<p>散落在各处的公开图标合集，已汇成这一份。把它添进客户端，'+
+  '策略组的模样便随手可换；合集每日与源头同步，链接添一次就够。</p>'+
+  '<div class="sub"><span class="url">'+esc(agg.url||"")+'</span>'+
+  '<button class="copybtn" data-copyurl="'+esc(agg.url||"")+'">复制订阅</button></div>'+
+  '<div class="stats"><span class="tag">共 '+(agg.count||0).toLocaleString()+' 个图标</span>'+
+  '<span class="tag">汇自 '+sets.length+' 个合集</span>'+
+  '<span class="tag">每日同步</span></div></section>'+
+  '<section class="credits"><h2>源头与致谢</h2>'+
+  '<p>这份聚合站在许多作者的肩膀上。每一套图标都出自他们的手，'+
+  'RuleHub 只做汇集与镜像；原作的地址列在下面，喜欢哪一套，不妨去源头看看。</p>'+
+  (rows?'<ul>'+rows+'</ul>':'<p>没有匹配的合集。</p>')+'</section>';}
 function render(reset){
+ if(tab==="icons"){
+  results=currentItems();shown=results.length;
+  $("list").innerHTML=iconsHTML();
+  const agg=(DATA.icons||[]).find(i=>!i.upstream)||{};
+  $("meta").textContent=(agg.count||0).toLocaleString()+" 个图标（"+platformLabel()+"）";
+  return;}
  if(reset){results=currentItems();shown=0;$("list").innerHTML="";}
  const next=results.slice(shown,shown+96);
  $("list").insertAdjacentHTML("beforeend",
   next.map(cardHTML).join("")||
   (shown?"":'<div class="empty">没有匹配的规则</div>'));
  shown+=next.length;
- if(tab==="icons"&&shown>=results.length&&results.length&&!$("list").querySelector(".credits"))
-  $("list").insertAdjacentHTML("beforeend",creditsHTML());
  $("meta").textContent=results.length.toLocaleString()+" 个"+
-  (tab==="rule"?"服务":tab==="icons"?"合集":"文件")+
+  (tab==="rule"?"服务":"文件")+
   "（"+platformLabel()+"）";}
 const NO_MITM=["Mihomo","SingBox","Surfboard","AdGuard","Egern","Anywhere"];
 const ICON_PLATFORMS=["QuantumultX","Loon","Surge","Stash","Egern"];
@@ -380,7 +411,7 @@ function renderTabs(){
  const counts={rule:DATA.rule.filter(i=>i.files[platform]).length,
   rewrite:DATA.rewrite.filter(i=>i.files[platform]).length,
   filter:DATA.filter.filter(i=>i.files[platform]).length,
-  icons:(DATA.icons||[]).length};
+  icons:1};
  $("tabs").innerHTML='<div class="seg">'+Object.keys(LABEL).filter(k=>(k!=="rewrite"||!NO_MITM.includes(platform))&&(k!=="icons"||ICON_PLATFORMS.includes(platform))).map(k=>
   '<button data-tab="'+k+'" class="'+(k===tab?"on":"")+'">'+LABEL[k]+
   '<span class="n">'+counts[k].toLocaleString()+'</span></button>'
@@ -417,6 +448,9 @@ $("list").addEventListener("keydown",e=>{
  const card=e.target.closest(".card");if(!card||e.target.closest(".chip"))return;
  e.preventDefault();copy(card,card.dataset.path,card.title);});
 $("list").addEventListener("click",e=>{
+ const cb=e.target.closest("[data-copyurl]");
+ if(cb){navigator.clipboard.writeText(cb.dataset.copyurl).then(
+  ()=>toast("订阅链接已复制"));return;}
  const card=e.target.closest(".card");if(!card)return;
  const chip=e.target.closest(".chip");
  copy(card,chip?chip.dataset.path:card.dataset.path,card.title);});
