@@ -627,6 +627,10 @@
   "date": "2026-12-12",
   "sha256": "6946db9e94dc03af34cbeb3adb8589e7a3751397fb622efe2f994c6b33a1942f"
  },
+ "rewrite/YouTube-ChipBar.snippet": {
+  "date": "2026-12-17",
+  "sha256": "9fda074458397966397b152de7c37aecb4cd70cfc80306522c327336ab6ceeeb"
+ },
  "rewrite/YouTube.snippet": {
   "date": "2026-12-12",
   "sha256": "b82adb8d9d4a0c1c6e1b8f1910e32ae8eaabbef8eeb9f2216f1abfa2f817242e"
