@@ -2105,7 +2105,7 @@ def build_filter(root: Path, upstream_dir: Path,
                     fname = base[:-5] + f"-{n}.list"
                     n += 1
                 if fname in per_app:
-                    per_app[fname][1] |= rules
+                    per_app[fname][1].update(rules)
                 else:
                     per_app[fname] = (app, rules,
                                       ["fmz200/wool_scripts filter.list"])
@@ -2123,7 +2123,7 @@ def build_filter(root: Path, upstream_dir: Path,
                 continue
             fname = _ci_fname(p.name)
             if fname in per_app:
-                per_app[fname][1] |= rules
+                per_app[fname][1].update(rules)
                 per_app[fname][2].append(
                     f"fmz200/wool_scripts filter/{p.name}")
             else:
@@ -2142,7 +2142,7 @@ def build_filter(root: Path, upstream_dir: Path,
                 continue
             fname = _ci_fname(p.name)
             if fname in per_app:
-                per_app[fname][1] |= rules
+                per_app[fname][1].update(rules)
                 per_app[fname][2].append(
                     f"ddgksf2013/Filter/{p.name}")
             else:
