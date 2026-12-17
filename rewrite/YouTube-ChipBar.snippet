@@ -1,8 +1,8 @@
 # YouTube-ChipBar (Quantumult X 版, 适配自 Hey-sayiwanna/YouTube-ChipBar-Surge v11)
 # Source: https://github.com/Hey-sayiwanna/YouTube-ChipBar-Surge
 # Author: Hey-sayiwanna (Surge 原版); QX 适配: mingforge/ios-rules
-#!name = YouTube ChipBar 增强
-#!desc = 首页标签重排、本地去广告、后台播放/画中画、默认原声字幕、起播加速、Music 歌词翻译。参数为原模块默认值。与其它 YouTube 去广告重写冲突, 请只开一个。
+#!name=YouTube ChipBar 增强
+#!desc=首页标签重排、本地去广告、后台播放/画中画、默认原声字幕、起播加速、Music 歌词翻译。参数为原模块默认值。与其它 YouTube 去广告重写冲突, 请只开一个。
 ^https?:\/\/[\w-]+\.googlevideo\.com\/initplayback\?(?=.*[?&]c=IOS(?:_MUSIC)?&)(?=.*[?&]ack=) url reject-200
 ^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/(?:browse|next|search|guide|reel\/reel_watch_sequence)(?:\?.*)?$ url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/youtube-chipbar-qx.js
 ^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/(?:player|get_watch)(?:\?.*)?$ url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/youtube-chipbar-qx.js
