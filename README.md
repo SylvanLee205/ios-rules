@@ -25,6 +25,8 @@
 - [Cats-Team/AdRules](https://github.com/Cats-Team/AdRules)
 - 脚本来源：[chavyleung/scripts](https://github.com/chavyleung/scripts)、[zirawell/R-Store](https://github.com/zirawell/R-Store)、[lowking/Scripts](https://github.com/lowking/Scripts)、[XidNDD/2020scripts](https://github.com/XidNDD/2020scripts)、[app2smile/rules](https://github.com/app2smile/rules)、[NobyDa/Script](https://github.com/NobyDa/Script)、[FoKit/Scripts](https://github.com/FoKit/Scripts)、[rartv/EmbyPublic](https://github.com/rartv/EmbyPublic)、[Sliverkiss/QuantumultX](https://github.com/Sliverkiss/QuantumultX)、[dompling/Script](https://github.com/dompling/Script)、[id77/QuantumultX](https://github.com/id77/QuantumultX)、[iepngs/Script](https://github.com/iepngs/Script)、[zmqcherish/proxy-script](https://github.com/zmqcherish/proxy-script)、[LinYuanovo/scripts](https://github.com/LinYuanovo/scripts)、[Maasea/sgmodule](https://github.com/Maasea/sgmodule)、[Peng-YM/QuanX](https://github.com/Peng-YM/QuanX)、[barrym-chen/Script](https://github.com/barrym-chen/Script)、[chouchoui/QuanX](https://github.com/chouchoui/QuanX)、[ishowshu/qx](https://github.com/ishowshu/qx)、[kokoryh/Script](https://github.com/kokoryh/Script)、[toulanboy/scripts](https://github.com/toulanboy/scripts)、[zZPiglet/Task](https://github.com/zZPiglet/Task)
 
+- 图标合集：[Koolson](https://github.com/Koolson)、[LovedGM](https://github.com/LovedGM)、[Orz-3](https://github.com/Orz-3)、[Semporia](https://github.com/Semporia)、[Toperlock](https://github.com/Toperlock)、[Yuanxsxs](https://github.com/Yuanxsxs)、[chxm1023](https://github.com/chxm1023)、[erdongchanyo](https://github.com/erdongchanyo)、[fmz200](https://github.com/fmz200)、[lige47](https://github.com/lige47)、[shoujiqiyuan](https://github.com/shoujiqiyuan)
+
 ## 许可证
 
 GPL-3.0
