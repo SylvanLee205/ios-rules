@@ -419,6 +419,10 @@
   "date": "2026-06-15",
   "sha256": "f59c52f055195b26a323847bd6c64e691ee660190df664647d25502fe9824c05"
  },
+ "rewrite/RuleHub-YouTube.snippet": {
+  "date": "2026-12-17",
+  "sha256": "50107192c4465ca3e89ae023a610929c0a1d89153149a97b3abae03c880d164d"
+ },
  "rewrite/SF-ZenmoFeiShi.snippet": {
   "date": "2024-02-01",
   "sha256": "c3c86effc321540848533078a90522fcfbec8fec72745392fd84fc0cddf14c9e"
@@ -626,10 +630,6 @@
  "rewrite/Yahoo.snippet": {
   "date": "2026-12-12",
   "sha256": "6946db9e94dc03af34cbeb3adb8589e7a3751397fb622efe2f994c6b33a1942f"
- },
- "rewrite/YouTube-ChipBar.snippet": {
-  "date": "2026-12-17",
-  "sha256": "d043c50a6e9c756c44921999350e6efb928fce79b849e3c879b5e0ffcbb46496"
  },
  "rewrite/YouTube.snippet": {
   "date": "2026-12-12",
