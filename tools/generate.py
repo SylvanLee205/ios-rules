@@ -132,6 +132,13 @@ CLONE_SOURCES = {
     "lmfirefly": "https://github.com/LM-Firefly/Rules.git",
     "semporia": "https://github.com/Semporia/Quantumult-X.git",
     "quixotic": "https://github.com/QuixoticHeart/rule-set.git",
+    # AI refinement sources (per-service lists; see
+    # REFINEMENT_SOURCES). VPSDance's aggregate all.list feeds
+    # Copilot (the same mapping MagicRule uses, which is where
+    # its 420-line Copilot comes from); jinxinkai ships Clash
+    # YAML payloads at the repo root.
+    "vpsdance": "https://github.com/VPSDance/ai-proxy-rules.git",
+    "jinxinkai": "https://github.com/jinxinkai/clash-ai-rules.git",
 }
 
 # Refinement overlay: (clone dir, subdirs with per-service .list
@@ -142,13 +149,27 @@ CLONE_SOURCES = {
 # Aggregate/meta services are excluded even when a same-named file
 # exists: Semporia's Advertising/Global/Proxy are 300k/36k/7.5k
 # line catch-alls, not per-service refinement.
+# (clone dir, subdirs, line format[, glob]) -- glob defaults to
+# "*.list"; jinxinkai's payloads are root-level *.yaml and the
+# fmz200 AI aggregate is a single named file.
 REFINEMENT_SOURCES = [
     ("acl4ssr", ["Clash/Ruleset", "Clash"], "canonical"),
-    ("lmfirefly", ["Global-Services", "Domestic-Services", "PROXY"],
-     "canonical"),
+    ("lmfirefly", ["Global-Services", "Domestic-Services", "PROXY",
+                   "AI-Oversea"], "canonical"),
     ("semporia", ["Filter"], "qx"),
     ("quixotic", ["custom"], "canonical"),
+    ("vpsdance", ["rules/surge"], "canonical"),
+    ("jinxinkai", ["."], "clash", "*.yaml"),
+    ("fmz200", ["Loon/rule"], "canonical", "AI.list"),
 ]
+# Stems that must never overlay anything: VPSDance's cn/global/
+# media/model/coding aggregates and jinxinkai's Meta.yaml (571
+# Facebook-family domains, not Meta AI) are catch-alls, not
+# per-service refinement.
+REFINEMENT_EXCLUDE_STEMS = {
+    "cn", "cncoding", "cnmedia", "cnmodel", "globalcoding",
+    "globalmodel", "media", "model", "coding", "meta",
+}
 REFINEMENT_EXCLUDE = {
     "Advertising", "AdvertisingLite", "Global", "GlobalMedia",
     "Proxy", "ProxyLite", "Direct", "China", "Lan", "Privacy",
@@ -159,6 +180,25 @@ REFINEMENT_ALIASES = {
     "disneyplus": "Disney", "jd": "JingDong", "mi": "XiaoMi",
     "moo": "MOOMusic", "kakao": "KakaoTalk",
     "kugoukuwo": "KugouKuwo", "netflixip": "Netflix",
+    # AI sources: VPSDance all.list is the whole AI aggregate;
+    # it feeds Copilot (MagicRule's mapping) while fmz200's
+    # AI.list and LM-Firefly's AIServices-Oversea feed Ai.
+    "all": "Copilot", "ai": "Ai",
+    "aiservicesoversea": "Ai", "googleai": "Gemini",
+    "googledeepmind": "Gemini", "githubcopilot": "Copilot",
+}
+# v2fly categories whose name does not normalize to the main
+# service they refine. category-dev is the bulk of Developer
+# (709 domains; MagicRule's 756 = bm7 base + category-dev +
+# ACL4SSR Developer), category-cryptocurrency likewise for
+# Cryptocurrency, google-gemini for Gemini.
+V2FLY_ALIASES = {
+    "category-dev": "Developer",
+    "category-cryptocurrency": "Cryptocurrency",
+    "category-games": "Game",
+    "category-ai-!cn": "Ai",
+    "google-gemini": "Gemini",
+    "github-copilot": "Copilot",
 }
 # Kinds the overlay may add. IP-ASN / PROCESS-NAME are dropped:
 # QX emission has no form for them here and a stray one would
@@ -922,6 +962,10 @@ def merge_freshness(root: Path, upstream_dir: Path,
         dd_surge = upstream_dir / "ddranic" / "geosite" / "surge"
         for service in services:
             candidates = v2_by_norm.get(normalize_service_name(service), [])
+            candidates = list(candidates) + [
+                cat for cat, svc in V2FLY_ALIASES.items()
+                if svc == service and cat in v2_names
+                and cat not in candidates]
             if not candidates:
                 continue
             matched_v2.update(candidates)
@@ -960,16 +1004,22 @@ def merge_freshness(root: Path, upstream_dir: Path,
     # QuixoticHeart per-service lists) --
     svc_by_norm = {normalize_service_name(s): s for s in services}
     refined: set = set()
-    for clone, subdirs, fmt in REFINEMENT_SOURCES:
-        parser = parse_qx_line if fmt == "qx" else parse_canonical_line
+    for entry in REFINEMENT_SOURCES:
+        clone, subdirs, fmt = entry[0], entry[1], entry[2]
+        pattern = entry[3] if len(entry) > 3 else "*.list"
+        parser = {"qx": parse_qx_line,
+                  "clash": parse_clash_line}.get(
+                      fmt, parse_canonical_line)
         for sub in subdirs:
             src_dir = upstream_dir / clone / sub
             if not src_dir.is_dir():
                 continue
-            for p in sorted(src_dir.glob("*.list")):
+            for p in sorted(src_dir.glob(pattern)):
                 if p.name.startswith("._"):
                     continue
                 key = normalize_service_name(p.stem).replace("&", "")
+                if key in REFINEMENT_EXCLUDE_STEMS:
+                    continue
                 service = svc_by_norm.get(
                     normalize_service_name(
                         REFINEMENT_ALIASES.get(key, ""))) \
@@ -2620,7 +2670,7 @@ def build(root: Path, upstream_dir: Path, skip_base: bool,
             ensure_upstream(upstream_dir, "v2fly")
             ensure_upstream(upstream_dir, "ddranic")
             for name in ("acl4ssr", "lmfirefly", "semporia",
-                         "quixotic"):
+                         "quixotic", "vpsdance", "jinxinkai"):
                 ensure_upstream(upstream_dir, name)
         # ddgksf2013's own site (a second home for his content).
         fetch_ddgksf2013_top(upstream_dir)
