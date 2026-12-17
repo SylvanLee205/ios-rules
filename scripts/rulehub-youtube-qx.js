@@ -16,7 +16,7 @@
  * 2. 播放页 player / get_watch：本地去播放器广告、开启后台播放与画中画、删除相关推荐里的广告、默认开启原声字幕。
  *    配合模块里的「起播加速」（起播请求本地回空，App 改走 get_watch），起播不再经过 Maasea 的 Cloudflare 中转。
  * 3. 全部在原始字节上直接修改，内存占用小，可用初始化更快的 JSC 引擎。
- * 4. 每次处理输出一行状态日志：[YT-ChipBar v2] ...
+ * 4. 每次处理输出一行状态日志：[RuleHub-YouTube] ...
  *
  * 字幕默认开启逻辑沿用 YouTube 双语字幕 v45 的 player-autocc（原声字幕轨选择算法）。
  * 去广告判定照搬 Maasea/sgmodule YouTube.Enhance 的 youtube.response.js（缓存键 YouTubeAdvertiseInfo 共用）。
@@ -152,7 +152,7 @@ if (typeof $httpClient === "undefined" && typeof $task !== "undefined") {
 
   const CFG = parseArgs(RAW_ARG);
   function log(...args) {
-    if (CFG.debug) console.log("[YT-ChipBar]", ...args);
+    if (CFG.debug) console.log("[RuleHub-YouTube]", ...args);
   }
 
   // ================= 通用 Protobuf 工具（来自双语字幕 v45） =================
@@ -1667,7 +1667,7 @@ function patchGetWatchResponseBinary(watchBytes) {
 
   // ================= 分流 =================
   // ---------- v5 调试诊断（仅「启用调试模式」=true 时生效） ----------
-  const DIAG_KEY = "yt_chipbar_diag_v5";
+  const DIAG_KEY = "rulehub_youtube_diag_v5";
   function describeValue(v) {
     if (v === undefined) return "undefined";
     if (v === null) return "null";
@@ -1773,7 +1773,7 @@ function patchGetWatchResponseBinary(watchBytes) {
 
   function finish(obj, summary) {
     try {
-      if (!IS_REQUEST && KIND) console.log("[YT-ChipBar v" + VERSION + "] " + KIND + " " + (summary || "未改动") + " · " + (Date.now() - START_TS) + "ms");
+      if (!IS_REQUEST && KIND) console.log("[RuleHub-YouTube v" + VERSION + "] " + KIND + " " + (summary || "未改动") + " · " + (Date.now() - START_TS) + "ms");
     } catch (_) {}
     REAL_DONE(obj || {});
   }

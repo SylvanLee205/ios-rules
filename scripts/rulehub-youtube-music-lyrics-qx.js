@@ -1,5 +1,5 @@
 /*
- * YouTube Music 歌词翻译 v9（YouTube 首页标签调控 ChipBar 附带脚本）
+ * YouTube Music 歌词翻译 v9（RuleHub YouTube 增强附带脚本）
  * 作用：YouTube Music 歌词面板（/youtubei/v1/get_panel）里的外语歌词，在每行原文下面加一行简体中文翻译。
  * 规则：整首歌是中文（简体或繁体）就原样直出，不翻译；日语、韩语、英语等其它语言才翻译。
  * 翻译用 Google 翻译（translate.googleapis.com，client=gtx），失败或被限流时原样放行，不影响歌词显示。
