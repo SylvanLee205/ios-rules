@@ -29,27 +29,27 @@ Nvidia规则由《RULE GENERATOR 规则生成器》自动生成。
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Nvidia/Nvidia.list
+https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Loon/Nvidia/Nvidia.list
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/Nvidia/Nvidia.list
+https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main/rule/Loon/Nvidia/Nvidia.list
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Nvidia/Nvidia.list
+https://ghproxy.com/https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Loon/Nvidia/Nvidia.list
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Loon/Nvidia/Nvidia.list
+https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Loon/Nvidia/Nvidia.list
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Loon/Nvidia/Nvidia.list
+https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main/rule/Loon/Nvidia/Nvidia.list
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Loon/Nvidia/Nvidia.list
+https://ghproxy.com/https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Loon/Nvidia/Nvidia.list
 
 ## 子规则/排除规则
 

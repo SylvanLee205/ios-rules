@@ -31,27 +31,27 @@
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Alibaba/Alibaba.list
+https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/QuantumultX/Alibaba/Alibaba.list
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/QuantumultX/Alibaba/Alibaba.list
+https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main/rule/QuantumultX/Alibaba/Alibaba.list
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Alibaba/Alibaba.list
+https://ghproxy.com/https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/QuantumultX/Alibaba/Alibaba.list
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/QuantumultX/Alibaba/Alibaba.list
+https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/QuantumultX/Alibaba/Alibaba.list
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/QuantumultX/Alibaba/Alibaba.list
+https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main/rule/QuantumultX/Alibaba/Alibaba.list
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/QuantumultX/Alibaba/Alibaba.list
+https://ghproxy.com/https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/QuantumultX/Alibaba/Alibaba.list
 
 ## 子规则/排除规则
 

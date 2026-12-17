@@ -29,27 +29,27 @@
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/AdGuard/Advertising/Advertising.txt
+https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/AdGuard/Advertising/Advertising.txt
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/AdGuard/Advertising/Advertising.txt
+https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main/rule/AdGuard/Advertising/Advertising.txt
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/AdGuard/Advertising/Advertising.txt
+https://ghproxy.com/https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/AdGuard/Advertising/Advertising.txt
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/AdGuard/Advertising/Advertising.txt
+https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/AdGuard/Advertising/Advertising.txt
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/AdGuard/Advertising/Advertising.txt
+https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main/rule/AdGuard/Advertising/Advertising.txt
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/AdGuard/Advertising/Advertising.txt
+https://ghproxy.com/https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/AdGuard/Advertising/Advertising.txt
 
 ## 子规则/排除规则
 
@@ -71,8 +71,8 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 - https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list
 - https://raw.githubusercontent.com/NobyDa/ND-AD/master/Surge/AD_Block.txt
 - https://raw.githubusercontent.com/NobyDa/Script/master/Surge/AdRule.list
-- https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/source/rule/Advertising/Advertising.list
-- https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/source/rule/Advertising/LianXiangJia/LianXiangJia.list
+- https://raw.githubusercontent.com/mingforge/ios-rules/main/source/rule/Advertising/Advertising.list
+- https://raw.githubusercontent.com/mingforge/ios-rules/main/source/rule/Advertising/LianXiangJia/LianXiangJia.list
 - https://raw.githubusercontent.com/scomper/surge-list/master/reject.list
 - https://raw.githubusercontent.com/scomper/surge-list/master/adblock.list
 - https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyList.list

@@ -42,27 +42,27 @@ ChinaTest规则由《RULE GENERATOR 规则生成器》自动生成。
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/ChinaTest/ChinaTest.list
+https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Shadowrocket/ChinaTest/ChinaTest.list
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Shadowrocket/ChinaTest/ChinaTest.list
+https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main/rule/Shadowrocket/ChinaTest/ChinaTest.list
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/ChinaTest/ChinaTest.list
+https://ghproxy.com/https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Shadowrocket/ChinaTest/ChinaTest.list
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Shadowrocket/ChinaTest/ChinaTest.list
+https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Shadowrocket/ChinaTest/ChinaTest.list
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Shadowrocket/ChinaTest/ChinaTest.list
+https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main/rule/Shadowrocket/ChinaTest/ChinaTest.list
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Shadowrocket/ChinaTest/ChinaTest.list
+https://ghproxy.com/https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Shadowrocket/ChinaTest/ChinaTest.list
 
 ## 子规则/排除规则
 
@@ -82,7 +82,7 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 《ChinaTest》的数据来自以下链接，如与本项目的《ChinaTest》规则混合使用，可能会造成规则大量重复。
 
 - https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/CN.list
-- https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/source/rule/China/China.list
+- https://raw.githubusercontent.com/mingforge/ios-rules/main/source/rule/China/China.list
 - https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Mainland.list
 - https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/China.list
 - https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/direct.txt

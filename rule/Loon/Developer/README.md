@@ -29,27 +29,27 @@ Developer规则由《RULE GENERATOR 规则生成器》自动生成。
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Developer/Developer.list
+https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Loon/Developer/Developer.list
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/Developer/Developer.list
+https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main/rule/Loon/Developer/Developer.list
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Developer/Developer.list
+https://ghproxy.com/https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Loon/Developer/Developer.list
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Loon/Developer/Developer.list
+https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Loon/Developer/Developer.list
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Loon/Developer/Developer.list
+https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main/rule/Loon/Developer/Developer.list
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Loon/Developer/Developer.list
+https://ghproxy.com/https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Loon/Developer/Developer.list
 
 ## 子规则/排除规则
 
@@ -64,7 +64,7 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 《Developer》的数据来自以下链接，如与本项目的《Developer》规则混合使用，可能会造成规则大量重复。
 
 - https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Developer.list
-- https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/source/rule/Developer/Developer.list
+- https://raw.githubusercontent.com/mingforge/ios-rules/main/source/rule/Developer/Developer.list
 - https://raw.githubusercontent.com/LM-Firefly/Rules/master/Apple/AppleDev.list
 - https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Developer.yaml
 

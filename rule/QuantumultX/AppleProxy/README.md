@@ -31,27 +31,27 @@ AppleProxy规则由《RULE GENERATOR 规则生成器》自动生成。
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleProxy/AppleProxy.list
+https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/QuantumultX/AppleProxy/AppleProxy.list
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/QuantumultX/AppleProxy/AppleProxy.list
+https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main/rule/QuantumultX/AppleProxy/AppleProxy.list
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AppleProxy/AppleProxy.list
+https://ghproxy.com/https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/QuantumultX/AppleProxy/AppleProxy.list
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/QuantumultX/AppleProxy/AppleProxy.list
+https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/QuantumultX/AppleProxy/AppleProxy.list
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/QuantumultX/AppleProxy/AppleProxy.list
+https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main/rule/QuantumultX/AppleProxy/AppleProxy.list
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/QuantumultX/AppleProxy/AppleProxy.list
+https://ghproxy.com/https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/QuantumultX/AppleProxy/AppleProxy.list
 
 ## 子规则/排除规则
 
@@ -63,7 +63,7 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 《AppleProxy》的数据来自以下链接，如与本项目的《AppleProxy》规则混合使用，可能会造成规则大量重复。
 
 - https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/Apple-proxy.list
-- https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/source/rule/AppleBlock/AppleBlock.list
+- https://raw.githubusercontent.com/mingforge/ios-rules/main/source/rule/AppleBlock/AppleBlock.list
 
 
 感谢以上规则作者的辛勤付出（排名不分先后）。

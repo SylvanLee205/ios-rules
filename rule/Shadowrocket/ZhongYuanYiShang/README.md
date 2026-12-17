@@ -32,27 +32,27 @@
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/ZhongYuanYiShang/ZhongYuanYiShang.list
+https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Shadowrocket/ZhongYuanYiShang/ZhongYuanYiShang.list
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Shadowrocket/ZhongYuanYiShang/ZhongYuanYiShang.list
+https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main/rule/Shadowrocket/ZhongYuanYiShang/ZhongYuanYiShang.list
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/ZhongYuanYiShang/ZhongYuanYiShang.list
+https://ghproxy.com/https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Shadowrocket/ZhongYuanYiShang/ZhongYuanYiShang.list
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Shadowrocket/ZhongYuanYiShang/ZhongYuanYiShang.list
+https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Shadowrocket/ZhongYuanYiShang/ZhongYuanYiShang.list
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Shadowrocket/ZhongYuanYiShang/ZhongYuanYiShang.list
+https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main/rule/Shadowrocket/ZhongYuanYiShang/ZhongYuanYiShang.list
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Shadowrocket/ZhongYuanYiShang/ZhongYuanYiShang.list
+https://ghproxy.com/https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Shadowrocket/ZhongYuanYiShang/ZhongYuanYiShang.list
 
 ## 子规则/排除规则
 

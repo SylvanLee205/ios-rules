@@ -11,7 +11,7 @@
 请通过【中华人民共和国 People's Republic of China】合法的互联网出入口信道访问规则中的地址，并确保在使用过程中符合相关法律法规。
 
 ## 规则说明
-本分流规则，需要搭配 https://github.com/blackmatrix7/ios_rule_script/tree/master/script/zhihu 使用。
+本分流规则，需要搭配 https://github.com/mingforge/ios-rules/tree/main/script/zhihu 使用。
 
 ## 规则统计
 
@@ -44,27 +44,27 @@
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/ZhihuAds/ZhihuAds.list
+https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Shadowrocket/ZhihuAds/ZhihuAds.list
 
 **MASTER分支 CDN (每日更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Shadowrocket/ZhihuAds/ZhihuAds.list
+https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main/rule/Shadowrocket/ZhihuAds/ZhihuAds.list
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/ZhihuAds/ZhihuAds.list
+https://ghproxy.com/https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Shadowrocket/ZhihuAds/ZhihuAds.list
 
 **RELEASE分支 (不定时更新)**
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Shadowrocket/ZhihuAds/ZhihuAds.list
+https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Shadowrocket/ZhihuAds/ZhihuAds.list
 
 **RELEASE分支CDN (不定时更新)**
 
-https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Shadowrocket/ZhihuAds/ZhihuAds.list
+https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main/rule/Shadowrocket/ZhihuAds/ZhihuAds.list
 
 **RELEASE分支 GHProxy (不定时更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/Shadowrocket/ZhihuAds/ZhihuAds.list
+https://ghproxy.com/https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Shadowrocket/ZhihuAds/ZhihuAds.list
 
 ## 子规则/排除规则
 
