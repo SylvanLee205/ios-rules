@@ -981,6 +981,51 @@ def resolve_icons(root: Path, names: list, cap: int) -> dict:
     return cache
 
 
+
+# Icon gallery sets (policy-group icons). Only clients with an
+# icon-set import entry show the tab: Quantumult X, Loon, Surge,
+# Stash, Egern. Links point at the upstream originals; counts are
+# as fetched 2026-12-17. Two sets ship trailing commas (invalid
+# strict JSON) upstream; clients tolerate it, keep original link.
+ICON_SETS = [
+    {"name": "Qure Color (All)", "author": "Koolson", "count": 310,
+     "desc": "彩色策略组图标", "url": "https://raw.githubusercontent.com/Koolson/Qure/master/Other/QureColor-All.json"},
+    {"name": "Qure mini", "author": "Koolson", "count": 347,
+     "desc": "mini 风格图标", "url": "https://raw.githubusercontent.com/Koolson/Qure/master/Other/Quremini.json"},
+    {"name": "mini Color", "author": "Orz-3", "count": 60,
+     "desc": "彩色 mini 图标", "url": "https://raw.githubusercontent.com/Orz-3/mini/master/miniColor.json"},
+    {"name": "mini icons", "author": "Orz-3", "count": 86,
+     "desc": "透明 mini 图标", "url": "https://raw.githubusercontent.com/Orz-3/mini/master/mini.json"},
+    {"name": "face icons", "author": "Orz-3", "count": 24,
+     "desc": "表情图标", "url": "https://raw.githubusercontent.com/Orz-3/face/master/face.json"},
+    {"name": "Hand Painted Icon", "author": "Semporia", "count": 379,
+     "desc": "手绘图标", "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Semporia.json"},
+    {"name": "fmz200 图标库", "author": "fmz200", "count": 2291,
+     "desc": "APP/机场/LPL 大合集", "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/icons-all.json"},
+    {"name": "蜡笔小新", "author": "Toperlock", "count": 100,
+     "desc": "蜡笔小新图标", "url": "https://raw.githubusercontent.com/Toperlock/Quantumult/main/Shin-icons.json"},
+    {"name": "灰太狼", "author": "Toperlock", "count": 100,
+     "desc": "灰太狼图标", "url": "https://raw.githubusercontent.com/Toperlock/Quantumult/main/Wolffy-icons.json"},
+    {"name": "哆啦A梦", "author": "Toperlock", "count": 100,
+     "desc": "哆啦A梦图标", "url": "https://raw.githubusercontent.com/Toperlock/Quantumult/main/D-icons.json"},
+    {"name": "植物大战僵尸", "author": "shoujiqiyuan", "count": 136,
+     "desc": "PVSZ 图标", "url": "https://raw.githubusercontent.com/shoujiqiyuan/PVSZforQuanX/master/PVSZ.json"},
+    {"name": "数码宝贝", "author": "shoujiqiyuan", "count": 56,
+     "desc": "Digimon 图标", "url": "https://raw.githubusercontent.com/shoujiqiyuan/DigimonforQuanX/master/Digimon.json"},
+    {"name": "宝可梦", "author": "shoujiqiyuan", "count": 131,
+     "desc": "Pokemon Go 图标", "url": "https://raw.githubusercontent.com/shoujiqiyuan/PokemonGOforQuanX/master/PokemonGo.json"},
+    {"name": "Catcat", "author": "Yuanxsxs", "count": 41,
+     "desc": "猫咪图标", "url": "https://raw.githubusercontent.com/Yuanxsxs/QtumultX/master/Icon/Catcat.json"},
+    {"name": "离歌图标包", "author": "lige47", "count": 1055,
+     "desc": "应用/国旗/机场图标", "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/ligeicon.json"},
+    {"name": "拿她练技术", "author": "LovedGM", "count": 40,
+     "desc": "人物图标", "url": "https://raw.githubusercontent.com/LovedGM/Quantumult-X-TuBiao/main/zishi-cs.json"},
+    {"name": "EDC Country Icon", "author": "erdongchanyo", "count": 23,
+     "desc": "国家/地区图标", "url": "https://raw.githubusercontent.com/erdongchanyo/icon/main/edc-country-icon-gallery.json"},
+    {"name": "chxm1023 图标库", "author": "chxm1023", "count": 79,
+     "desc": "自用图标库", "url": "https://raw.githubusercontent.com/chxm1023/Script_X/main/icon/icons.json"},
+]
+
 INDEX_HTML = """<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -1200,9 +1245,9 @@ const $=id=>document.getElementById(id);
 const COPY='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>';
 const CHECK='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
 let DATA=null,tab="rule",platform="QuantumultX",line="raw",shown=0,results=[];
-const queries={rule:"",rewrite:"",filter:""};
-const PLACEHOLDER={rule:"搜索分流规则",rewrite:"搜索重写片段",filter:"搜索去广告规则"};
-const LABEL={rule:"分流",rewrite:"重写",filter:"去广告"};
+const queries={rule:"",rewrite:"",filter:"",icons:""};
+const PLACEHOLDER={rule:"搜索分流规则",rewrite:"搜索重写片段",filter:"搜索去广告规则",icons:"搜索图标合集"};
+const LABEL={rule:"分流",rewrite:"重写",filter:"去广告",icons:"图标"};
 try{var _p=localStorage.getItem("ios-rules-platform");
 var _l=localStorage.getItem("ios-rules-line");
 if(typeof _p==="string"&&/^[A-Za-z0-9_-]{1,32}$/.test(_p))platform=_p;
@@ -1235,6 +1280,15 @@ function relTime(ts){
  if(diff<86400)return Math.floor(diff/3600)+" 小时前更新";
  return Math.floor(diff/86400)+" 天前更新";}
 function cardHTML(item){
+ if(tab==="icons"){
+  return '<article class="card" tabindex="0" role="button" data-url="'+esc(item.url)+
+   '" title="'+esc(item.name)+'"><span class="row">'+iconHTML(item)+
+   '<span class="name">'+esc(item.name)+'</span><span class="copy">'+COPY+
+   '</span></span><span class="zh">'+esc(item.author)+'</span>'+
+   '<span class="desc">'+esc(item.desc||"")+'</span>'+
+   '<span class="info"><span class="tag">图标合集</span>'+
+   '<span class="tag">共 '+item.count.toLocaleString()+' 个</span>'+
+   '<span class="tag">JSON</span></span></article>';}
  let info="",path="";
  if(tab==="rule"){
   const f=primaryFile(item);path=f.path;
@@ -1295,8 +1349,8 @@ function typeLabel(t){
 function platformLabel(){
  const p=DATA.platforms.find(p=>p.id===platform);return p?p.label:platform;}
 function currentItems(){
- let items=DATA[tab];
- items=items.filter(i=>i.files[platform]);
+ let items=DATA[tab]||[];
+ if(tab!=="icons")items=items.filter(i=>i.files[platform]);
  const q=norm(queries[tab]);
  if(!q)return items;
  const scored=[];
@@ -1316,20 +1370,28 @@ function render(reset){
   (shown?"":'<div class="empty">没有匹配的规则</div>'));
  shown+=next.length;
  $("meta").textContent=results.length.toLocaleString()+" 个"+
-  (tab==="rule"?"服务":"文件")+"（"+platformLabel()+"）";}
+  (tab==="rule"?"服务":tab==="icons"?"合集":"文件")+
+  "（"+platformLabel()+"）";}
 const NO_MITM=["Mihomo","SingBox","Surfboard","AdGuard","Egern","Anywhere"];
+const ICON_PLATFORMS=["QuantumultX","Loon","Surge","Stash","Egern"];
 function renderTabs(){
  // No-MITM clients cannot run rewrites: hide the tab entirely
  // (host lists must not masquerade as rewrites). Filter stays.
  if(NO_MITM.includes(platform)&&tab==="rewrite"){
   tab="filter";$("q").value=queries[tab];
   $("q").placeholder=PLACEHOLDER[tab];syncClear();}
+ // Icon-set import exists only on these clients; elsewhere the
+ // tab would mislead (same rule as rewrite on no-MITM clients).
+ if(!ICON_PLATFORMS.includes(platform)&&tab==="icons"){
+  tab="rule";$("q").value=queries[tab];
+  $("q").placeholder=PLACEHOLDER[tab];syncClear();}
  // Sidebar shows totals; the meta line shows the platform-filtered
  // count with its platform name (1733 total vs 1730 on QX).
  const counts={rule:DATA.rule.filter(i=>i.files[platform]).length,
   rewrite:DATA.rewrite.filter(i=>i.files[platform]).length,
-  filter:DATA.filter.filter(i=>i.files[platform]).length};
- $("tabs").innerHTML='<div class="seg">'+Object.keys(LABEL).filter(k=>k!=="rewrite"||!NO_MITM.includes(platform)).map(k=>
+  filter:DATA.filter.filter(i=>i.files[platform]).length,
+  icons:(DATA.icons||[]).length};
+ $("tabs").innerHTML='<div class="seg">'+Object.keys(LABEL).filter(k=>(k!=="rewrite"||!NO_MITM.includes(platform))&&(k!=="icons"||ICON_PLATFORMS.includes(platform))).map(k=>
   '<button data-tab="'+k+'" class="'+(k===tab?"on":"")+'">'+LABEL[k]+
   '<span class="n">'+counts[k].toLocaleString()+'</span></button>'
  ).join("")+'</div>';}
@@ -1349,7 +1411,7 @@ function toast(msg){
  clearTimeout(toastTimer);
  toastTimer=setTimeout(()=>t.classList.remove("show"),1500);}
 async function copy(card,path,name){
- const url=urlFor(path);
+ const url=card.dataset.url||urlFor(path);
  try{await navigator.clipboard.writeText(url);}
  catch(e){
   const ta=document.createElement("textarea");ta.value=url;
@@ -1422,7 +1484,7 @@ matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>{
 applyTheme(document.documentElement.dataset.themeMode||"system");
 function decode(d){
  if(!d||!Array.isArray(d.rule)||!d.rule.length)throw new Error("索引格式旧");
- d.rewrite=d.rewrite||[];d.filter=d.filter||[];
+ d.rewrite=d.rewrite||[];d.filter=d.filter||[];d.icons=d.icons||[];
  if(!Array.isArray(d.platforms)||!d.platforms.length)
   d.platforms=[{id:"QuantumultX",label:"Quantumult X"}];
  if(d.v!==3&&d.v!==4)throw new Error("索引格式旧");
@@ -1594,7 +1656,8 @@ def _compact(index: dict) -> dict:
             "raw_base": index["raw_base"], "cdn_base": index["cdn_base"],
             "platforms": index["platforms"], "counts": index["counts"],
             "rule": rule, "rewrite": flat(index["rewrite"], "rewrite"),
-            "filter": flat(index["filter"], "filter")}
+            "filter": flat(index["filter"], "filter"),
+            "icons": index.get("icons", [])}
 
 
 # Same-app aliases across upstreams: normalized stem -> display
@@ -1772,10 +1835,11 @@ def build_site(root: Path, icons_cap: int = 120) -> dict:
             "icon": icons.get("Mihomo" if p == "Mihomo" else p, ""),
         } for p in PLATFORMS],
         "counts": {"rule": len(rule), "rewrite": len(rewrite),
-                   "filter": len(filter_)},
+                   "filter": len(filter_), "icons": len(ICON_SETS)},
         "rule": rule,
         "rewrite": rewrite,
         "filter": filter_,
+        "icons": ICON_SETS,
     }
     text = json.dumps(_compact(index), ensure_ascii=False, separators=(",", ":"))
     (docs / "index.json").write_text(text + "\n", encoding="utf-8")
