@@ -89,7 +89,7 @@ jobs:
           else
             echo "changed=true" >> $GITHUB_OUTPUT
             echo "changes<<EOF" >> $GITHUB_OUTPUT
-            git diff --cached --stat >> $GITHUB_OUTPUT
+            git diff --cached --stat | head -n 100 >> $GITHUB_OUTPUT
             echo "EOF" >> $GITHUB_OUTPUT
           fi
 
