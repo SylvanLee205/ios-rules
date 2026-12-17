@@ -1176,6 +1176,12 @@ def merge_freshness(root: Path, upstream_dir: Path,
             if rule is not None and rule.kind in (
                     "DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD"):
                 ai_rules.add(rule)
+        # Union in the freshness overlay for Ai (fmz200 AI.list,
+        # LM-Firefly AIServices-Oversea, v2fly category-ai-!cn):
+        # this block rewrites Ai.list wholesale, so without this
+        # the AUTO-MERGED additions above would be clobbered.
+        for kind, value in fresh_by_service.get("Ai", set()):
+            ai_rules.add(Rule(kind, value, ""))
         if ai_rules:
             header = [
                 "# NAME: Ai",
