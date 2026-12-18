@@ -1092,6 +1092,76 @@ ICON_SETS = [
 
 ]
 
+# Site logo: three ribbons converging on one pivot (routing hub).
+# 192px quantized PNG embedded so root-site sync (index.html only)
+# carries it without an extra asset request.
+LOGO_DATA_URI = (
+    "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAMAAABlApw1AAAB/lBMVEUANUux07IAAADu5t7doEgALE"
+    "bZnkjx6uHnpUj98+mrza4XRlUtWGUAPT0pSU1vloxpiIpLWUlraUqMeUpMdXeriEkBNUsANUsANUwAVVU4ZWvX1tEANUywuLjGyc"
+    "YtUlWVu6KEq5iWpKd7o5JHaHUANkxbYUqElpu7kUqcwaYAf3+LspwAN00ANkx6cUoAAH8AJz5ad4JjfIWagUpWg32hra6MnaIlTm"
+    "BciYG+wsDh3dcdUFwALkq+4LvD5L3lu2XLqG3dsV4AHzyLcT+hf0i5v8DUsHngn0fqw2sAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADYWV5QAAAAgHRSTlP+/wD///////////7/BP////////"
+    "//1lGwA///Mf//////////Z/////8C/xKL/wL///////////////8L////////////////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEVAZ9kAAA/PSURBVHja1V0He+I4ExbYcsHElAAxgVCSkLJpbHLbru3d1/"
+    "//L/okWZIlWbItJ4DRc7uXhwA7r6dLMyPQNq9PJ/jvx/nmKZlMgHbBy9C/ABYL9lqdFl1XMH1pGHheMFTeOJkkT5v5I6bg5FMBkc"
+    "D4myn+M98kheR8c5ywD20Q3DPyO63vFMAAAxjr355s5lNKjB0A/In506TseV6Gjt+1YcB5K1vnFHnsua4XLE2fmTzNCyAAE/kvZ0"
+    "k5OV3fCS+gnQRl6zf2qodZcFrwPcnZJxMEHYCXl/b0bFKFHMSA8NUGQNTJ6F/xV8cYgFf4wcnZFNNVCQBS3UrkI3Ic33ciGwaMBA"
+    "ZcMeTwNPCQDA1gCQRCWjmAaXueVCNnextaShBYtzIdHnEANwTAadk3JXONGKkAkKxtKsvDr76dDYJLgQGtLv/kEolQmQyRtSEEFg"
+    "E4aT8mlcnpIxPkd2FNFe5kr8ceXmY7JDDhURUjoNA/n1SnZ4EkaAFqqnCmAtgMuRjAc4VnMZkrCIBM/5mNSfeRF7u0YcAvLZ0KoH"
+    "VHZGhc6VvOZASgLv3EhjrhZxsdvhdVQLRe2I6iFddAAOrSj20oUoFvNW1o60H8zSkBENxAewSgLv1YhS1VYGWSIAIAG9KKXyQiAD"
+    "XpB/ACA/gCazJAkiD4nAK4A/YIALf/cyv6AYpDLSPRlUj/WsI2JCLkVlQCtObcH3AAjxNgLUFOOIK1GCBLEANQGk0I1vRRAXDSTo"
+    "C9BDk2bkz0AaIXEwEMK39dwoQI0PhnY0c/skGY/uqRHPIBHYEBPYlSHAwRAG/VCdjQuIhy4NGSfviZMGBWzwm3WnLUQADgpGZsQc"
+    "KjwIGprQClXszxK1tRMRVWwggmQgiA61mQkKQsAIT+M2C7ZsiLoVi6TiYpJJMSAGyHYgsSzggCDODlZGLLAJRLYiNUORlYSRrwoH"
+    "7dc6oDyAxZEDE5eUkBnNgzIDWilUM5SYPRjwoDmCe2saPcnWEOWDOAGtGqAOBvsgCtcu94YwCG0IoFhAM1GEBUwIIDa8kF5BjAo9"
+    "FqKYHMAsyBBNRRgcrZAPLBkgA95N/iMQCnVgASzIGpbRDEvIDvVwQguwAdAyIiP/YAUEg0BSftJ3sAt8QLVAtG4ZXMgKv8Z2LKgO"
+    "oBNV1P7RNQQ4VZIFTJDyAXoDjhHAAWSdgDmGAdsJcglM4THa6Wz9zLDNAE4DQhqwEAyRCwDuMyI1QlFoJ9mQH3ujeNawPYIACJPf"
+    "04HSYAfi2NRqNWYRAhGyF7AEkb/G5PP7aiPl7l+YAcxGk1mOgws0JDaEnL76CGCpAdIQyhNCODXYUBOo6xdMZiX0JQAlBDBeA1CS"
+    "SwFveglQ/+BRaqgF0wlyoBeHoXgOJwVGXAvV5NPJeL0NKWlidQQ4fhiAEoMUPIh5kzef6mAWUAhhHZ0pKAST0AWAOcks1pmQHaII"
+    "h7AZeklJ41LZPaAKgMFe6NXsk+QGtCsQThbNK1zYkZgKimDvjlAfVvMgPW2reS4xnXIyiCZ7CXlZrRUiVQnbBB2sYBefxuLSNUE0"
+    "CXAyh0ZdJuut6HIS/m0uXV0eGai4QSxBUXeAJlM9fAAJzPMwQ1VKDummUyZAxI4boKAwAjHwOwDiRqr0VYLkNRJQYMMw1wg3hf9M"
+    "Mv2BGkhij8Cssz4Y68nS6sO0GC7vYmQXRbqNAOyV7Y4AOwFz6EBGXBkPmMQE7lV4ZvGmcAXHdvEoRsH0mJiwI6KRU2REEiA+z21j"
+    "9Ai33HL1RjJZOJTBrA6bfcVnyvDN2KMqRV44eW8TwjzwBM/90+GQCvM1+sP6eJqkQRjAH1krGPcmXas0o5kjbE0UPRBHl7JZ+e0J"
+    "gtqegFTJlk5AaCF94zA4R4ztexQCqsyYrj1ETGPYATY//8opAFkhvTS1AsPP+9BdLZ2n7mWRlmQa7y76HCXoQgQGOw/yWqcZ4FHe"
+    "OZal6DEYB4//SnBWe+wRDpyyu1Gmx/MPORLPCpDPmzyAhA68XexCDCOwT59LCe+4JbaMrnNYGoFIXuN4gQ1w+ix77OHS+L46BIiE"
+    "Gtz5U+1hf4LC6VN1iWxdtZb4Hw/O/AoRYO6TJTFIqisiwK5GQBcmNwuLUQ/HH4b31CPILFAnQDD0c/EiKWF+DDAmGbUbBCXViQht"
+    "mfyezCGaT0y96sY9RhOQi9A4ddLCr1VVO6MrqxOJMfN/BicOhFbKmfSy7XaTitORW7E2KIYAkPDiCa0W1GX8zvWUrMO310QbR7MA"
+    "8mK7JDzyx94biA7Uyr+xHIgh5kK7HUFNG9Xq7HLCPLlXZ4mQs7UAinzfC5O2D+OMuJlwYBOrQBNSK4hpIdlayouJHVIPolBHy7fa"
+    "0p0Y24AO15H64CAm5LqTNAWpx3A9wFN+v5c1skOoO0UlSKRWl9biPpxwhmIQ3qFlk0JB1NksKyptKPEERsoyXsb5kSiI4Y4izSay"
+    "z9eF2wHBMLES125dkAqShokv8yJDi8Eo16giydSQXIazD9iOhXen5PhIgEpHy7Jd2G8NyDJjDVzCnW5G+QxHO8xi8tSUHi04j4rQ"
+    "jBt0XILFFXLFJMi5oCb9ls+hECrMp+eoC/4gBoVRnKX5pOP16XoU/cGQmpUwAxPUWKwDEsosooJkJ2iAJIa5oOsgVdV5VDcvS3pm"
+    "Y0Dlyvue7LpMrh9T9GFAAO4vZVzPRxqoyzs84fGAAyoUGT3Zcewtcw/LLt/YljoTs38AZHRj/efUcpPkDhNIqij8R8qgjOHR/0Oh"
+    "DcIfN5hPQjBPHsYvjX+PR4zGc+RfjPf5H58cDRrthz//7bdQdHy4FB4P78n3t0FlTggOv+/OkGg+OVoX8GgRv863jph7d/jb3x8U"
+    "oQ7IVd0DkfD44UAfyMO/1aV8BdHqcfuybtEfetaBDEx0h/Nz2wWf3Zg2P3CBFEM5+UxKLEGDeKRUfHAJQQkE3SNT7qHh78ONWafj"
+    "zADefDuHhuhXOy44rocClOel5GtibO4dI7KgTktCAt4iKnfWu8MdSwM5niRUqrozStwZvUyBGguPr0WNwB7o9gFdWwS0tucGZ/JE"
+    "EFqQDhZQcRO6t8OxYE+OBbHILZoUVDcVNqC0pXOjeGnRenxwQPtMzmCBAQBRC6s2gRMp6q6uEzjqZvsMDXUG4SpWXgyKamo2m9uO"
+    "EKkB7RZMVbtKFvhX+uMBj18B4gVGq32GwkXLVCuv8b7ZLZOaUwSJjVrZBt6tOGI2D9ZVJnViRUfUTNPujmJfmZDQVZBSaWobRi0W"
+    "vqWQEvYZQ7XO/FInYvRdBIl8xb7ZVmgpVQeMMa0Bvp0CJaM6ROXFlJxWekZgj917ydCnhBq/GVVgLaTkPrF0nVGTZFjXNoaQxK6g"
+    "xiHQBe9zGmQtQwh5Y1J+bmVj3IRchLMsumce4AD9HW9BGIOsAKGMeB10B3sAhp/XF+bBWvA6fumXbANapyiHoAAiDXlnivdAPR6l"
+    "evQcaUh0C+ZmpV1gvByqhjWvvUmOxAnBGQ745e5hvKWAFyQ4zp9lXsC1U7ToRRoxwA1wKvCVuO237o8KbE/Ow/obM4K8EUSnjHTZ"
+    "If3YAAYTpANhxjmTXTH9yYpsN3zSMa4FoDQJrJc0hjCqN06qJfMKHhXjPtm9fhe4c1pvB6Jj5/3bwncTqAOF9lnHXjuoc6v4HRpc"
+    "9aKekPeUqycbtSU2KaFxxoogElAbzOJPExjJJfGxqLvcN2pEMwWoS+I8qPflaSOGVI7MhSWtL3uvMOIYj7lHyn0IRKc6qUjiyxI3"
+    "S/o3lA9/XCCang+5kM6adtrU2t3byhKdhnVzeEcf+HH4aZ3vK5AOEP3fuX5lGXUlPufvatkeDjZ88aJ31H0AH97FRpSI8yKlLWAq"
+    "TTu45MIejPQi75yv99XzuDKuoUzTkTDdHOK8OJ1eRU+0x0uADpB1n2xBEx39U49UYYzZDG1rtDALs/8mZHoF9/mUhUMidsvC8EEP"
+    "T8UDT5GSeK6FfGjeaVJPY4gNSYurvR5G38IxQp9mUD5JvoP2+VzAsWhSjVg+DGfj+knH5cTS8Lje9nj9/3R1v9B1el417hmziggU"
+    "z7s+zRjcoHpqKMXTSYshFF4jMzDNBSrt0wDDrzBDWoM3q6dOIr6YkRnZZqfi4MddHqzPW1cVqnJ3IAq/LSCkBSJeKXdJYCIeT7fW"
+    "OsrUycNkyoZg1+dG4wUeXgGVS/UKdwbDOL+BXBYQD88MI8LnUl028alccdMmNAOm6lcq3skzI4G0pxzy3XXj5KyM9ghLNXaJyWKo"
+    "+rNY3KI299ZkN3OQDEhPGyGhc28ujy62tE9xZiumIWczqOZDNpDob8wq25KyA3srxVcJ5Br9FxPSk0CsaDKhDm8vD46NJZXF5+vf"
+    "xysXBCOXKQgjdE/tdoW/C9igCZVJgjSGd/u1JsFHjPMcjzWH7hd2V8P1ZasvzcwxdeCWe3hU5fvD2waNxopslkgL8rAcAQgrvTQU"
+    "zEmS0QD0T9SHIXKJCY09dHPJR6/+IVbIuzfZX+dZmviceBzAA2jD1AzBmfPg9vbgY3w+Hp2POki4w3misstlFPCJvFkMfBqczitg"
+    "vLLh1YqwAqXFs29AI388rMrVEQfLmKhcVXWOQvEYHg84UjSlGKIgydxe052JYRo94cZZ54LDPhLeBDAzLHIAFBT1/+JnyJiPYaFw"
+    "i/vV4u8BNny5ld3I50OqVZ960K1ybovPKphyXGyzwbDzDwL8Y3ObOEr3ExXaSDSI26o37v9uttr//5uguqEY/e9r2l3Jzzvapfhf"
+    "Fw7AYUBF/4FW88jDVWFV+kU3SVERS0v3p82GlVuTbBFHrFwzdF7JESD2KtT0jqXyZVQELPzoRqMIB4eTM8JWt4g82o6fmxy6Rq3A"
+    "VUwAAlBmr16iRZlOnFvKfXeX0sC3IMeNjdRgO/UO3lA1mg+rDO7hoH+JV2tS4VNEeh71IAOwZM61/rWNUE/bI7+oVrHWtcrFlRA3"
+    "o73Gt7fN/Vpnr6l4oB2uFWoXK16cnHCNGDCOCPqx3Sr1wua3+9r5YB0q0bf+zy+eeu97W/YLlMgFr9Xe415y9Y/gh3tqqwjfKBLu"
+    "ydl4znl5jG3C/3RP87rnkv2knsgX3RLwJ4HwJhK/3+fKeHRRL9EoD6CGA2XxRpL9gj/TIA9Kt5HWsKu/fUdbU6vd0OwZjMZfoVAO"
+    "iXj/ZXzYIepp0MxuvveIZH8qjQrwLA5nVjSf6I3v3ZWY92PYJk0+b23wQAx0Xz6kyA0Wj1J1Hc3igCOyY/mdP4pxgA5tFZRU3o9l"
+    "ed1fqqP1oCuOuD9slZWxUfA4D2y0t7Wg1CFEVp5grAzsmfYrqqAcBi1H45S0BjVnL20taIjxlA+u7506QJ1E+e5m0T+WYA6Sem88"
+    "2B+ZBs5tMC8osAIItFdOZxvnlKJnvnxWSSPG3mJG88+VRA5P8BdfcEAPeJP4UAAAAASUVORK5CYII="
+)
+
 INDEX_HTML = """<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -1100,7 +1170,8 @@ INDEX_HTML = """<!DOCTYPE html>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='4' y1='4' x2='44' y2='44' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%230b7f8c'/%3E%3Cstop offset='1' stop-color='%235b5bd6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='4' y='4' width='40' height='40' rx='13' fill='url(%23g)'/%3E%3Cpath d='M14 19.5 24 13.5l10 6-10 6-10-6Z' fill='%23fff' fill-opacity='.96'/%3E%3Cpath d='M14 27l10 6 10-6' stroke='%23fff' stroke-opacity='.78' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Cpath d='M14 33.5l10 6 10-6' stroke='%23fff' stroke-opacity='.45' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="__LOGO_DATA_URI__">
+<link rel="apple-touch-icon" href="__LOGO_DATA_URI__">
 <title>RuleHub</title>
 <meta property="og:title" content="RuleHub">
 <meta property="og:description" content="规则资源来自于网络">
@@ -1143,7 +1214,8 @@ radial-gradient(700px 600px at 55% 115%,rgba(14,165,183,.08),transparent 60%)}
 aside{position:sticky;top:0;height:100dvh;padding:24px 24px 20px;display:flex;flex-direction:column;gap:18px;overflow:hidden;
 background:var(--panel);-webkit-backdrop-filter:blur(28px) saturate(1.7);backdrop-filter:blur(28px) saturate(1.7);
 border-right:1px solid var(--line)}
-.brand .logo{display:inline-flex;filter:drop-shadow(0 10px 22px rgba(11,127,140,.35))}
+.brand .logo{display:inline-flex;filter:drop-shadow(0 10px 22px rgba(6,61,82,.45))}
+.brand .logo img{display:block;width:46px;height:46px}
 h1{font-size:30px;font-weight:780;letter-spacing:-.04em;margin:16px 0 0;line-height:1.05}
 h1 .grad{background:linear-gradient(92deg,var(--accent),var(--accent2));
 -webkit-background-clip:text;background-clip:text;color:transparent}
@@ -1294,7 +1366,7 @@ aside{position:static;height:auto;overflow:visible;padding:22px 18px 14px;gap:14
 <body>
 <div class="wrap">
 <aside>
-<div class="brand"><span class="logo"><svg aria-hidden="true" width="46" height="46" viewBox="0 0 48 48" fill="none"><rect x="4" y="4" width="40" height="40" rx="13" fill="url(#lg)"/><path d="M14 19.5 24 13.5l10 6-10 6-10-6Z" fill="#fff" fill-opacity=".96"/><path d="M14 27l10 6 10-6" stroke="#fff" stroke-opacity=".78" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 33.5l10 6 10-6" stroke="#fff" stroke-opacity=".45" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="lg" x1="4" y1="4" x2="44" y2="44"><stop stop-color="#0b7f8c"/><stop offset="1" stop-color="#5b5bd6"/></linearGradient></defs></svg></span>
+<div class="brand"><span class="logo"><img src="__LOGO_DATA_URI__" alt="" width="46" height="46"></span>
 <div><h1>Rule<span class="grad">Hub</span></h1><div class="sub">规则资源来自于网络</div></div></div>
 <div class="plat-wrap"><p class="side-label">客户端</p><div id="platforms"></div></div>
 <div class="side-foot">
@@ -2039,7 +2111,10 @@ def build_site(root: Path, icons_cap: int = 120) -> dict:
     embedded = text.replace("</", "<\\/").replace("<!--", "<\\!--")
     html = (INDEX_HTML.replace("__RAW_BASE__", RAW_BASE)
             .replace("__CDN_BASE__", CDN_BASE)
+            .replace("__LOGO_DATA_URI__", LOGO_DATA_URI)
             .replace("__INDEX_JSON__", embedded))
+    if "__LOGO_DATA_URI__" in html or html.count(LOGO_DATA_URI) != 3:
+        raise ValueError("logo placeholder not replaced in icon/touch/sidebar")
     # A malformed embedded index kills the whole page script at
     # parse time (stuck on 加载中, no error handler). Fail the
     # build instead of shipping that.
