@@ -3255,7 +3255,7 @@ def normalize_rule_headers(root):
         new=text
         # Numeric service names: bm7 header wrote "# NAME: 0".
         if f.parent.name.isdigit():
-            new=_re.sub(r"^# NAME: 0$", f"# NAME: {f.parent.name}",
+            new=_re.sub(r"^# NAME: 0\r?$", f"# NAME: {f.parent.name}",
                         new, flags=_re.M)
         new=_re.sub(r"^# AUTHOR:.*$", "# AUTHOR: mingforge", new, flags=_re.M)
         new=_re.sub(r"^# REPO:.*$", "# REPO: https://github.com/mingforge/ios-rules", new, flags=_re.M)
