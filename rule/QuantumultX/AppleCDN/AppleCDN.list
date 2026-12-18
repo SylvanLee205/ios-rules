@@ -1,0 +1,21 @@
+# NAME: AppleCDN
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: long-tail service; sources: jard1n/Surge/Rule/Apple/AppleCDN.list.
+HOST,aod.itunes.apple.com,AppleCDN
+HOST,app-site-association.cdn-apple.com,AppleCDN
+HOST,appldnld.apple.com,AppleCDN
+HOST,apptrailers.itunes.apple.com,AppleCDN
+HOST,download.developer.apple.com,AppleCDN
+HOST,downloaddispatch.itunes.apple.com,AppleCDN
+HOST,iosapps.itunes.apple.com,AppleCDN
+HOST,mvod.itunes.apple.com,AppleCDN
+HOST,oscdn.apple.com,AppleCDN
+HOST,osxapps.itunes.apple.com,AppleCDN
+HOST,streamingaudio.itunes.apple.com,AppleCDN
+HOST,supportdownload.apple.com,AppleCDN
+HOST,swcdn.apple.com,AppleCDN
+HOST,updates-http.cdn-apple.com,AppleCDN
+HOST,updates.cdn-apple.com,AppleCDN
+HOST-SUFFIX,mzstatic.com,AppleCDN
+USER-AGENT,com.apple.appstored*,AppleCDN

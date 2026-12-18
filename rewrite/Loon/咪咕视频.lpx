@@ -33,7 +33,7 @@ request if ${url} ~= /^https?:\/\/ggic\d+.miguvideo\.com\/ad\//i then reject_dic
 
 
 [Script]
-response if ${url} ~= /^https?:\/\/display-sc\.miguvideo\.com\/display\/v3\/static\/PERSONAL_CENTER$/i then script("https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Scripts/miguvideo/miguvideo_ads.js") with tag="咪咕视频个人中心去广告", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/display-sc\.miguvideo\.com\/display\/v3\/static\/PERSONAL_CENTER$/i then script("https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/miguvideo/miguvideo_ads.js") with tag="咪咕视频个人中心去广告", timeout=60, requires_body=true
 
 
 

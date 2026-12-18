@@ -1,0 +1,7 @@
+# NAME: Novel
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: long-tail service; sources: v2fly category-novel.
+HOST-SUFFIX,ptzwx.com,Novel
+HOST-SUFFIX,quanben-xiaoshuo.com,Novel
+HOST-SUFFIX,quanben.io,Novel

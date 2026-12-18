@@ -1,0 +1,15 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain_suffix": [
+    "basicattentiontoken.org",
+    "brave.app",
+    "brave.com",
+    "brave.io",
+    "brave.software",
+    "bravesoftware.com"
+   ]
+  }
+ ]
+}

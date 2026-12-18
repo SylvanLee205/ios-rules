@@ -1,0 +1,40 @@
+# NAME: AppleDirect
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: long-tail service; sources: jard1n/Surge/Rule/AppleDirect.list.
+HOST,appleid.apple.com,AppleDirect
+HOST,appleid.cdn-apple.com,AppleDirect
+HOST,gsa.apple.com,AppleDirect
+HOST,identity.apple.com,AppleDirect
+HOST,idmsa.apple.com,AppleDirect
+HOST,ppq.apple.com,AppleDirect
+HOST,smp-device-content.apple.com,AppleDirect
+HOST,time.apple.com,AppleDirect
+HOST-KEYWORD,api-adservices.apple.com,AppleDirect
+HOST-KEYWORD,api.smoot.apple.cn,AppleDirect
+HOST-KEYWORD,api.smoot.apple.com,AppleDirect
+HOST-KEYWORD,ess.apple.com,AppleDirect
+HOST-KEYWORD,gsa.apple.com,AppleDirect
+HOST-KEYWORD,humb.apple.com,AppleDirect
+HOST-KEYWORD,ls.apple.com,AppleDirect
+HOST-KEYWORD,ssl.apple.com,AppleDirect
+HOST-KEYWORD,weather-adge.apple.com,AppleDirect
+HOST-KEYWORD,weather-edge.apple.com,AppleDirect
+HOST-SUFFIX,aaplimg.com,AppleDirect
+HOST-SUFFIX,apps.apple.com,AppleDirect
+HOST-SUFFIX,cn.apple.com,AppleDirect
+HOST-SUFFIX,itunes.apple.com,AppleDirect
+HOST-SUFFIX,mzstatic.com,AppleDirect
+HOST-SUFFIX,push.apple.com,AppleDirect
+HOST-SUFFIX,weather-analytics-events.apple.com,AppleDirect
+HOST-SUFFIX,weather-data.apple.com,AppleDirect
+HOST-SUFFIX,weather-map.apple.com,AppleDirect
+IP-CIDR,17.188.128.0/18,AppleDirect
+IP-CIDR,17.188.20.0/23,AppleDirect
+IP-CIDR,17.249.0.0/16,AppleDirect
+IP-CIDR,17.252.0.0/16,AppleDirect
+IP-CIDR,17.57.144.0/22,AppleDirect
+IP6-CIDR,2403:300:a42::/48,AppleDirect
+IP6-CIDR,2403:300:a51::/48,AppleDirect
+IP6-CIDR,2620:149:a44::/48,AppleDirect
+IP6-CIDR,2a01:b740:a42::/48,AppleDirect

@@ -1,0 +1,25 @@
+# NAME: IPFS
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: long-tail service; sources: v2fly category-ipfs.
+HOST-SUFFIX,4everland.io,IPFS
+HOST-SUFFIX,c4rex.co,IPFS
+HOST-SUFFIX,cf-ipfs.com,IPFS
+HOST-SUFFIX,cloudflare-ipfs.com,IPFS
+HOST-SUFFIX,crustwebsites.net,IPFS
+HOST-SUFFIX,dweb.link,IPFS
+HOST-SUFFIX,gateway.pinata.cloud,IPFS
+HOST-SUFFIX,ipfs-gateway.cloud,IPFS
+HOST-SUFFIX,ipfs.anonymize.com,IPFS
+HOST-SUFFIX,ipfs.best-practice.se,IPFS
+HOST-SUFFIX,ipfs.eternum.io,IPFS
+HOST-SUFFIX,ipfs.eth.aragon.network,IPFS
+HOST-SUFFIX,ipfs.fleek.co,IPFS
+HOST-SUFFIX,ipfs.io,IPFS
+HOST-SUFFIX,ipfs.lain.la,IPFS
+HOST-SUFFIX,ipfs.runfission.com,IPFS
+HOST-SUFFIX,ipfs.tech,IPFS
+HOST-SUFFIX,ipns.co,IPFS
+HOST-SUFFIX,jorropo.net,IPFS
+HOST-SUFFIX,nftstorage.link,IPFS
+HOST-SUFFIX,via0.com,IPFS

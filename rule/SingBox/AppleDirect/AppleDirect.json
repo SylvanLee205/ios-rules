@@ -1,0 +1,51 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "domain": [
+    "appleid.apple.com",
+    "appleid.cdn-apple.com",
+    "gsa.apple.com",
+    "identity.apple.com",
+    "idmsa.apple.com",
+    "ppq.apple.com",
+    "smp-device-content.apple.com",
+    "time.apple.com"
+   ],
+   "domain_suffix": [
+    "aaplimg.com",
+    "apps.apple.com",
+    "cn.apple.com",
+    "itunes.apple.com",
+    "mzstatic.com",
+    "push.apple.com",
+    "weather-analytics-events.apple.com",
+    "weather-data.apple.com",
+    "weather-map.apple.com"
+   ],
+   "domain_keyword": [
+    "api-adservices.apple.com",
+    "api.smoot.apple.cn",
+    "api.smoot.apple.com",
+    "ess.apple.com",
+    "gsa.apple.com",
+    "humb.apple.com",
+    "ls.apple.com",
+    "ssl.apple.com",
+    "weather-adge.apple.com",
+    "weather-edge.apple.com"
+   ],
+   "ip_cidr": [
+    "17.188.128.0/18",
+    "17.188.20.0/23",
+    "17.249.0.0/16",
+    "17.252.0.0/16",
+    "17.57.144.0/22",
+    "2403:300:a42::/48",
+    "2403:300:a51::/48",
+    "2620:149:a44::/48",
+    "2a01:b740:a42::/48"
+   ]
+  }
+ ]
+}

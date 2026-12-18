@@ -100,6 +100,6 @@ http:
 
 script-providers:
   "商品信息流广告_38":
-    url: https://raw.githubusercontent.com/ishowshu/qx/refs/heads/main/script/goofish.js
+    url: https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/goofish.js
     interval: 86400
 

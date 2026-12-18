@@ -1,0 +1,17 @@
+# NAME: AppleAPNs
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: long-tail service; sources: quixotic/custom/apns.list.
+HOST,identity.apple.com,AppleAPNs
+HOST-KEYWORD,apple.com.edgekey.net,AppleAPNs
+HOST-SUFFIX,akadns.net,AppleAPNs
+HOST-SUFFIX,push.apple.com,AppleAPNs
+IP-CIDR,17.188.128.0/18,AppleAPNs
+IP-CIDR,17.188.20.0/23,AppleAPNs
+IP-CIDR,17.249.0.0/16,AppleAPNs
+IP-CIDR,17.252.0.0/16,AppleAPNs
+IP-CIDR,17.57.144.0/22,AppleAPNs
+IP6-CIDR,2403:300:a42::/48,AppleAPNs
+IP6-CIDR,2403:300:a51::/48,AppleAPNs
+IP6-CIDR,2620:149:a44::/48,AppleAPNs
+IP6-CIDR,2a01:b740:a42::/48,AppleAPNs

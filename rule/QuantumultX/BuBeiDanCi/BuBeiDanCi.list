@@ -1,0 +1,7 @@
+# NAME: BuBeiDanCi
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: long-tail service; sources: curated.
+HOST-SUFFIX,bbdc.cn,BuBeiDanCi
+HOST-SUFFIX,beingfine.cn,BuBeiDanCi
+HOST-SUFFIX,learnywhere.cn,BuBeiDanCi

@@ -1,0 +1,15 @@
+# NAME: AndroidDownload
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: long-tail service; sources: v2fly category-android-app-download.
+HOST,apkmirror.disqus.com,AndroidDownload
+HOST-SUFFIX,apkcombo.com,AndroidDownload
+HOST-SUFFIX,apkmirror.com,AndroidDownload
+HOST-SUFFIX,apkpure.com,AndroidDownload
+HOST-SUFFIX,apkpure.net,AndroidDownload
+HOST-SUFFIX,apkpures.xyz,AndroidDownload
+HOST-SUFFIX,cdnpure.com,AndroidDownload
+HOST-SUFFIX,pureapk.com,AndroidDownload
+HOST-SUFFIX,uptodown.com,AndroidDownload
+HOST-SUFFIX,utdstc.com,AndroidDownload
+HOST-SUFFIX,winudf.com,AndroidDownload

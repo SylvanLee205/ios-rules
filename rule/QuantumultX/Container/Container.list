@@ -1,0 +1,13 @@
+# NAME: Container
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: long-tail service; sources: v2fly category-container.
+HOST-SUFFIX,azurecr.io,Container
+HOST-SUFFIX,docker.io,Container
+HOST-SUFFIX,ecr.aws,Container
+HOST-SUFFIX,gcr.io,Container
+HOST-SUFFIX,ghcr.io,Container
+HOST-SUFFIX,mcr.microsoft.com,Container
+HOST-SUFFIX,quay.io,Container
+HOST-SUFFIX,registry.gitlab.com,Container
+HOST-SUFFIX,registry.k8s.io,Container

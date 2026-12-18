@@ -1,0 +1,10 @@
+# NAME: Brave
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: long-tail service; sources: curated.
+HOST-SUFFIX,basicattentiontoken.org,Brave
+HOST-SUFFIX,brave.app,Brave
+HOST-SUFFIX,brave.com,Brave
+HOST-SUFFIX,brave.io,Brave
+HOST-SUFFIX,brave.software,Brave
+HOST-SUFFIX,bravesoftware.com,Brave

@@ -1,0 +1,13 @@
+# NAME: VoIP
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: long-tail service; sources: v2fly category-voip.
+HOST-SUFFIX,agkn.com,VoIP
+HOST-SUFFIX,cohere.com,VoIP
+HOST-SUFFIX,inmobi.com,VoIP
+HOST-SUFFIX,ip-api.com,VoIP
+HOST-SUFFIX,kochava.com,VoIP
+HOST-SUFFIX,mobilefuse.com,VoIP
+HOST-SUFFIX,talkatone.com,VoIP
+HOST-SUFFIX,tktn.at,VoIP
+HOST-SUFFIX,tktn.be,VoIP

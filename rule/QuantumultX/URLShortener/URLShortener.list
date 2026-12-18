@@ -1,0 +1,9 @@
+# NAME: URLShortener
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: long-tail service; sources: v2fly category-urlshortner.
+HOST-SUFFIX,bit.ly,URLShortener
+HOST-SUFFIX,bitly.com,URLShortener
+HOST-SUFFIX,bitly.is,URLShortener
+HOST-SUFFIX,shorturl.at,URLShortener
+HOST-SUFFIX,tinyurl.com,URLShortener
