@@ -100,8 +100,8 @@
   "sha256": "4071831bb0061c33ce4c1e82cc410fba7ccb64c1388c17053810e328bc719953"
  },
  "rewrite/AmapAds.conf": {
-  "date": "2026-06-15",
-  "sha256": "e9bb3d8b2e83eb4be169a5816c4feec7e2ea86b3d93df2dfba1b611ac877e6f4"
+  "date": "2026-12-18",
+  "sha256": "230e7815bbda0ef3efe654cc928673d07c64991740e0df3f63b86d0507d68103"
  },
  "rewrite/Amazon.snippet": {
   "date": "2026-12-12",
@@ -116,28 +116,28 @@
   "sha256": "a374071dc1372682383fe6feb63721e0afb366e82d30cffec7cb14832457ac2f"
  },
  "rewrite/Applet.conf": {
-  "date": "2026-06-15",
-  "sha256": "0799d6c5bb1336e64ea374490a0f20a2c92a874a7e82c3211508643448dff1bb"
+  "date": "2026-12-18",
+  "sha256": "f8f83fdb19bd32521e1ed069cbb00e9fd5cf71ad29c375ce2227bd77382edd38"
  },
  "rewrite/BBC.snippet": {
   "date": "2026-12-12",
   "sha256": "2d0d70ceb375f38ed6d50cbaebe768273035cb4805a0c13e3d803c796c56ff64"
  },
  "rewrite/BiliBiliComicsAds.conf": {
-  "date": "2026-06-15",
-  "sha256": "44fba17d03eccd32ee27c8300b5ced62a2018dfc347d938c23e182243c348633"
+  "date": "2026-12-18",
+  "sha256": "ff7288687c496a5fb0a96a602d5bd28ded4ea71b72fab6f474699f57a7c56f8a"
  },
  "rewrite/Bilibili_CC.conf": {
-  "date": "2026-06-15",
-  "sha256": "985a4f283df8a0e02a6d94269787eb1d275da749ed2ea17b4edaae5b5f84fa8b"
+  "date": "2026-12-18",
+  "sha256": "220cb7ff401aa18da8db29bf1b30a33bda05056d77b9fabb6675e592fd86a1e2"
  },
  "rewrite/Bing.snippet": {
   "date": "2026-12-12",
   "sha256": "fe07230df5a72c31d40b5bd10d68c692d19e388e1072210ebdff93fd85c50a8f"
  },
  "rewrite/BingSimplify.conf": {
-  "date": "2026-06-15",
-  "sha256": "aa4850e27b2353aa3986c976f9e3d680cbf123eaad27c59d8566db089dd5b200"
+  "date": "2026-12-18",
+  "sha256": "0f7009162a25faf855c8bdff171e2db7c53f4be6646275616bbde06f1fca4b7a"
  },
  "rewrite/Blued.snippet": {
   "date": "2026-12-12",
@@ -160,24 +160,24 @@
   "sha256": "718476ec53fcac21b14312e326c36bb4ee1382f1f671c2f9cfef0955175555a6"
  },
  "rewrite/CaiYunAds.conf": {
-  "date": "2026-06-15",
-  "sha256": "80ae47b85747649e2f6eecc5825d198690cab487dd13be2ef1dcbb3893d416ae"
+  "date": "2026-12-18",
+  "sha256": "c5f3d79bd68a9829de18bca2e8020a5b255ce4e58848775e089118f48249fa56"
  },
  "rewrite/CainiaoAds.conf": {
-  "date": "2026-06-15",
-  "sha256": "b99d5c1dababc7b3cb77cd5a9237a3cee5df4c2e86e88c41e8cd709ba6db6a9c"
+  "date": "2026-12-18",
+  "sha256": "95083f4e8f73f67470a6a7cc482cf568f2957bf0fcf7c268547247a872839d8c"
  },
  "rewrite/Camera360.snippet": {
   "date": "2026-12-12",
   "sha256": "1aff338f354df7169f477d6459627345225423997cff636a0a11994d7ac5bf23"
  },
  "rewrite/CheLaiLeAds.conf": {
-  "date": "2026-06-15",
-  "sha256": "0074a7eb7173a7d4e5beb6a6c2101a66c35eb86b0f434c34d60371430fe3930a"
+  "date": "2026-12-18",
+  "sha256": "a085446f4744dc830563dd9e40bce7e8a8abe04304b0f133aa0086f6f9759066"
  },
  "rewrite/ChinaUnicomAds.conf": {
-  "date": "2026-06-15",
-  "sha256": "6a249de857d586a6aaf3f57bd6b323aa3de789244a6de58c5a1f5a98faee7c7b"
+  "date": "2026-12-18",
+  "sha256": "2af68052e8a76a849f43a61955a636545ea1215816596a3ee88327cd35328f76"
  },
  "rewrite/Clubmed.snippet": {
   "date": "2026-12-12",
@@ -188,12 +188,12 @@
   "sha256": "4008a26a61a5a86d93a918af2db8edfe56e69c68114cae8e4e52b59e6358f1bf"
  },
  "rewrite/Didichuxing-ZenmoFeiShi.snippet": {
-  "date": "2026-12-17",
-  "sha256": "2890fd0880d022570c61cf6ea69fdd5fce6f7b8e0424ae5e1dd4bbf63764524a"
+  "date": "2026-12-18",
+  "sha256": "2f9e3667f3ea12bc4c6b2792ca1138e06677f7bbcc22779ec14933696fc082c4"
  },
  "rewrite/Douban.conf": {
-  "date": "2026-06-15",
-  "sha256": "07740820db597c236b17554f1260f5eb6680932bd959498786fde1b217bd843e"
+  "date": "2026-12-18",
+  "sha256": "d9244147f5f8ed9e1bcc6819d0278c7e5d4bdf1b64a3347e144e2e8ef08eeeae"
  },
  "rewrite/Dr.Peng.snippet": {
   "date": "2026-12-12",
@@ -204,44 +204,44 @@
   "sha256": "9c7330a12ce09c3fc2c9d09289219aa6fca4605a9d46bcc5ed3672b2567dd955"
  },
  "rewrite/EmbyPlugin.conf": {
-  "date": "2026-06-15",
-  "sha256": "dacea0c686c74a9baf3e22c103fb5ac1c40818981fbde64acd158a5bf3f0718c"
+  "date": "2026-12-18",
+  "sha256": "170f42d4c55ac8a0d6c7bdb1387f988c1ac81497869ba4f6a6ed40ff6bac9c32"
  },
  "rewrite/EndlessGoogle.conf": {
-  "date": "2026-06-15",
-  "sha256": "d8f2be28823b446b319bd0d0a78bb20ab35d61464f85143d0159d61b77098da4"
+  "date": "2026-12-18",
+  "sha256": "e8bf765f820fee9912da8615db14c4d0e0ecfd56a3c08243ee10a28ed1493807"
  },
  "rewrite/Facebook.snippet": {
   "date": "2026-12-12",
   "sha256": "d0c1403d0e2612ad59e8fa55bebca520ae68c249b1806ff1d3236bed1c9dd8a8"
  },
  "rewrite/FakeiOSAds.conf": {
-  "date": "2026-06-15",
-  "sha256": "5b99ddd49e4c1c077289e5c7c9ac51a512c6588a6a3652391ede6d9b9a0c57d8"
+  "date": "2026-12-18",
+  "sha256": "e134cac5f3f5873f1088f0fc093a82af7651b2893960a46a6235b24f011d6773"
  },
  "rewrite/ForceInstallTF.conf": {
-  "date": "2026-06-15",
-  "sha256": "919d745f80d675e7131ffbf99d10bee801701a43f09b6a13c9a75bc484314ec8"
+  "date": "2026-12-18",
+  "sha256": "c94bf890d6f5c2a38b2fe8ebf9241e37232c5252f1f997109b460d09833caeb5"
  },
  "rewrite/General.conf": {
-  "date": "2026-06-15",
-  "sha256": "1673d563059229396e0e910631223f82d4db87162c22625bd52d71cad4ff3afd"
+  "date": "2026-12-18",
+  "sha256": "5f1ffeb2f84908a1781e8090da125fae413b1d615656023cfa8f00ec4ec65b71"
  },
  "rewrite/Go.com.snippet": {
   "date": "2026-12-12",
   "sha256": "b6ab0abdae715c4ab58745a15b516a30d9fd93c8fadbd33838da58986a581b8f"
  },
  "rewrite/GoofishAds.conf": {
-  "date": "2026-06-15",
-  "sha256": "1b7d6e52e15938b827f397697cb26ceb856151b09d5167b56ecfaa1afc0d99af"
+  "date": "2026-12-18",
+  "sha256": "88defc2751db72d05861cd71d04b123c2be6f6c3871d70acc7558a3cb93de23a"
  },
  "rewrite/Google.snippet": {
   "date": "2026-12-12",
   "sha256": "c1ce35064057e8577ebafe8a4b0e90b6fa398844a79de2e94bdc3578259c2887"
  },
  "rewrite/HP-ZenmoFeiShi.snippet": {
-  "date": "2026-04-14",
-  "sha256": "b104329103d7ba670c680c4acedb27c589bea9d58f3d27cc7dcce5dd37a53066"
+  "date": "2026-12-18",
+  "sha256": "e6b6811510b28df5923dd5b0885152cb330a093893feabb7bd8ba7a8e976cb1b"
  },
  "rewrite/Hao123.snippet": {
   "date": "2026-12-12",
@@ -256,24 +256,24 @@
   "sha256": "7872fbf105cc82aa5089ac242b4bf5ec9093c50b971da042d97b9aa639a05a7a"
  },
  "rewrite/Keep-ZenmoFeiShi.snippet": {
-  "date": "2026-04-14",
-  "sha256": "e038ba11f4529bf93a397fc04fbc3545650dfff17f7c371a3062eacbe602243e"
+  "date": "2026-12-18",
+  "sha256": "00f00aee9e43622aedeffe2e227c76f98d0b2602bcc9a8ee31ec8e391380037e"
  },
  "rewrite/Keep.snippet": {
   "date": "2026-12-12",
   "sha256": "834759ac4bdf975ba2767b0d745c213c771e790a71cc221bfc37362ecf74919b"
  },
  "rewrite/KeepAds.conf": {
-  "date": "2026-06-15",
-  "sha256": "b9ace3df02d4301f0dc207c3c3ec71c24babeda4d0f6bc344f954084fa138292"
+  "date": "2026-12-18",
+  "sha256": "11e769f09c06522e965abaa8fc1a3bed465f82a298c8151325d8ee12416aa51a"
  },
  "rewrite/LING_Club-原菱菱邦.snippet": {
   "date": "2026-12-12",
   "sha256": "d8a8fc4a8512792cd61fa9f6f302c0e5e907467c97e0c80b885fab4b13eb42b5"
  },
  "rewrite/Line.snippet": {
-  "date": "2026-12-12",
-  "sha256": "0a89f34ccb5c422e7feba2fa140943b679e8913d8978d3aab8169dce0f797475"
+  "date": "2026-12-18",
+  "sha256": "8e692696bb6cfc1e897c8efa547b2a0acf687be2fa45eb4c9b702eb4d1ee7dbb"
  },
  "rewrite/LinkWiFi.snippet": {
   "date": "2026-12-12",
@@ -296,8 +296,8 @@
   "sha256": "3ad8eec4ccf8d660b74d8b5e51e267e9d129ea7698cc2ce9e67e922c5af3aa09"
  },
  "rewrite/MT-ZenmoFeiShi.snippet": {
-  "date": "2026-10-25",
-  "sha256": "f0ecd2f6bc7c466484d8911dbcf8da51c36bbf1ad7da102b6d58b62d4a760e4a"
+  "date": "2026-12-18",
+  "sha256": "710a1839e02f2e05e28a1f15cbcf0e54af9fd21b55dade6002ca910e8f924932"
  },
  "rewrite/MacKeeper.snippet": {
   "date": "2026-12-12",
@@ -312,8 +312,8 @@
   "sha256": "2e7f1665866d68a48de4d58729ac3a0fca7a0fedaa5ccc9f2e71beb39269169c"
  },
  "rewrite/MoJiWeatherAds.conf": {
-  "date": "2026-06-15",
-  "sha256": "894478e7d99712a6bdf4f99d86a353567cc3a0242e6d50e06a21f5c07ba02dd1"
+  "date": "2026-12-18",
+  "sha256": "81f4038ed50458621fb5e23d4ddf1a48ba8432bf2d849fefaa9d1c9550764ceb"
  },
  "rewrite/NTPlay.snippet": {
   "date": "2026-12-12",
@@ -324,12 +324,12 @@
   "sha256": "4441605c6c8d6fd85c6096089aa4878440b48e6792703d369cd999ea3f2cd535"
  },
  "rewrite/NeteaseAds.conf": {
-  "date": "2026-06-15",
-  "sha256": "69d16734150b39c5456ac9537c1b9a09a471d84d722b3ece0883863bc1d39038"
+  "date": "2026-12-18",
+  "sha256": "a6d581600f1b45c3ddf49e0f85ef176a4731c918309ba493b841ecb0c639c84b"
  },
  "rewrite/NeteaseMailAds.conf": {
-  "date": "2026-06-15",
-  "sha256": "79db32d5181f24e60894dd3f26bc2719a895ff7e4465c9287d14fb110d7fd86f"
+  "date": "2026-12-18",
+  "sha256": "ea37971a53892ddb9ce24ea8bcc3ea4342e6c93c3c7724100f3f1b26d6b23691"
  },
  "rewrite/New_Relic.snippet": {
   "date": "2026-12-12",
@@ -380,16 +380,16 @@
   "sha256": "78e9bd98ebc7143d4f6f0a055f9ea7c94b2355537cc1675924f22f868c0dd257"
  },
  "rewrite/Pinduoduo-ZenmoFeiShi.snippet": {
-  "date": "2026-11-04",
-  "sha256": "67d9e0f079af47e21b299487182dc1df0457de0d3fe60579f0a0c9beb7d4165a"
+  "date": "2026-12-18",
+  "sha256": "a0ea886bb6786c0bacb2779cfb12692c0d94d617635de89cbb6e158b3f42ff1c"
  },
  "rewrite/PushPlus微信推送广告.snippet": {
   "date": "2026-12-12",
   "sha256": "b50731bc0b3497b9999e11b5c6523ea7c96455a63685dc92476863b660bd4826"
  },
  "rewrite/Q-Search.conf": {
-  "date": "2026-06-15",
-  "sha256": "19b01a84be81cdbefab319678a0a484944a98288c04546f99ce31c5dcdcdb3d7"
+  "date": "2026-12-18",
+  "sha256": "6010b12d08921bf77cb17ee3e27343b0d8d02d4aceb68db64bab17d2348e5cdc"
  },
  "rewrite/QQ浏览器.snippet": {
   "date": "2026-12-12",
@@ -404,8 +404,8 @@
   "sha256": "e7f829ce326678ab7e75759c9980802ac1d3f510eda8dd671332afa1f82dca8d"
  },
  "rewrite/QiShuiMusicAds.conf": {
-  "date": "2026-06-15",
-  "sha256": "ea8e3d2c29c84d469f60ee8f8a795242d31a9b78f6e7911d3f3af6dca5f1dcc2"
+  "date": "2026-12-18",
+  "sha256": "7807deb140ebc7dd1ba790d498422adeb43b7c6d2d400ffd5aaa3aeb30d02f59"
  },
  "rewrite/RARBG.snippet": {
   "date": "2026-12-12",
@@ -416,60 +416,60 @@
   "sha256": "554864de420b248e7832882c9f796c5d901a17646e7489e45397048d51127d30"
  },
  "rewrite/RedditAds.conf": {
-  "date": "2026-06-15",
-  "sha256": "f59c52f055195b26a323847bd6c64e691ee660190df664647d25502fe9824c05"
+  "date": "2026-12-18",
+  "sha256": "931ead915ca6524974361d9fac48f45670f42784921345837e458459de48df86"
  },
  "rewrite/RuleHub-YouTube.snippet": {
   "date": "2026-12-17",
   "sha256": "60f367a4204db86636b9883653ecf61e3e444a17b4187f7615087fe2bed8e1a6"
  },
  "rewrite/SF-ZenmoFeiShi.snippet": {
-  "date": "2024-02-01",
-  "sha256": "c3c86effc321540848533078a90522fcfbec8fec72745392fd84fc0cddf14c9e"
+  "date": "2026-12-18",
+  "sha256": "4550580a24c0d5b6525a33b760d3f1eec11268d11536c02273fac69765dbe6c0"
  },
  "rewrite/Sape.snippet": {
   "date": "2026-12-12",
   "sha256": "b6618600b11e0ef5bbd87743386cfb6a872bc0f879fff70c2d350c133bc40cdf"
  },
  "rewrite/Smzdm-ZenmoFeiShi.snippet": {
-  "date": "2026-04-14",
-  "sha256": "22f742b3ec9dd09d7f3e5d851a8470d3321642d4438f84c0b097e68c84ae8a2a"
+  "date": "2026-12-18",
+  "sha256": "5cdd254e5d6f66a3b6599e572abdbffa2bb05c817f21fc978fec090769c4f0d3"
  },
  "rewrite/SmzdmAds.conf": {
-  "date": "2026-06-15",
-  "sha256": "9e613ecaa00b8df5fd1113ff3061d61a80509475d9c4380f4babef996bb7a073"
+  "date": "2026-12-18",
+  "sha256": "8457f484792e0b40a923a3f763b86629a8f8d99a539cf94de6f364038a2d7b3c"
  },
  "rewrite/Snapchat.snippet": {
   "date": "2026-12-12",
   "sha256": "2e6544ca00fbf26aab818ffe1c457eba19fee4407f6702e2a064b1be625b5f44"
  },
  "rewrite/Soul-ZenmoFeiShi.snippet": {
-  "date": "2026-04-14",
-  "sha256": "519ba91999e9696b5ff96ef92ccbf26036425f39328da5483c4d1155eb5a567a"
+  "date": "2026-12-18",
+  "sha256": "746773be8f29e6143c43565856fbed66274ef0b737a20437fca80a2aeab72214"
  },
  "rewrite/Soul.snippet": {
-  "date": "2026-12-12",
-  "sha256": "83ac841f816c1db63691d58389d9a684d52001dc8da12ed3d805c606a4e0c3ad"
+  "date": "2026-12-18",
+  "sha256": "9823c67be0251e59d162cd720b7b23110f17ef7a004eb6bb7ff123b56304cdcc"
  },
  "rewrite/Spotify.snippet": {
   "date": "2026-12-12",
   "sha256": "c8ac4d50d1b43dcdf18b6aa33c18fb0aba7067e59e2563e4bc5d2faff44945b9"
  },
  "rewrite/T3-ZenmoFeiShi.snippet": {
-  "date": "2026-04-14",
-  "sha256": "d177aca014e7bce000b2f37b0c0db4dea3d9d3d8a4d6fe939809d37f3d0c34d8"
+  "date": "2026-12-18",
+  "sha256": "7ac310de5cec256dc2916693135d51fde0e27f375ebce981c6eb5b4a611252e4"
  },
  "rewrite/TB-ZenmoFeiShi.snippet": {
-  "date": "2026-04-14",
-  "sha256": "1f056c079fddb9f68ae8c2d9ddf7060ed98153128bcad7888881152c5836dcc6"
+  "date": "2026-12-18",
+  "sha256": "a23480874f4ab0cee681d4e05e2a721e38b430ec18c43349649bca866b9e6bf3"
  },
  "rewrite/TFDownload.conf": {
-  "date": "2026-06-15",
-  "sha256": "5a030e76522da6a0c7372f1773d0d6dab5af17c1907b6954305f393ed9b74800"
+  "date": "2026-12-18",
+  "sha256": "a4d857994844cc17195a05a083025b98dc90a5f62c3c51cff21a9f727eb2b0f2"
  },
  "rewrite/TH-ZenmoFeiShi.snippet": {
-  "date": "2026-04-14",
-  "sha256": "430b9ee034f8a12e1c980c66c9379205c8aa8d9d883f1a132119ff26e8157768"
+  "date": "2026-12-18",
+  "sha256": "35b86bd27f3054a8ea13fd88c7a5df7389f47a883ffa950f36459e471bd197a2"
  },
  "rewrite/TT语音.snippet": {
   "date": "2026-12-12",
@@ -484,20 +484,20 @@
   "sha256": "bec71033c226c3d093b4dc34a7a5effdaef8e077d20aa8fd3a18b0ed4afcd8ef"
  },
  "rewrite/TaoPiaoPiaoAds.conf": {
-  "date": "2026-06-15",
-  "sha256": "963fab0a834f42f49ea8270fab0bdc9a576d40106007754ac35f63adaf2e16ad"
+  "date": "2026-12-18",
+  "sha256": "279132d517b310774baa949b67c8d0d739382dd58444b67b19a2c74afb4321ca"
  },
  "rewrite/TapTap.snippet": {
   "date": "2026-12-12",
   "sha256": "e57c11b356fcf8c029d336c97de756b6479ee53a854009217ad103cc588ec9ca"
  },
  "rewrite/TieBaAds.conf": {
-  "date": "2026-06-15",
-  "sha256": "c36a2cee5532a4cf29183dbb0c34af30590e3e91ca198a3ac4ce0d30aa5d4f7e"
+  "date": "2026-12-18",
+  "sha256": "28216d11719bec9282bd19d750f7af253c9f8363ae11235a6bdefdbea8935fbb"
  },
  "rewrite/TilingSales_ad_remove-ZenmoFeiShi.snippet": {
-  "date": "2026-08-11",
-  "sha256": "3cb88276b2ebf964955f00b4369c634c71784213165db4df5c0cf7dfab75d3b7"
+  "date": "2026-12-18",
+  "sha256": "2139872dc793d9a9b512f4ef5e6cf5e8de30cb582d1a13f5be6977912e6fd5d5"
  },
  "rewrite/Top_Widgets.snippet": {
   "date": "2026-12-12",
@@ -528,24 +528,24 @@
   "sha256": "9a7dab3783f90438caef28264a6dd0bc77a25ecfb0aac50da3f5284a6e047212"
  },
  "rewrite/TxvideoAD-ZenmoFeiShi.snippet": {
-  "date": "2026-11-03",
-  "sha256": "fc156f1bc0fee77a5e93a783791bc840191f9d6478e013b787fcd576a6f9795b"
+  "date": "2026-12-18",
+  "sha256": "5283fc95a7b7e5dee13dc869e110cf9151be481f8975ada9e386839e2bb20114"
  },
  "rewrite/UC浏览器.snippet": {
   "date": "2026-12-12",
   "sha256": "d4054b15240fe9533498c3ac920d46262c168f3f7066ffd8e1f98814772d1b93"
  },
  "rewrite/UnblockURLinWeChat.conf": {
-  "date": "2026-06-15",
-  "sha256": "31ae9aacee17cbb48332f095aae5d069bff0211c5ef5fa5e644bcfc2bcea72db"
+  "date": "2026-12-18",
+  "sha256": "8e3732262590874ea6ed25a7dac8b6c71014f01e248aa7acf9c4ea9bfc6b983d"
  },
  "rewrite/Unity_Ads.snippet": {
   "date": "2026-12-12",
   "sha256": "a0e036876d330dabf20b9b996536503d97121e346a77a53f9cc03bcf69ba0e1e"
  },
  "rewrite/UposRedirect.conf": {
-  "date": "2026-06-15",
-  "sha256": "f69ee565f2fd1c16096e9ef83cdebfa388720ee3e66e1b915e7cb7679e4149d4"
+  "date": "2026-12-18",
+  "sha256": "6a6a680ffb979ed61fbe889f693f7dc34de9237e0716a00360b8d1003bed5474"
  },
  "rewrite/Urban_Airship.snippet": {
   "date": "2026-12-12",
@@ -568,8 +568,8 @@
   "sha256": "a753b226177bffe957674797725cc74c5bb0901cc2ccee84bba1932e95079234"
  },
  "rewrite/WB-ZenmoFeiShi.snippet": {
-  "date": "2026-01-22",
-  "sha256": "6b1635531543dddbea886887e484872d0fe131369360235c31f30766292ef551"
+  "date": "2026-12-18",
+  "sha256": "24180929f1996c9597f461a1001e8458ee885fd5f809b91a197798db40b5176a"
  },
  "rewrite/WPS.snippet": {
   "date": "2026-12-12",
@@ -580,12 +580,12 @@
   "sha256": "7f6fb6c35f0c4b84f8d35c5f97727dc0c1e669aedfe90898b2574a668ec3e4af"
  },
  "rewrite/WeChat.conf": {
-  "date": "2026-06-15",
-  "sha256": "90edc56a90570d5d7af1050fe4aa32c3710979795da79ef4131226dcc05350fb"
+  "date": "2026-12-18",
+  "sha256": "4173e949f15b38732b256ab28d568f407942c324747ce49aef5630878909ea9d"
  },
  "rewrite/WeiboAds.conf": {
-  "date": "2026-06-15",
-  "sha256": "0fc849911a5fcda9562507d8d466a52337c6c96649fa9791158490387b1ade4f"
+  "date": "2026-12-18",
+  "sha256": "fb2a226dbe53a70ca1dd62fa14d84b5dfef4b7d0a75effa012a60802b00f555f"
  },
  "rewrite/Weico(微博客户端).snippet": {
   "date": "2026-12-12",
@@ -604,8 +604,8 @@
   "sha256": "e3b70b106df6a7a01d94e2c0d3815da3530666e3ac54dfa116060b70015cb538"
  },
  "rewrite/WxPureDominion-ZenmoFeiShi.snippet": {
-  "date": "2026-12-16",
-  "sha256": "7c50cd8cf94ea5d518edae92b593bf73a81147c089a6068de428159a3df663ca"
+  "date": "2026-12-18",
+  "sha256": "2902b014480c566909956334ac05ba1fcbd590a409d4b3318ee38df936a67d10"
  },
  "rewrite/X(Twitter)网页版去广告.snippet": {
   "date": "2026-12-12",
@@ -616,12 +616,12 @@
   "sha256": "14a37c191b14a0e2b94172adc1548c963eccc2503f43d162ab1bed5f4c30ec76"
  },
  "rewrite/XiaoYuZhouAds.conf": {
-  "date": "2026-06-15",
-  "sha256": "502f7d9c052bc2de8d8105762ca990ad460ea03e470b48806d31dbbfb2875ce4"
+  "date": "2026-12-18",
+  "sha256": "4a45ba80cba66b4896af173d2ba577d91ea1e9ac88bf5544582f6ff6e3145a5a"
  },
  "rewrite/Ximalaya.conf": {
-  "date": "2026-06-15",
-  "sha256": "f584385ea5c0f791e2a005f9f6d8796fa9d14621589cd8429b74ae5269eaf785"
+  "date": "2026-12-18",
+  "sha256": "4ee90588730b421591b565dc8f6b202cb52d491ddd7f5f0424e8137146296710"
  },
  "rewrite/YY直播平台.snippet": {
   "date": "2026-12-12",
@@ -636,36 +636,36 @@
   "sha256": "b82adb8d9d4a0c1c6e1b8f1910e32ae8eaabbef8eeb9f2216f1abfa2f817242e"
  },
  "rewrite/Youtube-ZenmoFeiShi.snippet": {
-  "date": "2026-12-16",
-  "sha256": "9cf2eb0e377121430099e1b3ce5e4e69baa11d2ca4cd12527cc97eb84a372c9c"
+  "date": "2026-12-18",
+  "sha256": "40c43b3bd773fdb1b2f01a04aa663825da5c0259200246c2fa351848d1ed0133"
  },
  "rewrite/YoutubeAds.conf": {
-  "date": "2026-06-15",
-  "sha256": "184e00fe4e17bc8ac250bb430f9bd9ebb8594e55603dba5442f72c0e0dabf371"
+  "date": "2026-12-18",
+  "sha256": "045e163dee8816b865662928d8b5326c8036dfcc610a83847fb58f18af874da7"
  },
  "rewrite/ZAKER新闻.snippet": {
   "date": "2026-12-12",
   "sha256": "6392daafe80f4433e8b0cc0bb568f80018c8f31ad20de450a01cf8222b1b3497"
  },
  "rewrite/bili_view_ad_rewrite-ZenmoFeiShi.snippet": {
-  "date": "2026-05-14",
-  "sha256": "838a05eb396b6f906368ac049bdad72ac2c699589f99e880e2da70439c603210"
+  "date": "2026-12-18",
+  "sha256": "e7334c94dc81c8c9612135b3511c7c64fe7eb2b5591ac11896d39189f926e022"
  },
  "rewrite/bshare.snippet": {
   "date": "2026-12-12",
   "sha256": "f1ad8d3c799bd3d0141ca82e561cfee6136115ff75657bcb62188a377d0a793f"
  },
  "rewrite/cleanup.snippet": {
-  "date": "2026-12-12",
-  "sha256": "f21d8dd699a978091c27a198250c3d35c5a2b8478ccbd83d6e0d8dfa694cfebb"
+  "date": "2026-12-18",
+  "sha256": "663ae991811f981396640150b531b3bfd54038469866a781423c2b85d055953f"
  },
  "rewrite/clicli.snippet": {
   "date": "2026-12-12",
   "sha256": "224737d6152d8751c7fabd40fa4a45dc7a8b062ed686b8b6fa2eda700ca35efb"
  },
  "rewrite/cookies.snippet": {
-  "date": "2026-12-12",
-  "sha256": "7424fe8976721573747407aed7fb3c9bc160defa66496aa07e082fd7a2e9cbe3"
+  "date": "2026-12-18",
+  "sha256": "8aa4ce1d212bb8d55ac337cff40a26eee24a6c86b99b361ffb81a4195bcbdadc"
  },
  "rewrite/crunchyroll.snippet": {
   "date": "2026-12-12",
@@ -680,12 +680,12 @@
   "sha256": "3fa2f35c07795d8404a9302061cbcdeabb5520c570bb07e14cefe3b85b9612d5"
  },
  "rewrite/helloobike-ZenmoFeiShi.snippet": {
-  "date": "2026-11-06",
-  "sha256": "a34e5ff64b31dfa27d013c637e832c6d5b0a8f32885c33261249efcaa6194e65"
+  "date": "2026-12-18",
+  "sha256": "4d975dbaae68b710d28650855abbbb4cc2a9dde8b6842709240e9d33b4e1397b"
  },
  "rewrite/hlwxx_remove_ads-ZenmoFeiShi.snippet": {
-  "date": "2026-10-02",
-  "sha256": "a302738eac673dbd636c07485962f02346932383f48ea72c94e5e0632f19c005"
+  "date": "2026-12-18",
+  "sha256": "f17f8e9d13b774b048560123895ef94e471b699e3cf6cc40325a78773bb934a5"
  },
  "rewrite/i3.snippet": {
   "date": "2026-12-12",
@@ -712,8 +712,8 @@
   "sha256": "004ce3aeeca91f76bc072bb3356d20b7cd74aa7be5e560fefdaeef9548a50f1f"
  },
  "rewrite/txsports-ad-clean-ZenmoFeiShi.snippet": {
-  "date": "2026-11-01",
-  "sha256": "d684630305f8760effbaf3c105f784b3d595dd76a3c5a5e8c43286401a4ede71"
+  "date": "2026-12-18",
+  "sha256": "f07681b55009361a1b7bbb47ea8dc9ec67ab8ca75f39882e5e9f729c48ee7c31"
  },
  "rewrite/udn_news.snippet": {
   "date": "2026-12-12",
@@ -724,12 +724,12 @@
   "sha256": "ddfa6f31cbad0b6394bf06a115baa96f1aa7f174a766a1122a50e37843f3fc14"
  },
  "rewrite/weibo.snippet": {
-  "date": "2026-12-12",
-  "sha256": "b1cd6c6af6f554b006ec65a3918df0ab42fd701a726048db78f7d5fbf09c21d0"
+  "date": "2026-12-18",
+  "sha256": "4d983a1e05204cace7385f359ddb53c089e1df5f474eddfab18b2bda4ac9b9b9"
  },
  "rewrite/xhey-ad-clean-ZenmoFeiShi.snippet": {
-  "date": "2026-12-16",
-  "sha256": "59a799b9ba5a5f90203583f1c1a90503db23f7b4963ac640efbadae0ad102dda"
+  "date": "2026-12-18",
+  "sha256": "3ed761e2bdb42cf8132a40826c6d2265ccbda8e57845e2a9d93beaf43e3144e5"
  },
  "rewrite/一刻相册.snippet": {
   "date": "2026-12-12",
@@ -928,8 +928,8 @@
   "sha256": "be6d122cd727e69e81a70b7c21c29c7f4c9ec1f6c6969ebd537766bb33ca664f"
  },
  "rewrite/书旗小说.snippet": {
-  "date": "2026-12-12",
-  "sha256": "adc1ebb7ef245f42c480b540c6f04e20eb1449722ddc3b8e8d5201b313538236"
+  "date": "2026-12-18",
+  "sha256": "f30ad7ac470233460ea8977dabe91549e86a105417370cd9701de79b4265aeb4"
  },
  "rewrite/买单吧.snippet": {
   "date": "2026-12-12",
@@ -965,7 +965,7 @@
  },
  "rewrite/亚朵-xingjiu29.snippet": {
   "date": "2026-12-18",
-  "sha256": "0e6e9f243ed0faf98c1b6d5865a2a2c13c49bb7a3f458f41030d5ac1a3b3edf4"
+  "sha256": "32a369aeb802fb818f3d4918508e942dc2fb922d8ffe57ca440ccc781e530776"
  },
  "rewrite/亚朵开屏.snippet": {
   "date": "2026-12-12",
@@ -1181,7 +1181,7 @@
  },
  "rewrite/华住会.snippet": {
   "date": "2026-12-18",
-  "sha256": "84f2a5e12c316e9fbbb8329dc68b35a4d7b9515aa764ab9255266eccdec2f703"
+  "sha256": "0fd07a60622efdc1f3b8228dd0b94c0879e753f83dea812dbb635c7c1721a17e"
  },
  "rewrite/华宝智投.snippet": {
   "date": "2026-12-12",
@@ -1300,8 +1300,8 @@
   "sha256": "ec0de068e8b18871d5a84104cb29d35e69c9afac11f41f3e9743408586a49085"
  },
  "rewrite/喜马拉雅.snippet": {
-  "date": "2026-12-12",
-  "sha256": "7b1be0107537f7702c7afc0d3e30a9a4ea54550b6e5036ef22c0abaa1d5f9e2e"
+  "date": "2026-12-18",
+  "sha256": "63e731f9847d8461fe1f35d86f66339ce0223dbeea00a543b12ddc09045f5a17"
  },
  "rewrite/嗨学.snippet": {
   "date": "2026-12-12",
@@ -1352,8 +1352,8 @@
   "sha256": "1295b05c1a2058b59673432b2a1bd96611f6f17b28c429fce77f73ca411dd10f"
  },
  "rewrite/大众点评.snippet": {
-  "date": "2026-12-12",
-  "sha256": "7131f14ba363552d69317bad0d848d9c3ae5e83948007e06f0069452a56e66ea"
+  "date": "2026-12-18",
+  "sha256": "b9cfc995b861ae14d5fc6b5e846d9c7d2fa58cf5dfff006ab2288de38757be23"
  },
  "rewrite/大师兄.snippet": {
   "date": "2026-12-12",
@@ -1608,8 +1608,8 @@
   "sha256": "e2eabbe19825fd7aec3688c04b5f8ef78198ba3d1faaf5ca8c31a37b1ab05087"
  },
  "rewrite/小红书.snippet": {
-  "date": "2026-12-12",
-  "sha256": "261a95a1943011986cc6054c0cd93a4389a3ef66c730a0e70badd32c07f354ae"
+  "date": "2026-12-18",
+  "sha256": "ace28d0719a2ac0bfa2d5f3e443b756032ed3fdf7d1c9391d5d4c38483c9a7d3"
  },
  "rewrite/小艺.snippet": {
   "date": "2026-12-12",
@@ -1744,8 +1744,8 @@
   "sha256": "3b66b7661e3e931ff91924517f568d9c146e667d80c73e586fa8cb11b1e073b7"
  },
  "rewrite/微博去广告&净化.snippet": {
-  "date": "2026-12-12",
-  "sha256": "b8548659695edd698a8acdaf6681fc4811eb4f8546e678ad61efc6348a031e2f"
+  "date": "2026-12-18",
+  "sha256": "66293c1a6ca45d0f9981a9d22169146167b62bacdc177c56f4a525ec31c2bbba"
  },
  "rewrite/微店.snippet": {
   "date": "2026-12-12",
@@ -1772,8 +1772,8 @@
   "sha256": "7862404dd474465657a6d3465b6b7243f1033dcd094acaa91c0b19c65bf44e47"
  },
  "rewrite/快手.snippet": {
-  "date": "2026-12-12",
-  "sha256": "227e31af4c79a8d5d9c3831be7c0de9f39a9a1b9fe29b4ed81f48e4c9671ccb4"
+  "date": "2026-12-18",
+  "sha256": "3001ada4c997bc5a0de7093b11f00528a6446c8842d598c837cd9d9285f5cd47"
  },
  "rewrite/快手联盟,优量汇,穿山甲「广告联盟」.snippet": {
   "date": "2026-12-12",
@@ -1908,8 +1908,8 @@
   "sha256": "7fd6186c568138dc8d49cd7119ff3622d8f390c5661a6522d8cd95bfb7297a8c"
  },
  "rewrite/搜狐.snippet": {
-  "date": "2026-12-12",
-  "sha256": "9e752c9067aa11740db8bb38eb7efe64520b917af09632de25fedada83332adc"
+  "date": "2026-12-18",
+  "sha256": "ad1bc64cdc8c26079b9de97670473f67b7e67b0d107755502d5b604d73d1c295"
  },
  "rewrite/搜狗.snippet": {
   "date": "2026-12-12",
@@ -2388,8 +2388,8 @@
   "sha256": "1b0c0c15065c5a124a82d437dcdf8b623bec95d99a094caaa34985d4a2330026"
  },
  "rewrite/百度.snippet": {
-  "date": "2026-12-12",
-  "sha256": "8002413dd929db30db1b86e4e988622e0453e50e4f1aa884c1268e582149bd05"
+  "date": "2026-12-18",
+  "sha256": "3f5fcb5bb87c9b3d033f0901a1180d8970fd95fe76cb659fce4b8a59c2addc30"
  },
  "rewrite/百度地图.snippet": {
   "date": "2026-12-12",
@@ -2552,8 +2552,8 @@
   "sha256": "e1e268f02fca01517bd1cdffb7ff473915e8c05f903f1fa61fa9ddc2e75dbdd4"
  },
  "rewrite/网易.snippet": {
-  "date": "2026-12-12",
-  "sha256": "73013337defdccf33296ce764a19222c33734aa93eddbacc8a288ef0c3c67055"
+  "date": "2026-12-18",
+  "sha256": "829f6b3f69535d22bfcb58f3e5625772910c7877da0f8f4b4967ff206deb9e1c"
  },
  "rewrite/网易严选.snippet": {
   "date": "2026-12-12",
@@ -2572,8 +2572,8 @@
   "sha256": "83c47d79827ac08f3ef9fd7bcf4eae2a7659833edc9ebedbda35b5f1e5da76b9"
  },
  "rewrite/网易有道词典.snippet": {
-  "date": "2026-12-12",
-  "sha256": "d592467a312a38c953fb2144b6a833d688eb5affccde5746b80807955d6fdae0"
+  "date": "2026-12-18",
+  "sha256": "0e135a192828093cb4fff39a5fa81e1f3737e21be2b3d760518a83bff43f05af"
  },
  "rewrite/网易有钱.snippet": {
   "date": "2026-12-12",
@@ -2672,8 +2672,8 @@
   "sha256": "37799338c53650c468f190e3996ad96a798bb8621bd5ce079176a1830980a200"
  },
  "rewrite/腾讯广告.snippet": {
-  "date": "2026-12-12",
-  "sha256": "563850dd0cd9dbea6a6fb6375fc85b281b685f5adbf845d271899db505450c73"
+  "date": "2026-12-18",
+  "sha256": "3f4fbe8766e260facbfe275b5f11b4c368209b588fecefb708cec3542cf13b1c"
  },
  "rewrite/腾讯手机管家.snippet": {
   "date": "2026-12-12",
