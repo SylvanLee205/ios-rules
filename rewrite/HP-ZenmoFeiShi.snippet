@@ -37,8 +37,5 @@
 // 用户页 - 移除VIP信息
 ^https:\/\/games\.mobileapi\.hupu\.com\/\d\/\d\.\d\.\d+\/bplapi\/user\/v1\/more url jsonjq-response-body 'del(.result.vipInfo)'
 
-
-hostname = *.hupu.com
-
 [mitm]
 hostname = *.hupu.com, bbs.mobileapi.hupu.com, fairy.mobileapi.hupu.com, games.mobileapi.hupu.com, goblin.hupu.com

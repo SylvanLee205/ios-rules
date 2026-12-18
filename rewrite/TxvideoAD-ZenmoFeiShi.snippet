@@ -14,7 +14,5 @@ host, tacc.video.qq.com, reject
 ^https?:\/\/config\.ab\.qq\.com\/tab\/GetTabRemoteConfig(?:\?.*)?$ url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/Txvideoad.js
 ^https:\/\/rdelivery\.qq\.com\/v1\/sdkconfig\/get(?:\?.*)?$ url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/Txvideoad.js
 
-hostname = i.video.qq.com, iacc.qq.com, config.ab.qq.com, rdelivery.qq.com
-
 [mitm]
 hostname = config.ab.qq.com, i.video.qq.com, iacc.qq.com, rdelivery.qq.com

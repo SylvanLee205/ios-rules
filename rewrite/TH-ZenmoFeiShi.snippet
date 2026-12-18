@@ -19,8 +19,5 @@
 // 个人中心模块 - 移除多余入口
 ^https:\/\/cl-gateway\.tuhu\.cn\/cl-common-api\/api\/personalCenter\/getCmsModuleList url jsonjq-response-body '.data.cmsList |= map(select(.moduleTypeId != 90 and .moduleTypeId != 17 and .moduleTypeId != 13 and .moduleTypeId != 35 and .moduleTypeId != 10 and .moduleTypeId != 7 and .mainTitle != "保养超值卡" and .mainTitle != "特价团购" and .mainTitle != "合作加盟" and .mainTitle != "抖音团购券兑换" and .mainTitle != "集团客户" and .mainTitle != "美团兑换" and .mainTitle != "评价途虎"))'
 
-
-hostname = mkt-gateway.tuhu.cn, cl-gateway.tuhu.cn
-
 [mitm]
 hostname = cl-gateway.tuhu.cn, mkt-gateway.tuhu.cn

@@ -307,6 +307,16 @@ def test_mitm_section():
     assert out2.count("[mitm]") == 1
     assert "extra.example.com" in out2.split("[mitm]", 1)[1]
     assert "ad.example.com" in out2.split("[mitm]", 1)[1]
+    # Exactly one hostname line: the bare upstream line is folded
+    # into [mitm], and long lists are not wrapped over repeated
+    # hostname keys (QX would keep only one chunk).
+    import re as _re
+    assert len(_re.findall(r"(?im)^hostname\s*=", out)) == 1, out
+    many = {f"h{i}.example.com" for i in range(20)}
+    out3 = generate._ensure_mitm_section(text, many)
+    assert len(_re.findall(r"(?im)^hostname\s*=", out3)) == 1, out3
+    for h in many:
+        assert h in out3.split("[mitm]", 1)[1]
     print("test_mitm_section: PASS")
 
 

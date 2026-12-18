@@ -32,8 +32,5 @@ host, mobads.baidu.com, reject
 // 贴吧去广告(app2smile Proto版)
 ^http(s:\/\/tiebac|:\/\/c\.tieba)\.baidu\.com\/c\/f\/(frs\/(page|threadlist|generalTabList)|pb\/page|excellent\/personalized)\?cmd url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/tieba-proto.js
 
-
-hostname = tieba.baidu.com, tiebac.baidu.com
-
 [mitm]
 hostname = c.tieba.baidu.com, tieba.baidu.com, tiebac.baidu.com

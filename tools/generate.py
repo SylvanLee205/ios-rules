@@ -2168,7 +2168,11 @@ def _ensure_mitm_section(text: str, hosts: set) -> str:
     (merged with any [mitm] section already present)."""
     existing = extract_mitm_hostnames(text)
     merged = sorted(set(existing) | set(hosts))
-    # Remove any existing [mitm] section, then append the merged one.
+    # Remove any existing [mitm] section and any bare `hostname =`
+    # lines (upstream QX snippets often end with one instead of a
+    # [mitm] section; extract_mitm_hostnames already merged those
+    # hosts in, so keeping the line would duplicate it), then
+    # append the merged section.
     lines = text.splitlines()
     out: list = []
     skipping = False
@@ -2179,18 +2183,20 @@ def _ensure_mitm_section(text: str, hosts: set) -> str:
             continue
         if skipping and s.startswith("[") and s.endswith("]"):
             skipping = False
-        if not skipping:
-            out.append(line)
+        if skipping:
+            continue
+        if re.match(r"hostname\s*=", s, re.IGNORECASE):
+            continue
+        out.append(line)
     while out and not out[-1].strip():
         out.pop()
     if merged:
         out.append("")
         out.append("[mitm]")
-        # QX accepts a comma-separated hostname list; wrap at ~8 per
-        # line for readability.
-        for i in range(0, len(merged), 8):
-            chunk = merged[i:i + 8]
-            out.append("hostname = " + ", ".join(chunk))
+        # One hostname line only: repeated `hostname =` keys are
+        # not merged by QX, so wrapping the list over several
+        # lines would silently drop all but one chunk.
+        out.append("hostname = " + ", ".join(merged))
     return "\n".join(out) + "\n"
 
 

@@ -50,10 +50,5 @@
 // 推荐广场Tab - 只保留指定类型
 ^https:\/\/post\.soulapp\.cn\/v2\/post\/recSquare\/subTabs url jsonjq-response-body '.data |= map(select(.tabType == 7 or .tabType == 6 or .tabType == 2))'
 
-
-hostname = api-account.soulapp.cn, chat-live.soulapp.cn, api-a.soulapp.cn, api-pay.soulapp.cn, gateway-mobile-gray.soulapp.cn, api-chat.soulapp.cn, 120.55.55.115, 120.55.62.124, 121.196.203.183, 47.96.20.45, 47.98.54.106, 118.31.112.221, 8.210.3.170, 47.75.72.47, post.soulapp.cn, api-user.soulapp.cn, ssp.soulapp.cn, 47.110.187.87
-
 [mitm]
-hostname = 118.31.112.221, 120.55.55.115, 120.55.62.124, 121.196.203.183, 47.110.187.87, 47.75.72.47, 47.96.20.45, 47.98.54.106
-hostname = 8.210.3.170, api-a.soulapp.cn, api-account.soulapp.cn, api-chat.soulapp.cn, api-pay.soulapp.cn, api-user.soulapp.cn, chat-live.soulapp.cn, gateway-mobile-gray.soulapp.cn
-hostname = post.soulapp.cn, ssp.soulapp.cn
+hostname = 118.31.112.221, 120.55.55.115, 120.55.62.124, 121.196.203.183, 47.110.187.87, 47.75.72.47, 47.96.20.45, 47.98.54.106, 8.210.3.170, api-a.soulapp.cn, api-account.soulapp.cn, api-chat.soulapp.cn, api-pay.soulapp.cn, api-user.soulapp.cn, chat-live.soulapp.cn, gateway-mobile-gray.soulapp.cn, post.soulapp.cn, ssp.soulapp.cn

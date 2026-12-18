@@ -25,7 +25,5 @@
 ^https?:\/\/api\.bilibili\.com\/x\/vip\/window\/list\? url jsonjq-response-body .data.list = []
 ^https?:\/\/api\.bilibili\.com\/x\/vip\/web\/vip_center\/(v2|modules) url jsonjq-response-body .data.benefits = [] | .data.welfare = null | .data.free_welfare = null | .data.draw_cards_welfare = null | .data.draw_cards_welfare_v2 = null
 
-hostname = *bili*,api-pt.chuangyuejoy.com
-
 [mitm]
 hostname = *bili*, api-pt.chuangyuejoy.com, api.bilibili.com, app.bilibili.com, cm.bilibili.com, dataflow.biliapi.com

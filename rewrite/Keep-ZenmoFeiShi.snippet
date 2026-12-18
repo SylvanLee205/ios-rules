@@ -25,8 +25,5 @@ host, httpdns.calorietech.com, reject
 // 基础配置 - 课程Tab移除直播/会员，底部栏移除商城/课程/今日
 ^https:\/\/api\.gotokeep\.com\/config\/v\d\/basic url jsonjq-response-body '.data.coursePageConfigs.courseTabs |= map(select(.name != "直播" and .name != "会员")) | .data.bottomBarControl.tabs |= map(select(.name != "商城" and .name != "课程" and .name != "今日"))'
 
-
-hostname = kad.gotokeep.com, 42.187.199.248, api.gotokeep.com
-
 [mitm]
 hostname = 42.187.199.248, api.gotokeep.com, kad.gotokeep.com

@@ -15,7 +15,5 @@
 ^https:\/\/app\.sports\.qq\.com\/feeds\/(?:home|list)(?:\?.*)?$ url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/txsports-ad-clean.js
 ^https:\/\/sports\.ssp\.qq\.com\/app(?:\?.*)?$ url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/txsports-ad-clean.js
 
-hostname =  config.ab.qq.com, k.ssp.qq.com, app.sports.qq.com, sports.ssp.qq.com
-
 [mitm]
 hostname = app.sports.qq.com, config.ab.qq.com, k.ssp.qq.com, sports.ssp.qq.com
