@@ -15,7 +15,7 @@
 #!arguments-desc=12306_enable: 12306_enable
 
 [Script]
-12306 = type=http-request, pattern=^https?:\/\/ad\.12306\.cn\/ad\/ser\/getAdList, script-path=https://raw.githubusercontent.com/kokoryh/Script/master/js/12306.js, requires-body=true, timeout=60
+12306 = type=http-request, pattern=^https?:\/\/ad\.12306\.cn\/ad\/ser\/getAdList, script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/12306-kokoryh.js, requires-body=true, timeout=60
 
 [MITM]
 hostname = %APPEND% ad.12306.cn

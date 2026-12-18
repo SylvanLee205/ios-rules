@@ -963,6 +963,10 @@
   "date": "2026-12-12",
   "sha256": "01c93fe38d8cbf0379b76cbf9cefb6b96955c414928ef4a4f8733a723bf1cfdf"
  },
+ "rewrite/亚朵-xingjiu29.snippet": {
+  "date": "2026-12-18",
+  "sha256": "0e6e9f243ed0faf98c1b6d5865a2a2c13c49bb7a3f458f41030d5ac1a3b3edf4"
+ },
  "rewrite/亚朵开屏.snippet": {
   "date": "2026-12-12",
   "sha256": "cc1a691b969b44a6f5ecabb7563ad45ef041378cba98e20c8e432f7be79897b9"
@@ -1177,7 +1181,7 @@
  },
  "rewrite/华住会.snippet": {
   "date": "2026-12-18",
-  "sha256": "ce692c8a232716c503bab0ab09033416f02c29f7b4135705d7ae5a8848665af5"
+  "sha256": "84f2a5e12c316e9fbbb8329dc68b35a4d7b9515aa764ab9255266eccdec2f703"
  },
  "rewrite/华宝智投.snippet": {
   "date": "2026-12-12",
