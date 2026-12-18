@@ -2716,6 +2716,17 @@ def write_manifest(root: Path, manifest: dict) -> None:
         elif files is not None:
             detail = f" — {files} files"
         lines.append(f"- {src['name']}{ver}: {src['url']}{detail}")
+    lines += [
+        "- v2fly/domain-list-community + ddranic/ios-proxy-rules: "
+        "freshness merge (see below)",
+        "- ACL4SSR/ACL4SSR, LM-Firefly/Rules, Semporia/Quantumult-X, "
+        "QuixoticHeart/rule-set, VPSDance/ai-proxy-rules, "
+        "jinxinkai/clash-ai-rules, fmz200 AI list, Jard1n/VPN_Tool: "
+        "single-service refinement overlay (AUTO-MERGED)",
+        "- ZenmoFeiShi/Qx, xingjiu29 (杏九): ad-purification "
+        "upstreams, auto-discovered daily, newest wins per app",
+        "- Full credits: see README.md",
+    ]
     if manifest.get("freshness"):
         fr = manifest["freshness"]
         lines += [
@@ -3241,7 +3252,12 @@ def normalize_rule_headers(root):
             continue
         try: text=f.read_text(encoding="utf-8")
         except Exception: continue
-        new=_re.sub(r"^# AUTHOR:.*$", "# AUTHOR: mingforge", text, flags=_re.M)
+        new=text
+        # Numeric service names: bm7 header wrote "# NAME: 0".
+        if f.parent.name.isdigit():
+            new=_re.sub(r"^# NAME: 0$", f"# NAME: {f.parent.name}",
+                        new, flags=_re.M)
+        new=_re.sub(r"^# AUTHOR:.*$", "# AUTHOR: mingforge", new, flags=_re.M)
         new=_re.sub(r"^# REPO:.*$", "# REPO: https://github.com/mingforge/ios-rules", new, flags=_re.M)
         # Loon plugin / AdGuard header forms of the same attribution.
         new=_re.sub(r"^#!author=blackmatrix7.*$", "#!author=mingforge", new, flags=_re.M)
@@ -3298,6 +3314,19 @@ def normalize_rule_headers(root):
             if stale:
                 today=_dt.datetime.now(_dt.timezone(_dt.timedelta(hours=8))).strftime("%Y-%m-%d %H:%M:%S")
                 new=_re.sub(r"^# UPDATED:.*$", f"# UPDATED: {today}", new, flags=_re.M)
+        # Converted variants (Mihomo/Stash/Surfboard/Egern) were
+        # generated without the unified attribution header.
+        if f.suffix in (".list",".yaml",".txt") and "# NAME:" in new \
+                and "# AUTHOR:" not in new:
+            import datetime as _dt2
+            today=_dt2.datetime.now(
+                _dt2.timezone(_dt2.timedelta(hours=8))
+                ).strftime("%Y-%m-%d %H:%M:%S")
+            new=_re.sub(r"^(# NAME:.*)$",
+                        r"\1\n# AUTHOR: mingforge\n"
+                        "# REPO: https://github.com/mingforge/ios-rules\n"
+                        f"# UPDATED: {today}",
+                        new, count=1, flags=_re.M)
         if new!=text:
             f.write_text(new,encoding="utf-8"); changed+=1
     print(f"headers normalized: {changed}")

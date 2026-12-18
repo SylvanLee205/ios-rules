@@ -2,11 +2,16 @@
 
 [![每日规则更新](https://github.com/mingforge/ios-rules/actions/workflows/daily-update.yml/badge.svg)](https://github.com/mingforge/ios-rules/actions/workflows/daily-update.yml)
 ![服务数](https://img.shields.io/badge/%E6%9C%8D%E5%8A%A1-1770-blue)
+![重写](https://img.shields.io/badge/%E9%87%8D%E5%86%99-12-blue)
+![去广告](https://img.shields.io/badge/%E5%8E%BB%E5%B9%BF%E5%91%8A-754-blue)
+![图标](https://img.shields.io/badge/%E5%9B%BE%E6%A0%87-19-blue)
 ![License](https://img.shields.io/badge/license-GPL--3.0-green)
 
 分流、重写与去广告规则集，多源合并，每日自动更新。
 
-支持 Quantumult X、AdGuard、Anywhere、Mihomo、Egern、Loon、Shadowrocket、SingBox、Stash、Surfboard、Surge。
+支持 Quantumult X、AdGuard、Anywhere、Egern、Loon、Mihomo、Shadowrocket、SingBox、Stash、Surfboard、Surge。
+
+`rule/Clash/` 为 Mihomo 变体的兼容文件目录，网站入口统一为 Mihomo。
 
 **搜索订阅**：https://mingforge.github.io
 

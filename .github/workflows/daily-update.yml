@@ -19,7 +19,6 @@ name: 每日规则更新
 #   never fails the run.
 #
 # NOTE: the v2fly / ddranic freshness merge runs in this CI job.
-# It has not been live-run in the local sandbox (see README).
 
 on:
   schedule:
@@ -52,6 +51,7 @@ jobs:
 
       - name: 构建规则
         run: |
+          set -o pipefail
           # --skip-base: bm7 底子已提交进仓库，每天不再下载。
           # 上游浅克隆 + 单文件 HTTPS 拉取由生成器自己完成，
           # 失败只警告、不清空、不致命。

@@ -36,8 +36,8 @@ from pathlib import Path
 
 # Quantumult X first (primary client), rest alphabetical.
 # Site entries: Clash+Mihomo merged into one entry (variants kept).
-PLATFORMS = ["QuantumultX", "AdGuard", "Anywhere", "Mihomo",
-             "Egern", "Loon", "Shadowrocket", "SingBox", "Stash",
+PLATFORMS = ["QuantumultX", "AdGuard", "Anywhere", "Egern",
+             "Loon", "Mihomo", "Shadowrocket", "SingBox", "Stash",
              "Surfboard", "Surge"]
 DISK_PLATFORMS = ["QuantumultX", "AdGuard", "Anywhere", "Clash",
                   "Egern", "Loon", "Mihomo", "Shadowrocket",
@@ -1099,7 +1099,7 @@ INDEX_HTML = """<!DOCTYPE html>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235856e8'/%3E%3Ctext x='32' y='44' font-size='30' font-weight='700' fill='%23fff8ec' text-anchor='middle' font-family='sans-serif'%3ERH%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='4' y1='4' x2='44' y2='44' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%230b7f8c'/%3E%3Cstop offset='1' stop-color='%235b5bd6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='4' y='4' width='40' height='40' rx='13' fill='url(%23g)'/%3E%3Cpath d='M14 19.5 24 13.5l10 6-10 6-10-6Z' fill='%23fff' fill-opacity='.96'/%3E%3Cpath d='M14 27l10 6 10-6' stroke='%23fff' stroke-opacity='.78' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Cpath d='M14 33.5l10 6 10-6' stroke='%23fff' stroke-opacity='.45' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
 <title>RuleHub</title>
 <meta property="og:title" content="RuleHub">
 <meta property="og:description" content="规则资源来自于网络">
@@ -1114,13 +1114,13 @@ document.documentElement.dataset.themeMode=t;}catch(e){}})();
 </script>
 <style>
 :root{--bg:#eef3f4;--panel:rgba(255,255,255,.72);--card:rgba(255,255,255,.82);
---text:#10222a;--muted:#5b7078;--faint:#8aa0a8;--line:rgba(16,60,72,.10);
+--text:#10222a;--muted:#5b7078;--faint:#546e78;--line:rgba(16,60,72,.10);
 --accent:#0b7f8c;--accent2:#5b5bd6;--soft:rgba(11,127,140,.10);--ok:#0a9d6e;
 --shadow:0 1px 2px rgba(16,50,60,.05),0 10px 30px -12px rgba(16,50,60,.14);
 --shadow-h:0 2px 4px rgba(16,50,60,.06),0 24px 48px -16px rgba(11,127,140,.28);
 --ease:cubic-bezier(.22,1,.36,1)}
 html[data-theme="dark"]{--bg:#070d11;--panel:rgba(16,26,32,.66);--card:rgba(18,30,37,.78);
---text:#e8f2f4;--muted:#93a9b1;--faint:#5f767f;--line:rgba(160,210,220,.11);
+--text:#e8f2f4;--muted:#93a9b1;--faint:#8299a2;--line:rgba(160,210,220,.11);
 --accent:#2dd4bf;--accent2:#8b8bf5;--soft:rgba(45,212,191,.12);--ok:#34d399;
 --shadow:0 1px 2px rgba(0,0,0,.4),0 14px 34px -14px rgba(0,0,0,.6);
 --shadow-h:0 2px 6px rgba(0,0,0,.45),0 28px 56px -18px rgba(45,212,191,.22)}
@@ -1164,7 +1164,7 @@ border-color:color-mix(in srgb,var(--accent) 26%,transparent);box-shadow:var(--s
 #platforms{display:flex;flex-direction:column;gap:2px;overflow-y:auto;min-height:0;flex:1 1 auto;scrollbar-width:thin;justify-content:space-between}
 #platforms::-webkit-scrollbar{display:none}
 #platforms button{display:flex;align-items:center;gap:11px;background:none;border:none;cursor:pointer;color:var(--muted);
-font-size:14px;font-weight:550;padding:6px 12px;flex:1 1 auto;min-height:36px;border-radius:12px;white-space:nowrap;opacity:.78;transition:.16s;text-align:left}
+font-size:14px;font-weight:550;padding:6px 12px;flex:1 1 auto;min-height:36px;border-radius:12px;white-space:nowrap;transition:.16s;text-align:left}
 #platforms button img{width:24px;height:24px;flex:none;border-radius:22%;object-fit:contain;background:color-mix(in srgb,var(--text) 6%,transparent)}
 #platforms button .pletter{width:23px;height:23px;flex:none;color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:750;font-size:16px}
 #platforms button:hover{opacity:1;color:var(--text);background:color-mix(in srgb,var(--text) 4%,transparent)}
@@ -1247,6 +1247,10 @@ border:1px dashed var(--line);border-radius:12px;padding:11px 14px}
 .iconhero .copybtn{border:none;border-radius:12px;padding:12px 22px;font-size:14px;font-weight:650;
 background:var(--accent);color:#fff;cursor:pointer;transition:.15s}
 .iconhero .copybtn:hover{opacity:.88}
+html[data-theme="dark"] .iconhero .copybtn{color:#04211d}
+.iconhero .stats .tag{background:color-mix(in srgb,var(--text) 5%,transparent);border-radius:999px;padding:5px 12px;font-size:12.5px;color:var(--muted);font-weight:600}
+.card:focus-visible .copy{opacity:1;transform:none;color:var(--accent)}
+@media(max-width:900px){.chip{padding:8px 16px;min-height:38px}.card .copy{opacity:.55;transform:none}}
 .iconhero .stats{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
 .credits{grid-column:1/-1;border:1px solid var(--line);border-radius:18px;padding:22px 24px}
 .credits h2{font-size:17px;margin:0 0 4px}
@@ -1289,7 +1293,7 @@ aside{position:static;height:auto;overflow:visible;padding:22px 18px 14px;gap:14
 <body>
 <div class="wrap">
 <aside>
-<div class="brand"><span class="logo"><svg width="46" height="46" viewBox="0 0 48 48" fill="none"><rect x="4" y="4" width="40" height="40" rx="13" fill="url(#lg)"/><path d="M14 19.5 24 13.5l10 6-10 6-10-6Z" fill="#fff" fill-opacity=".96"/><path d="M14 27l10 6 10-6" stroke="#fff" stroke-opacity=".78" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 33.5l10 6 10-6" stroke="#fff" stroke-opacity=".45" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(0,-3.5)"/><defs><linearGradient id="lg" x1="4" y1="4" x2="44" y2="44"><stop stop-color="#0b7f8c"/><stop offset="1" stop-color="#5b5bd6"/></linearGradient></defs></svg></span>
+<div class="brand"><span class="logo"><svg aria-hidden="true" width="46" height="46" viewBox="0 0 48 48" fill="none"><rect x="4" y="4" width="40" height="40" rx="13" fill="url(#lg)"/><path d="M14 19.5 24 13.5l10 6-10 6-10-6Z" fill="#fff" fill-opacity=".96"/><path d="M14 27l10 6 10-6" stroke="#fff" stroke-opacity=".78" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 33.5l10 6 10-6" stroke="#fff" stroke-opacity=".45" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="lg" x1="4" y1="4" x2="44" y2="44"><stop stop-color="#0b7f8c"/><stop offset="1" stop-color="#5b5bd6"/></linearGradient></defs></svg></span>
 <div><h1>Rule<span class="grad">Hub</span></h1><div class="sub">规则资源来自于网络</div></div></div>
 <div class="plat-wrap"><p class="side-label">客户端</p><div id="platforms"></div></div>
 <div class="side-foot">
@@ -1302,15 +1306,15 @@ aside{position:static;height:auto;overflow:visible;padding:22px 18px 14px;gap:14
 <nav class="tabs top-tabs" id="tabs"></nav>
 <div class="sticky"><div class="search">
 <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-<input id="q" type="search" autocomplete="off" placeholder="搜索分流规则">
+<input id="q" type="search" autocomplete="off" aria-label="搜索规则" placeholder="搜索分流规则">
 <span class="kbd" id="kbd">/</span><button id="clear" aria-label="清空">×</button>
 </div></div>
-<p id="meta">加载中…</p>
+<p id="meta" aria-live="polite">加载中…</p>
 <div id="list"></div>
 <div id="sentinel"></div>
 </main>
 </div>
-<div id="toast"></div>
+<div id="toast" role="status" aria-live="polite"></div>
 <script>
 // Standalone guard, registered before the main script: if the main
 // script fails to parse (e.g. a corrupt embedded index), its own
@@ -1339,7 +1343,7 @@ if(typeof _p==="string"&&/^[A-Za-z0-9_-]{1,32}$/.test(_p))platform=_p;
 else if(_p)localStorage.removeItem("ios-rules-platform");
 if(_l==="raw"||_l==="cdn")line=_l;
 else if(_l)localStorage.removeItem("ios-rules-line");}catch(e){}
-const norm=s=>s.toLowerCase().replace(/[\\s\\-_·.]+/g,"");
+const norm=s=>s.toLowerCase().replace(/[\\s\\-_·.'’&+]+/g,"");
 const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function iconHTML(item){
  const ch=esc(([...item.name][0]||"?").toUpperCase());
@@ -1357,6 +1361,9 @@ function urlFor(path){
   path.split("/").map(encodeURIComponent).join("/");}
 function primaryFile(item){
  const files=item.files[platform]||[];
+ if(platform==="Mihomo")
+  return files.find(f=>f.path.includes("/Mihomo/")&&
+   f.path.endsWith(".yaml"))||files[0];
  return files.find(f=>f.path.endsWith(".list"))||files[0];}
 function relTime(ts){
  if(!ts)return "";
@@ -1377,8 +1384,7 @@ function cardHTML(item){
  let info="",path="";
  if(tab==="rule"){
   const f=primaryFile(item);path=f.path;
-  info='<span class="tag">'+esc(platformLabel())+'</span><span class="tag">共 '+f.rules.toLocaleString()+' 条</span>'+
-   (DATA.updated?'<span class="upd">'+relTime(DATA.updated)+'</span>':"");
+  info='<span class="tag">'+esc(platformLabel())+'</span><span class="tag">共 '+f.rules.toLocaleString()+' 条</span>';
   const extra=(item.files[platform]||[]).filter(x=>x!==f);
   for(const x of extra){
    const base=x.path.split("/").pop();
@@ -1386,7 +1392,7 @@ function cardHTML(item){
     ?base.slice(item.name.length+1).replace(/_/g,"·").replace(/\\.(?=[^.]+$)/,"·")
     :base.split(".").pop();
    if(platform==="Mihomo")
-    label=(x.path.includes("/Mihomo/")?"Mihomo·":"Clash·")+label;
+    label=(x.path.includes("/Mihomo/")?"Mihomo·":"")+(label==="list"?"list":label==="yaml"?"yaml·classical":label);
    info+='<button class="chip" data-path="'+esc(x.path)+'">'+
     esc(label)+'</button>';}
   if(item.extra)info+='<span class="tag">Extra</span>';
@@ -1400,8 +1406,7 @@ function cardHTML(item){
      ?'<span class="tag">'+esc(f.path.split(".").pop())+'</span>':"")+
    (item.mitm===1&&["QuantumultX","Surge","Loon","Shadowrocket","Stash"].includes(platform)
      ?'<span class="tag mitm">MITM · 需开重写</span>':"")+
-   (!f.rules?'<span class="tag">该客户端无可转换规则</span>':"")+
-   (DATA.updated?'<span class="upd">'+relTime(DATA.updated)+'</span>':"");
+   (!f.rules?'<span class="tag">上游已停用此模块</span>':"");
   // Merged same-name card: every variant is its own copy chip
   // (.snippet purification / .list domain intercept on QX).
   if(variants.length>1)
@@ -1416,7 +1421,7 @@ function cardHTML(item){
   esc(item.desc||"")+'</span>';
  const zh=(item.zh&&item.zh!==item.name)?'<span class="zh">'+esc(item.zh)+'</span>':"";
  const types=(item.types&&item.types.length)?
-  '<span class="types">'+item.types.map(t=>'<span class="tt">'+esc(typeLabel(t))+'</span>').join("")+'</span>':"";
+  '<span class="types">'+[...new Set(item.types.map(typeLabel))].map(t=>'<span class="tt">'+esc(t)+'</span>').join("")+'</span>':"";
  return '<article class="card" tabindex="0" role="button" data-path="'+esc(path)+'" title="'+esc(item.name)+'">'+
   '<span class="row">'+iconHTML(item)+'<span class="name">'+esc(item.name)+
   '</span><span class="copy">'+COPY+'</span></span>'+zh+desc+types+
@@ -1454,7 +1459,7 @@ function iconsHTML(){
  const sets=all.filter(i=>i.upstream);
  const q=norm(queries.icons);
  const shownSets=q?sets.filter(i=>norm(i.name).includes(q)||
-  norm(i.author).includes(q)):sets;
+  norm(i.author).includes(q)||norm(i.desc||"").includes(q)):sets;
  const rows=shownSets.map(i=>
   '<li><span class="who">'+esc(i.name)+'</span> · '+esc(i.author)+
   ' · '+i.count.toLocaleString()+' 个'+
@@ -1463,8 +1468,8 @@ function iconsHTML(){
  return '<section class="iconhero"><h2>一处订阅，整套图标</h2>'+
   '<p>散落在各处的公开图标合集，已汇成这一份。把它添进客户端，'+
   '策略组的模样便随手可换；合集每日与源头同步，链接添一次就够。</p>'+
-  '<div class="sub"><span class="url">'+esc(agg.url||"")+'</span>'+
-  '<button class="copybtn" data-copyurl="'+esc(agg.url||"")+'">复制订阅</button></div>'+
+  '<div class="sub"><span class="url">'+esc(line==="cdn"&&agg.url?agg.url.replace(DATA.raw_base,DATA.cdn_base):(agg.url||""))+'</span>'+
+  '<button class="copybtn" data-copyurl="'+esc(line==="cdn"&&agg.url?agg.url.replace(DATA.raw_base,DATA.cdn_base):(agg.url||""))+'">复制订阅</button></div>'+
   '<div class="stats"><span class="tag">共 '+(agg.count||0).toLocaleString()+' 个图标</span>'+
   '<span class="tag">汇自 '+sets.length+' 个合集</span>'+
   '<span class="tag">每日同步</span></div></section>'+
@@ -1487,7 +1492,8 @@ function render(reset){
  shown+=next.length;
  $("meta").textContent=results.length.toLocaleString()+" 个"+
   (tab==="rule"?"服务":"文件")+
-  "（"+platformLabel()+"）";}
+  "（"+platformLabel()+"）"+
+  (DATA.updated?" · 索引"+relTime(DATA.updated):"");}
 const NO_MITM=["Mihomo","SingBox","Surfboard","AdGuard","Egern","Anywhere"];
 const ICON_PLATFORMS=["QuantumultX","Loon","Surge","Stash","Egern"];
 function renderTabs(){
@@ -1506,15 +1512,15 @@ function renderTabs(){
  const counts={rule:DATA.rule.filter(i=>i.files[platform]).length,
   rewrite:DATA.rewrite.filter(i=>i.files[platform]).length,
   filter:DATA.filter.filter(i=>i.files[platform]).length,
-  icons:1};
+  icons:(DATA.icons||[]).length};
  $("tabs").innerHTML='<div class="seg">'+Object.keys(LABEL).filter(k=>(k!=="rewrite"||!NO_MITM.includes(platform))&&(k!=="icons"||ICON_PLATFORMS.includes(platform))).map(k=>
-  '<button data-tab="'+k+'" class="'+(k===tab?"on":"")+'">'+LABEL[k]+
+  '<button data-tab="'+k+'" aria-pressed="'+(k===tab)+'" class="'+(k===tab?"on":"")+'">'+LABEL[k]+
   '<span class="n">'+counts[k].toLocaleString()+'</span></button>'
  ).join("")+'</div>';}
 function platIconFail(img){const s=document.createElement("span");s.className="pletter";s.textContent=img.dataset.ch||"?";img.replaceWith(s);}
 function renderPlatforms(){
  $("platforms").innerHTML=DATA.platforms.map(p=>
-  '<button data-platform="'+p.id+'" class="'+(p.id===platform?"on":"")+'">'+
+  '<button data-platform="'+p.id+'" aria-pressed="'+(p.id===platform)+'" class="'+(p.id===platform?"on":"")+'">'+
   (p.icon?'<img alt="" data-ch="'+esc(p.label[0])+'" onerror="platIconFail(this)" src="'+esc(p.icon)+'">':
    '<span class="pletter">'+esc(p.label[0])+'</span>')+
   esc(p.label)+'</button>').join("");}
@@ -1526,29 +1532,41 @@ function toast(msg){
  const t=$("toast");t.textContent=msg;t.classList.add("show");
  clearTimeout(toastTimer);
  toastTimer=setTimeout(()=>t.classList.remove("show"),1500);}
+let copyTimer;
 async function copy(card,path,name){
  const url=card.dataset.url||urlFor(path);
+ let ok=true;
  try{await navigator.clipboard.writeText(url);}
  catch(e){
   const ta=document.createElement("textarea");ta.value=url;
   document.body.appendChild(ta);ta.select();
-  document.execCommand("copy");ta.remove();}
+  try{ok=document.execCommand("copy");}catch(_){ok=false;}
+  ta.remove();}
+ if(!ok){toast("复制失败，请长按链接手动复制");return;}
  card.classList.add("done");
  card.querySelector(".copy").innerHTML=CHECK;
  toast("已复制 "+name);
- setTimeout(()=>{card.classList.remove("done");
-  card.querySelector(".copy").innerHTML=COPY;},1500);}
+ clearTimeout(copyTimer);
+ copyTimer=setTimeout(()=>{card.classList.remove("done");
+  const c=card.querySelector(".copy");if(c)c.innerHTML=COPY;},1500);}
 $("list").addEventListener("keydown",e=>{
  if(e.key!=="Enter"&&e.key!==" ")return;
  const card=e.target.closest(".card");if(!card||e.target.closest(".chip"))return;
  e.preventDefault();copy(card,card.dataset.path,card.title);});
 $("list").addEventListener("click",e=>{
  const cb=e.target.closest("[data-copyurl]");
- if(cb){navigator.clipboard.writeText(cb.dataset.copyurl).then(
-  ()=>toast("订阅链接已复制"));return;}
+ if(cb){const hero=cb.closest(".iconhero");
+  if(hero){hero.dataset.url=cb.dataset.copyurl;
+   if(!hero.querySelector(".copy")){const s=document.createElement("span");
+    s.className="copy";s.style.display="none";hero.appendChild(s);}
+   copy(hero,null,"订阅链接");}
+  return;}
  const card=e.target.closest(".card");if(!card)return;
  const chip=e.target.closest(".chip");
- copy(card,chip?chip.dataset.path:card.dataset.path,card.title);});
+ if(chip&&/· 0 条$/.test(chip.textContent)){
+  toast("上游已停用此模块");return;}
+ copy(card,chip?chip.dataset.path:card.dataset.path,
+  card.title+(chip?"（"+chip.textContent.trim()+"）":""));});
 $("tabs").addEventListener("click",e=>{
  const b=e.target.closest("[data-tab]");if(!b)return;
  tab=b.dataset.tab;$("q").value=queries[tab];
@@ -1607,6 +1625,8 @@ function decode(d){
  if(!Array.isArray(d.platforms)||!d.platforms.length)
   d.platforms=[{id:"QuantumultX",label:"Quantumult X"}];
  if(d.v!==3&&d.v!==4)throw new Error("索引格式旧");
+ if(!d.raw_base||!d.cdn_base)throw new Error("索引缺链接基址");
+ d.icons=d.icons.filter(i=>i&&i.name&&typeof i.count==="number");
  const bucket=n=>/[a-z]/i.test(n[0])?n[0].toUpperCase():"0-9";
  d.rule=d.rule.map(([name,extra,icon,per,zh,types])=>{
   const files={};
@@ -1673,7 +1693,13 @@ function refresh(){
     // caches can serve an older index (no type tags, stale counts).
     // Accepting it made tags flash then vanish and counts jump.
     if((d.updated||0)>(DATA.updated||0)){
-     DATA=d;renderTabs();renderPlatforms();render(true);}})
+     const y=scrollY,keep=Math.max(shown,96);
+     DATA=d;
+     if(!DATA.platforms.some(p=>p.id===platform))
+      platform="QuantumultX";
+     renderTabs();renderPlatforms();render(true);
+     while(shown<keep&&shown<results.length)render(false);
+     scrollTo(0,y);}})
    .catch(()=>{});});}
 window.addEventListener("error",function(ev){
  if(!DATA)$("meta").innerHTML="页面脚本出错（"+esc(String(ev.message||"未知"))+
@@ -2003,7 +2029,7 @@ def build_site(root: Path, icons_cap: int = 120) -> dict:
     }
     text = json.dumps(_compact(index), ensure_ascii=False, separators=(",", ":"))
     (docs / "index.json").write_text(text + "\n", encoding="utf-8")
-    embedded = text.replace("</", "<\\/")
+    embedded = text.replace("</", "<\\/").replace("<!--", "<\\!--")
     html = (INDEX_HTML.replace("__RAW_BASE__", RAW_BASE)
             .replace("__CDN_BASE__", CDN_BASE)
             .replace("__INDEX_JSON__", embedded))
