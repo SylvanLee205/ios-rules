@@ -1,6 +1,6 @@
 # ios-rules
 
-[![每日规则更新](https://github.com/Ordiluna/ios-rules/actions/workflows/daily-update.yml/badge.svg)](https://github.com/Ordiluna/ios-rules/actions/workflows/daily-update.yml)
+[![每日规则更新](https://github.com/mingforge/ios-rules/actions/workflows/daily-update.yml/badge.svg)](https://github.com/mingforge/ios-rules/actions/workflows/daily-update.yml)
 ![服务数](https://img.shields.io/badge/%E6%9C%8D%E5%8A%A1-1770-blue)
 ![重写](https://img.shields.io/badge/%E9%87%8D%E5%86%99-12-blue)
 ![去广告](https://img.shields.io/badge/%E5%8E%BB%E5%B9%BF%E5%91%8A-754-blue)
@@ -13,7 +13,7 @@
 
 `rule/Clash/` 为 Mihomo 变体的兼容文件目录，网站入口统一为 Mihomo。
 
-**Ordiluna 搜索订阅**：https://ordiluna.github.io
+**Ordiluna 搜索订阅**：https://mingforge.github.io
 
 ## 致谢
 

@@ -85,7 +85,7 @@ from pathlib import Path
 # ---------------------------------------------------------------------------
 
 OUR_RAW_BASE = (
-    "https://raw.githubusercontent.com/Ordiluna/ios-rules/main"
+    "https://raw.githubusercontent.com/mingforge/ios-rules/main"
 )
 
 ANTI_AD_QUANX = (
@@ -1347,8 +1347,8 @@ def merge_freshness(root: Path, upstream_dir: Path,
             expected_extra.add(v2name)
             header = [
                 f"# NAME: {v2name}",
-                "# AUTHOR: Ordiluna",
-                "# REPO: https://github.com/Ordiluna/ios-rules",
+                "# AUTHOR: mingforge",
+                "# REPO: https://github.com/mingforge/ios-rules",
                 "# NOTE: no main-directory service existed for this app; "
                 "kept in the Extra layer (rule/Extra/) so the main "
                 "directories stay browsable. QX policy defaults to "
@@ -1413,7 +1413,7 @@ def merge_freshness(root: Path, upstream_dir: Path,
         if ai_rules:
             header = [
                 "# NAME: Ai",
-                "# AUTHOR: Ordiluna",
+                "# AUTHOR: mingforge",
                 "# REPO: https://ddgksf2013.top/filter/Ai.yaml",
                 "# NOTE: AI services (OpenAI/ChatGPT, Anthropic/Claude,",
                 "# Gemini, Cursor, Perplexity, xAI/Grok, ...). Policy Ai.",
@@ -1472,8 +1472,8 @@ def merge_freshness(root: Path, upstream_dir: Path,
             continue
         header = [
             f"# NAME: {service}",
-            "# AUTHOR: Ordiluna",
-            "# REPO: https://github.com/Ordiluna/ios-rules",
+            "# AUTHOR: mingforge",
+            "# REPO: https://github.com/mingforge/ios-rules",
             "# NOTE: long-tail service; sources: "
             + ", ".join(notes) + ".",
         ]
@@ -2484,7 +2484,7 @@ def build_scripts(root: Path, upstream_dir: Path,
         "",
         "Subscribe a script with this repo's raw address, e.g.:",
         "",
-        "    https://raw.githubusercontent.com/Ordiluna/ios-rules/main/"
+        "    https://raw.githubusercontent.com/mingforge/ios-rules/main/"
         "scripts/cnftp.js",
         "",
     ]
@@ -3310,15 +3310,15 @@ def normalize_rule_headers(root):
         if f.parent.name.isdigit():
             new=_re.sub(r"^# NAME: 0\r?$", f"# NAME: {f.parent.name}",
                         new, flags=_re.M)
-        new=_re.sub(r"^# AUTHOR:.*$", "# AUTHOR: Ordiluna", new, flags=_re.M)
-        new=_re.sub(r"^# REPO:.*$", "# REPO: https://github.com/Ordiluna/ios-rules", new, flags=_re.M)
+        new=_re.sub(r"^# AUTHOR:.*$", "# AUTHOR: mingforge", new, flags=_re.M)
+        new=_re.sub(r"^# REPO:.*$", "# REPO: https://github.com/mingforge/ios-rules", new, flags=_re.M)
         # Loon plugin / AdGuard header forms of the same attribution.
         new=_re.sub(r"^#!author=blackmatrix7.*$", "#!author=Ordiluna", new, flags=_re.M)
         new=_re.sub(r"^#!repo=https://github\.com/blackmatrix7/ios_rule_script.*$",
-                    "#!repo=https://github.com/Ordiluna/ios-rules", new, flags=_re.M)
+                    "#!repo=https://github.com/mingforge/ios-rules", new, flags=_re.M)
         new=_re.sub(r"^! Author: blackmatrix7.*$", "! Author: Ordiluna", new, flags=_re.M)
         new=_re.sub(r"^! Homepage: https://github\.com/blackmatrix7/ios_rule_script.*$",
-                    "! Homepage: https://github.com/Ordiluna/ios-rules", new, flags=_re.M)
+                    "! Homepage: https://github.com/mingforge/ios-rules", new, flags=_re.M)
         # Extra-layer note: no upstream name inside rule files.
         new=new.replace("no blackmatrix7 service existed",
                         "no main-directory service existed")
@@ -3326,21 +3326,21 @@ def normalize_rule_headers(root):
         # (Assassin'sCreed): masterE:\\Projects\\...\\Github\\rule/...
         new=_re.sub(r"(blackmatrix7/ios_rule_script(?:@|/))(?:master|release)E:\\Projects\\RuleGenerator\\temp\\Github\\",
                     r"\1main/", new)
-        new=new.replace("blackmatrix7/ios_rule_script@main\\", "Ordiluna/ios-rules@main/")
-        new=new.replace("blackmatrix7/ios_rule_script/main\\", "Ordiluna/ios-rules/main/")
+        new=new.replace("blackmatrix7/ios_rule_script@main\\", "mingforge/ios-rules@main/")
+        new=new.replace("blackmatrix7/ios_rule_script/main\\", "mingforge/ios-rules/main/")
         # Any remaining backslash path separators in those links.
         if "Assassin" in f.name or "Assassin" in str(f):
-            new=_re.sub(r"(Ordiluna/ios-rules(?:@main/|/main/)[^\s]*?)\\\\",
+            new=_re.sub(r"(mingforge/ios-rules(?:@main/|/main/)[^\s]*?)\\\\",
                         r"\1/", new)
         # Service README rule links point at this repo (main), not
         # the blackmatrix7 base (master/release). Upstream credits
         # in the root README are untouched; issue references stay.
         new=_re.sub(r"raw\.githubusercontent\.com/blackmatrix7/ios_rule_script/(?:master|release|main)/",
-                    "raw.githubusercontent.com/Ordiluna/ios-rules/main/", new)
+                    "raw.githubusercontent.com/mingforge/ios-rules/main/", new)
         new=_re.sub(r"cdn\.jsdelivr\.net/gh/blackmatrix7/ios_rule_script@(?:master|release|main)/",
-                    "cdn.jsdelivr.net/gh/Ordiluna/ios-rules@main/", new)
+                    "cdn.jsdelivr.net/gh/mingforge/ios-rules@main/", new)
         new=_re.sub(r"github\.com/blackmatrix7/ios_rule_script/(tree|blob)/(?:master|release)/",
-                    r"github.com/Ordiluna/ios-rules/\1/main/", new)
+                    r"github.com/mingforge/ios-rules/\1/main/", new)
         # Recompute header counts from actual rules: overlay merges
         # append rules without touching bm7 header counts/dates, so
         # TOTAL/type lines went stale (TikTok TOTAL 35 vs 66 rules).
@@ -3388,8 +3388,8 @@ def normalize_rule_headers(root):
                 _dt2.timezone(_dt2.timedelta(hours=8))
                 ).strftime("%Y-%m-%d %H:%M:%S")
             new=_re.sub(r"^(# NAME:.*)$",
-                        r"\1\n# AUTHOR: Ordiluna\n"
-                        "# REPO: https://github.com/Ordiluna/ios-rules\n"
+                        r"\1\n# AUTHOR: mingforge\n"
+                        "# REPO: https://github.com/mingforge/ios-rules\n"
                         f"# UPDATED: {today}",
                         new, count=1, flags=_re.M)
         if new!=text:
