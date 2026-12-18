@@ -230,11 +230,20 @@ REFINEMENT_KINDS = {
 # maintained upstream file (Brave's official domains, BuBeiDanCi).
 LONGTAIL_SERVICES = {
     "ACG": [("v2fly", "category-acg")],
-    "AndroidDownload": [("v2fly", "category-android-app-download")],
+    # F-Droid is an Android app store too; v2fly keeps it out of
+    # category-android-app-download, so union it in explicitly.
+    "AndroidDownload": [("v2fly", "category-android-app-download"),
+                        ("v2fly", "f-droid")],
     "Antivirus": [("v2fly", "category-antivirus")],
     "AppleAPNs": [("file", "quixotic", "custom/apns.list",
                    "canonical")],
+    # Jard1n splits Apple CDN into the global list and the
+    # non-China-CDN list; either alone is thinner than the
+    # combined CDN surface, so union both.
     "AppleCDN": [("file", "jard1n", "Surge/Rule/Apple/AppleCDN.list",
+                  "canonical"),
+                 ("file", "jard1n",
+                  "Surge/Rule/Apple/AppleNoChinaCDN.list",
                   "canonical")],
     "AppleDirect": [("file", "jard1n", "Surge/Rule/AppleDirect.list",
                      "canonical")],
@@ -260,7 +269,11 @@ LONGTAIL_SERVICES = {
     "GlobalGame": [("v2fly", "category-games-!cn")],
     "GlobalNetDisk": [("v2fly", "category-netdisk-!cn")],
     "IPFS": [("v2fly", "category-ipfs")],
+    # ACL4SSR's Microsoft list misses Xbox/Windows/Visual Studio
+    # domains that Jard1n's Microsoft list carries; union both.
     "MicrosoftProxy": [("file", "acl4ssr", "Clash/Microsoft.list",
+                        "canonical"),
+                       ("file", "jard1n", "Surge/Rule/Microsoft.list",
                         "canonical")],
     "Novel": [("v2fly", "category-novel")],
     "PasswordManager": [("v2fly", "category-password-management")],
