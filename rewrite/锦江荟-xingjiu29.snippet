@@ -11,8 +11,9 @@
 ^https:\/\/hwy-gapi\.bestwehotel\.com\/(message\/adLabel\/v2\/getAdList|message\/alert|cli\/app\/frame\/v1\/(flist|fdetail))(\?.*)?$ url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/Jin_Jiang_Hotels.js
 ^https:\/\/booking\.bestwehotel\.com\/proxy\/trip-hotel-banner\/activity\/getActivityInfo(\?.*)?$ url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/Jin_Jiang_Hotels.js
 ^https:\/\/sensors-ma\.bestwehotel\.com\/api\/v2\/sfo\/user_popup_configs(\?.*)?$ url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/Jin_Jiang_Hotels.js
+^https:\/\/agents\.bestwehotel\.com\/booking-agent\/booking\/question\/list(\?.*)?$ url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/Jin_Jiang_Hotels.js
 ^https:\/\/booking\.bestwehotel\.com\/proxy\/trip-search\/search\/findHotel(\?.*)?$ url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/Jin_Jiang_Hotels.js
 ^https:\/\/booking\.bestwehotel\.com\/proxy\/trip-search\/search\/findHotel\?.*__jj_nearby=1 url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/Jin_Jiang_Hotels.js
 
 [mitm]
-hostname = booking.bestwehotel.com, hwy-gapi.bestwehotel.com, sensors-ma.bestwehotel.com
+hostname = agents.bestwehotel.com, booking.bestwehotel.com, hwy-gapi.bestwehotel.com, sensors-ma.bestwehotel.com

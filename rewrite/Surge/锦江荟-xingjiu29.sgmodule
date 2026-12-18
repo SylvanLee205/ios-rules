@@ -12,7 +12,8 @@
 JinJiangGapi = type=http-response, pattern=^https:\/\/hwy-gapi\.bestwehotel\.com\/(message\/adLabel\/v2\/getAdList|message\/alert|cli\/app\/frame\/v1\/(flist|fdetail))(\?.*)?$, requires-body=1, max-size=0, timeout=10, script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/Jin_Jiang_Hotels.js, argument=homeTopBanner={{{homeTopBanner}}}&aiAssistant={{{aiAssistant}}}&homeMemberDay={{{homeMemberDay}}}&homeMemberCards={{{homeMemberCards}}}&homeHighlights={{{homeHighlights}}}&minePlusCard={{{minePlusCard}}}
 JinJiangListAd = type=http-response, pattern=^https:\/\/booking\.bestwehotel\.com\/proxy\/trip-hotel-banner\/activity\/getActivityInfo(\?.*)?$, requires-body=1, max-size=0, timeout=10, script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/Jin_Jiang_Hotels.js, argument=listBanner={{{listBanner}}}
 JinJiangPopup = type=http-response, pattern=^https:\/\/sensors-ma\.bestwehotel\.com\/api\/v2\/sfo\/user_popup_configs(\?.*)?$, requires-body=1, max-size=0, timeout=10, script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/Jin_Jiang_Hotels.js
+JinJiangAiQuestion = type=http-response, pattern=^https:\/\/agents\.bestwehotel\.com\/booking-agent\/booking\/question\/list(\?.*)?$, requires-body=1, max-size=0, timeout=10, script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/Jin_Jiang_Hotels.js, argument=aiAssistant={{{aiAssistant}}}
 JinJiangNearby = type=http-request, pattern=^https:\/\/booking\.bestwehotel\.com\/proxy\/trip-search\/search\/findHotel(\?.*)?$, requires-body=1, max-size=0, timeout=10, script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/Jin_Jiang_Hotels.js, argument=detailNearby={{{detailNearby}}}
 
 [MITM]
-hostname = %APPEND% hwy-gapi.bestwehotel.com, booking.bestwehotel.com, sensors-ma.bestwehotel.com
+hostname = %APPEND% hwy-gapi.bestwehotel.com, booking.bestwehotel.com, sensors-ma.bestwehotel.com, agents.bestwehotel.com

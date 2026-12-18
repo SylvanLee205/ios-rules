@@ -611,6 +611,10 @@
   "date": "2026-12-12",
   "sha256": "e263f508c866d346880d3cf092e2102d15aa1b04551cb370e24e1b11113778c8"
  },
+ "rewrite/XClean-ZenmoFeiShi.snippet": {
+  "date": "2026-12-18",
+  "sha256": "f7d5ed27f85f8cb1d82a1feaa8cd4888f2b071a148fda40852ac041929dda4c0"
+ },
  "rewrite/XWebAds.snippet": {
   "date": "2026-12-12",
   "sha256": "14a37c191b14a0e2b94172adc1548c963eccc2503f43d162ab1bed5f4c30ec76"
@@ -1670,6 +1674,10 @@
  "rewrite/希尔顿.snippet": {
   "date": "2026-12-12",
   "sha256": "43bad7c232e182ea1dfab747850b5d6eb1f1a171bbe2de4f76e762e34214c3cb"
+ },
+ "rewrite/希尔顿荣誉客会-xingjiu29.snippet": {
+  "date": "2026-12-18",
+  "sha256": "d9aecb8862fadf2982295aa9e18f86623e9022b495d65def524fa6a345ffb0a2"
  },
  "rewrite/希沃白板5.snippet": {
   "date": "2026-12-12",
@@ -2973,7 +2981,7 @@
  },
  "rewrite/锦江荟-xingjiu29.snippet": {
   "date": "2026-12-18",
-  "sha256": "ff8bad5029abe565bd245cd92481cda9510808579db4b8133e50eb9af0239e4c"
+  "sha256": "e7a2a40fde1af7c0dd3124916015f7d7e16099aa41baf41769bdc4bdcaeafbe7"
  },
  "rewrite/锦江荟APP.snippet": {
   "date": "2026-12-12",
