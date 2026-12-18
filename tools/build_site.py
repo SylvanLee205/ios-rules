@@ -409,6 +409,15 @@ ICON_OVERRIDES = {
     "RuleHub-YouTube": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/77/e7/0177e7c3-4911-c8e3-3a9f-c3b4c25ccad0/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/100x100bb.jpg",
     # Official Huazhu artwork (from the upstream module header).
     "华住会": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/29/b7/f929b755-1557-1574-6109-6cc4b48e8b3e/AppIcon-0-1x_U007ephone-0-11-0-85-220-0.png/100x100bb.jpg",
+    # xingjiu29 (杏九) apps: official artwork from module headers.
+    "亚朵": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/78/a0/5878a08c-7029-db0b-12f6-b578c6562680/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.jpg",
+    "星巴克": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/51/8f/de518f37-1ede-e760-37f8-8d9108d487ba/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.jpg",
+    "沃尔玛": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/60/15/d06015f7-a134-6d33-9b58-96d5cb40778d/AppIconHolidays-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+    "海底捞": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/13/e0/a913e089-473d-275f-7b8c-fb7a886485a3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "挖煤姬": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/00/d2/a500d2d7-8be6-c418-e1ed-cba7a66de0ac/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/100x100bb.jpg",
+    "拍机堂": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/39/3d/72393d27-57da-5f9e-81c3-a52b48348502/OPTAppStore-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.jpg",
+    "foodpanda": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/55/cc/8d55cc68-daf8-569c-0684-05158e5fb87a/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.jpg",
+    "3HK": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/1c/c2/7d1cc281-fd2e-7e9f-cec0-0d7701db434b/AppIcon-0-0-1x_U007emarketing-0-11-0-0-0-85-220.png/100x100bb.jpg",
     # Aggregate categories: no single app icon, letter fallback
     # instead of a random same-named app.
     "ACG": "", "AndroidDownload": "", "Antivirus": "",
@@ -731,10 +740,10 @@ def rewrite_desc(path: Path) -> str:
     if m and "共享表格" not in m.group(1) and \
             re.search(r"[一-鿿]", m.group(1)):
         return _short_desc(m.group(1))
-    m = re.search(r"^#!name=(.+)", head, re.M)
+    m = re.search(r"^#!desc\s*=\s*(.+)", head, re.M)
     if m and any(k in m.group(1) for k in _DESC_KEYWORDS):
         return _short_desc(m.group(1))
-    m = re.search(r"^#!desc=(.+)", head, re.M)
+    m = re.search(r"^#!name\s*=\s*(.+)", head, re.M)
     if m and any(k in m.group(1) for k in _DESC_KEYWORDS):
         return _short_desc(m.group(1))
     m = re.search(r"@(?:ScriptName|Name)\s+(.+)", head)
@@ -1397,7 +1406,9 @@ function cardHTML(item){
   // (.snippet purification / .list domain intercept on QX).
   if(variants.length>1)
    for(const x of variants)
-    info+='<button class="chip" data-path="'+esc(x.path)+'">.'+
+    info+='<button class="chip" data-path="'+esc(x.path)+'">'+
+     (x.path.includes("-xingjiu29.")?"杏九 .":
+      x.path.includes("-ZenmoFeiShi.")?"怎么肥事 .":".")+
      esc(x.path.split(".").pop())+' · '+x.rules.toLocaleString()+
      ' 条</button>';
  }
@@ -1807,12 +1818,16 @@ APP_ALIASES = {
     "txsportsadclean": "腾讯体育", "xheyadclean": "今日水印相机",
     "tilingsalesadremove": "瓜子影视", "wxpuredominion": "微信小程序净化",
     "t3": "T3出行",
+    # xingjiu29 (杏九) app names vs existing same-app cards.
+    "山姆": "山姆会员商店", "山姆会员商店": "山姆会员商店",
+    "亚朵开屏": "亚朵", "亚朵": "亚朵",
+    "星巴克中国": "星巴克",
 }
 
 
 def _app_key(name: str) -> str:
     """Canonical same-app key for a flat entry name."""
-    stem = re.sub(r"-ZenmoFeiShi$", "", name)
+    stem = re.sub(r"-(ZenmoFeiShi|xingjiu29)$", "", name)
     stem = re.sub(r"(Ads|Ad)$", "", stem)
     norm = re.sub(r"[^0-9a-z\u4e00-\u9fff]", "", stem.lower())
     return APP_ALIASES.get(norm, norm)
@@ -1857,13 +1872,17 @@ def merge_flat(entries: list, root=None) -> list:
         # plain names over suffixed/Ads names for stability.
         def rank(e):
             return (dates.get(e["path"], ""),
-                    0 if e["name"].endswith("-ZenmoFeiShi") else 1,
+                    0 if e["name"].endswith(
+                        ("-ZenmoFeiShi", "-xingjiu29")) else 1,
                     0 if e["name"].endswith("Ads") else 1)
         primary_src = (max(rewrite_entries, key=rank)
                        if rewrite_entries else group[0])
         primary = dict(primary_src)
         if key in APP_ALIASES.values():
             primary["name"] = key
+        else:
+            primary["name"] = re.sub(
+                r"-(ZenmoFeiShi|xingjiu29)$", "", primary["name"])
         files: dict = {}
         types: list = []
         for e in group:
@@ -1880,8 +1899,11 @@ def merge_flat(entries: list, root=None) -> list:
                             if t not in types:
                                 types.append(t)
         for variants in files.values():
-            variants.sort(key=lambda f: 0 if f["path"].startswith(
-                "rewrite/") else 1)
+            # xingjiu29 native variant first (actively maintained
+            # fourth upstream), then rewrite/, then filter/ .list.
+            variants.sort(key=lambda f: (
+                0 if "-xingjiu29." in f["path"] else
+                1 if f["path"].startswith("rewrite/") else 2))
         primary["files"] = files
         primary["types"] = types
         primary["zh"] = subtitle(primary["name"])
@@ -1893,6 +1915,35 @@ def merge_flat(entries: list, root=None) -> list:
         out.append(primary)
     out.sort(key=lambda e: e["name"].lower())
     return out
+
+def scan_native_only(root: Path) -> list:
+    """xingjiu29 Loon/Surge native modules (rewrite/<client>/
+    <app>-xingjiu29.lpx/.sgmodule) as flat entries. Apps with
+    no QX original still get a card on the client(s) the
+    upstream actually ships; merge_flat folds them into the
+    same-app card when one exists."""
+    out = []
+    for client, ext in (("Loon", ".lpx"), ("Surge", ".sgmodule")):
+        folder = root / "rewrite" / client
+        if not folder.is_dir():
+            continue
+        for f in sorted(folder.glob(f"*-xingjiu29{ext}")):
+            if count_rules(f) == 0:
+                continue
+            name = f.stem[: -len("-xingjiu29")]
+            rel = f.relative_to(root).as_posix()
+            out.append({
+                "name": name, "path": rel,
+                "rules": count_rules(f),
+                "files": {client: {"path": rel,
+                                   "rules": count_rules(f),
+                                   "dropped": 0}},
+                "desc": rewrite_desc(f),
+                "types": rule_types(f),
+                "zh": subtitle(name),
+            })
+    return out
+
 
 def build_site(root: Path, icons_cap: int = 120) -> dict:
     rule = scan_rules(root)
@@ -1906,6 +1957,7 @@ def build_site(root: Path, icons_cap: int = 120) -> dict:
     # entries that do not (host/IP reject only) -- the compact
     # decoder uses either value to resolve paths under rewrite/.
     ad_rewrite = [e for e in rewrite if is_ad_entry(root, e)]
+    ad_rewrite += scan_native_only(root)
     rewrite = [e for e in rewrite if not is_ad_entry(root, e)]
     for e in ad_rewrite:
         e["mitm"] = 1 if needs_mitm(root, e) else 2

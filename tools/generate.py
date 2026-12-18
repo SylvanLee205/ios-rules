@@ -141,9 +141,11 @@ CLONE_SOURCES = {
     "vpsdance": "https://github.com/VPSDance/ai-proxy-rules.git",
     "jinxinkai": "https://github.com/jinxinkai/clash-ai-rules.git",
     # Long-tail services (see LONGTAIL_SERVICES): AppleCDN /
-    # AppleDirect lists, and the Huazhu ad-removal snippet.
+    # AppleDirect lists.
     "jard1n": "https://github.com/Jard1n/VPN_Tool.git",
-    "xingjiu29": "https://github.com/xingjiu29/H-Would-Group.git",
+    # xingjiu29 (杏九) is NOT here: he ships one repo per app, so
+    # ensure_xingjiu() enumerates his repos via the GitHub API and
+    # shallow-clones each into upstream/xingjiu29/<repo>/.
 }
 
 # Refinement overlay: (clone dir, subdirs with per-service .list
@@ -314,6 +316,114 @@ def zenmo_snippets(zen_dir: Path) -> list:
             continue
         out.append(p.name)
     return out
+
+
+# xingjiu29 (杏九): fourth ad-blocking/purification upstream.
+# One repo per app (20 repos at integration time, all actively
+# maintained); most ship a Loon .plugin only, a few also Surge
+# .sgmodule / QX .snippet. Auto-discovery: enumerate his repos
+# daily, shallow-clone each, import purification modules in
+# their upstream-native form only -- a Loon-only app stays
+# Loon-only on the site, never self-converted to QX (定版:
+# non-QX / cross-client only upstream originals). Check-in and
+# unlock/VIP items are excluded with the same heuristics as
+# ZenmoFeiShi. Output files get a -xingjiu29 suffix so same-app
+# entries from the other upstreams are never overwritten; the
+# site merges same-app cards (build_site.merge_flat) and shows
+# the xingjiu29 native file as an extra variant button.
+XINGJIU_USER = "xingjiu29"
+# #!name app part -> card app name when they differ from the
+# existing same-app card.
+XINGJIU_APP_NAMES = {"星巴克中国": "星巴克"}
+_XINGJIU_KINDS = {".snippet": "QuantumultX", ".plugin": "Loon",
+                  ".sgmodule": "Surge"}
+
+
+def _xingjiu_app_name(text: str, repo: str) -> str:
+    """App display name from a module #!name (去广告 suffix
+    stripped), falling back to the repo name."""
+    head = "\n".join(text.splitlines()[:15])
+    m = re.search(r"^#!\s*name\s*=\s*(.+)$", head, re.M | re.I)
+    name = m.group(1).strip() if m else repo
+    name = re.sub(r"(去广告|净化)$", "", name).strip() or repo
+    return XINGJIU_APP_NAMES.get(name, name)
+
+
+def xingjiu_modules(xj_dir: Path) -> list:
+    """Auto-discover xingjiu29 purification modules.
+
+    xj_dir holds one shallow clone per repo. Every root
+    *.snippet / *.plugin / *.sgmodule (plus an extensionless
+    Loon plugin, e.g. KFC) is a candidate; unlock/VIP,
+    check-in and level/fans-faking items are excluded.
+    Returns [{repo, app, platform, path}] sorted for
+    determinism."""
+    out = []
+    if not xj_dir.is_dir():
+        return out
+    for repo_dir in sorted(xj_dir.iterdir()):
+        if not repo_dir.is_dir() or repo_dir.name.startswith("."):
+            continue
+        for p in sorted(repo_dir.iterdir()):
+            if not p.is_file():
+                continue
+            platform = _XINGJIU_KINDS.get(p.suffix.lower())
+            if platform is None and p.suffix == "":
+                platform = "Loon"  # extensionless plugin (KFC)
+            if platform is None:
+                continue
+            text = p.read_text(encoding="utf-8", errors="replace")
+            if "#!" not in text[:2000]:
+                continue
+            app = _xingjiu_app_name(text, repo_dir.name)
+            if _ZENMO_UNLOCK_RE.search(repo_dir.name + " " + app):
+                continue
+            body = "\n".join(
+                ln for ln in text.splitlines()
+                if not ln.lstrip().startswith(("#", "//")))
+            if _ZENMO_FAKE_RE.search(body):
+                continue
+            out.append({"repo": repo_dir.name, "app": app,
+                        "platform": platform, "path": p})
+    return out
+
+
+def ensure_xingjiu(upstream_dir: Path) -> Path:
+    """Shallow-clone every xingjiu29 repo into
+    upstream/xingjiu29/<repo>/ (auto-discovery: a new app repo
+    is picked up by the daily job with no code change). Repo
+    enumeration uses the unauthenticated GitHub API; on failure
+    whatever clones already exist are kept. A single repo clone
+    failure is a warning, never fatal."""
+    dest_root = upstream_dir / "xingjiu29"
+    dest_root.mkdir(parents=True, exist_ok=True)
+    text = fetch_text(
+        f"https://api.github.com/users/{XINGJIU_USER}"
+        "/repos?per_page=100")
+    repos = []
+    if text:
+        try:
+            repos = [r["name"] for r in json.loads(text)
+                     if isinstance(r, dict) and r.get("name")
+                     and not r.get("fork")]
+        except ValueError:
+            repos = []
+    if not repos:
+        print("WARNING: xingjiu29 repo enumeration failed; "
+              "keeping existing clones", file=sys.stderr)
+        return dest_root
+    for name in sorted(repos):
+        dest = dest_root / name
+        if dest.is_dir() and any(dest.iterdir()):
+            continue
+        url = f"https://github.com/{XINGJIU_USER}/{name}.git"
+        if not _run_git(["clone", "--depth", "1", url, str(dest)]):
+            print(f"WARNING: clone of xingjiu29/{name} failed",
+                  file=sys.stderr)
+            if dest.exists():
+                import shutil
+                shutil.rmtree(dest, ignore_errors=True)
+    return dest_root
 
 # Platforms, in the order they are emitted.
 PLATFORMS = ["Surge", "QuantumultX", "Loon", "Clash", "Shadowrocket", "AdGuard"]
@@ -1457,7 +1567,7 @@ def normalize_script_url(url: str) -> str:
 def script_url_to_relpath(url: str) -> str | None:
     """Map a script URL to its path under scripts/ in this repo.
     Returns None when the URL cannot be mapped (kept as-is)."""
-    url = normalize_script_url(url)
+    url = normalize_script_url(url).split("?")[0]
     m = re.match(
         r"https://raw\.githubusercontent\.com/([^/]+)/([^/]+)/(.+)$", url)
     if m:
@@ -1465,6 +1575,7 @@ def script_url_to_relpath(url: str) -> str | None:
         m2 = re.match(r"refs/heads/([^/]+)/(.+)$", rest)
         path = m2.group(2) if m2 else (
             rest.split("/", 1)[1] if "/" in rest else rest)
+        path = urllib.parse.unquote(path)
         path = urllib.parse.unquote(path)
         if owner == "fmz200" and repo == "wool_scripts":
             if path.startswith("Scripts/") or path.startswith(
@@ -1792,11 +1903,15 @@ def build_rewrite(root: Path, upstream_dir: Path,
             if p.is_file():
                 all_texts[f"zenmo/{name}"] = p.read_text(
                     encoding="utf-8", errors="replace")
-    # xingjiu29/H-Would-Group: Huazhu ad-removal snippet (QX).
-    hz = upstream_dir / "xingjiu29" / "H Would Group.snippet"
-    if hz.is_file():
-        all_texts["xingjiu29/H Would Group.snippet"] = hz.read_text(
+    # xingjiu29 (杏九): per-app repos, auto-discovered. QX
+    # snippets and Loon/Surge native modules alike go into
+    # all_texts so their script URLs join the mirror map.
+    xj_modules = xingjiu_modules(upstream_dir / "xingjiu29")
+    for mod in xj_modules:
+        key = (f"xingjiu29/{mod['repo']}/{mod['path'].name}")
+        all_texts[key] = mod["path"].read_text(
             encoding="utf-8", errors="replace")
+        mod["key"] = key
     if not all_texts:
         print("WARNING: no rewrite sources available; keeping previous "
               "rewrite/ output", file=sys.stderr)
@@ -1810,7 +1925,14 @@ def build_rewrite(root: Path, upstream_dir: Path,
     url_map: dict = {}
     unresolved: set = set()
     for text in all_texts.values():
-        for url in collect_script_urls(text):
+        urls = collect_script_urls(text)
+        # Loon/Surge native modules reference scripts as
+        # script-path=<url>, not QX script-* actions.
+        urls |= set(re.findall(
+            r"https://raw\.githubusercontent\.com/[^\s\"'<>,]+?\.js"
+            r"(?:\?[^\s\"'<>,]*)?",
+            text))
+        for url in urls:
             rel = script_url_to_relpath(url)
             if rel is None:
                 unresolved.add(url)
@@ -1823,7 +1945,8 @@ def build_rewrite(root: Path, upstream_dir: Path,
             # scripts/ or in an upstream tree we mirror.
             if (scripts_dir / target).is_file() or _script_in_upstream(
                     upstream_dir, rel):
-                url_map[url] = f"{OUR_RAW_BASE}/scripts/{target}"
+                url_map[url] = (f"{OUR_RAW_BASE}/scripts/"
+                                + urllib.parse.quote(target))
             else:
                 unresolved.add(url)
     stats["urls_unresolved"] = len(unresolved)
@@ -1914,35 +2037,68 @@ def build_rewrite(root: Path, upstream_dir: Path,
         text_out = _ensure_mitm_section(text_out, hosts)
         _write_if_changed(rw_dir / f"{stem}-ZenmoFeiShi.snippet", text_out)
         stats["zenmo_files"] = stats.get("zenmo_files", 0) + 1
-    # -- xingjiu29 Huazhu snippet (upstream original, QX) --
-    hz_key = "xingjiu29/H Would Group.snippet"
-    if hz_key in all_texts:
-        body, n = rewrite_script_urls(all_texts[hz_key], url_map)
-        # Keep fmz200's supplementary reject rules (appapi splash,
-        # upgrade check, search banner) that the script version
-        # does not cover; this file replaces his split snippet.
-        fmz_hz = []
-        if "fmz200/rewrite.snippet" in all_texts:
-            sections, _pre = split_qx_by_app(
-                all_texts["fmz200/rewrite.snippet"])
-            fmz_hz = sections.get("华住会", [])
-        if fmz_hz:
-            body = (body.rstrip("\n") + "\n\n"
-                    "# fmz200 补充拦截 (wool_scripts)\n"
-                    + "\n".join(fmz_hz) + "\n")
+    # -- xingjiu29 modules (upstream originals, auto-discovered) --
+    # QX snippets land flat as <app>-xingjiu29.snippet (华住会
+    # keeps its established plain name); Loon/Surge native
+    # modules land as <app>-xingjiu29.lpx/.sgmodule variants
+    # under rewrite/<client>/. Script URLs point at our
+    # scripts/ mirror when mirrored. Stale -xingjiu29 outputs
+    # (repo removed/renamed upstream) are pruned when discovery
+    # succeeded.
+    if xj_modules:
+        for stale in rw_dir.glob("*-xingjiu29.snippet"):
+            stale.unlink()
+        for client in ("Loon", "Surge"):
+            cdir = rw_dir / client
+            if cdir.is_dir():
+                for stale in cdir.glob("*-xingjiu29.*"):
+                    stale.unlink()
+    for mod in xj_modules:
+        body = all_texts[mod["key"]]
+        # Native modules: rewrite mirrored script URLs in place
+        # (script-path= form); QX snippets use the action form.
+        for orig, ours in url_map.items():
+            if orig in body:
+                body = body.replace(orig, ours)
+                stats["urls_rewritten"] += 1
+        body, n = rewrite_script_urls(body, url_map)
         stats["urls_rewritten"] += n
+        if mod["app"] == "华住会" and mod["platform"] == "QuantumultX":
+            # Keep fmz200's supplementary reject rules (appapi
+            # splash, upgrade check, search banner) that the
+            # script version does not cover.
+            fmz_hz = []
+            if "fmz200/rewrite.snippet" in all_texts:
+                sections, _pre = split_qx_by_app(
+                    all_texts["fmz200/rewrite.snippet"])
+                fmz_hz = sections.get("华住会", [])
+            if fmz_hz:
+                body = (body.rstrip("\n") + "\n\n"
+                        "# fmz200 补充拦截 (wool_scripts)\n"
+                        + "\n".join(fmz_hz) + "\n")
         hosts = extract_mitm_hostnames(body)
         all_mitm |= hosts
-        header = [
-            "# 华住会 (xingjiu29/H-Would-Group H Would Group.snippet)",
-            "# Source: https://github.com/xingjiu29/H-Would-Group",
-            "# Author: 杏九",
-            "# Generated by tools/generate.py; do not edit by hand.",
-        ]
-        text_out = "\n".join(header) + "\n" + body
-        text_out = _ensure_mitm_section(text_out, hosts)
-        _write_if_changed(rw_dir / "华住会.snippet", text_out)
-        stats["xingjiu29_files"] = 1
+        app, repo = mod["app"], mod["repo"]
+        if mod["platform"] == "QuantumultX":
+            header = [
+                f"# {app} (xingjiu29/{repo} {mod['path'].name})",
+                f"# Source: https://github.com/xingjiu29/{repo}",
+                "# Author: 杏九",
+                "# Generated by tools/generate.py; do not edit "
+                "by hand.",
+            ]
+            text_out = "\n".join(header) + "\n" + body
+            text_out = _ensure_mitm_section(text_out, hosts)
+            fname = ("华住会.snippet" if app == "华住会"
+                     else f"{app}-xingjiu29.snippet")
+            _write_if_changed(rw_dir / fname, text_out)
+        else:
+            ext = ".lpx" if mod["platform"] == "Loon" else ".sgmodule"
+            header = (f"# {app} ({mod['platform']}, upstream-native "
+                      f"xingjiu29/{repo})\n")
+            dest = rw_dir / mod["platform"] / f"{app}-xingjiu29{ext}"
+            _write_if_changed(dest, header + body)
+        stats["xingjiu29_files"] = stats.get("xingjiu29_files", 0) + 1
     # Remove stale -ddgksf2013 duplicates from the old collision
     # logic (plain .conf is the single canonical copy now).
     for stale in rw_dir.glob("*-ddgksf2013.conf"):
@@ -1981,10 +2137,9 @@ def _script_in_upstream(upstream_dir: Path, rel: str) -> bool:
     if rel.startswith("third-party/ZenmoFeiShi/Qx/"):
         return (upstream_dir / "zenmo"
                 / rel[len("third-party/ZenmoFeiShi/Qx/"):]).is_file()
-    if rel.startswith("third-party/xingjiu29/H-Would-Group/"):
+    if rel.startswith("third-party/xingjiu29/"):
         return (upstream_dir / "xingjiu29"
-                / rel[len("third-party/xingjiu29/H-Would-Group/"):]
-                ).is_file()
+                / rel[len("third-party/xingjiu29/"):]).is_file()
     if rel.startswith("third-party/"):
         return (upstream_dir / rel).is_file()
     return False
@@ -2158,22 +2313,17 @@ def build_scripts(root: Path, upstream_dir: Path,
                         stats["excluded_secrets"] += 1
                         continue
                     entries.append((rel, data, "third_party"))
-    # xingjiu29 Huazhu scripts (QX / Surge / Loon variants).
-    hz_dir = upstream_dir / "xingjiu29"
-    if hz_dir.is_dir():
-        for name in ("H Would Group-QX.js", "H Would Group-Surge.js",
-                     "H Would Group.js"):
-            src = hz_dir / name
-            if not src.is_file():
-                continue
-            rel = f"third-party/xingjiu29/H-Would-Group/{name}"
-            if any(e[0] == rel for e in entries):
-                continue
-            data = src.read_bytes()
-            if looks_like_secret(data):
-                stats["excluded_secrets"] += 1
-                continue
-            entries.append((rel, data, "third_party"))
+    # xingjiu29 scripts: mirror every JS in his per-app repos
+    # (QX / Surge / Loon variants alike) so module script URLs
+    # can point at our scripts/ mirror.
+    xj_dir = upstream_dir / "xingjiu29"
+    if xj_dir.is_dir():
+        for repo_dir in sorted(xj_dir.iterdir()):
+            if repo_dir.is_dir() and not repo_dir.name.startswith("."):
+                collect_tree(
+                    repo_dir,
+                    f"third-party/xingjiu29/{repo_dir.name}",
+                    "third_party")
     # Third-party scripts referenced by the rewrite rules: collect the
     # script URLs from the UPSTREAM rewrite sources (not from the
     # already-built rewrite/ output, which is empty on a first run)
@@ -2849,9 +2999,9 @@ def build(root: Path, upstream_dir: Path, skip_base: bool,
     #    Missing clones are fetched (1 retry); failure is a warning.
     if not skip_upstream:
         for name in ("fmz200", "ddgksf2013-Filter", "ddgksf2013-Rewrite",
-                     "ddgksf2013-Scripts", "ddgksf2013-Profile", "zenmo",
-                     "xingjiu29"):
+                     "ddgksf2013-Scripts", "ddgksf2013-Profile", "zenmo"):
             ensure_upstream(upstream_dir, name)
+        ensure_xingjiu(upstream_dir)
         if not skip_freshness:
             ensure_upstream(upstream_dir, "v2fly")
             ensure_upstream(upstream_dir, "ddranic")

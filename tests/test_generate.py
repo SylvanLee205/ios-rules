@@ -509,6 +509,37 @@ def test_zenmo_auto_discovery():
         assert generate.zenmo_snippets(zen) == ["NewApp.snippet"]
 
 
+def test_xingjiu_auto_discovery():
+    with tempfile.TemporaryDirectory() as td:
+        xj = Path(td)
+        (xj / "Walmart").mkdir()
+        (xj / "Walmart" / "Walmart.plugin").write_text(
+            "#!name = 沃尔玛去广告\n#!author = 杏九\n"
+            "[Script]\nhttp-response ^https://a\\.example\\.com/ad "
+            "script-path=https://raw.githubusercontent.com/"
+            "xingjiu29/Walmart/main/Walmart.js\n", encoding="utf-8")
+        (xj / "KFC").mkdir()
+        (xj / "KFC" / "KFC").write_text(
+            "#!name = 肯德基去广告\n[Rule]\n"
+            "DOMAIN,ads.example.com,REJECT\n", encoding="utf-8")
+        (xj / "FooVip").mkdir()
+        (xj / "FooVip" / "Foo.plugin").write_text(
+            "#!name = Foo解锁会员\n[Rule]\n"
+            "DOMAIN,a.example.com,REJECT\n", encoding="utf-8")
+        (xj / "Bar").mkdir()
+        (xj / "Bar" / "Bar.plugin").write_text(
+            "#!name = Bar去广告\n[Script]\n"
+            "http-response ^https://a\\.example\\.com "
+            "script-path=https://example.com/b.js\n"
+            "# level = 20 in a comment is fine\n", encoding="utf-8")
+        mods = generate.xingjiu_modules(xj)
+        assert [(m["repo"], m["app"], m["platform"])
+                for m in mods] == [
+            ("Bar", "Bar", "Loon"),
+            ("KFC", "肯德基", "Loon"),
+            ("Walmart", "沃尔玛", "Loon")], mods
+
+
 def test_merge_flat_newest_wins():
     import build_site as bs
     import json as _json
@@ -632,6 +663,7 @@ if __name__ == "__main__":
     test_convert_clients()
     test_convert_filter_render()
     test_zenmo_auto_discovery()
+    test_xingjiu_auto_discovery()
     test_merge_flat_newest_wins()
     test_refinement_overlay()
     print("ALL TESTS PASSED")

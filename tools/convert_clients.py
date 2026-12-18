@@ -528,16 +528,7 @@ def load_native(upstream_dir: Path) -> dict:
              Path("/tmp/fmt/upstream/wool_scripts-main")]
     base = next((r for r in roots if r.is_dir()), None)
     out = {}
-    # xingjiu29/H-Would-Group upstream-native Huazhu modules.
-    hz = upstream_dir / "xingjiu29"
-    hz_native = {}
-    if (hz / "H Would Group.plugin").is_file():
-        hz_native["Loon"] = hz / "H Would Group.plugin"
-    if (hz / "H Would Group.sgmodule").is_file():
-        hz_native["Surge"] = hz / "H Would Group.sgmodule"
     if base is None:
-        for entry, path in hz_native.items():
-            out[entry] = {_norm_name("华住会"): path}
         return out
     for entry, (rel, pat) in _NATIVE_DIRS.items():
         found = {}
@@ -551,8 +542,6 @@ def load_native(upstream_dir: Path) -> dict:
                 if m:
                     found[_norm_name(m.group(1))] = p
         out[entry] = found
-    for entry, path in hz_native.items():
-        out.setdefault(entry, {})[_norm_name("华住会")] = path
     return out
 
 
@@ -636,9 +625,7 @@ def build(root: Path, upstream_dir: Path) -> dict:
                 text = native_path.read_text(encoding="utf-8",
                                              errors="replace")
                 text = _rewrite_script_urls(text, root)
-                src_label = ("xingjiu29/H-Would-Group"
-                             if "xingjiu29" in native_path.parts
-                             else "fmz200/wool_scripts")
+                src_label = "fmz200/wool_scripts"
                 header = (f"# {name} ({entry}, upstream-native "
                           f"{src_label})\n")
                 if entry == "Stash":
@@ -669,8 +656,18 @@ def build(root: Path, upstream_dir: Path) -> dict:
             folder = root / "rewrite" / entry
             if folder.is_dir():
                 for f in folder.iterdir():
-                    if f.is_file() and f not in keep:
-                        f.unlink()
+                    if not f.is_file() or f in keep:
+                        continue
+                    # xingjiu29 native variants are written by
+                    # generate.py (upstream originals); keep them.
+                    try:
+                        head = f.read_text(
+                            encoding="utf-8", errors="replace")[:200]
+                    except OSError:
+                        head = ""
+                    if "upstream-native xingjiu29/" in head:
+                        continue
+                    f.unlink()
     stats_path = root / "tools" / "client-convert-stats.json"
     stats_path.write_text(json.dumps(
         {k: stats[k] for k in sorted(stats) if stats[k]},
