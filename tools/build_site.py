@@ -1926,9 +1926,15 @@ def merge_flat(entries: list, root=None) -> list:
                             if t not in types:
                                 types.append(t)
         for variants in files.values():
-            # xingjiu29 native variant first (actively maintained
+            # Fuller variant first: clicking a card copies
+            # variants[0] and the card shows its rule count, so
+            # the variant covering the most rules must lead
+            # (58汽车 filter .list 31 over rewrite .snippet 2,
+            # not the other way round). Ties keep the upstream
+            # preference: xingjiu29 native (actively maintained
             # fourth upstream), then rewrite/, then filter/ .list.
             variants.sort(key=lambda f: (
+                -f.get("rules", 0),
                 0 if "-xingjiu29." in f["path"] else
                 1 if f["path"].startswith("rewrite/") else 2))
         primary["files"] = files

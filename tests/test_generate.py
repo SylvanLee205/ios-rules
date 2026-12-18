@@ -580,6 +580,54 @@ def test_merge_flat_newest_wins():
             "rewrite/Youtube-ZenmoFeiShi.snippet"]
 
 
+def test_merge_flat_fuller_variant_first():
+    """Card click copies variants[0]: the fuller variant leads.
+
+    58汽车 regression: rewrite .snippet had 2 rules, filter
+    .list 31, yet the snippet led and was the default copy.
+    Ties keep the upstream preference (xingjiu29 > rewrite >
+    filter); a smaller xingjiu29 variant no longer leads."""
+    import build_site as bs
+
+    def entry(name, path, rules, platform="QuantumultX"):
+        return {"name": name, "path": path, "rules": rules,
+                "desc": "", "types": [], "mitm": 2,
+                "files": {platform: {"path": path, "rules": rules}}}
+
+    merged = bs.merge_flat([
+        entry("58汽车", "rewrite/58汽车.snippet", 2),
+        entry("58汽车", "filter/58汽车.list", 31),
+    ])
+    qx = merged[0]["files"]["QuantumultX"]
+    assert [v["path"] for v in qx] == [
+        "filter/58汽车.list", "rewrite/58汽车.snippet"], qx
+
+    # Tie: rewrite/ still leads filter/ .list.
+    merged = bs.merge_flat([
+        entry("Tie", "filter/Tie.list", 5),
+        entry("Tie", "rewrite/Tie.snippet", 5),
+    ])
+    qx = merged[0]["files"]["QuantumultX"]
+    assert qx[0]["path"] == "rewrite/Tie.snippet", qx
+
+    # Smaller xingjiu29 native variant yields to the fuller one;
+    # at equal size it still leads.
+    merged = bs.merge_flat([
+        entry("华住会", "rewrite/Surge/华住会-xingjiu29.sgmodule",
+              3, "Surge"),
+        entry("华住会", "rewrite/Surge/华住会.sgmodule", 6, "Surge"),
+    ])
+    surge = merged[0]["files"]["Surge"]
+    assert surge[0]["rules"] == 6, surge
+    merged = bs.merge_flat([
+        entry("华住会", "rewrite/Surge/华住会.sgmodule", 3, "Surge"),
+        entry("华住会", "rewrite/Surge/华住会-xingjiu29.sgmodule",
+              3, "Surge"),
+    ])
+    surge = merged[0]["files"]["Surge"]
+    assert "-xingjiu29." in surge[0]["path"], surge
+
+
 def test_refinement_overlay():
     """ACL4SSR/LM-Firefly/Semporia/QuixoticHeart per-service lists
     overlay main services; aggregates and IP-ASN never land."""
@@ -738,6 +786,7 @@ if __name__ == "__main__":
     test_zenmo_auto_discovery()
     test_xingjiu_auto_discovery()
     test_merge_flat_newest_wins()
+    test_merge_flat_fuller_variant_first()
     test_refinement_overlay()
     test_clash_plain_variants()
     print("ALL TESTS PASSED")
