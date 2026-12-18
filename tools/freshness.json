@@ -420,8 +420,8 @@
   "sha256": "931ead915ca6524974361d9fac48f45670f42784921345837e458459de48df86"
  },
  "rewrite/RuleHub-YouTube.snippet": {
-  "date": "2026-12-17",
-  "sha256": "60f367a4204db86636b9883653ecf61e3e444a17b4187f7615087fe2bed8e1a6"
+  "date": "2026-12-18",
+  "sha256": "00c0b88d1a12e01d05de598a4f1a9269b26919202345f8f3a72a4b54f845fb1f"
  },
  "rewrite/SF-ZenmoFeiShi.snippet": {
   "date": "2026-12-18",
@@ -1181,7 +1181,7 @@
  },
  "rewrite/华住会.snippet": {
   "date": "2026-12-18",
-  "sha256": "80535db3fc06a357484331a5f45ca3b7f5d7fe22cb51d24150b273800bf756b7"
+  "sha256": "0fd07a60622efdc1f3b8228dd0b94c0879e753f83dea812dbb635c7c1721a17e"
  },
  "rewrite/华宝智投.snippet": {
   "date": "2026-12-12",
@@ -2970,6 +2970,10 @@
  "rewrite/银盛通.snippet": {
   "date": "2026-12-12",
   "sha256": "8fb60f6b47ce59c2a9de5073d84f0a05fe613262be9fc16f2ff1c4b177eb91f4"
+ },
+ "rewrite/锦江荟-xingjiu29.snippet": {
+  "date": "2026-12-18",
+  "sha256": "ff8bad5029abe565bd245cd92481cda9510808579db4b8133e50eb9af0239e4c"
  },
  "rewrite/锦江荟APP.snippet": {
   "date": "2026-12-12",
