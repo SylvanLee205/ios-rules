@@ -866,6 +866,11 @@ def sync_bm7_base(root: Path) -> dict:
                 if not member.name.startswith(BM7_TARBALL_PREFIX):
                     continue
                 rel = member.name[len(BM7_TARBALL_PREFIX):]
+                # Per-service bm7 READMEs are stale (2025 stats, old
+                # branch links); removed from the repo 2026-12-18.
+                # Keep only the per-client folder README.
+                if rel.endswith("/README.md") and rel.count("/") >= 2:
+                    continue
                 dest = root / "rule" / rel
                 dest.parent.mkdir(parents=True, exist_ok=True)
                 fobj = tar.extractfile(member)
