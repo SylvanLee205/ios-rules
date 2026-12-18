@@ -1,21 +1,62 @@
 # NAME: AppleCDN
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# NOTE: long-tail service; sources: jard1n/Surge/Rule/Apple/AppleCDN.list.
+# NOTE: long-tail service; sources: jard1n/Surge/Rule/Apple/AppleCDN.list, jard1n/Surge/Rule/Apple/AppleNoChinaCDN.list.
 HOST,aod.itunes.apple.com,AppleCDN
 HOST,app-site-association.cdn-apple.com,AppleCDN
 HOST,appldnld.apple.com,AppleCDN
+HOST,apple.comscoreresearch.com,AppleCDN
 HOST,apptrailers.itunes.apple.com,AppleCDN
+HOST,cdn.apple-cloudkit.com,AppleCDN
+HOST,cvws.icloud-content.com,AppleCDN
+HOST,developer.apple.com,AppleCDN
+HOST,devimages-cdn.apple.com,AppleCDN
+HOST,devstreaming-cdn.apple.com,AppleCDN
+HOST,docs-assets.developer.apple.com,AppleCDN
 HOST,download.developer.apple.com,AppleCDN
 HOST,downloaddispatch.itunes.apple.com,AppleCDN
+HOST,gspe1-ssl.ls.apple.com,AppleCDN
+HOST,hls-svod.itunes.apple.com,AppleCDN
 HOST,iosapps.itunes.apple.com,AppleCDN
+HOST,js-cdn.music.apple.com,AppleCDN
+HOST,mask-api.fe.apple-dns.net,AppleCDN
+HOST,mask-api.icloud.com,AppleCDN
+HOST,mask-h2.icloud.com,AppleCDN
+HOST,mask-t.apple-dns.net,AppleCDN
+HOST,mask.apple-dns.net,AppleCDN
+HOST,mask.icloud.com,AppleCDN
 HOST,mvod.itunes.apple.com,AppleCDN
+HOST,news-assets.apple.com,AppleCDN
+HOST,news-client.apple.com,AppleCDN
+HOST,news-edge.apple.com,AppleCDN
+HOST,news-events.apple.com,AppleCDN
+HOST,np-edge.itunes.apple.com,AppleCDN
 HOST,oscdn.apple.com,AppleCDN
 HOST,osxapps.itunes.apple.com,AppleCDN
+HOST,play-edge.itunes.apple.com,AppleCDN
+HOST,sandbox.itunes.apple.com,AppleCDN
 HOST,streamingaudio.itunes.apple.com,AppleCDN
 HOST,supportdownload.apple.com,AppleCDN
 HOST,swcdn.apple.com,AppleCDN
+HOST,testflight.apple.com,AppleCDN
+HOST,tv.applemusic.com,AppleCDN
 HOST,updates-http.cdn-apple.com,AppleCDN
 HOST,updates.cdn-apple.com,AppleCDN
+HOST,uts-api.itunes.apple.com,AppleCDN
+HOST-SUFFIX,apple-dns.net,AppleCDN
+HOST-SUFFIX,apple.news,AppleCDN
+HOST-SUFFIX,audio-ssl.itunes.apple.com,AppleCDN
+HOST-SUFFIX,blobstore.apple.com,AppleCDN
+HOST-SUFFIX,cdn-apple.com,AppleCDN
+HOST-SUFFIX,digicert.com,AppleCDN
+HOST-SUFFIX,hls-amt.itunes.apple.com,AppleCDN
+HOST-SUFFIX,hls.itunes.apple.com,AppleCDN
 HOST-SUFFIX,mzstatic.com,AppleCDN
+HOST-SUFFIX,ocsp.apple.com,AppleCDN
+HOST-SUFFIX,tv.apple.com,AppleCDN
+USER-AGENT,AppleNews*,AppleCDN
+USER-AGENT,AppleTV*,AppleCDN
 USER-AGENT,com.apple.appstored*,AppleCDN
+USER-AGENT,com.apple.news*,AppleCDN
+USER-AGENT,com.apple.trustd*,AppleCDN
+USER-AGENT,com.apple.tv*,AppleCDN
