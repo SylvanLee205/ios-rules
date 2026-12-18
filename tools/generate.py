@@ -1918,6 +1918,18 @@ def build_rewrite(root: Path, upstream_dir: Path,
     hz_key = "xingjiu29/H Would Group.snippet"
     if hz_key in all_texts:
         body, n = rewrite_script_urls(all_texts[hz_key], url_map)
+        # Keep fmz200's supplementary reject rules (appapi splash,
+        # upgrade check, search banner) that the script version
+        # does not cover; this file replaces his split snippet.
+        fmz_hz = []
+        if "fmz200/rewrite.snippet" in all_texts:
+            sections, _pre = split_qx_by_app(
+                all_texts["fmz200/rewrite.snippet"])
+            fmz_hz = sections.get("华住会", [])
+        if fmz_hz:
+            body = (body.rstrip("\n") + "\n\n"
+                    "# fmz200 补充拦截 (wool_scripts)\n"
+                    + "\n".join(fmz_hz) + "\n")
         stats["urls_rewritten"] += n
         hosts = extract_mitm_hostnames(body)
         all_mitm |= hosts

@@ -589,7 +589,7 @@ def _rewrite_script_urls(text: str, root: Path) -> str:
             return f"{OUR_RAW}/scripts/{target}"
         return url
 
-    return re.sub(r"https://raw\.githubusercontent\.com/[^\s\"'<>]+",
+    return re.sub(r"https://raw\.githubusercontent\.com/[^\s\"'<>,]+",
                   repl, text)
 
 
