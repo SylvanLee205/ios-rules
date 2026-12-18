@@ -129,6 +129,7 @@ ZH_NAMES = {
 # Subtitle annotations: every card carries one (MagicRule-style).
 # Chinese/common name where known, otherwise a proper display name.
 SUBTITLES = {
+ "ByteDance":"字节跳动域名拦截","UnblockURLinWeChat":"微信解除链接限制（conf）",
  "115":"115网盘","1337x":"1337x 资源站","17173":"17173游戏网","178":"178游戏网",
  "2KGames":"2K Games 游戏","360Cloud":"360云服务","3dm":"3DM游戏网","4399":"4399小游戏",
  "4chan":"4chan 论坛","4Paradigm":"第四范式","51nod":"51Nod 编程","8btc":"巴比特",
@@ -952,7 +953,7 @@ def _norm(s: str) -> str:
 
 
 def _clean(name: str) -> str:
-    return re.sub(r"[（(].*?[)）]", "", name).strip()
+    return re.sub(r"[（(].*?[)）]", "", name).strip().strip("_- ")
 
 
 def _match_score(term: str, track: str) -> int:
