@@ -28,6 +28,8 @@
 - [VPSDance/ai-proxy-rules](https://github.com/VPSDance/ai-proxy-rules)
 - [jinxinkai/clash-ai-rules](https://github.com/jinxinkai/clash-ai-rules)
 - [Cats-Team/AdRules](https://github.com/Cats-Team/AdRules)
+- [Jard1n/VPN_Tool](https://github.com/Jard1n/VPN_Tool)（AppleCDN / AppleDirect）
+- [xingjiu29/H-Would-Group](https://github.com/xingjiu29/H-Would-Group)（华住会去广告，作者杏九）
 - [Hey-sayiwanna/YouTube-ChipBar-Surge](https://github.com/Hey-sayiwanna/YouTube-ChipBar-Surge)（RuleHub YouTube 增强 QX 版适配自其 Surge 模块）
 - 脚本来源：[chavyleung/scripts](https://github.com/chavyleung/scripts)、[zirawell/R-Store](https://github.com/zirawell/R-Store)、[lowking/Scripts](https://github.com/lowking/Scripts)、[XidNDD/2020scripts](https://github.com/XidNDD/2020scripts)、[app2smile/rules](https://github.com/app2smile/rules)、[NobyDa/Script](https://github.com/NobyDa/Script)、[FoKit/Scripts](https://github.com/FoKit/Scripts)、[rartv/EmbyPublic](https://github.com/rartv/EmbyPublic)、[Sliverkiss/QuantumultX](https://github.com/Sliverkiss/QuantumultX)、[dompling/Script](https://github.com/dompling/Script)、[id77/QuantumultX](https://github.com/id77/QuantumultX)、[iepngs/Script](https://github.com/iepngs/Script)、[zmqcherish/proxy-script](https://github.com/zmqcherish/proxy-script)、[LinYuanovo/scripts](https://github.com/LinYuanovo/scripts)、[Maasea/sgmodule](https://github.com/Maasea/sgmodule)、[Peng-YM/QuanX](https://github.com/Peng-YM/QuanX)、[barrym-chen/Script](https://github.com/barrym-chen/Script)、[chouchoui/QuanX](https://github.com/chouchoui/QuanX)、[ishowshu/qx](https://github.com/ishowshu/qx)、[kokoryh/Script](https://github.com/kokoryh/Script)、[toulanboy/scripts](https://github.com/toulanboy/scripts)、[zZPiglet/Task](https://github.com/zZPiglet/Task)
 

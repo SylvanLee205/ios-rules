@@ -528,7 +528,16 @@ def load_native(upstream_dir: Path) -> dict:
              Path("/tmp/fmt/upstream/wool_scripts-main")]
     base = next((r for r in roots if r.is_dir()), None)
     out = {}
+    # xingjiu29/H-Would-Group upstream-native Huazhu modules.
+    hz = upstream_dir / "xingjiu29"
+    hz_native = {}
+    if (hz / "H Would Group.plugin").is_file():
+        hz_native["Loon"] = hz / "H Would Group.plugin"
+    if (hz / "H Would Group.sgmodule").is_file():
+        hz_native["Surge"] = hz / "H Would Group.sgmodule"
     if base is None:
+        for entry, path in hz_native.items():
+            out[entry] = {_norm_name("华住会"): path}
         return out
     for entry, (rel, pat) in _NATIVE_DIRS.items():
         found = {}
@@ -542,6 +551,8 @@ def load_native(upstream_dir: Path) -> dict:
                 if m:
                     found[_norm_name(m.group(1))] = p
         out[entry] = found
+    for entry, path in hz_native.items():
+        out.setdefault(entry, {})[_norm_name("华住会")] = path
     return out
 
 
@@ -562,6 +573,11 @@ def _rewrite_script_urls(text: str, root: Path) -> str:
             return url
         owner, repo, rest = mm.groups()
         path = rest.split("/", 1)[1] if "/" in rest else rest
+        # refs/heads/<branch>/ prefix + %20 in file names
+        if path.startswith("heads/"):
+            path = path.split("/", 2)[-1] if path.count("/") >= 2 else path
+        import urllib.parse as _up
+        path = _up.unquote(path)
         if owner == "fmz200":
             identity = f"fmz200/{path}"
         elif owner == "ddgksf2013" and repo == "Scripts":
@@ -620,8 +636,11 @@ def build(root: Path, upstream_dir: Path) -> dict:
                 text = native_path.read_text(encoding="utf-8",
                                              errors="replace")
                 text = _rewrite_script_urls(text, root)
+                src_label = ("xingjiu29/H-Would-Group"
+                             if "xingjiu29" in native_path.parts
+                             else "fmz200/wool_scripts")
                 header = (f"# {name} ({entry}, upstream-native "
-                          f"fmz200/wool_scripts)\n")
+                          f"{src_label})\n")
                 if entry == "Stash":
                     text = header + text
                 else:

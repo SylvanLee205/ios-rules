@@ -92,6 +92,9 @@ ICON_ALIASES = {
     "AppleMusic": "Apple Music", "AppleTV": "Apple TV",
     "GoogleDrive": "Google Drive", "MicrosoftEdge": "Microsoft Edge",
     "12306": "铁路12306", "AcFun": "AcFun", "Adidas": "adidas",
+    "Brave": "Brave", "BuBeiDanCi": "不背单词", "华住会": "华住会",
+    "agilebits": "1Password", "lkcoffee": "瑞幸咖啡",
+    "ddmaicai": "叮咚买菜", "now": "Now TV",
 }
 
 # Chinese display names (README headings cover most; these fill gaps).
@@ -314,6 +317,21 @@ SUBTITLES = {
  "yy":"YY 直播","z-library":"Z-Library 图书","zaobao":"联合早报","zeplin":"Zeplin 设计协作",
  "zhihu":"知乎","zhubajie":"猪八戒网","ziroom":"自如租房","zoom":"Zoom 会议","zotero":"Zotero 文献管理",
  "zscaler":"Zscaler 安全","zte":"中兴","zto-express":"中通快递","zuoyebang":"作业帮","zynga":"Zynga 游戏",
+ "ACG":"动漫游戏","AndroidDownload":"Android 应用下载","Antivirus":"杀毒与安全软件",
+ "AppleAPNs":"Apple APNs 推送","AppleCDN":"Apple CDN","AppleDirect":"Apple 直连",
+ "Brave":"Brave 浏览器","BuBeiDanCi":"不背单词","ChinaGame":"中国游戏",
+ "Communication":"通信服务","Container":"容器与云原生","DDNS":"动态域名解析",
+ "DoH":"加密 DNS","ECommerce":"电子商务","GlobalAI":"全球 AI",
+ "GlobalCDN":"全球 CDN 服务","GlobalGame":"全球游戏","GlobalNetDisk":"全球网盘服务",
+ "IPFS":"IPFS 分布式存储","MicrosoftProxy":"Microsoft 代理","Novel":"网络小说",
+ "PasswordManager":"密码管理","RemoteControl":"远程控制",
+ "SocialMediaGlobal":"全球社交媒体","URLShortener":"URL 短链接",
+ "VoIP":"VoIP 通信","WebArchive":"网络存档","WikiCN":"中文百科",
+ "agilebits":"1Password 密码管理","lkcoffee":"瑞幸咖啡","ddmaicai":"叮咚买菜",
+ "now":"Now TV 电视","xai":"Grok / xAI","IPTVMainland":"IPTV 中国大陆地区",
+ "IPTVOther":"IPTV 全球","bytedance-ai-!cn":"字节跳动国际 AI",
+ "showtimeanytime":"Showtime 流媒体","singtaonewscorp":"星岛日报",
+ "华住会":"华住会去广告",
 }
 
 _SUFFIX_ZH = [("Cloud","云服务"),("Music","音乐"),("Video","视频"),("TV","电视"),
@@ -389,6 +407,18 @@ ICON_OVERRIDES = {
     "apple-intelligence": "https://www.apple.com/favicon.ico",
     # Own YouTube enhancement card -> official YouTube artwork.
     "RuleHub-YouTube": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/77/e7/0177e7c3-4911-c8e3-3a9f-c3b4c25ccad0/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/100x100bb.jpg",
+    # Official Huazhu artwork (from the upstream module header).
+    "华住会": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/29/b7/f929b755-1557-1574-6109-6cc4b48e8b3e/AppIcon-0-1x_U007ephone-0-11-0-85-220-0.png/100x100bb.jpg",
+    # Aggregate categories: no single app icon, letter fallback
+    # instead of a random same-named app.
+    "ACG": "", "AndroidDownload": "", "Antivirus": "",
+    "AppleAPNs": "", "AppleCDN": "", "AppleDirect": "",
+    "ChinaGame": "", "Communication": "", "Container": "",
+    "DDNS": "", "DoH": "", "ECommerce": "", "GlobalAI": "",
+    "GlobalCDN": "", "GlobalGame": "", "GlobalNetDisk": "",
+    "MicrosoftProxy": "", "Novel": "", "PasswordManager": "",
+    "RemoteControl": "", "SocialMediaGlobal": "",
+    "URLShortener": "", "VoIP": "", "WebArchive": "", "WikiCN": "",
 }
 
 _TYPE_MAP = {"DOMAIN": "HOST", "DOMAIN-SUFFIX": "HOST-SUFFIX",

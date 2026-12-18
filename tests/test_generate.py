@@ -404,8 +404,10 @@ def test_extra_layer():
                                            encoding="utf-8")
         stats = generate.merge_freshness(root, upstream)
         # Main layer untouched in shape; long-tail migrated out.
+        # + the two curated static long-tail services (Brave /
+        # BuBeiDanCi), which need no upstream clone.
         assert sorted(d.name for d in qx.iterdir() if d.is_dir()) == \
-            ["AppleMusic", "Netflix"]
+            ["AppleMusic", "Brave", "BuBeiDanCi", "Netflix"]
         # Normalized duplicate merged into the main service.
         apple = (qx / "AppleMusic" / "AppleMusic.list").read_text(
             encoding="utf-8")
@@ -429,7 +431,7 @@ def test_extra_layer():
                      / "115" / "115.list")
             assert digit.is_file(), digit
         assert not (root / "rule" / "Extra" / "AdGuard").exists()
-        assert stats["new_services"] == 2, stats
+        assert stats["new_services"] == 4, stats  # 2 Extra + 2 static
         # Stale cleanup: category vanishes upstream -> Extra removed,
         # main services never touched.
         (data / "mongodb").unlink()

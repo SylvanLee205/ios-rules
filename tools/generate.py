@@ -75,6 +75,7 @@ import shutil
 import subprocess
 import sys
 import tarfile
+import urllib.parse
 import urllib.request
 import urllib.error
 from pathlib import Path
@@ -139,6 +140,10 @@ CLONE_SOURCES = {
     # YAML payloads at the repo root.
     "vpsdance": "https://github.com/VPSDance/ai-proxy-rules.git",
     "jinxinkai": "https://github.com/jinxinkai/clash-ai-rules.git",
+    # Long-tail services (see LONGTAIL_SERVICES): AppleCDN /
+    # AppleDirect lists, and the Huazhu ad-removal snippet.
+    "jard1n": "https://github.com/Jard1n/VPN_Tool.git",
+    "xingjiu29": "https://github.com/xingjiu29/H-Would-Group.git",
 }
 
 # Refinement overlay: (clone dir, subdirs with per-service .list
@@ -206,6 +211,63 @@ V2FLY_ALIASES = {
 REFINEMENT_KINDS = {
     "DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD",
     "IP-CIDR", "IP-CIDR6", "USER-AGENT", "URL-REGEX",
+}
+
+# Long-tail services with no bm7 main service and no plain v2fly
+# category of their own name (2026-12-18 audit vs MagicRule's 44
+# unique cards: 16 were already here under v2fly names -- agilebits
+# = 1Password, lkcoffee = LuckinCoffee, ddmaicai = DingDong,
+# now = NowTV, xai = Grok, CAS, IPTVMainland/Other, CloudGlobal,
+# BesTV, Npmjs, showtimeanytime, singtaonewscorp, wholefoodsmarket,
+# yundaex, bytedance-ai-!cn; the 28 below were genuinely missing).
+# Most are v2fly category-* aggregates, which is_v2fly_meta keeps
+# out of the Extra layer; they become main-layer services here,
+# rebuilt wholesale every run like Ai. Source specs:
+# ("v2fly", category) | ("file", clone, relpath, format) |
+# ("static", [domains]) for the two tiny curated lists with no
+# maintained upstream file (Brave's official domains, BuBeiDanCi).
+LONGTAIL_SERVICES = {
+    "ACG": [("v2fly", "category-acg")],
+    "AndroidDownload": [("v2fly", "category-android-app-download")],
+    "Antivirus": [("v2fly", "category-antivirus")],
+    "AppleAPNs": [("file", "quixotic", "custom/apns.list",
+                   "canonical")],
+    "AppleCDN": [("file", "jard1n", "Surge/Rule/Apple/AppleCDN.list",
+                  "canonical")],
+    "AppleDirect": [("file", "jard1n", "Surge/Rule/AppleDirect.list",
+                     "canonical")],
+    "Brave": [("static", ["basicattentiontoken.org", "brave.app",
+                          "brave.com", "brave.io", "brave.software",
+                          "bravesoftware.com"])],
+    "BuBeiDanCi": [("static", ["bbdc.cn", "beingfine.cn",
+                               "learnywhere.cn"])],
+    "ChinaGame": [("v2fly", "category-games-cn")],
+    "Communication": [("v2fly", "category-communication")],
+    "Container": [("v2fly", "category-container")],
+    "DDNS": [("v2fly", "category-ddns")],
+    "DoH": [("v2fly", "category-doh")],
+    "ECommerce": [("v2fly", "category-ecommerce")],
+    "GlobalAI": [("file", "vpsdance", "rules/surge/all.list",
+                  "canonical"),
+                 ("v2fly", "category-ai-!cn"),
+                 ("file", "lmfirefly",
+                  "AI-Oversea/AIServices-Oversea.list", "canonical"),
+                 ("file", "fmz200", "Loon/rule/AI.list",
+                  "canonical")],
+    "GlobalCDN": [("v2fly", "category-cdn-!cn")],
+    "GlobalGame": [("v2fly", "category-games-!cn")],
+    "GlobalNetDisk": [("v2fly", "category-netdisk-!cn")],
+    "IPFS": [("v2fly", "category-ipfs")],
+    "MicrosoftProxy": [("file", "acl4ssr", "Clash/Microsoft.list",
+                        "canonical")],
+    "Novel": [("v2fly", "category-novel")],
+    "PasswordManager": [("v2fly", "category-password-management")],
+    "RemoteControl": [("v2fly", "category-remote-control")],
+    "SocialMediaGlobal": [("v2fly", "category-social-media-!cn")],
+    "URLShortener": [("v2fly", "category-urlshortner")],
+    "VoIP": [("v2fly", "category-voip")],
+    "WebArchive": [("v2fly", "category-web-archive")],
+    "WikiCN": [("v2fly", "category-wiki-cn")],
 }
 
 # ZenmoFeiShi/Qx: ad-blocking / purification snippets only, auto-
@@ -1204,6 +1266,66 @@ def merge_freshness(root: Path, upstream_dir: Path,
                     target.write_text(text, encoding="utf-8")
             stats["new_services"] += 1
             stats["new_service_domains"] += len(ai_rules)
+    # -- long-tail services (LONGTAIL_SERVICES) -> NEW main-layer
+    # services (all platforms), rebuilt wholesale like Ai. A source
+    # that is unavailable contributes nothing; a service with no
+    # rules at all keeps its previous files (never wiped).
+    for service, specs in sorted(LONGTAIL_SERVICES.items()):
+        rules = set()
+        notes = []
+        for spec in specs:
+            if spec[0] == "v2fly":
+                if data_dir.is_dir():
+                    for kind, value in resolve_v2fly_category(
+                            data_dir, spec[1]):
+                        rules.add(Rule(kind, value, ""))
+                    notes.append(f"v2fly {spec[1]}")
+            elif spec[0] == "file":
+                _tag, clone, rel, fmt = spec
+                p = upstream_dir / clone / rel
+                if p.is_file():
+                    parser = {"qx": parse_qx_line,
+                              "clash": parse_clash_line}.get(
+                                  fmt, parse_canonical_line)
+                    for line in p.read_text(
+                            encoding="utf-8",
+                            errors="replace").splitlines():
+                        rule = parser(line)
+                        if rule is not None:
+                            rules.add(Rule(rule.kind, rule.value, ""))
+                    notes.append(f"{clone}/{rel}")
+            elif spec[0] == "static":
+                for value in spec[1]:
+                    rules.add(Rule("DOMAIN-SUFFIX", value, ""))
+                notes.append("curated")
+        # Only kinds every platform emitter can render (QX has no
+        # IP-ASN / PROCESS-NAME form here).
+        rules = {r for r in rules if r.kind in REFINEMENT_KINDS
+                 and r.value and " " not in r.value}
+        if not rules:
+            continue
+        header = [
+            f"# NAME: {service}",
+            "# AUTHOR: mingforge",
+            "# REPO: https://github.com/mingforge/ios-rules",
+            "# NOTE: long-tail service; sources: "
+            + ", ".join(notes) + ".",
+        ]
+        for platform in PLATFORMS:
+            if platform == "AdGuard":
+                continue  # routing, not ad-blocking
+            svc_dir = root / "rule" / platform / service
+            svc_dir.mkdir(parents=True, exist_ok=True)
+            target = svc_dir / (service + ".list")
+            action = service if platform == "QuantumultX" else ""
+            text = render_rules(rules, platform, action, header)
+            if not target.exists() or target.read_text(
+                    encoding="utf-8") != text:
+                target.write_text(text, encoding="utf-8")
+        stats["new_services"] += 1
+        stats["new_service_domains"] += len(rules)
+        stats.setdefault("longtail_services", 0)
+        stats["longtail_services"] += 1
     print(f"freshness: {stats['matched_services']} matched services, "
           f"{stats['new_domains_total']} new domains merged, "
           f"{stats['new_services']} new services "
@@ -1343,6 +1465,7 @@ def script_url_to_relpath(url: str) -> str | None:
         m2 = re.match(r"refs/heads/([^/]+)/(.+)$", rest)
         path = m2.group(2) if m2 else (
             rest.split("/", 1)[1] if "/" in rest else rest)
+        path = urllib.parse.unquote(path)
         if owner == "fmz200" and repo == "wool_scripts":
             if path.startswith("Scripts/") or path.startswith(
                     "QuantumultX/scripts/"):
@@ -1387,7 +1510,9 @@ def script_identity_to_target(identity: str) -> str:
         parts = parts[2:]  # drop owner/repo
         while len(parts) > 1 and parts[0].lower() in _GENERIC_SEGMENTS:
             parts = parts[1:]
-        return "/".join(parts)
+        # No spaces in published script paths (QX rule lines are
+        # whitespace-delimited; e.g. "H Would Group-QX.js").
+        return "/".join(parts).replace(" ", "_")
     return identity
 
 
@@ -1667,6 +1792,11 @@ def build_rewrite(root: Path, upstream_dir: Path,
             if p.is_file():
                 all_texts[f"zenmo/{name}"] = p.read_text(
                     encoding="utf-8", errors="replace")
+    # xingjiu29/H-Would-Group: Huazhu ad-removal snippet (QX).
+    hz = upstream_dir / "xingjiu29" / "H Would Group.snippet"
+    if hz.is_file():
+        all_texts["xingjiu29/H Would Group.snippet"] = hz.read_text(
+            encoding="utf-8", errors="replace")
     if not all_texts:
         print("WARNING: no rewrite sources available; keeping previous "
               "rewrite/ output", file=sys.stderr)
@@ -1784,6 +1914,23 @@ def build_rewrite(root: Path, upstream_dir: Path,
         text_out = _ensure_mitm_section(text_out, hosts)
         _write_if_changed(rw_dir / f"{stem}-ZenmoFeiShi.snippet", text_out)
         stats["zenmo_files"] = stats.get("zenmo_files", 0) + 1
+    # -- xingjiu29 Huazhu snippet (upstream original, QX) --
+    hz_key = "xingjiu29/H Would Group.snippet"
+    if hz_key in all_texts:
+        body, n = rewrite_script_urls(all_texts[hz_key], url_map)
+        stats["urls_rewritten"] += n
+        hosts = extract_mitm_hostnames(body)
+        all_mitm |= hosts
+        header = [
+            "# 华住会 (xingjiu29/H-Would-Group H Would Group.snippet)",
+            "# Source: https://github.com/xingjiu29/H-Would-Group",
+            "# Author: 杏九",
+            "# Generated by tools/generate.py; do not edit by hand.",
+        ]
+        text_out = "\n".join(header) + "\n" + body
+        text_out = _ensure_mitm_section(text_out, hosts)
+        _write_if_changed(rw_dir / "华住会.snippet", text_out)
+        stats["xingjiu29_files"] = 1
     # Remove stale -ddgksf2013 duplicates from the old collision
     # logic (plain .conf is the single canonical copy now).
     for stale in rw_dir.glob("*-ddgksf2013.conf"):
@@ -1822,6 +1969,10 @@ def _script_in_upstream(upstream_dir: Path, rel: str) -> bool:
     if rel.startswith("third-party/ZenmoFeiShi/Qx/"):
         return (upstream_dir / "zenmo"
                 / rel[len("third-party/ZenmoFeiShi/Qx/"):]).is_file()
+    if rel.startswith("third-party/xingjiu29/H-Would-Group/"):
+        return (upstream_dir / "xingjiu29"
+                / rel[len("third-party/xingjiu29/H-Would-Group/"):]
+                ).is_file()
     if rel.startswith("third-party/"):
         return (upstream_dir / rel).is_file()
     return False
@@ -1995,6 +2146,22 @@ def build_scripts(root: Path, upstream_dir: Path,
                         stats["excluded_secrets"] += 1
                         continue
                     entries.append((rel, data, "third_party"))
+    # xingjiu29 Huazhu scripts (QX / Surge / Loon variants).
+    hz_dir = upstream_dir / "xingjiu29"
+    if hz_dir.is_dir():
+        for name in ("H Would Group-QX.js", "H Would Group-Surge.js",
+                     "H Would Group.js"):
+            src = hz_dir / name
+            if not src.is_file():
+                continue
+            rel = f"third-party/xingjiu29/H-Would-Group/{name}"
+            if any(e[0] == rel for e in entries):
+                continue
+            data = src.read_bytes()
+            if looks_like_secret(data):
+                stats["excluded_secrets"] += 1
+                continue
+            entries.append((rel, data, "third_party"))
     # Third-party scripts referenced by the rewrite rules: collect the
     # script URLs from the UPSTREAM rewrite sources (not from the
     # already-built rewrite/ output, which is empty on a first run)
@@ -2670,13 +2837,15 @@ def build(root: Path, upstream_dir: Path, skip_base: bool,
     #    Missing clones are fetched (1 retry); failure is a warning.
     if not skip_upstream:
         for name in ("fmz200", "ddgksf2013-Filter", "ddgksf2013-Rewrite",
-                     "ddgksf2013-Scripts", "ddgksf2013-Profile", "zenmo"):
+                     "ddgksf2013-Scripts", "ddgksf2013-Profile", "zenmo",
+                     "xingjiu29"):
             ensure_upstream(upstream_dir, name)
         if not skip_freshness:
             ensure_upstream(upstream_dir, "v2fly")
             ensure_upstream(upstream_dir, "ddranic")
             for name in ("acl4ssr", "lmfirefly", "semporia",
-                         "quixotic", "vpsdance", "jinxinkai"):
+                         "quixotic", "vpsdance", "jinxinkai",
+                         "jard1n"):
                 ensure_upstream(upstream_dir, name)
         # ddgksf2013's own site (a second home for his content).
         fetch_ddgksf2013_top(upstream_dir)
