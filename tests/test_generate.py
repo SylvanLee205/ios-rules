@@ -655,6 +655,69 @@ def test_refinement_overlay():
     print("test_refinement_overlay: PASS")
 
 
+def test_clash_plain_variants():
+    """_Domain/_IP (domain/ipcidr behavior) variants: plain lines
+    parse back, the freshness merge writes only plain notation
+    into them, and a polluted typed AUTO-MERGED section left by
+    an older generator is stripped."""
+    cases = {
+        "example.com": ("DOMAIN", "example.com"),
+        ".example.com": ("DOMAIN-SUFFIX", "example.com"),
+        "+.example.com": ("DOMAIN-SUFFIX", "example.com"),
+        "  - 'example.com'": ("DOMAIN", "example.com"),
+        "  - '+.example.com'": ("DOMAIN-SUFFIX", "example.com"),
+        "1.2.3.0/24": ("IP-CIDR", "1.2.3.0/24"),
+        "  - '2001:db8::/32'": ("IP-CIDR6", "2001:db8::/32"),
+    }
+    for line, want in cases.items():
+        rule = generate.parse_clash_line(line)
+        assert rule is not None and (rule.kind, rule.value) == want, \
+            (line, rule)
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp) / "repo"
+        upstream = Path(tmp) / "upstream"
+        qx = root / "rule" / "QuantumultX" / "Netflix"
+        qx.mkdir(parents=True)
+        (qx / "Netflix.list").write_text(
+            "# NAME: Netflix\nHOST-SUFFIX,netflix.com,Netflix\n",
+            encoding="utf-8")
+        clash = root / "rule" / "Clash" / "Netflix"
+        clash.mkdir(parents=True)
+        (clash / "Netflix.list").write_text(
+            "DOMAIN-SUFFIX,netflix.com\n", encoding="utf-8")
+        # Polluted _IP variant: typed lines in the AUTO section.
+        (clash / "Netflix_IP.txt").write_text(
+            "# NAME: Netflix\n103.87.204.0/22\n\n"
+            + generate.AUTO_BEGIN + "\n"
+            "DOMAIN,e13252.example.net\n"
+            "IP-CIDR,103.87.204.0/22\n"
+            + generate.AUTO_END + "\n", encoding="utf-8")
+        (clash / "Netflix_Domain.txt").write_text(
+            "# NAME: Netflix\nexact.example.com\n.netflix.com\n",
+            encoding="utf-8")
+        acl = upstream / "acl4ssr" / "Clash" / "Ruleset"
+        acl.mkdir(parents=True)
+        (acl / "Netflix.list").write_text(
+            "DOMAIN,new.example.com\n"
+            "DOMAIN-SUFFIX,fresh.example.com\n"
+            "DOMAIN-KEYWORD,netflixcdn\n"
+            "IP-CIDR,203.0.113.0/24\n"
+            "IP-CIDR,103.87.204.0/22\n", encoding="utf-8")
+        generate.merge_freshness(root, upstream, include_v2fly=False)
+        ip = (clash / "Netflix_IP.txt").read_text(encoding="utf-8")
+        assert "DOMAIN," not in ip and "IP-CIDR," not in ip, ip
+        assert ip.count("103.87.204.0/22") == 1, ip
+        assert "203.0.113.0/24" in ip, ip
+        dom = (clash / "Netflix_Domain.txt").read_text(
+            encoding="utf-8")
+        assert "\nnew.example.com\n" in dom, dom
+        assert ".new.example.com" not in dom, dom
+        assert ".fresh.example.com" in dom, dom
+        assert "netflixcdn" not in dom, dom
+        assert "203.0.113" not in dom, dom
+    print("test_clash_plain_variants: PASS")
+
+
 if __name__ == "__main__":
     test_parse_and_emit_all_platforms()
     test_qx_and_clash_parsers()
@@ -676,5 +739,6 @@ if __name__ == "__main__":
     test_xingjiu_auto_discovery()
     test_merge_flat_newest_wins()
     test_refinement_overlay()
+    test_clash_plain_variants()
     print("ALL TESTS PASSED")
 

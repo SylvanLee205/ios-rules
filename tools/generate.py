@@ -594,11 +594,28 @@ def parse_clash_line(line: str) -> Rule | None:
         return None
     if line.startswith("- "):
         line = line[2:].strip()
-    # Clash _Domain yaml files quote plain domains:  - 'example.com'
-    if line.startswith("'") and line.endswith("'") and "," not in line:
-        value = line.strip("'")
-        if value and "." in value:
-            return Rule("DOMAIN-SUFFIX", value, "")
+    # Plain domain/ipcidr-behavior lines (_Domain/_IP variants,
+    # quoted in the .yaml forms): example.com is exact,
+    # .example.com / +.example.com are suffixes, and a bare
+    # CIDR is an IP rule. Without this the base lines of those
+    # variants parse as nothing, so the freshness merge treated
+    # every rule as new and appended typed DOMAIN/IP-CIDR lines
+    # into files Mihomo reads as plain domain/ipcidr payloads.
+    if "," not in line:
+        plain = line.strip("'\"")
+        if "/" in plain:
+            addr = plain.split("/", 1)[0]
+            if ":" in addr:
+                return Rule("IP-CIDR6", plain, "")
+            if addr and addr.replace(".", "").isdigit():
+                return Rule("IP-CIDR", plain, "")
+            return None
+        if "." in plain and " " not in plain:
+            if plain.startswith("+."):
+                return Rule("DOMAIN-SUFFIX", plain[2:], "")
+            if plain.startswith("."):
+                return Rule("DOMAIN-SUFFIX", plain[1:], "")
+            return Rule("DOMAIN", plain, "")
         return None
     parts = [p.strip() for p in line.split(",")]
     if len(parts) < 2:
@@ -1255,7 +1272,8 @@ def merge_freshness(root: Path, upstream_dir: Path,
               raw, existing, action = read_service_file(target, platform)
               fresh = sorted((k, v) for (k, v) in domains
                              if (k, v) not in existing)
-              if not fresh:
+              has_auto = any(l.strip() == AUTO_BEGIN for l in raw)
+              if not fresh and not has_auto:
                   continue
               new_rules = []
               for kind, value in fresh:
@@ -1264,15 +1282,32 @@ def merge_freshness(root: Path, upstream_dir: Path,
                   if text is not None:
                       if "_Domain" in target.stem:
                           # Domain-behavior variants carry plain
-                          # domains only, in their own notation.
+                          # domains only, in their own notation:
+                          # exact DOMAIN stays bare, DOMAIN-SUFFIX
+                          # takes the ./+. prefix. (Writing exact
+                          # domains with the prefix silently turned
+                          # them into suffix rules.)
                           if kind not in ("DOMAIN", "DOMAIN-SUFFIX"):
                               continue
-                          if target.suffix == ".yaml":
+                          if kind == "DOMAIN":
+                              text = (f"  - '{value}'"
+                                      if target.suffix == ".yaml"
+                                      else value)
+                          elif target.suffix == ".yaml":
                               text = f"  - '+.{value}'"
                           elif target.name.endswith("_For_Clash.txt"):
                               text = f"+.{value}"
                           else:
                               text = f".{value}"
+                      elif "_IP" in target.stem:
+                          # Ipcidr-behavior variants carry plain
+                          # CIDRs only; typed DOMAIN/IP-CIDR lines
+                          # here make Mihomo reject the provider.
+                          if kind not in ("IP-CIDR", "IP-CIDR6"):
+                              continue
+                          text = (f"  - '{value}'"
+                                  if target.suffix == ".yaml"
+                                  else value)
                       elif target.suffix == ".yaml":
                           text = "  - " + text
                       # IP rules carry no-resolve in the bm7 base
@@ -1284,8 +1319,11 @@ def merge_freshness(root: Path, upstream_dir: Path,
                               or "No_Resolve" in target.stem):
                           text += ",no-resolve"
                       new_rules.append(text)
-              if not new_rules:
+              if not new_rules and not has_auto:
                   continue
+              # Apply even when empty: a stale AUTO-MERGED section
+              # (e.g. typed lines an older generator wrote into an
+              # _IP/_Domain variant) must be stripped, not kept.
               new_lines = apply_auto_section(raw, new_rules)
               text_out = "\n".join(new_lines)
               if not text_out.endswith("\n"):
@@ -2938,11 +2976,15 @@ def _derived_render(platform: str, name: str, rules: list) -> str:
 
 
 def dedupe_domain_variants(root: Path) -> int:
-    """Remove duplicate body lines from *_Domain* variant files
-    (bm7 Alibaba/Apple/Tencent domain variants ship each domain
-    several times). Order and header comments are preserved."""
+    """Remove duplicate body lines from *_Domain*/*_IP* variant
+    files (bm7 Alibaba/Apple/Tencent domain variants ship each
+    domain several times). Order and header comments are
+    preserved."""
     changed = 0
-    for path in sorted((root / "rule").rglob("*_Domain*")):
+    paths = sorted(set((root / "rule").rglob("*_Domain*"))
+                   | set((root / "rule").rglob("*_IP.txt"))
+                   | set((root / "rule").rglob("*_IP.yaml")))
+    for path in paths:
         if not path.is_file() or path.suffix not in (
                 ".txt", ".list", ".yaml"):
             continue
@@ -2960,7 +3002,7 @@ def dedupe_domain_variants(root: Path) -> int:
         if _write_if_changed(path, text):
             changed += 1
     if changed:
-        print(f"_Domain variants deduped: {changed} file(s)")
+        print(f"_Domain/_IP variants deduped: {changed} file(s)")
     return changed
 
 
@@ -3313,6 +3355,17 @@ def normalize_rule_headers(root):
                 head=s.split(",",1)[0].strip().upper()
                 if head and all(ch.isalnum() or ch in "-_" for ch in head):
                     counts[head]+=1
+                elif "_Domain" in f.stem or "_IP" in f.stem:
+                    # Plain domain/ipcidr payload lines carry no
+                    # TYPE, prefix; classify by notation so TOTAL
+                    # is not recomputed as 0 for these variants.
+                    v=s.strip("'\"")
+                    if "/" in v:
+                        counts["IP-CIDR6" if ":" in v else "IP-CIDR"]+=1
+                    elif v.startswith(("+.", ".")):
+                        counts["DOMAIN-SUFFIX"]+=1
+                    elif "." in v:
+                        counts["DOMAIN"]+=1
             total=sum(counts.values())
             stale=False
             def _fix(m):
