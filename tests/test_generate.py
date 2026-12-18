@@ -225,12 +225,12 @@ def test_rewrite_dedupe_and_url_rewrite():
     url_map = {
         "https://raw.githubusercontent.com/fmz200/wool_scripts/main/"
         "Scripts/cnftp.js":
-        "https://raw.githubusercontent.com/mingforge/ios-rules/main/"
+        "https://raw.githubusercontent.com/Ordiluna/ios-rules/main/"
         "scripts/fmz200/Scripts/cnftp.js",
     }
     new_text, n = generate.rewrite_script_urls(text, url_map)
     assert n == 2, n
-    assert "raw.githubusercontent.com/mingforge/ios-rules/main/scripts/" \
+    assert "raw.githubusercontent.com/Ordiluna/ios-rules/main/scripts/" \
         "fmz200/Scripts/cnftp.js" in new_text
     assert "raw.githubusercontent.com/fmz200/wool_scripts" not in new_text
     # The URL-REGEX pattern itself is untouched.

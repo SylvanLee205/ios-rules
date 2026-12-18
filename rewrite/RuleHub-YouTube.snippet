@@ -1,16 +1,16 @@
-# RuleHub YouTube 增强 (Quantumult X 版)
+# Ordiluna YouTube 增强 (Quantumult X 版)
 # Source: https://github.com/Hey-sayiwanna/YouTube-ChipBar-Surge
-# Author: Hey-sayiwanna (Surge 原版); QX 适配: mingforge/ios-rules
-#!name=RuleHub YouTube 增强
+# Author: Hey-sayiwanna (Surge 原版); QX 适配: Ordiluna/ios-rules
+#!name=Ordiluna YouTube 增强
 #!desc=首页标签重排、本地去广告、后台播放/画中画、默认原声字幕、双语字幕(长视频分段翻译)、起播加速、Music 歌词翻译。参数为原模块默认值。与其它 YouTube 去广告重写冲突, 请只开一个。
 ^https?:\/\/[\w-]+\.googlevideo\.com\/initplayback\?(?=.*[?&]c=IOS(?:_MUSIC)?&)(?=.*[?&]ack=) url reject-200
-^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/(?:browse|next|search|guide|reel\/reel_watch_sequence)(?:\?.*)?$ url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/rulehub-youtube-qx.js
-^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/(?:player|get_watch)(?:\?.*)?$ url script-request-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/rulehub-youtube-qx.js
-^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/(?:player|get_watch)(?:\?.*)?$ url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/rulehub-youtube-qx.js
-^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/get_panel(?:\?.*)?$ url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/rulehub-youtube-music-lyrics-qx.js
+^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/(?:browse|next|search|guide|reel\/reel_watch_sequence)(?:\?.*)?$ url script-response-body https://raw.githubusercontent.com/Ordiluna/ios-rules/main/scripts/rulehub-youtube-qx.js
+^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/(?:player|get_watch)(?:\?.*)?$ url script-request-body https://raw.githubusercontent.com/Ordiluna/ios-rules/main/scripts/rulehub-youtube-qx.js
+^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/(?:player|get_watch)(?:\?.*)?$ url script-response-body https://raw.githubusercontent.com/Ordiluna/ios-rules/main/scripts/rulehub-youtube-qx.js
+^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/get_panel(?:\?.*)?$ url script-response-body https://raw.githubusercontent.com/Ordiluna/ios-rules/main/scripts/rulehub-youtube-music-lyrics-qx.js
 
-^https:\/\/(?:www|m)\.youtube\.com\/api\/timedtext(?:\?.*)?$ url script-request-header https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/rulehub-youtube-subtitles-qx.js
-^https:\/\/(?:www|m)\.youtube\.com\/api\/timedtext(?:\?.*)?$ url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/rulehub-youtube-subtitles-qx.js
+^https:\/\/(?:www|m)\.youtube\.com\/api\/timedtext(?:\?.*)?$ url script-request-header https://raw.githubusercontent.com/Ordiluna/ios-rules/main/scripts/rulehub-youtube-subtitles-qx.js
+^https:\/\/(?:www|m)\.youtube\.com\/api\/timedtext(?:\?.*)?$ url script-response-body https://raw.githubusercontent.com/Ordiluna/ios-rules/main/scripts/rulehub-youtube-subtitles-qx.js
 
 [mitm]
 hostname = youtubei.googleapis.com, *.googlevideo.com, www.youtube.com, m.youtube.com

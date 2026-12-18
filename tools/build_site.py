@@ -7,7 +7,7 @@ lists -- into one compact JSON index (names, file paths, rule
 counts, official App Store artwork URLs; never rule contents),
 plus a single self-contained static search page with three tabs
 （分流 / 重写 / 去广告）. The same page is served at the root site
-mingforge.github.io. The compact index is embedded into the
+ordiluna.github.io. The compact index is embedded into the
 page itself (zero fetch on load; ~41KB gzipped), so rendering
 never depends on a second request succeeding. docs/index.json
 is still written for compatibility.
@@ -54,8 +54,8 @@ REWRITE_EXT = {"AdGuard": ".txt", "Anywhere": ".amrs",
                "Loon": ".lpx", "Shadowrocket": ".srmodule",
                "SingBox": ".json", "Stash": ".stoverride",
                "Surfboard": ".list", "Surge": ".sgmodule"}
-RAW_BASE = "https://raw.githubusercontent.com/mingforge/ios-rules/main"
-CDN_BASE = "https://cdn.jsdelivr.net/gh/mingforge/ios-rules@main"
+RAW_BASE = "https://raw.githubusercontent.com/Ordiluna/ios-rules/main"
+CDN_BASE = "https://cdn.jsdelivr.net/gh/Ordiluna/ios-rules@main"
 
 # Search terms for names whose App Store listing differs.
 ICON_ALIASES = {
@@ -1032,63 +1032,63 @@ def resolve_icons(root: Path, names: list, cap: int) -> dict:
 # as fetched 2026-12-17. Two sets ship trailing commas (invalid
 # strict JSON) upstream; clients tolerate it, keep original link.
 ICON_SETS = [
-    {"name": "RuleHub 图标聚合", "author": "mingforge", "count": 5356,
+    {"name": "Ordiluna 图标聚合", "author": "Ordiluna", "count": 5356,
      "desc": "18 合集聚合订阅", "upstream": "",
-     "url": "https://raw.githubusercontent.com/mingforge/ios-rules/main/icons/catalog.json"},
+     "url": "https://raw.githubusercontent.com/Ordiluna/ios-rules/main/icons/catalog.json"},
     {"name": "Qure Color (All)", "author": "Koolson", "count": 310,
      "desc": "彩色策略组图标", "upstream": "https://raw.githubusercontent.com/Koolson/Qure/master/Other/QureColor-All.json",
-     "url": "https://raw.githubusercontent.com/mingforge/ios-rules/main/icons/QureColor-All.json"},
+     "url": "https://raw.githubusercontent.com/Ordiluna/ios-rules/main/icons/QureColor-All.json"},
     {"name": "Qure mini", "author": "Koolson", "count": 347,
      "desc": "mini 风格图标", "upstream": "https://raw.githubusercontent.com/Koolson/Qure/master/Other/Quremini.json",
-     "url": "https://raw.githubusercontent.com/mingforge/ios-rules/main/icons/Quremini.json"},
+     "url": "https://raw.githubusercontent.com/Ordiluna/ios-rules/main/icons/Quremini.json"},
     {"name": "mini Color", "author": "Orz-3", "count": 60,
      "desc": "彩色 mini 图标", "upstream": "https://raw.githubusercontent.com/Orz-3/mini/master/miniColor.json",
-     "url": "https://raw.githubusercontent.com/mingforge/ios-rules/main/icons/miniColor.json"},
+     "url": "https://raw.githubusercontent.com/Ordiluna/ios-rules/main/icons/miniColor.json"},
     {"name": "mini icons", "author": "Orz-3", "count": 86,
      "desc": "透明 mini 图标", "upstream": "https://raw.githubusercontent.com/Orz-3/mini/master/mini.json",
-     "url": "https://raw.githubusercontent.com/mingforge/ios-rules/main/icons/mini.json"},
+     "url": "https://raw.githubusercontent.com/Ordiluna/ios-rules/main/icons/mini.json"},
     {"name": "face icons", "author": "Orz-3", "count": 24,
      "desc": "表情图标", "upstream": "https://raw.githubusercontent.com/Orz-3/face/master/face.json",
-     "url": "https://raw.githubusercontent.com/mingforge/ios-rules/main/icons/face.json"},
+     "url": "https://raw.githubusercontent.com/Ordiluna/ios-rules/main/icons/face.json"},
     {"name": "Hand Painted Icon", "author": "Semporia", "count": 379,
      "desc": "手绘图标", "upstream": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Semporia.json",
-     "url": "https://raw.githubusercontent.com/mingforge/ios-rules/main/icons/Semporia.json"},
+     "url": "https://raw.githubusercontent.com/Ordiluna/ios-rules/main/icons/Semporia.json"},
     {"name": "fmz200 图标库", "author": "fmz200", "count": 2291,
      "desc": "APP/机场/LPL 大合集", "upstream": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/icons-all.json",
-     "url": "https://raw.githubusercontent.com/mingforge/ios-rules/main/icons/icons-all.json"},
+     "url": "https://raw.githubusercontent.com/Ordiluna/ios-rules/main/icons/icons-all.json"},
     {"name": "蜡笔小新", "author": "Toperlock", "count": 100,
      "desc": "蜡笔小新图标", "upstream": "https://raw.githubusercontent.com/Toperlock/Quantumult/main/Shin-icons.json",
-     "url": "https://raw.githubusercontent.com/mingforge/ios-rules/main/icons/Shin-icons.json"},
+     "url": "https://raw.githubusercontent.com/Ordiluna/ios-rules/main/icons/Shin-icons.json"},
     {"name": "灰太狼", "author": "Toperlock", "count": 100,
      "desc": "灰太狼图标", "upstream": "https://raw.githubusercontent.com/Toperlock/Quantumult/main/Wolffy-icons.json",
-     "url": "https://raw.githubusercontent.com/mingforge/ios-rules/main/icons/Wolffy-icons.json"},
+     "url": "https://raw.githubusercontent.com/Ordiluna/ios-rules/main/icons/Wolffy-icons.json"},
     {"name": "哆啦A梦", "author": "Toperlock", "count": 100,
      "desc": "哆啦A梦图标", "upstream": "https://raw.githubusercontent.com/Toperlock/Quantumult/main/D-icons.json",
-     "url": "https://raw.githubusercontent.com/mingforge/ios-rules/main/icons/D-icons.json"},
+     "url": "https://raw.githubusercontent.com/Ordiluna/ios-rules/main/icons/D-icons.json"},
     {"name": "植物大战僵尸", "author": "shoujiqiyuan", "count": 136,
      "desc": "PVSZ 图标", "upstream": "https://raw.githubusercontent.com/shoujiqiyuan/PVSZforQuanX/master/PVSZ.json",
-     "url": "https://raw.githubusercontent.com/mingforge/ios-rules/main/icons/PVSZ.json"},
+     "url": "https://raw.githubusercontent.com/Ordiluna/ios-rules/main/icons/PVSZ.json"},
     {"name": "数码宝贝", "author": "shoujiqiyuan", "count": 56,
      "desc": "Digimon 图标", "upstream": "https://raw.githubusercontent.com/shoujiqiyuan/DigimonforQuanX/master/Digimon.json",
-     "url": "https://raw.githubusercontent.com/mingforge/ios-rules/main/icons/Digimon.json"},
+     "url": "https://raw.githubusercontent.com/Ordiluna/ios-rules/main/icons/Digimon.json"},
     {"name": "宝可梦", "author": "shoujiqiyuan", "count": 131,
      "desc": "Pokemon Go 图标", "upstream": "https://raw.githubusercontent.com/shoujiqiyuan/PokemonGOforQuanX/master/PokemonGo.json",
-     "url": "https://raw.githubusercontent.com/mingforge/ios-rules/main/icons/PokemonGo.json"},
+     "url": "https://raw.githubusercontent.com/Ordiluna/ios-rules/main/icons/PokemonGo.json"},
     {"name": "Catcat", "author": "Yuanxsxs", "count": 41,
      "desc": "猫咪图标", "upstream": "https://raw.githubusercontent.com/Yuanxsxs/QtumultX/master/Icon/Catcat.json",
-     "url": "https://raw.githubusercontent.com/mingforge/ios-rules/main/icons/Catcat.json"},
+     "url": "https://raw.githubusercontent.com/Ordiluna/ios-rules/main/icons/Catcat.json"},
     {"name": "离歌图标包", "author": "lige47", "count": 1055,
      "desc": "应用/国旗/机场图标", "upstream": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/ligeicon.json",
-     "url": "https://raw.githubusercontent.com/mingforge/ios-rules/main/icons/ligeicon.json"},
+     "url": "https://raw.githubusercontent.com/Ordiluna/ios-rules/main/icons/ligeicon.json"},
     {"name": "拿她练技术", "author": "LovedGM", "count": 40,
      "desc": "人物图标", "upstream": "https://raw.githubusercontent.com/LovedGM/Quantumult-X-TuBiao/main/zishi-cs.json",
-     "url": "https://raw.githubusercontent.com/mingforge/ios-rules/main/icons/zishi-cs.json"},
+     "url": "https://raw.githubusercontent.com/Ordiluna/ios-rules/main/icons/zishi-cs.json"},
     {"name": "EDC Country Icon", "author": "erdongchanyo", "count": 23,
      "desc": "国家/地区图标", "upstream": "https://raw.githubusercontent.com/erdongchanyo/icon/main/edc-country-icon-gallery.json",
-     "url": "https://raw.githubusercontent.com/mingforge/ios-rules/main/icons/edc-country-icon-gallery.json"},
+     "url": "https://raw.githubusercontent.com/Ordiluna/ios-rules/main/icons/edc-country-icon-gallery.json"},
     {"name": "chxm1023 图标库", "author": "chxm1023", "count": 79,
      "desc": "自用图标库", "upstream": "https://raw.githubusercontent.com/chxm1023/Script_X/main/icon/icons.json",
-     "url": "https://raw.githubusercontent.com/mingforge/ios-rules/main/icons/chxm1023-icons.json"},
+     "url": "https://raw.githubusercontent.com/Ordiluna/ios-rules/main/icons/chxm1023-icons.json"},
 
 ]
 
@@ -1172,11 +1172,11 @@ INDEX_HTML = """<!DOCTYPE html>
 <meta http-equiv="Expires" content="0">
 <link rel="icon" type="image/png" href="__LOGO_DATA_URI__">
 <link rel="apple-touch-icon" href="__LOGO_DATA_URI__">
-<title>RuleHub</title>
-<meta property="og:title" content="RuleHub">
+<title>Ordiluna</title>
+<meta property="og:title" content="Ordiluna">
 <meta property="og:description" content="规则资源来自于网络">
-<meta name="application-name" content="RuleHub">
-<meta name="description" content="RuleHub — 规则资源来自于网络">
+<meta name="application-name" content="Ordiluna">
+<meta name="description" content="Ordiluna — 规则资源来自于网络">
 <script>
 (function(){try{var t=localStorage.getItem("ios-rules-theme")||"system";
 if(["system","light","dark"].indexOf(t)<0){t="system";localStorage.removeItem("ios-rules-theme");}
@@ -1367,7 +1367,7 @@ aside{position:static;height:auto;overflow:visible;padding:22px 18px 14px;gap:14
 <div class="wrap">
 <aside>
 <div class="brand"><span class="logo"><img src="__LOGO_DATA_URI__" alt="" width="46" height="46"></span>
-<div><h1>Rule<span class="grad">Hub</span></h1><div class="sub">规则资源来自于网络</div></div></div>
+<div><h1>Ordi<span class="grad">luna</span></h1><div class="sub">规则资源来自于网络</div></div></div>
 <div class="plat-wrap"><p class="side-label">客户端</p><div id="platforms"></div></div>
 <div class="side-foot">
 <div class="line" id="line"><button data-line="raw" class="on">raw</button><button data-line="cdn">jsDelivr</button></div>
@@ -1548,7 +1548,7 @@ function iconsHTML(){
   '<span class="tag">每日同步</span></div></section>'+
   '<section class="credits"><h2>源头与致谢</h2>'+
   '<p>这份聚合站在许多作者的肩膀上。每一套图标都出自他们的手，'+
-  'RuleHub 只做汇集与镜像；原作的地址列在下面，喜欢哪一套，不妨去源头看看。</p>'+
+  'Ordiluna 只做汇集与镜像；原作的地址列在下面，喜欢哪一套，不妨去源头看看。</p>'+
   (rows?'<ul>'+rows+'</ul>':'<p>没有匹配的合集。</p>')+'</section>';}
 function render(reset){
  if(tab==="icons"){
@@ -1753,7 +1753,7 @@ function refresh(){
  // Best-effort freshness: embedded index already rendered, so a
  // failed/slow fetch changes nothing. Root site copy is only
  // re-pushed manually; this keeps it current between pushes.
- const urls=["https://mingforge.github.io/ios-rules/index.json",
+ const urls=["https://ordiluna.github.io/ios-rules/index.json",
   "__CDN_BASE__/docs/index.json"];
  urls.forEach(u=>{
   const c=new AbortController();
@@ -2091,7 +2091,7 @@ def build_site(root: Path, icons_cap: int = 120) -> dict:
     docs.mkdir(parents=True, exist_ok=True)
     index = {
         "updated": int(time.time()),
-        "repo": "mingforge/ios-rules",
+        "repo": "Ordiluna/ios-rules",
         "raw_base": RAW_BASE,
         "cdn_base": CDN_BASE,
         "platforms": [{

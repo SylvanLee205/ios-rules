@@ -1,5 +1,5 @@
 /*
- * RuleHub YouTube 双语字幕 (Quantumult X)
+ * Ordiluna YouTube 双语字幕 (Quantumult X)
  * 思路源自 Hey-sayiwanna/YouTube-Bilingual-Subtitles-Surge 的长视频分工:
  *   - 1 小时内: 分批谷歌逐句翻译 (分段并发, 带总预算)
  *   - 1 小时以上: 先并行取 YouTube 官方机翻 (tlang=zh-Hans) 全轨兜底,
