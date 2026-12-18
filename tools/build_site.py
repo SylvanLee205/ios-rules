@@ -1494,7 +1494,7 @@ function render(reset){
  $("meta").textContent=results.length.toLocaleString()+" 个"+
   (tab==="rule"?"服务":"文件")+
   "（"+platformLabel()+"）"+
-  (DATA.updated?" · 索引"+relTime(DATA.updated):"");}
+  (DATA.updated?" · "+relTime(DATA.updated):"");}
 const NO_MITM=["Mihomo","SingBox","Surfboard","AdGuard","Egern","Anywhere"];
 const ICON_PLATFORMS=["QuantumultX","Loon","Surge","Stash","Egern"];
 function renderTabs(){
@@ -1621,12 +1621,12 @@ matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>{
   applyTheme("system");});
 applyTheme(document.documentElement.dataset.themeMode||"system");
 function decode(d){
- if(!d||!Array.isArray(d.rule)||!d.rule.length)throw new Error("索引格式旧");
+ if(!d||!Array.isArray(d.rule)||!d.rule.length)throw new Error("数据格式旧");
  d.rewrite=d.rewrite||[];d.filter=d.filter||[];d.icons=d.icons||[];
  if(!Array.isArray(d.platforms)||!d.platforms.length)
   d.platforms=[{id:"QuantumultX",label:"Quantumult X"}];
- if(d.v!==3&&d.v!==4)throw new Error("索引格式旧");
- if(!d.raw_base||!d.cdn_base)throw new Error("索引缺链接基址");
+ if(d.v!==3&&d.v!==4)throw new Error("数据格式旧");
+ if(!d.raw_base||!d.cdn_base)throw new Error("数据缺链接基址");
  d.icons=d.icons.filter(i=>i&&i.name&&typeof i.count==="number");
  const bucket=n=>/[a-z]/i.test(n[0])?n[0].toUpperCase():"0-9";
  d.rule=d.rule.map(([name,extra,icon,per,zh,types])=>{
@@ -1721,7 +1721,7 @@ function start(){
    .forEach(k=>localStorage.removeItem(k));}catch(_){}
   platform="QuantumultX";line="raw";
   try{boot();return;}catch(_){}
-  $("meta").innerHTML="索引解析失败（"+esc(e.message)+
+  $("meta").innerHTML="数据解析失败（"+esc(e.message)+
    "）。<button onclick='location.reload(true)'>重新加载</button>";}}
 start();
 </script>
