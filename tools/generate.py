@@ -3307,6 +3307,7 @@ def normalize_rule_headers(root):
             def _fix(m):
                 nonlocal stale
                 key=m.group(1); val=int(m.group(2))
+                if key=="NAME": return m.group(0)
                 real=total if key=="TOTAL" else counts.get(key,0)
                 if real!=val: stale=True
                 return f"# {key}: {real}"
