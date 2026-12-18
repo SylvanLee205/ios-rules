@@ -1,15 +1,15 @@
 # NAME: ChinaMax
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:08
+# UPDATED: 2026-12-18 18:33:02
 # DOMAIN: 0
 # DOMAIN-KEYWORD: 0
 # DOMAIN-SUFFIX: 0
 # IP-ASN: 0
-# IP-CIDR: 0
+# IP-CIDR: 8244
 # IP-CIDR6: 0
 # PROCESS-NAME: 0
-# TOTAL: 0
+# TOTAL: 8244
 payload:
   - '0.0.0.0/32'
   - '1.0.1.0/24'

@@ -1,15 +1,15 @@
 # NAME: ChinaMax
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:09
-# DOMAIN: 0
+# UPDATED: 2026-12-18 18:33:02
+# DOMAIN: 271
 # DOMAIN-KEYWORD: 0
-# DOMAIN-SUFFIX: 0
+# DOMAIN-SUFFIX: 110207
 # IP-ASN: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # PROCESS-NAME: 0
-# TOTAL: 0
+# TOTAL: 110478
 payload:
   - 'cpro.baidustatic.com'
   - 'analytics.strava.com'

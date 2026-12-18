@@ -1,12 +1,12 @@
 # NAME: ChinaMaxNoIP
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:11
-# DOMAIN: 0
+# UPDATED: 2026-12-18 18:33:04
+# DOMAIN: 270
 # DOMAIN-KEYWORD: 0
-# DOMAIN-SUFFIX: 0
+# DOMAIN-SUFFIX: 109881
 # PROCESS-NAME: 0
-# TOTAL: 0
+# TOTAL: 110151
 payload:
   - 'analytics.strava.com'
   - 'blzddist1-a.akamaihd.net'

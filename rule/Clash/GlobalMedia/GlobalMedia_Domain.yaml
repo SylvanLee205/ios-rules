@@ -1,14 +1,14 @@
 # NAME: GlobalMedia
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:28
-# DOMAIN: 0
+# UPDATED: 2026-12-18 18:33:17
+# DOMAIN: 37
 # DOMAIN-KEYWORD: 0
-# DOMAIN-SUFFIX: 0
+# DOMAIN-SUFFIX: 1275
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # PROCESS-NAME: 0
-# TOTAL: 0
+# TOTAL: 1312
 payload:
   - 'ai.google.dev'
   - 'aistudio.google.com'

@@ -1,10 +1,10 @@
 # NAME: AdGuardSDNSFilter
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:50
-# DOMAIN: 0
-# DOMAIN-SUFFIX: 0
-# TOTAL: 0
+# UPDATED: 2026-12-18 18:33:33
+# DOMAIN: 62
+# DOMAIN-SUFFIX: 108988
+# TOTAL: 109050
 .0.101tubeporn.com
 .0.code.cotsta.ru
 .0.cosmicnewspulse.com

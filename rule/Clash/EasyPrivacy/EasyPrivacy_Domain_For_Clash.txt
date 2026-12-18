@@ -1,10 +1,10 @@
 # NAME: EasyPrivacy
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:12
-# DOMAIN: 0
-# DOMAIN-SUFFIX: 0
-# TOTAL: 0
+# UPDATED: 2026-12-18 18:33:05
+# DOMAIN: 8
+# DOMAIN-SUFFIX: 39939
+# TOTAL: 39947
 109.123.233.251
 185.193.38.148
 34.215.155.61

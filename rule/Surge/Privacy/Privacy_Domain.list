@@ -1,12 +1,12 @@
 # NAME: Privacy
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:36
-# DOMAIN: 0
+# UPDATED: 2026-12-18 18:33:24
+# DOMAIN: 19
 # DOMAIN-KEYWORD: 0
-# DOMAIN-SUFFIX: 0
+# DOMAIN-SUFFIX: 39897
 # IP-CIDR: 0
-# TOTAL: 0
+# TOTAL: 39916
 .0.myikas.com
 .0.net.easyjet.com
 .00px.net

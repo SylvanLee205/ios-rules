@@ -1,13 +1,13 @@
 # NAME: AdvertisingLite
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:05
-# DOMAIN: 0
+# UPDATED: 2026-12-18 18:33:00
+# DOMAIN: 23753
 # DOMAIN-KEYWORD: 0
-# DOMAIN-SUFFIX: 0
+# DOMAIN-SUFFIX: 13939
 # IP-CIDR: 0
 # IP-CIDR6: 0
-# TOTAL: 0
+# TOTAL: 37692
 00-gov.cn
 0024aadd.com
 0026645142c89aeb1.com

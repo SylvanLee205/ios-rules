@@ -1,10 +1,10 @@
 # NAME: EasyPrivacy
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:47
-# DOMAIN: 0
-# DOMAIN-SUFFIX: 0
-# TOTAL: 0
+# UPDATED: 2026-12-18 18:33:32
+# DOMAIN: 8
+# DOMAIN-SUFFIX: 39939
+# TOTAL: 39947
 .0.myikas.com
 .0.net.easyjet.com
 .00px.net

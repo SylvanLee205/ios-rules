@@ -1,13 +1,13 @@
 # NAME: ChinaTest
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:30
-# DOMAIN: 0
+# UPDATED: 2026-12-18 18:33:18
+# DOMAIN: 92
 # DOMAIN-KEYWORD: 0
-# DOMAIN-SUFFIX: 0
+# DOMAIN-SUFFIX: 109937
 # IP-CIDR: 0
 # IP-CIDR6: 0
-# TOTAL: 0
+# TOTAL: 110029
 analytics.strava.com
 blzddist1-a.akamaihd.net
 cdn.angruo.com

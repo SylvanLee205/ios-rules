@@ -1,13 +1,13 @@
 # NAME: ChinaMaxNoIP
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:36
-# DOMAIN: 0
+# UPDATED: 2026-12-18 18:33:23
+# DOMAIN: 270
 # DOMAIN-KEYWORD: 0
-# DOMAIN-SUFFIX: 0
+# DOMAIN-SUFFIX: 109834
 # PROCESS-NAME: 0
 # USER-AGENT: 0
-# TOTAL: 0
+# TOTAL: 110104
 .0.zone
 .00.net
 .000.link
