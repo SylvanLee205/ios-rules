@@ -127,6 +127,9 @@ CLONE_SOURCES = {
     # ZenmoFeiShi/Qx: ad-blocking/purification snippets only
     # (auto-discovered; check-in and unlock items never imported).
     "zenmo": "https://github.com/ZenmoFeiShi/Qx.git",
+    # nekosayax (Codeberg, modules branch): Tieba/Douyu purification
+    # only (allowlist in NEKO_APPS); unlock/check-in never imported.
+    "nekosayax": "https://codeberg.org/nekosayax/neko.hub.git",
     # Refinement sources: per-service lists overlaid onto the main
     # services in merge_freshness (see REFINEMENT_SOURCES).
     "acl4ssr": "https://github.com/ACL4SSR/ACL4SSR.git",
@@ -437,6 +440,156 @@ def ensure_xingjiu(upstream_dir: Path) -> Path:
                 import shutil
                 shutil.rmtree(dest, ignore_errors=True)
     return dest_root
+
+
+# nekosayax (Codeberg neko.hub, modules branch): fifth purification
+# source, allowlist only -- Tieba/Douyu AdBlock modules. His
+# Spotify.Unlock / *.Checkin modules are never imported. Surge /
+# Loon / Egern ship upstream-native; QX is our adaptation (jq
+# expressions carried over verbatim as jsonjq-response-body,
+# arguments pinned to their default-off values, scripts mirrored
+# under our names). ming approved 2026-12-19.
+NEKO_APPS = {
+    "Tieba": {"app": "百度贴吧", "script": ("tieba/proto.js",
+              "ordiluna-tieba-proto.js")},
+    "Douyu": {"app": "斗鱼直播", "script": ("douyu/config.js",
+              "ordiluna-douyu-config.js")},
+}
+NEKO_NATIVE = (("Surge", ".sgmodule"), ("Loon", ".lpx"),
+               ("Egern", ".yaml"))
+
+
+def _neko_qx_from_surge(text: str, script_url: str) -> tuple:
+    """Adapt a nekosayax Surge module to a QX snippet body.
+    Returns (lines, mitm_hosts)."""
+    lines, hosts, section = [], set(), ""
+    for raw in text.splitlines():
+        line = raw.strip()
+        if line.startswith("[") and line.endswith("]"):
+            section = line[1:-1].lower()
+            continue
+        if not line or line.startswith(("#", ";")):
+            continue
+        if section == "rule":
+            parts = [p.strip() for p in line.split(",")]
+            kind = parts[0].upper()
+            if kind == "DOMAIN" and len(parts) >= 2:
+                lines.append(f"host, {parts[1]}, reject")
+            elif kind == "DOMAIN-SUFFIX" and len(parts) >= 2:
+                lines.append(f"host-suffix, {parts[1]}, reject")
+            elif kind in ("IP-CIDR", "IP-CIDR6") and len(parts) >= 2:
+                lines.append(f"ip-cidr, {parts[1]}, reject")
+            elif kind == "URL-REGEX" and len(parts) >= 2:
+                lines.append(f"{parts[1]} url reject")
+            # AND/DEST-PORT/PROTOCOL (STUN P2P block) has no QX
+            # snippet form; skipped, domain rejects still apply.
+        elif section == "map local":
+            m = re.match(r"(\S+)\s+data-type=text\s+"
+                         r'data="(.*)"\s+status-code=(\d+)', line)
+            if m:
+                mock = (f"{OUR_RAW_BASE}/scripts/"
+                        "ordiluna-douyu-mock.js")
+                lines.append(f"{m.group(1)} url "
+                             f"script-echo-response {mock}")
+        elif section == "body rewrite":
+            m = re.match(r"http-response-jq\s+(\S+)\s+'(.*)'$",
+                         line)
+            if m:
+                expr = re.sub(r"\{\{\{[^}]+\}\}\}", "0",
+                              m.group(2))
+                lines.append(f"{m.group(1)} url "
+                             f"jsonjq-response-body '{expr}'")
+        elif section == "script":
+            m = re.search(r"pattern=([^,]+),", line)
+            if m:
+                lines.append(f"{m.group(1)} url "
+                             f"script-response-body {script_url}")
+        elif section == "mitm":
+            m = re.match(r"hostname\s*=\s*(?:%APPEND%\s*)?(.+)",
+                         line)
+            if m:
+                hosts |= {h.strip() for h in m.group(1).split(",")
+                          if h.strip()}
+    return lines, hosts
+
+
+def build_nekosayax(root: Path, upstream_dir: Path,
+                    supplement: dict | None = None) -> int:
+    """Import nekosayax Tieba/Douyu: native Surge/Loon/Egern
+    originals as -nekosayax variants, QX adaptation snippet,
+    mirrored scripts under our names. Returns files written."""
+    src = upstream_dir / "nekosayax"
+    if not src.is_dir():
+        return 0
+    rw_dir = root / "rewrite"
+    written = 0
+    for stem, spec in NEKO_APPS.items():
+        app = spec["app"]
+        rel_script, our_script = spec["script"]
+        script_src = src / "Surge" / "scripts" / rel_script
+        if script_src.is_file():
+            data = script_src.read_text(encoding="utf-8",
+                                        errors="replace")
+            header = (f"// {app} purification script (Ordiluna)\n"
+                      "// Source: nekosayax/neko.hub "
+                      f"Surge/scripts/{rel_script}\n"
+                      "// https://codeberg.org/nekosayax/neko.hub\n")
+            _write_if_changed(root / "scripts" / our_script,
+                              header + data)
+            written += 1
+        script_url = f"{OUR_RAW_BASE}/scripts/{our_script}"
+        # Native originals (script URL -> our mirror).
+        for client, ext in NEKO_NATIVE:
+            p = src / client / f"{stem}.AdBlock{ext}"
+            if not p.is_file():
+                continue
+            body = p.read_text(encoding="utf-8", errors="replace")
+            body = re.sub(
+                r"https://codeberg\.org/nekosayax/neko\.hub/raw/"
+                r'branch/modules/\w+/scripts/[^\s"\']+\.js',
+                script_url, body)
+            header = (f"# {app} ({client}, upstream-native "
+                      "nekosayax/neko.hub)\n")
+            dest = rw_dir / client / f"{app}-nekosayax{ext}"
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            _write_if_changed(dest, header + body)
+            written += 1
+        # QX adaptation from the Surge module.
+        surge = src / "Surge" / f"{stem}.AdBlock.sgmodule"
+        if surge.is_file():
+            text = surge.read_text(encoding="utf-8",
+                                   errors="replace")
+            lines, hosts = _neko_qx_from_surge(text, script_url)
+            if stem == "Douyu":
+                mock = ('// 斗鱼广告接口空响应 (Ordiluna)\n'
+                        '// Source: nekosayax/neko.hub Douyu '
+                        'Map Local\n'
+                        '$done({status: 200, headers: '
+                        '{"Content-Type": "application/json"}, '
+                        'body: "{\\"error\\":0,\\"data\\":[]}"});\n')
+                _write_if_changed(
+                    root / "scripts" / "ordiluna-douyu-mock.js",
+                    mock)
+            header = [
+                f"# {app} (nekosayax/neko.hub {stem}.AdBlock, "
+                "QX adaptation by Ordiluna)",
+                "# Source: https://codeberg.org/nekosayax/neko.hub",
+                "# Author: nekosayax",
+                "# Generated by tools/generate.py; do not edit "
+                "by hand.",
+            ]
+            extra = [ln for ln in (supplement or {}).get(app, [])
+                     if ln not in lines]
+            if extra:
+                lines += ["", "# fmz200 补充拦截 (wool_scripts)"] + extra
+                hosts |= extract_mitm_hostnames("\n".join(extra))
+            text_out = "\n".join(header) + "\n" + "\n".join(lines)
+            text_out = _ensure_mitm_section(text_out, hosts)
+            _write_if_changed(rw_dir / f"{app}-nekosayax.snippet",
+                              text_out)
+            written += 1
+    return written
+
 
 # Platforms, in the order they are emitted.
 PLATFORMS = ["Surge", "QuantumultX", "Loon", "Clash", "Shadowrocket", "AdGuard"]
@@ -839,6 +992,9 @@ def ensure_upstream(upstream_dir: Path, name: str) -> Path | None:
             if ok:
                 ok = _run_git(["sparse-checkout", "set",
                                "geosite/surge", "geosite/clash"], cwd=dest)
+        elif name == "nekosayax":
+            ok = _run_git(["clone", "--depth", "1", "-b", "modules",
+                           url, str(dest)])
         else:
             ok = _run_git(["clone", "--depth", "1", url, str(dest)])
         if ok and dest.is_dir() and any(dest.iterdir()):
@@ -2159,6 +2315,20 @@ def build_rewrite(root: Path, upstream_dir: Path,
     # logic (plain .conf is the single canonical copy now).
     for stale in rw_dir.glob("*-ddgksf2013.conf"):
         stale.unlink()
+    # -- nekosayax Tieba/Douyu (native originals + QX adaptation) --
+    _supp = {}
+    if "fmz200/rewrite.snippet" in all_texts:
+        _secs, _ = split_qx_by_app(all_texts["fmz200/rewrite.snippet"])
+        for _app in ("百度贴吧", "斗鱼直播"):
+            _supp[_app] = [ln for ln in _secs.get(_app, [])
+                           if "reject" in ln]
+    stats["nekosayax_files"] = build_nekosayax(
+        root, upstream_dir, _supp)
+    for _app in ("百度贴吧", "斗鱼直播"):
+        _p = rw_dir / f"{_app}-nekosayax.snippet"
+        if _p.is_file():
+            all_mitm |= extract_mitm_hostnames(
+                _p.read_text(encoding="utf-8", errors="replace"))
     # -- master MITM list --
     stats["mitm_hostnames"] = len(all_mitm)
     if all_mitm:
@@ -2772,7 +2942,8 @@ def write_manifest(root: Path, manifest: dict) -> None:
         "QuixoticHeart/rule-set, VPSDance/ai-proxy-rules, "
         "jinxinkai/clash-ai-rules, fmz200 AI list, Jard1n/VPN_Tool: "
         "single-service refinement overlay (AUTO-MERGED)",
-        "- ZenmoFeiShi/Qx, xingjiu29 (杏九): ad-purification "
+        "- ZenmoFeiShi/Qx, xingjiu29 (杏九), nekosayax (贴吧/斗鱼): "
+        "ad-purification "
         "upstreams, auto-discovered daily, newest wins per app",
         "- Full credits: see README.md",
     ]
@@ -3140,6 +3311,7 @@ def build(root: Path, upstream_dir: Path, skip_base: bool,
                      "ddgksf2013-Scripts", "ddgksf2013-Profile", "zenmo"):
             ensure_upstream(upstream_dir, name)
         ensure_xingjiu(upstream_dir)
+        ensure_upstream(upstream_dir, "nekosayax")
         if not skip_freshness:
             ensure_upstream(upstream_dir, "v2fly")
             ensure_upstream(upstream_dir, "ddranic")

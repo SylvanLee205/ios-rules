@@ -860,3 +860,29 @@ if __name__ == "__main__":
     test_clash_plain_variants()
     print("ALL TESTS PASSED")
 
+
+
+def test_nekosayax_qx_adaptation():
+    text = (
+        "#!name=斗鱼去广告\n#!arguments=隐藏页签:0\n"
+        "[Rule]\nDOMAIN,srflx.douyucdn.cn,REJECT,pre-matching\n"
+        "AND,((DEST-PORT,18000),(PROTOCOL,STUN)),REJECT\n"
+        "[Map Local]\n^https://rtbapi\\.douyucdn\\.cn/ad "
+        'data-type=text data="{\\"error\\":0}" status-code=200\n'
+        "[Body Rewrite]\nhttp-response-jq ^https://a\\.example\\.com/x "
+        "'if \"{{{隐藏页签}}}\" == \"1\" then .data = [] end'\n"
+        "[Script]\ncfg = type=http-response,"
+        "pattern=^https://venus\\.douyucdn\\.cn/cfg,requires-body=1,"
+        "script-path=https://codeberg.org/x/config.js\n"
+        "[MITM]\nhostname = %APPEND% a.example.com\n")
+    lines, hosts = generate._neko_qx_from_surge(
+        text, "https://example.com/ordiluna-douyu-config.js")
+    assert "host, srflx.douyucdn.cn, reject" in lines
+    assert not any("STUN" in ln for ln in lines)
+    assert any("script-echo-response" in ln for ln in lines)
+    assert any('jsonjq-response-body \'if "0" == "1"' in ln
+               for ln in lines)
+    assert any("script-response-body" in ln for ln in lines)
+    assert hosts == {"a.example.com"}
+    # Allowlist only: unlock/check-in modules never imported.
+    assert set(generate.NEKO_APPS) == {"Tieba", "Douyu"}

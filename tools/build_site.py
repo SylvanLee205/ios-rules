@@ -1937,7 +1937,7 @@ APP_ALIASES = {
 
 def _app_key(name: str) -> str:
     """Canonical same-app key for a flat entry name."""
-    stem = re.sub(r"-(ZenmoFeiShi|xingjiu29)$", "", name)
+    stem = re.sub(r"-(ZenmoFeiShi|xingjiu29|nekosayax)$", "", name)
     stem = re.sub(r"(Ads|Ad)$", "", stem)
     norm = re.sub(r"[^0-9a-z\u4e00-\u9fff]", "", stem.lower())
     return APP_ALIASES.get(norm, norm)
@@ -1992,7 +1992,7 @@ def merge_flat(entries: list, root=None) -> list:
             primary["name"] = key
         else:
             primary["name"] = re.sub(
-                r"-(ZenmoFeiShi|xingjiu29)$", "", primary["name"])
+                r"-(ZenmoFeiShi|xingjiu29|nekosayax)$", "", primary["name"])
         files: dict = {}
         types: list = []
         for e in group:
@@ -2039,14 +2039,17 @@ def scan_native_only(root: Path) -> list:
     upstream actually ships; merge_flat folds them into the
     same-app card when one exists."""
     out = []
-    for client, ext in (("Loon", ".lpx"), ("Surge", ".sgmodule")):
+    for client, ext in (("Loon", ".lpx"), ("Surge", ".sgmodule"),
+                        ("Egern", ".yaml")):
         folder = root / "rewrite" / client
         if not folder.is_dir():
             continue
-        for f in sorted(folder.glob(f"*-xingjiu29{ext}")):
+        natives = sorted(folder.glob(f"*-xingjiu29{ext}")) + \
+            sorted(folder.glob(f"*-nekosayax{ext}"))
+        for f in natives:
             if count_rules(f) == 0:
                 continue
-            name = f.stem[: -len("-xingjiu29")]
+            name = re.sub(r"-(xingjiu29|nekosayax)$", "", f.stem)
             rel = f.relative_to(root).as_posix()
             out.append({
                 "name": name, "path": rel,
@@ -2072,6 +2075,7 @@ def scan_native_only(root: Path) -> list:
 # upstreams) are checked first and need no file read.
 _AUTHOR_MARKERS = (("xingjiu29/", "杏九"),
                    ("ZenmoFeiShi", "怎么肥事"),
+                   ("nekosayax", "nekosayax"),
                    ("ddgksf2013", "ddgksf2013"),
                    ("fmz200", "fmz200"),
                    ("Hey-sayiwanna", "Hey-sayiwanna"))
@@ -2086,6 +2090,8 @@ def variant_author(root: Path, path: str) -> str:
         return "杏九"
     if "-ZenmoFeiShi." in path:
         return "怎么肥事"
+    if "-nekosayax." in path:
+        return "nekosayax"
     try:
         head = (root / path).read_text(
             encoding="utf-8", errors="replace")[:600]

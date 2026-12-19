@@ -448,8 +448,8 @@
   "sha256": "746773be8f29e6143c43565856fbed66274ef0b737a20437fca80a2aeab72214"
  },
  "rewrite/Soul.snippet": {
-  "date": "2026-12-18",
-  "sha256": "9823c67be0251e59d162cd720b7b23110f17ef7a004eb6bb7ff123b56304cdcc"
+  "date": "2026-12-19",
+  "sha256": "4235dc4944cb08dee984ab7dd6ad175c278cf8c7f6f4e460c0ae79fe19b53ac0"
  },
  "rewrite/Spotify.snippet": {
   "date": "2026-12-12",
@@ -476,8 +476,8 @@
   "sha256": "edf3329d6bab9fe5b08fb600fe1b87ddd98504c25eadc068a28c933e30ca8906"
  },
  "rewrite/Talkatone.snippet": {
-  "date": "2026-12-12",
-  "sha256": "edd7428091e8b780b3ed496729f0a99201626722250674e6db27baf7df6b6287"
+  "date": "2026-12-19",
+  "sha256": "3c2bfd1b5b74778bb08fe2d18bc559aaa195cbe51698ef2d38d380941d324371"
  },
  "rewrite/Tanwan_(贪玩).snippet": {
   "date": "2026-12-12",
@@ -1040,8 +1040,8 @@
   "sha256": "f0290e814aa474e5a96a95c4580c0c598e990451153f07485e02a29cab45dd76"
  },
  "rewrite/优酷.snippet": {
-  "date": "2026-12-12",
-  "sha256": "6cb6ba8b3c17760812c70ab910e893d194404748d8c359a43684c0af4bc8e405"
+  "date": "2026-12-19",
+  "sha256": "d88375dd599f95c4ef991c3636775ff5a63b11134a3ab593a0096198fec7f33f"
  },
  "rewrite/会声会影.snippet": {
   "date": "2026-12-12",
@@ -1947,6 +1947,10 @@
   "date": "2026-12-12",
   "sha256": "7182e514e1186e9d0770319d0349506483344ef71d987db66ad6e5c0db91facc"
  },
+ "rewrite/斗鱼直播-nekosayax.snippet": {
+  "date": "2026-12-19",
+  "sha256": "141268334a9775019e45498e34d4e0c420d21e8bc031266b42b54329e835b563"
+ },
  "rewrite/斗鱼直播.snippet": {
   "date": "2026-12-12",
   "sha256": "1c7d258f6b3ea8b71ba24c4a65b267b24a52c5e32606e31af989c2c5fdf5bea0"
@@ -2414,6 +2418,10 @@
  "rewrite/百度翻译.snippet": {
   "date": "2026-12-12",
   "sha256": "315a2bca467f09e20cf5e4282e86578bed4181631ee27292e2cce991be764159"
+ },
+ "rewrite/百度贴吧-nekosayax.snippet": {
+  "date": "2026-12-19",
+  "sha256": "48466b9a2eb8ed5d52633a1f929da5b875bccfff2fdb9d5fcceb3ae5dc6762d5"
  },
  "rewrite/百度贴吧.snippet": {
   "date": "2026-12-12",

@@ -1,0 +1,33 @@
+# 斗鱼直播 (Surge, upstream-native nekosayax/neko.hub)
+#!name=斗鱼去广告
+#!category=ツキユキサヤ
+#!desc=去广告、精简直播间、动态页、分区页与我的页面、屏蔽P2P
+#!author=nekosayax
+#!homepage=https://codeberg.org/nekosayax
+#!arguments=隐藏直播间其他页签:0,隐藏动态页其他页签:0,隐藏我的页身份:0,隐藏分区页签分类:0
+#!arguments-desc=隐藏直播间其他页签: [直播间] 聊天、看点以外的页签\n　├ 1: 隐藏\n　└ 0: 显示\n\n隐藏动态页其他页签: [动态页] 关注、鱼吧以外的页签\n　├ 1: 隐藏\n　└ 0: 显示\n\n隐藏我的页身份: [我的页] 我的身份\n　├ 1: 隐藏\n　└ 0: 显示\n\n隐藏分区页签分类: [分区页] 视频、鱼吧页签与分类行\n　├ 1: 隐藏\n　└ 0: 显示
+
+[Rule]
+URL-REGEX,^http://linkmicschedule\.douyucdn\.cn/im_schedule/im_gate_list,REJECT,extended-matching
+AND,((DEST-PORT,18000),(PROTOCOL,STUN)),REJECT
+DOMAIN,srflx.douyucdn.cn,REJECT,pre-matching
+DOMAIN,srflx1.douyucdn.cn,REJECT,pre-matching
+
+[Map Local]
+^https://rtbapi\.douyucdn\.cn/japi/sign/app/(?:getinfo|getmaterial|roomPushAd/getinfo)(?:\?|$) data-type=text data="{\"error\":0,\"data\":[]}" status-code=200 header="Content-Type: application/json"
+
+[Body Rewrite]
+http-response-jq ^https://apiv2\.douyucdn\.cn/mgapi/livenc/home/getRecV3(?:\?|$) '.data.rec_card = [] | if (.data.rec_cont | type) == "array" then .data.rec_cont |= map(select(.ad == null)) end'
+http-response-jq ^https://rtbapi\.douyucdn\.cn/japi/dyadx/gateway/app/getinfo(?:\?|$) '.data.list = [] | .data.adxc.adBarSwitch = "0" | .data.adxc.adSubSwitch = "0"'
+http-response-jq ^https://apiv2\.douyucdn\.cn/japi/entrance/roomRes/nc/m/list(?:\?|$) '.data |= with_entries(select(.key == "fix_entrance"))'
+http-response-jq ^https://apiv3\.douyucdn\.cn/mgapi/live/mroom/infov1(?:\?|$) 'if "{{{隐藏直播间其他页签}}}" == "1" then (.data.tabV1s |= map(select(.name == "看点"))) | (.data.tabV2s |= map(select(.name == "看点"))) end'
+http-response-jq ^https://apiv3\.douyucdn\.cn/mgapi/livenc/mcenter/user/getModuleList(?:\?|$) 'if (.data.list | type) == "array" then .data.list |= map(select(("{{{隐藏我的页身份}}}" != "1" or .flag != "MyIdentity") and .flag != "ExclusiveRec")) end'
+http-response-jq ^https://apiv2\.douyucdn\.cn/japi/interact/cdn/entrance/openStatusV2(?:\?|$) '.data |= map_values(if type == "object" and has("switch") then .switch = 0 else . end)'
+http-response-jq ^https://apiv3\.douyucdn\.cn/mgapi/livenc/longTail/firstView/ '(.data.topCards.Show = 0) | (.data.topCards.Cards = []) | (if "{{{隐藏分区页签分类}}}" == "1" then (.data.tabLayOut.tabs |= map(select(.type == 1))) | (.data.c3Data = []) end)'
+http-response-jq ^https://apiv2\.douyucdn\.cn/Live/Subactivity/getActivityList(?:\?|$) '.data.list = [] | .data.total = 0'
+
+[Script]
+douyu-config = type=http-response,pattern=^https://venus\.douyucdn\.cn/venus/config/(?:checkUpdate|static/update)(?:\?|$),requires-body=1,argument="{\"hideMomentsTabs\":{{{隐藏动态页其他页签}}}}",script-path=https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/ordiluna-douyu-config.js
+
+[MITM]
+hostname = %APPEND% apiv2.douyucdn.cn, apiv3.douyucdn.cn, rtbapi.douyucdn.cn, venus.douyucdn.cn

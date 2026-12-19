@@ -1,0 +1,102 @@
+# 斗鱼直播 (Egern, upstream-native nekosayax/neko.hub)
+name: 斗鱼去广告
+description: 去广告、精简直播间、动态页、分区页与我的页面、屏蔽P2P
+author: nekosayax
+homepage: https://codeberg.org/nekosayax
+icon: https://codeberg.org/nekosayax/neko.hub/raw/branch/modules/Egern/icons/douyu.png
+compat_arguments:
+  隐藏直播间其他页签: 'false'
+  隐藏动态页其他页签: 'false'
+  隐藏我的页身份: 'false'
+  隐藏分区页签分类: 'false'
+compat_arguments_schema:
+  隐藏直播间其他页签:
+    name: 隐藏直播间其他页签
+    default_value: 'false'
+    options:
+      - 'true'
+      - 'false'
+  隐藏动态页其他页签:
+    name: 隐藏动态页其他页签
+    default_value: 'false'
+    options:
+      - 'true'
+      - 'false'
+  隐藏我的页身份:
+    name: 隐藏我的页身份
+    default_value: 'false'
+    options:
+      - 'true'
+      - 'false'
+  隐藏分区页签分类:
+    name: 隐藏分区页签分类
+    default_value: 'false'
+    options:
+      - 'true'
+      - 'false'
+
+rules:
+  - url_regex:
+      match: '^http://linkmicschedule\.douyucdn\.cn/im_schedule/im_gate_list'
+      policy: REJECT
+  - and:
+      match:
+        - dest_port:
+            match: '18000'
+        - protocol:
+            match: stun
+      policy: REJECT
+  - domain:
+      match: srflx.douyucdn.cn
+      policy: REJECT
+  - domain:
+      match: srflx1.douyucdn.cn
+      policy: REJECT
+
+map_locals:
+  - match: '^https://rtbapi\.douyucdn\.cn/japi/sign/app/(?:getinfo|getmaterial|roomPushAd/getinfo)(?:\?|$)'
+    status_code: 200
+    headers: {Content-Type: application/json}
+    body: '{"error":0,"data":[]}'
+
+body_rewrites:
+  - response_jq:
+      match: '^https://apiv2\.douyucdn\.cn/mgapi/livenc/home/getRecV3(?:\?|$)'
+      filter: '.data.rec_card = [] | if (.data.rec_cont | type) == "array" then .data.rec_cont |= map(select(.ad == null)) end'
+  - response_jq:
+      match: '^https://rtbapi\.douyucdn\.cn/japi/dyadx/gateway/app/getinfo(?:\?|$)'
+      filter: '.data.list = [] | .data.adxc.adBarSwitch = "0" | .data.adxc.adSubSwitch = "0"'
+  - response_jq:
+      match: '^https://apiv2\.douyucdn\.cn/japi/entrance/roomRes/nc/m/list(?:\?|$)'
+      filter: '.data |= with_entries(select(.key == "fix_entrance"))'
+  - response_jq:
+      match: '^https://apiv3\.douyucdn\.cn/mgapi/live/mroom/infov1(?:\?|$)'
+      filter: 'if "{{{隐藏直播间其他页签}}}" == "true" then (.data.tabV1s |= map(select(.name == "看点"))) | (.data.tabV2s |= map(select(.name == "看点"))) end'
+  - response_jq:
+      match: '^https://apiv3\.douyucdn\.cn/mgapi/livenc/mcenter/user/getModuleList(?:\?|$)'
+      filter: 'if (.data.list | type) == "array" then .data.list |= map(select(("{{{隐藏我的页身份}}}" != "true" or .flag != "MyIdentity") and .flag != "ExclusiveRec")) end'
+  - response_jq:
+      match: '^https://apiv2\.douyucdn\.cn/japi/interact/cdn/entrance/openStatusV2(?:\?|$)'
+      filter: '.data |= map_values(if type == "object" and has("switch") then .switch = 0 else . end)'
+  - response_jq:
+      match: '^https://apiv3\.douyucdn\.cn/mgapi/livenc/longTail/firstView/'
+      filter: '(.data.topCards.Show = 0) | (.data.topCards.Cards = []) | (if "{{{隐藏分区页签分类}}}" == "true" then (.data.tabLayOut.tabs |= map(select(.type == 1))) | (.data.c3Data = []) end)'
+  - response_jq:
+      match: '^https://apiv2\.douyucdn\.cn/Live/Subactivity/getActivityList(?:\?|$)'
+      filter: '.data.list = [] | .data.total = 0'
+
+scriptings:
+  - http_response:
+      name: douyu-config
+      match: '^https://venus\.douyucdn\.cn/venus/config/(?:checkUpdate|static/update)(?:\?|$)'
+      script_url: https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/ordiluna-douyu-config.js
+      env:
+        ARGUMENTS: '{{{隐藏动态页其他页签}}}'
+      body_required: true
+
+mitm:
+  hostnames:
+    - apiv2.douyucdn.cn
+    - apiv3.douyucdn.cn
+    - rtbapi.douyucdn.cn
+    - venus.douyucdn.cn

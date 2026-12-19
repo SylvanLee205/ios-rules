@@ -1,0 +1,39 @@
+# 斗鱼直播 (Loon, upstream-native nekosayax/neko.hub)
+#!name=斗鱼去广告
+#!desc=去广告、精简直播间、动态页、分区页与我的页面、屏蔽P2P
+#!author=nekosayax
+#!icon=https://codeberg.org/nekosayax/neko.hub/raw/branch/modules/Egern/icons/douyu.png
+#!loon_version=3.5.1(983)
+#!date=2026-12-19
+#!tag=ツキユキサヤ
+#!homepage=https://codeberg.org/nekosayax
+
+[Argument]
+隐藏直播间其他页签 = switch,false,tag=隐藏直播间其他页签
+隐藏动态页其他页签 = switch,false,tag=隐藏动态页其他页签
+隐藏我的页身份 = switch,false,tag=隐藏我的页身份
+隐藏分区页签分类 = switch,false,tag=隐藏分区页签分类
+
+[Rule]
+URL-REGEX,"^http://linkmicschedule\.douyucdn\.cn/im_schedule/im_gate_list",REJECT
+AND,((DEST-PORT,18000),(PROTOCOL,STUN)),REJECT
+DOMAIN,srflx.douyucdn.cn,REJECT
+DOMAIN,srflx1.douyucdn.cn,REJECT
+
+[Rewrite]
+response if ${url} ~= /^https:\/\/apiv2\.douyucdn\.cn\/mgapi\/livenc\/home\/getRecV3(?:\?|$)/i then response.json.jq(".data.rec_card = [] | if (.data.rec_cont | type) == \"array\" then .data.rec_cont |= map(select(.ad == null)) end")
+response if ${url} ~= /^https:\/\/rtbapi\.douyucdn\.cn\/japi\/dyadx\/gateway\/app\/getinfo(?:\?|$)/i then response.json.jq(".data.list = [] | .data.adxc.adBarSwitch = \"0\" | .data.adxc.adSubSwitch = \"0\"")
+response if ${url} ~= /^https:\/\/apiv2\.douyucdn\.cn\/japi\/entrance\/roomRes\/nc\/m\/list(?:\?|$)/i then response.json.jq(".data |= with_entries(select(.key == \"fix_entrance\"))")
+response if ${url} ~= /^https:\/\/apiv3\.douyucdn\.cn\/mgapi\/live\/mroom\/infov1(?:\?|$)/i then response.json.jq("if ${隐藏直播间其他页签} == true then (.data.tabV1s |= map(select(.name == \"看点\"))) | (.data.tabV2s |= map(select(.name == \"看点\"))) end")
+response if ${url} ~= /^https:\/\/apiv3\.douyucdn\.cn\/mgapi\/livenc\/mcenter\/user\/getModuleList(?:\?|$)/i then response.json.jq("if (.data.list | type) == \"array\" then .data.list |= map(select((${隐藏我的页身份} != true or .flag != \"MyIdentity\") and .flag != \"ExclusiveRec\")) end")
+response if ${url} ~= /^https:\/\/apiv2\.douyucdn\.cn\/japi\/interact\/cdn\/entrance\/openStatusV2(?:\?|$)/i then response.json.jq(".data |= map_values(if type == \"object\" and has(\"switch\") then .switch = 0 else . end)")
+response if ${url} ~= /^https:\/\/apiv3\.douyucdn\.cn\/mgapi\/livenc\/longTail\/firstView\//i then response.json.jq("(.data.topCards.Show = 0) | (.data.topCards.Cards = []) | (if ${隐藏分区页签分类} == true then (.data.tabLayOut.tabs |= map(select(.type == 1))) | (.data.c3Data = []) end)")
+response if ${url} ~= /^https:\/\/apiv2\.douyucdn\.cn\/Live\/Subactivity\/getActivityList(?:\?|$)/i then response.json.jq(".data.list = [] | .data.total = 0")
+response if ${url} ~= /^https:\/\/rtbapi\.douyucdn\.cn\/japi\/sign\/app\/(?:getinfo|getmaterial|roomPushAd\/getinfo)(?:\?|$)/i then response.body.mock("text", "{\"error\":0,\"data\":[]}", 200)
+
+[Script]
+response if ${url} ~= /^https:\/\/venus\.douyucdn\.cn\/venus\/config\/(?:checkUpdate|static\/update)(?:\?|$)/i then script("https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/ordiluna-douyu-config.js", {${隐藏动态页其他页签}}) with tag="douyu-config", requires_body=true
+
+[MitM]
+hostname = apiv2.douyucdn.cn, apiv3.douyucdn.cn, rtbapi.douyucdn.cn, venus.douyucdn.cn
+
