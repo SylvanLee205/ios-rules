@@ -29,6 +29,13 @@ host-suffix, p-log.ykimg.com, reject
 host-suffix, s.p.youku.com, reject
 host-suffix, tdrec.youku.com, reject
 host-suffix, test.ott.youku.com, reject
+host, ad.mobile.youku.com, reject
+host, adsmind.ugdtimg.com, reject
+host, amdc.m.youku.com, reject
+host, apiv4-iyes.youku.com, reject
+host, httpdns.alicdn.com, reject
+host, yk-ssp.ad.youku.com, reject
+host, ykad-data.youku.com, reject
 ^https?:\/\/acs\.youku\.com\/gw\/mtop\.youku\.columbus\.(gateway\.new\.execute|home\.feed|home\.query|uc\.query|ycp\.query) url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cnftp.js
 ^https?:\/\/acs\.youku\.com\/gw\/mtop\.youku\.haidai\.lantern\.appconfig\.get url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cnftp.js
 ^https?:\/\/acs\.youku\.com\/gw\/mtop\.youku\.huluwa\.dispatcher\.youthmode\.config2 url script-response-body https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/cnftp.js

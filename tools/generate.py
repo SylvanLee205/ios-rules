@@ -2975,6 +2975,67 @@ def _derived_render(platform: str, name: str, rules: list) -> str:
     raise ValueError(platform)
 
 
+_DOMAIN_RULE_RE = re.compile(
+    r"^(host|host-suffix|host-keyword|ip-cidr|ip6-cidr)\s*,\s*([^,]+)",
+    re.IGNORECASE)
+
+
+def _domain_rule_key(line: str) -> tuple | None:
+    m = _DOMAIN_RULE_RE.match(line.strip())
+    if not m:
+        return None
+    return (m.group(1).lower(), m.group(2).strip().lower())
+
+
+def merge_snippet_filter_pairs(root: Path) -> dict:
+    """Make same-app snippet+list cards complete in the snippet.
+
+    The site merges a same-name rewrite/<app>.snippet and
+    filter/<app>.list into one card and default-copies the variant
+    with more rules. When the snippet carries URL/script rules the
+    list cannot express AND the list carries domain/IP rules the
+    snippet lacks, neither variant is complete and the default copy
+    silently drops rules. Fold the missing list rules (policy
+    normalized to reject) into the snippet so it is the complete
+    variant. Pairs where one side already covers the other are
+    untouched. Runs after build_rewrite/build_filter and before
+    convert_clients, so per-client files inherit the merge and the
+    daily CI cannot overwrite it."""
+    stats = {"apps": 0, "rules_added": 0}
+    rw_dir, fl_dir = root / "rewrite", root / "filter"
+    if not rw_dir.is_dir() or not fl_dir.is_dir():
+        return stats
+    for snp in sorted(rw_dir.glob("*.snippet")):
+        lst = fl_dir / (snp.stem + ".list")
+        if not lst.is_file():
+            continue
+        sn_lines = snp.read_text(encoding="utf-8",
+                                 errors="replace").splitlines()
+        if not any(l.strip().startswith("^") for l in sn_lines):
+            continue  # no URL/script rules: list alone is complete
+        have = {k for k in (_domain_rule_key(l) for l in sn_lines) if k}
+        missing = []
+        for line in lst.read_text(encoding="utf-8",
+                                  errors="replace").splitlines():
+            key = _domain_rule_key(line)
+            if key and key not in have:
+                have.add(key)
+                missing.append(f"{key[0]}, {key[1]}, reject")
+        if not missing:
+            continue
+        insert_at = next(
+            (i for i, l in enumerate(sn_lines)
+             if l.strip().startswith("^") or l.strip() == "[mitm]"),
+            len(sn_lines))
+        out = sn_lines[:insert_at] + missing + sn_lines[insert_at:]
+        if _write_if_changed(snp, "\n".join(out) + "\n"):
+            stats["apps"] += 1
+            stats["rules_added"] += len(missing)
+            print(f"snippet+list merge: {snp.stem} "
+                  f"+{len(missing)} domain rules into snippet")
+    return stats
+
+
 def dedupe_domain_variants(root: Path) -> int:
     """Remove duplicate body lines from *_Domain*/*_IP* variant
     files (bm7 Alibaba/Apple/Tencent domain variants ship each
@@ -3237,6 +3298,11 @@ def build(root: Path, upstream_dir: Path, skip_base: bool,
                             ad_rules, ad_counts)
     manifest["filter"] = fl_stats
     write_filter_manifest(root, fl_stats)
+
+    # 8b. Same-app snippet+list cards: fold list domain rules into
+    #     snippets that carry URL/script rules, so the default-copy
+    #     variant is complete (see merge_snippet_filter_pairs).
+    manifest["snippet_filter_merge"] = merge_snippet_filter_pairs(root)
 
     # 9. Derived platforms (Mihomo/Stash/Surfboard/SingBox/Egern/
     #    Anywhere) from the canonical Surge files.
