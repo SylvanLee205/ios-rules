@@ -449,7 +449,7 @@
  },
  "rewrite/Soul.snippet": {
   "date": "2026-12-19",
-  "sha256": "4235dc4944cb08dee984ab7dd6ad175c278cf8c7f6f4e460c0ae79fe19b53ac0"
+  "sha256": "9823c67be0251e59d162cd720b7b23110f17ef7a004eb6bb7ff123b56304cdcc"
  },
  "rewrite/Spotify.snippet": {
   "date": "2026-12-12",
@@ -477,7 +477,7 @@
  },
  "rewrite/Talkatone.snippet": {
   "date": "2026-12-19",
-  "sha256": "3c2bfd1b5b74778bb08fe2d18bc559aaa195cbe51698ef2d38d380941d324371"
+  "sha256": "edd7428091e8b780b3ed496729f0a99201626722250674e6db27baf7df6b6287"
  },
  "rewrite/Tanwan_(贪玩).snippet": {
   "date": "2026-12-12",
@@ -666,6 +666,10 @@
  "rewrite/clicli.snippet": {
   "date": "2026-12-12",
   "sha256": "224737d6152d8751c7fabd40fa4a45dc7a8b062ed686b8b6fa2eda700ca35efb"
+ },
+ "rewrite/cmcc-ad-clean-ZenmoFeiShi.snippet": {
+  "date": "2026-12-19",
+  "sha256": "ba54ecb0d89fd17905a2fc8aada8ea7f025210a3e8ae521251d46a46857bf261"
  },
  "rewrite/cookies.snippet": {
   "date": "2026-12-18",
@@ -1041,7 +1045,7 @@
  },
  "rewrite/优酷.snippet": {
   "date": "2026-12-19",
-  "sha256": "d88375dd599f95c4ef991c3636775ff5a63b11134a3ab593a0096198fec7f33f"
+  "sha256": "6cb6ba8b3c17760812c70ab910e893d194404748d8c359a43684c0af4bc8e405"
  },
  "rewrite/会声会影.snippet": {
   "date": "2026-12-12",
@@ -2490,6 +2494,10 @@
  "rewrite/真不卡.snippet": {
   "date": "2026-12-12",
   "sha256": "4ddb4e431970de77a5ed73bec7f36a8976f3ad2c1f6e36de70134094f3095b3e"
+ },
+ "rewrite/知乎-xingjiu29.snippet": {
+  "date": "2026-12-19",
+  "sha256": "ed0a9b5ad8c87d63bd900fa7b138f256ab61e8e3676ea972623ef71329eea8ae"
  },
  "rewrite/知乎.snippet": {
   "date": "2026-12-12",

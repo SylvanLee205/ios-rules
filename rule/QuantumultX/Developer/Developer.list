@@ -1,9 +1,9 @@
 # NAME: Developer
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:00
-# HOST-SUFFIX: 640
-# TOTAL: 736
+# UPDATED: 2026-12-19 19:09:00
+# HOST-SUFFIX: 672
+# TOTAL: 768
 HOST-SUFFIX,apple-cloudkit.com,Developer
 HOST-SUFFIX,apple-mapkit.com,Developer
 HOST-SUFFIX,apple.com.akadns.net,Developer
@@ -177,6 +177,7 @@ HOST-SUFFIX,accountkit.com,Developer
 HOST-SUFFIX,acpica.com,Developer
 HOST-SUFFIX,adaptivecards.io,Developer
 HOST-SUFFIX,adventofcode.com,Developer
+HOST-SUFFIX,ai-sdk.dev,Developer
 HOST-SUFFIX,almalinux.org,Developer
 HOST-SUFFIX,alpinelinux.org,Developer
 HOST-SUFFIX,amp.dev,Developer
@@ -280,6 +281,7 @@ HOST-SUFFIX,elrepo.org,Developer
 HOST-SUFFIX,embed.ly,Developer
 HOST-SUFFIX,embedly.com,Developer
 HOST-SUFFIX,erlang.org,Developer
+HOST-SUFFIX,err.sh,Developer
 HOST-SUFFIX,f8.com,Developer
 HOST-SUFFIX,facebookappcenter.info,Developer
 HOST-SUFFIX,facebookappcenter.net,Developer
@@ -396,6 +398,7 @@ HOST-SUFFIX,hex.pm,Developer
 HOST-SUFFIX,hexdocs.pm,Developer
 HOST-SUFFIX,hhvm.com,Developer
 HOST-SUFFIX,hivepress.io,Developer
+HOST-SUFFIX,hyper.is,Developer
 HOST-SUFFIX,hyperscan.io,Developer
 HOST-SUFFIX,iads.unity3d.com,Developer
 HOST-SUFFIX,imageglass.org,Developer
@@ -501,6 +504,7 @@ HOST-SUFFIX,neon.com,Developer
 HOST-SUFFIX,neovim.io,Developer
 HOST-SUFFIX,netfilter.org,Developer
 HOST-SUFFIX,newpipe.net,Developer
+HOST-SUFFIX,nextjs.org,Developer
 HOST-SUFFIX,nftables.org,Developer
 HOST-SUFFIX,nginx.com,Developer
 HOST-SUFFIX,nginx.org,Developer
@@ -517,6 +521,7 @@ HOST-SUFFIX,nodejs.org,Developer
 HOST-SUFFIX,nodesource.com,Developer
 HOST-SUFFIX,nomadproject.io,Developer
 HOST-SUFFIX,notepad-plus-plus.org,Developer
+HOST-SUFFIX,now.sh,Developer
 HOST-SUFFIX,npm.community,Developer
 HOST-SUFFIX,npmjs.com,Developer
 HOST-SUFFIX,npmjs.org,Developer
@@ -618,8 +623,10 @@ HOST-SUFFIX,sentry.dev,Developer
 HOST-SUFFIX,sentry.io,Developer
 HOST-SUFFIX,serverfault.com,Developer
 HOST-SUFFIX,sf.net,Developer
+HOST-SUFFIX,shadcn.com,Developer
 HOST-SUFFIX,shellcheck.net,Developer
 HOST-SUFFIX,shields.io,Developer
+HOST-SUFFIX,skills.sh,Developer
 HOST-SUFFIX,snap-telemetry.io,Developer
 HOST-SUFFIX,snapcraft.io,Developer
 HOST-SUFFIX,snapstore.io,Developer
@@ -646,6 +653,7 @@ HOST-SUFFIX,stackoverflowjobs.com,Developer
 HOST-SUFFIX,stackoverflowsolutions.com,Developer
 HOST-SUFFIX,stackoverflowteams.com,Developer
 HOST-SUFFIX,stacksnippets.net,Developer
+HOST-SUFFIX,static.fun,Developer
 HOST-SUFFIX,stockagainstphotography.com,Developer
 HOST-SUFFIX,strikingly.com,Developer
 HOST-SUFFIX,strikinglycdn.com,Developer
@@ -670,9 +678,12 @@ HOST-SUFFIX,tildaapi.com,Developer
 HOST-SUFFIX,tildacdn.com,Developer
 HOST-SUFFIX,tildacdn.net,Developer
 HOST-SUFFIX,timelinestoryteller.com,Developer
+HOST-SUFFIX,title.sh,Developer
 HOST-SUFFIX,tmimgcdn.com,Developer
 HOST-SUFFIX,topcoder.com,Developer
 HOST-SUFFIX,tortoisegit.org,Developer
+HOST-SUFFIX,turborepo.dev,Developer
+HOST-SUFFIX,turborepo.org,Developer
 HOST-SUFFIX,ubuntu-touch.io,Developer
 HOST-SUFFIX,ubuntu.com,Developer
 HOST-SUFFIX,ubuntu.net,Developer
@@ -682,12 +693,26 @@ HOST-SUFFIX,unity3d.com,Developer
 HOST-SUFFIX,unityads.unity3d.com,Developer
 HOST-SUFFIX,universalscalablefirmware.org,Developer
 HOST-SUFFIX,uwpcommunitytoolkit.com,Developer
+HOST-SUFFIX,v0.app,Developer
+HOST-SUFFIX,v0.com,Developer
 HOST-SUFFIX,v8.dev,Developer
 HOST-SUFFIX,v8project.org,Developer
 HOST-SUFFIX,vagrantcloud.com,Developer
 HOST-SUFFIX,vagrantup.com,Developer
 HOST-SUFFIX,vaultproject.io,Developer
+HOST-SUFFIX,vercel-dns.com,Developer
+HOST-SUFFIX,vercel-insights.com,Developer
+HOST-SUFFIX,vercel-status.com,Developer
+HOST-SUFFIX,vercel-storage.com,Developer
+HOST-SUFFIX,vercel.app,Developer
+HOST-SUFFIX,vercel.blog,Developer
 HOST-SUFFIX,vercel.com,Developer
+HOST-SUFFIX,vercel.dev,Developer
+HOST-SUFFIX,vercel.events,Developer
+HOST-SUFFIX,vercel.live,Developer
+HOST-SUFFIX,vercel.pub,Developer
+HOST-SUFFIX,vercel.sh,Developer
+HOST-SUFFIX,vercel.store,Developer
 HOST-SUFFIX,vfsforgit.com,Developer
 HOST-SUFFIX,vfsforgit.org,Developer
 HOST-SUFFIX,videojs.com,Developer
@@ -740,6 +765,13 @@ HOST-SUFFIX,xposed.info,Developer
 HOST-SUFFIX,yarnpkg.com,Developer
 HOST-SUFFIX,yogalayout.com,Developer
 HOST-SUFFIX,youtrack.cloud,Developer
+HOST-SUFFIX,zeit-world.co.uk,Developer
+HOST-SUFFIX,zeit-world.com,Developer
+HOST-SUFFIX,zeit-world.net,Developer
+HOST-SUFFIX,zeit-world.org,Developer
+HOST-SUFFIX,zeit.co,Developer
+HOST-SUFFIX,zeit.sh,Developer
+HOST-SUFFIX,zeitworld.com,Developer
 HOST-SUFFIX,ziglang.org,Developer
 HOST-SUFFIX,zsh.org,Developer
 # ===== END AUTO-MERGED =====

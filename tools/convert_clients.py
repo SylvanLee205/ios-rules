@@ -661,14 +661,16 @@ def build(root: Path, upstream_dir: Path) -> dict:
                 for f in folder.iterdir():
                     if not f.is_file() or f in keep:
                         continue
-                    # xingjiu29 native variants are written by
-                    # generate.py (upstream originals); keep them.
+                    # xingjiu29/nekosayax native variants are
+                    # written by generate.py (upstream
+                    # originals); keep them.
                     try:
                         head = f.read_text(
                             encoding="utf-8", errors="replace")[:200]
                     except OSError:
                         head = ""
-                    if "upstream-native xingjiu29/" in head:
+                    if ("upstream-native xingjiu29/" in head
+                            or "upstream-native nekosayax/" in head):
                         continue
                     f.unlink()
     stats_path = root / "tools" / "client-convert-stats.json"
