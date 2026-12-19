@@ -1482,13 +1482,18 @@ function cardHTML(item){
    (!f.rules?'<span class="tag">上游已停用此模块</span>':"");
   // Merged same-name card: every variant is its own copy chip
   // (.snippet purification / .list domain intercept on QX).
+  // Chip label carries the variant's author/source (embedded in
+  // the index by build_site from the file header); the suffix
+  // fallback only covers indexes built before authors existed.
   if(variants.length>1)
-   for(const x of variants)
+   for(const x of variants){
+    const author=x.author||
+     (x.path.includes("-xingjiu29.")?"杏九":
+      x.path.includes("-ZenmoFeiShi.")?"怎么肥事":"");
     info+='<button class="chip" data-path="'+esc(x.path)+'">'+
-     (x.path.includes("-xingjiu29.")?"杏九 .":
-      x.path.includes("-ZenmoFeiShi.")?"怎么肥事 .":".")+
+     esc(author?author+" .":".")+
      esc(x.path.split(".").pop())+' · '+x.rules.toLocaleString()+
-     ' 条</button>';
+     ' 条</button>';}
  }
  const desc='<span class="desc" title="'+esc(item.desc||"")+'">'+
   esc(item.desc||"")+'</span>';
@@ -1735,7 +1740,7 @@ function decode(d){
      else if(k==="filter"&&name==="adblock"&&!mitm)path=adblock();
      else path=native;
      o.files[pid]=[{path,rules:v[0]}];return;}
-    o.files[pid]=v.map(([code,rules])=>({rules,path:
+    o.files[pid]=v.map(([code,rules,author])=>({rules,author,path:
      code==="f"?"filter/"+name+".list":
      code==="r"?"rewrite/"+name+"."+ext:
      code==="n"?native:
@@ -1838,6 +1843,9 @@ def _compact(index: dict) -> dict:
         # Codes keep paths derivable: f=filter/<name>.list,
         # r=rewrite/<name>.<ext>, n=rewrite/<client>/<name>.<native>,
         # a=rule/<client>/AdBlock.*, "!<path>" = stored whole.
+        # Multi-variant chips also carry the author/source as a
+        # third element ([code, rules, author]); older pages
+        # destructure only [code, rules] and ignore it.
         out = []
         for it in items:
             ext = it["path"].rsplit(".", 1)[-1]
@@ -1861,7 +1869,10 @@ def _compact(index: dict) -> dict:
                         code = "a"
                     else:
                         code = "!" + path
-                    coded.append([code, f["rules"]])
+                    if f.get("author"):
+                        coded.append([code, f["rules"], f["author"]])
+                    else:
+                        coded.append([code, f["rules"]])
                 per.append(coded)
             out.append([it["name"], ext, it["rules"],
                         it.get("desc", ""), it.get("icon", ""),
@@ -2050,6 +2061,41 @@ def scan_native_only(root: Path) -> list:
     return out
 
 
+# Display name per upstream, matched against the generated file
+# header (first lines carry the source repo, e.g.
+# "# Soul (rewrite, split from fmz200/wool_scripts ...)",
+# "# Sources: ddgksf2013/Filter/WeChat.list",
+# "# 亚朵开屏 (Surge, upstream-native fmz200/wool_scripts)").
+# Earliest marker in the header wins, so a multi-source header
+# credits its first-listed source. The -xingjiu29/-ZenmoFeiShi
+# filename suffixes (generate.py guarantees them for those two
+# upstreams) are checked first and need no file read.
+_AUTHOR_MARKERS = (("xingjiu29/", "杏九"),
+                   ("ZenmoFeiShi", "怎么肥事"),
+                   ("ddgksf2013", "ddgksf2013"),
+                   ("fmz200", "fmz200"),
+                   ("Hey-sayiwanna", "Hey-sayiwanna"))
+
+
+def variant_author(root: Path, path: str) -> str:
+    """Author/source display name for a flat variant file, from
+    its filename suffix or generated header. "" when the header
+    names no known upstream (chip then shows no author rather
+    than a guessed one)."""
+    if "-xingjiu29." in path:
+        return "杏九"
+    if "-ZenmoFeiShi." in path:
+        return "怎么肥事"
+    try:
+        head = (root / path).read_text(
+            encoding="utf-8", errors="replace")[:600]
+    except OSError:
+        return ""
+    hits = [(head.find(marker), name)
+            for marker, name in _AUTHOR_MARKERS if marker in head]
+    return min(hits)[1] if hits else ""
+
+
 def build_site(root: Path, icons_cap: int = 120) -> dict:
     rule = scan_rules(root)
     rewrite = scan_flat(root, "rewrite", (".snippet", ".conf"),
@@ -2072,6 +2118,16 @@ def build_site(root: Path, icons_cap: int = 120) -> dict:
                          else "拦截广告域名")
     filter_ = merge_flat(filter_ + ad_rewrite, root)
     rewrite = merge_flat(rewrite, root)
+    # Multi-variant cards render one chip per variant; each chip
+    # is labeled with its author/source so same-format variants
+    # (杏九 .sgmodule vs fmz200 .sgmodule on 亚朵/Surge) and
+    # cross-format pairs (.snippet vs .list on QX) are told apart
+    # by who wrote them, not just by extension.
+    for entry in rewrite + filter_:
+        for variants in entry.get("files", {}).values():
+            if len(variants) > 1:
+                for v in variants:
+                    v["author"] = variant_author(root, v["path"])
     _main = sorted({s["name"] for s in rule if not s["extra"]})
     _flat = sorted({_clean(s["name"]) for s in rewrite + filter_})
     _extra = sorted({s["name"] for s in rule if s["extra"]})

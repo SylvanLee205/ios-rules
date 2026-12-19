@@ -628,6 +628,74 @@ def test_merge_flat_fuller_variant_first():
     assert "-xingjiu29." in surge[0]["path"], surge
 
 
+def test_variant_author_labels():
+    """Multi-variant chips carry the author/source: filename
+    suffix for xingjiu29/ZenmoFeiShi, generated header otherwise
+    (fmz200 native split, ddgksf2013 .conf and .list). Unknown
+    headers yield "" (no guessed label)."""
+    import build_site as bs
+    with tempfile.TemporaryDirectory() as td:
+        root = Path(td)
+        cases = {
+            "rewrite/Surge/亚朵开屏.sgmodule":
+                "# 亚朵开屏 (Surge, upstream-native "
+                "fmz200/wool_scripts)\n#!author=奶思\n",
+            "rewrite/Surge/亚朵-xingjiu29.sgmodule":
+                "# 亚朵 (Surge, upstream-native xingjiu29/Atour)\n",
+            "rewrite/华住会.snippet":
+                "# 华住会 (rewrite)\n"
+                "# Source: https://github.com/xingjiu29/H-Would-Group\n",
+            "rewrite/MT-ZenmoFeiShi.snippet":
+                "# MT (rewrite)\n"
+                "# Source: https://github.com/ZenmoFeiShi/Qx\n",
+            "rewrite/AmapAds.conf":
+                "# AmapAds (ddgksf2013/Rewrite AdBlock/AmapAds.conf )\n",
+            "filter/WeChat.list":
+                "# WeChat (ad-blocking, QX format)\n"
+                "# Sources: ddgksf2013/Filter/WeChat.list\n",
+            "filter/Soul.list":
+                "# Soul (ad-blocking, QX format)\n"
+                "# Sources: fmz200/wool_scripts filter.list; "
+                "fmz200/wool_scripts filter/soul.list\n",
+            "rewrite/Mystery.snippet": "# Mystery\n",
+        }
+        for rel, text in cases.items():
+            p = root / rel
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_text(text, encoding="utf-8")
+        got = {rel: bs.variant_author(root, rel) for rel in cases}
+        assert got == {
+            "rewrite/Surge/亚朵开屏.sgmodule": "fmz200",
+            "rewrite/Surge/亚朵-xingjiu29.sgmodule": "杏九",
+            "rewrite/华住会.snippet": "杏九",
+            "rewrite/MT-ZenmoFeiShi.snippet": "怎么肥事",
+            "rewrite/AmapAds.conf": "ddgksf2013",
+            "filter/WeChat.list": "ddgksf2013",
+            "filter/Soul.list": "fmz200",
+            "rewrite/Mystery.snippet": "",
+        }, got
+        # Author rides the compact index as the variant tuple's
+        # third element; the page JS renders it on the chip.
+        index = {"updated": 1, "repo": "r", "raw_base": "a",
+                 "cdn_base": "b", "platforms": [], "counts": {},
+                 "rule": [], "rewrite": [], "icons": [],
+                 "filter": [{
+                     "name": "亚朵", "path": "rewrite/亚朵.snippet",
+                     "rules": 2, "mitm": 1,
+                     "files": {"Surge": [
+                         {"path": "rewrite/Surge/亚朵-xingjiu29.sgmodule",
+                          "rules": 2, "author": "杏九"},
+                         {"path": "rewrite/Surge/亚朵开屏.sgmodule",
+                          "rules": 1, "author": "fmz200"}]}}]}
+        compact = bs._compact(index)
+        surge = compact["filter"][0][8][bs.PLATFORMS.index("Surge")]
+        assert surge == [["!rewrite/Surge/亚朵-xingjiu29.sgmodule",
+                          2, "杏九"],
+                         ["!rewrite/Surge/亚朵开屏.sgmodule",
+                          1, "fmz200"]], surge
+        assert "x.author" in bs.INDEX_HTML
+
+
 def test_refinement_overlay():
     """ACL4SSR/LM-Firefly/Semporia/QuixoticHeart per-service lists
     overlay main services; aggregates and IP-ASN never land."""
@@ -787,6 +855,7 @@ if __name__ == "__main__":
     test_xingjiu_auto_discovery()
     test_merge_flat_newest_wins()
     test_merge_flat_fuller_variant_first()
+    test_variant_author_labels()
     test_refinement_overlay()
     test_clash_plain_variants()
     print("ALL TESTS PASSED")
