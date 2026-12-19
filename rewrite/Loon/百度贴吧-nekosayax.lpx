@@ -1,6 +1,6 @@
 # 百度贴吧 (Loon, upstream-native nekosayax/neko.hub)
 #!name=贴吧去广告
-#!desc=移除开屏、信息流与帖内广告，精简个人页、侧边栏、进吧页与吧主页，去除顶栏活动入口，屏蔽推荐页视频帖
+#!desc=移除开屏、信息流与帖内广告，精简个人页、侧边栏、进吧页、吧主页与搜索页，去除顶栏活动入口，屏蔽推荐页视频帖
 #!author=nekosayax, app2smile, ZenmoFeiShi
 #!icon=https://codeberg.org/nekosayax/neko.hub/raw/branch/modules/Egern/icons/tieba.png
 #!loon_version=3.5.1(983)
@@ -9,8 +9,12 @@
 #!homepage=https://codeberg.org/nekosayax
 
 [Argument]
-隐藏辅助功能 = switch,false,tag=隐藏辅助功能
-隐藏成为贴吧会员 = switch,false,tag=隐藏成为贴吧会员,desc=隐藏后会留白色空框
+隐藏我的页辅助功能 = switch,true,tag=隐藏我的页辅助功能
+隐藏搜索框热词 = switch,true,tag=隐藏搜索框热词
+隐藏搜索页热榜 = switch,true,tag=隐藏搜索页热榜
+隐藏吧内热门吧推荐 = switch,true,tag=隐藏吧内热门吧推荐
+隐藏吧内热点 = switch,true,tag=隐藏吧内热点
+隐藏吧内吧友热议 = switch,true,tag=隐藏吧内吧友热议
 
 [Rule]
 DOMAIN,180.76.76.200,REJECT-DROP
@@ -26,13 +30,14 @@ response if ${url} ~= /^https?:\/\/(?:tiebac|c\.tieba)\.baidu\.com\/c\/f\/frs\/t
 response if ${url} ~= /^https?:\/\/(?:tiebac|c\.tieba)\.baidu\.com\/c\/f\/pb\/page$/i then response.json.jq("(if .recom_ala_info.live_id then .recom_ala_info = null end) | (if (.post_list | type) == \"array\" and (.post_list | length) > 0 then .post_list |= map(if .outer_item then .outer_item = null end) end) | (if (.banner_list.app | type) == \"array\" then .banner_list.app |= map(if (.goods_info | type) == \"array\" and (.goods_info | length) > 0 then .goods_info = [] end) end) | (if (.banner_list.pb_banner_ad.goods_info | type) == \"array\" and (.banner_list.pb_banner_ad.goods_info | length) > 0 then .banner_list.pb_banner_ad.goods_info = [] end)")
 response if ${url} ~= /^https?:\/\/(?:tiebac|c\.tieba)\.baidu\.com\/c\/f\/excellent\/personalized$/i then response.json.jq("(if (.banner_list.app | type) == \"array\" then .banner_list.app |= map(if (.goods_info | type) == \"array\" and (.goods_info | length) > 0 then .goods_info = [] end) end) | (if (.thread_list | type) == \"array\" and (.thread_list | length) > 0 then .thread_list |= map(select(.ala_info? == null)) end) | (if .live_answer then .live_answer = null end)")
 response if ${url} ~= /^https?:\/\/(?:tiebac|c\.tieba)\.baidu\.com\/c\/f\/frs\/generalTabList$/i then response.json.jq("if (.app_list | type) == \"array\" then .app_list |= map(if (.goods_info | type) == \"array\" and (.goods_info | length) > 0 then .goods_info = [] end) end")
-response if ${url} ~= /^https?:\/\/tiebac\.baidu\.com\/c\/u\/user\/profile$/i then response.json.jq("(if ${隐藏成为贴吧会员} == true then del(.vip_banner) end) | del(.duxiaoman_entry, .duxiaoman, .finance_tab) | (if (.custom_grid | type) == \"array\" then .custom_grid |= map(select(.title != \"游戏大厅\")) end) | (if (.zone_info | type) == \"array\" then .zone_info |= map(select(.type != \"game\" and .type != \"commerce\" and .type != \"banner\" and (${隐藏辅助功能} != true or .type != \"auxiliary_func\")) | (if (.common_func.common_func_other | type) == \"array\" then .common_func.common_func_other |= map(select(.name != \"兑换商城\" and .name != \"印记中心\" and (.name | test(\"贴贝\") | not))) end) | (if (.common_func.common_func_other_new | type) == \"array\" then .common_func.common_func_other_new |= map(select(.name != \"兑换商城\" and .name != \"印记中心\" and (.name | test(\"贴贝\") | not))) end)) end)")
 response if ${url} ~= /^https?:\/\/tiebac\.baidu\.com\/c\/f\/sidebar\/home$/i then response.json.jq("del(.game_center, .task_list, .vip_banner, .aiapps)")
 response if ${url} ~= /^https?:\/\/tieba\.baidu\.com\/c\/f\/forum\/getForumAlbum$/i then response.json.jq(".forum_album = []")
 response if ${url} ~= /^https?:\/\/(?:tiebac|c\.tieba)\.baidu\.com\/c\/f\/frs\/frsBottom$/i then response.json.jq("del(.card_activity, .friend_forum) | (if (.area_data | type) == \"array\" then .area_data |= map(select(.area_type != \"activity-card\" and .area_type != \"core-card\")) end)")
 
 [Script]
-response if ${url} ~= /^https?:\/\/(?:tiebac|c\.tieba)\.baidu\.com\/c\/(?:b\/ad\/adBid|f\/(?:frs\/(?:page|threadlist|generalTabList)|ad\/getFeedAd|pb\/page|excellent\/personalized))\?cmd/i then script("https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/ordiluna-tieba-proto.js") with tag="tieba-proto", requires_body=true, binary_body_mode=true
+request if ${url} ~= /^https?:\/\/tieba\.baidu\.com\/tbpure\//i then script("https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/ordiluna-tieba-proto.js", {${隐藏我的页辅助功能}, ${隐藏搜索框热词}, ${隐藏搜索页热榜}, ${隐藏吧内热门吧推荐}, ${隐藏吧内热点}, ${隐藏吧内吧友热议}}) with tag="tieba-settings"
+response if ${url} ~= /^https?:\/\/(?:tiebac\.baidu\.com\/(?:c\/u\/user\/profile|c\/f\/search\/discover)|tieba\.baidu\.com\/mo\/q\/search\/(?:startPage|getRankList)\?)/i then script("https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/ordiluna-tieba-proto.js", {${隐藏我的页辅助功能}, ${隐藏搜索框热词}, ${隐藏搜索页热榜}, ${隐藏吧内热门吧推荐}, ${隐藏吧内热点}, ${隐藏吧内吧友热议}}) with tag="tieba-settings-resp", requires_body=true
+response if ${url} ~= /^https?:\/\/(?:tiebac|c\.tieba)\.baidu\.com\/c\/(?:b\/ad\/adBid|f\/(?:frs\/(?:page|threadlist|generalTabList)|ad\/getFeedAd|pb\/page|excellent\/personalized))\?cmd/i then script("https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/ordiluna-tieba-proto.js", {${隐藏吧内热门吧推荐}, ${隐藏吧内热点}, ${隐藏吧内吧友热议}}) with tag="tieba-proto", requires_body=true, binary_body_mode=true
 
 [MitM]
 hostname = tiebac.baidu.com, c.tieba.baidu.com, tieba.baidu.com

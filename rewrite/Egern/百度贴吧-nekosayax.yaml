@@ -1,23 +1,50 @@
 # 百度贴吧 (Egern, upstream-native nekosayax/neko.hub)
 name: 贴吧去广告
-description: 移除开屏、信息流与帖内广告，精简个人页、侧边栏、进吧页与吧主页，去除顶栏活动入口，屏蔽推荐页视频帖
+description: 移除开屏、信息流与帖内广告，精简个人页、侧边栏、进吧页、吧主页与搜索页，去除顶栏活动入口，屏蔽推荐页视频帖
 author: nekosayax, app2smile, ZenmoFeiShi
 homepage: https://codeberg.org/nekosayax
 icon: https://codeberg.org/nekosayax/neko.hub/raw/branch/modules/Egern/icons/tieba.png
 compat_arguments:
-  隐藏辅助功能: 'false'
-  隐藏成为贴吧会员: 'false'
+  隐藏我的页辅助功能: 'true'
+  隐藏搜索框热词: 'true'
+  隐藏搜索页热榜: 'true'
+  隐藏吧内热门吧推荐: 'true'
+  隐藏吧内热点: 'true'
+  隐藏吧内吧友热议: 'true'
 compat_arguments_schema:
-  隐藏辅助功能:
-    name: "隐藏辅助功能"
-    default_value: 'false'
+  隐藏我的页辅助功能:
+    name: "隐藏我的页辅助功能"
+    default_value: 'true'
     options:
       - 'true'
       - 'false'
-  隐藏成为贴吧会员:
-    name: "隐藏成为贴吧会员"
-    description: "删除后会留白色空框"
-    default_value: 'false'
+  隐藏搜索框热词:
+    name: "隐藏搜索框热词"
+    default_value: 'true'
+    options:
+      - 'true'
+      - 'false'
+  隐藏搜索页热榜:
+    name: "隐藏搜索页热榜"
+    default_value: 'true'
+    options:
+      - 'true'
+      - 'false'
+  隐藏吧内热门吧推荐:
+    name: "隐藏吧内热门吧推荐"
+    default_value: 'true'
+    options:
+      - 'true'
+      - 'false'
+  隐藏吧内热点:
+    name: "隐藏吧内热点"
+    default_value: 'true'
+    options:
+      - 'true'
+      - 'false'
+  隐藏吧内吧友热议:
+    name: "隐藏吧内吧友热议"
+    default_value: 'true'
     options:
       - 'true'
       - 'false'
@@ -60,9 +87,6 @@ body_rewrites:
       match: '^https?://(?:tiebac|c\.tieba)\.baidu\.com/c/f/frs/generalTabList$'
       filter: 'if (.app_list | type) == "array" then .app_list |= map(if (.goods_info | type) == "array" and (.goods_info | length) > 0 then .goods_info = [] end) end'
 
-  - response_jq:
-      match: '^https?://tiebac\.baidu\.com/c/u/user/profile$'
-      filter: '(if "{{{隐藏成为贴吧会员}}}" == "true" then del(.vip_banner) end) | del(.duxiaoman_entry, .duxiaoman, .finance_tab) | (if (.custom_grid | type) == "array" then .custom_grid |= map(select(.title != "游戏大厅")) end) | (if (.zone_info | type) == "array" then .zone_info |= map(select(.type != "game" and .type != "commerce" and .type != "banner" and ("{{{隐藏辅助功能}}}" != "true" or .type != "auxiliary_func")) | (if (.common_func.common_func_other | type) == "array" then .common_func.common_func_other |= map(select(.name != "兑换商城" and .name != "印记中心" and (.name | test("贴贝") | not))) end) | (if (.common_func.common_func_other_new | type) == "array" then .common_func.common_func_other_new |= map(select(.name != "兑换商城" and .name != "印记中心" and (.name | test("贴贝") | not))) end)) end)'
 
   - response_jq:
       match: '^https?://tiebac\.baidu\.com/c/f/sidebar/home$'
@@ -75,10 +99,37 @@ body_rewrites:
       match: '^https?://(?:tiebac|c\.tieba)\.baidu\.com/c/f/frs/frsBottom$'
       filter: 'del(.card_activity, .friend_forum) | (if (.area_data | type) == "array" then .area_data |= map(select(.area_type != "activity-card" and .area_type != "core-card")) end)'
 scriptings:
+  - http_request:
+      name: Tieba Settings
+      match: '^https?://tieba\.baidu\.com/tbpure/'
+      script_url: https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/ordiluna-tieba-proto.js
+      env:
+        hideAux: "{{{隐藏我的页辅助功能}}}"
+        hideSearchWord: "{{{隐藏搜索框热词}}}"
+        hideRank: "{{{隐藏搜索页热榜}}}"
+        hideRecForum: "{{{隐藏吧内热门吧推荐}}}"
+        hideHotTopic: "{{{隐藏吧内热点}}}"
+        hideHotDiscuss: "{{{隐藏吧内吧友热议}}}"
+  - http_response:
+      name: Tieba Settings Response
+      match: '^https?://(?:tiebac\.baidu\.com/(?:c/u/user/profile|c/f/search/discover)|tieba\.baidu\.com/mo/q/search/(?:startPage|getRankList)\?)'
+      script_url: https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/ordiluna-tieba-proto.js
+      body_required: true
+      env:
+        hideAux: "{{{隐藏我的页辅助功能}}}"
+        hideSearchWord: "{{{隐藏搜索框热词}}}"
+        hideRank: "{{{隐藏搜索页热榜}}}"
+        hideRecForum: "{{{隐藏吧内热门吧推荐}}}"
+        hideHotTopic: "{{{隐藏吧内热点}}}"
+        hideHotDiscuss: "{{{隐藏吧内吧友热议}}}"
   - http_response:
       name: Tieba Protobuf Ad Filter
       match: '^https?://(?:tiebac|c\.tieba)\.baidu\.com/c/(?:b/ad/adBid|f/(?:frs/(?:page|threadlist|generalTabList)|ad/getFeedAd|pb/page|excellent/personalized))\?cmd'
       script_url: https://raw.githubusercontent.com/mingforge/ios-rules/main/scripts/ordiluna-tieba-proto.js
+      env:
+        hideRecForum: "{{{隐藏吧内热门吧推荐}}}"
+        hideHotTopic: "{{{隐藏吧内热点}}}"
+        hideHotDiscuss: "{{{隐藏吧内吧友热议}}}"
       body_required: true
       binary_body: true
       max_size: 0
