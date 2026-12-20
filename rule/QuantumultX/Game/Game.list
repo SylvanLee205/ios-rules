@@ -1,12 +1,12 @@
 # NAME: Game
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:33:59
-# HOST: 119
+# UPDATED: 2026-12-21 07:08:39
+# HOST: 120
 # HOST-KEYWORD: 16
-# HOST-SUFFIX: 1198
+# HOST-SUFFIX: 1219
 # IP-CIDR: 58
-# TOTAL: 1393
+# TOTAL: 1415
 HOST,eaasserts-a.akamaihd.net,Game
 HOST,originasserts.akamaized.net,Game
 HOST,gog.salesmanago.com,Game
@@ -679,6 +679,7 @@ HOST,prd-priconne-redive.akamaized.net,Game
 HOST,prodforza.blob.core.windows.net,Game
 HOST,pubg1.battleye.com,Game
 HOST,publicfaas.vasdgame.com,Game
+HOST,riotgamespatcher-a.akamaihd.net,Game
 HOST,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com,Game
 HOST,roblox-poc.global.ssl.fastly.net,Game
 HOST,robloxcorp.s.llnwi.net,Game
@@ -819,6 +820,7 @@ HOST-SUFFIX,anticheatexpert.com,Game
 HOST-SUFFIX,api.club.gpubgm.com,Game
 HOST-SUFFIX,appeeres.com,Game
 HOST-SUFFIX,arcaea.cn,Game
+HOST-SUFFIX,arcane.com,Game
 HOST-SUFFIX,arcraiders.com,Game
 HOST-SUFFIX,arknights.com,Game
 HOST-SUFFIX,arknights.com.cn,Game
@@ -828,6 +830,7 @@ HOST-SUFFIX,artstation.com,Game
 HOST-SUFFIX,artstationmedia.com,Game
 HOST-SUFFIX,artstorm.com,Game
 HOST-SUFFIX,astral-vector.com,Game
+HOST-SUFFIX,bandletale.com,Game
 HOST-SUFFIX,battlecare.net,Game
 HOST-SUFFIX,bcfmglobal.com,Game
 HOST-SUFFIX,benefitsforeveryworld.com,Game
@@ -875,6 +878,7 @@ HOST-SUFFIX,clashroyale.com,Game
 HOST-SUFFIX,clashroyaleapp.com,Game
 HOST-SUFFIX,client-update.queniuqe.com,Game
 HOST-SUFFIX,codm.com,Game
+HOST-SUFFIX,competetft.com,Game
 HOST-SUFFIX,cowlevel.net,Game
 HOST-SUFFIX,crashbandicoot.com,Game
 HOST-SUFFIX,crossout.net,Game
@@ -907,6 +911,7 @@ HOST-SUFFIX,egdownload.fastly-edge.com,Game
 HOST-SUFFIX,elderscrolls.com,Game
 HOST-SUFFIX,embark-studios.com,Game
 HOST-SUFFIX,embark.games,Game
+HOST-SUFFIX,emea-competitiveops.com,Game
 HOST-SUFFIX,enlisted.net,Game
 HOST-SUFFIX,epicgamescdn.com,Game
 HOST-SUFFIX,escapefromtarkov.com,Game
@@ -976,6 +981,7 @@ HOST-SUFFIX,heavenlywind.cc,Game
 HOST-SUFFIX,hero.com,Game
 HOST-SUFFIX,heroesports.com,Game
 HOST-SUFFIX,herogame.com,Game
+HOST-SUFFIX,hextechmayhem.com,Game
 HOST-SUFFIX,hg-cdn.com,Game
 HOST-SUFFIX,hgto.cc,Game
 HOST-SUFFIX,highmoonstudios.com,Game
@@ -1133,6 +1139,8 @@ HOST-SUFFIX,planetminecraft.com,Game
 HOST-SUFFIX,playbattlegrounds.com,Game
 HOST-SUFFIX,playcool.com,Game
 HOST-SUFFIX,playgwent.com,Game
+HOST-SUFFIX,playriftbound.com,Game
+HOST-SUFFIX,playruneterra.com,Game
 HOST-SUFFIX,playstation,Game
 HOST-SUFFIX,pokemon-unitepgame.com,Game
 HOST-SUFFIX,priconne-redive.jp,Game
@@ -1165,11 +1173,19 @@ HOST-SUFFIX,rbxcdn.com,Game
 HOST-SUFFIX,rbxinfra.net,Game
 HOST-SUFFIX,rbxlabs.com,Game
 HOST-SUFFIX,rbxtrk.com,Game
+HOST-SUFFIX,rdatasrv.net,Game
 HOST-SUFFIX,reachthefinals.com,Game
 HOST-SUFFIX,realcybertron.com,Game
 HOST-SUFFIX,realityscan.com,Game
 HOST-SUFFIX,resella.jp,Game
 HOST-SUFFIX,resellablue.com,Game
+HOST-SUFFIX,rgmerch.io,Game
+HOST-SUFFIX,riot-store.co.kr,Game
+HOST-SUFFIX,riotcdn.com,Game
+HOST-SUFFIX,riotesports.com,Game
+HOST-SUFFIX,riotesportsdata.com,Game
+HOST-SUFFIX,riotgames.io,Game
+HOST-SUFFIX,riotsports.com,Game
 HOST-SUFFIX,rmwxgame.com,Game
 HOST-SUFFIX,ro-blox.com,Game
 HOST-SUFFIX,ro.com,Game
@@ -1244,6 +1260,7 @@ HOST-SUFFIX,snk-corp.info,Game
 HOST-SUFFIX,snkesports.com,Game
 HOST-SUFFIX,snkplaymore.info,Game
 HOST-SUFFIX,solidstate.com,Game
+HOST-SUFFIX,songofnunu.com,Game
 HOST-SUFFIX,speedrun.com,Game
 HOST-SUFFIX,spigotmc.org,Game
 HOST-SUFFIX,spyrothedragon.com,Game
@@ -1277,6 +1294,8 @@ HOST-SUFFIX,taptap.io,Game
 HOST-SUFFIX,taptapdada.com,Game
 HOST-SUFFIX,tarkov.com,Game
 HOST-SUFFIX,tcfmglobal.com,Game
+HOST-SUFFIX,teamfighttactics.com,Game
+HOST-SUFFIX,tellstones.com,Game
 HOST-SUFFIX,tencent-gcloud.com,Game
 HOST-SUFFIX,tencentgames.com,Game
 HOST-SUFFIX,tencentstart.com,Game
@@ -1287,6 +1306,7 @@ HOST-SUFFIX,texasholdemcup.net,Game
 HOST-SUFFIX,tgk-wcaime.wahlap.com,Game
 HOST-SUFFIX,tgpro.top,Game
 HOST-SUFFIX,tgprocs.net,Game
+HOST-SUFFIX,themageseeker.com,Game
 HOST-SUFFIX,themisweeps.com,Game
 HOST-SUFFIX,thewitcher.com,Game
 HOST-SUFFIX,thunderstore.io,Game
@@ -1304,6 +1324,7 @@ HOST-SUFFIX,twyx.cn,Game
 HOST-SUFFIX,twyxh.com,Game
 HOST-SUFFIX,ubisoftconnect.com,Game
 HOST-SUFFIX,umamusume.akamaized.net,Game
+HOST-SUFFIX,valorantesports.com,Game
 HOST-SUFFIX,vasdgame.com,Game
 HOST-SUFFIX,videoxiaoyouxi.com,Game
 HOST-SUFFIX,vigorgame.com,Game
@@ -1334,6 +1355,7 @@ HOST-SUFFIX,wegameplus.com,Game
 HOST-SUFFIX,werepository.com.cn,Game
 HOST-SUFFIX,wgcdn.co,Game
 HOST-SUFFIX,wgcrowd.io,Game
+HOST-SUFFIX,wildriftesports.com,Game
 HOST-SUFFIX,winegame.net,Game
 HOST-SUFFIX,wmsj.cn,Game
 HOST-SUFFIX,wmupd.com,Game

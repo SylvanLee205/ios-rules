@@ -1,11 +1,11 @@
 # NAME: ByteDance
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:33:59
-# HOST-SUFFIX: 1086
+# UPDATED: 2026-12-21 07:08:41
+# HOST-SUFFIX: 1088
 # IP-CIDR: 1
 # USER-AGENT: 1
-# TOTAL: 1127
+# TOTAL: 1129
 HOST-SUFFIX,2333333333333.com,ByteDance
 HOST-SUFFIX,365yg.com,ByteDance
 HOST-SUFFIX,activity-zhendingtech.com,ByteDance
@@ -449,6 +449,7 @@ HOST-SUFFIX,awemeughun.com,ByteDance
 HOST-SUFFIX,awemeuglang.com,ByteDance
 HOST-SUFFIX,awemeugsoul.com,ByteDance
 HOST-SUFFIX,awemeugwave.com,ByteDance
+HOST-SUFFIX,b-gold-cdn.xitu.io,ByteDance
 HOST-SUFFIX,baikevod.com,ByteDance
 HOST-SUFFIX,baseopendev.com,ByteDance
 HOST-SUFFIX,bdcglb.com,ByteDance
@@ -801,6 +802,7 @@ HOST-SUFFIX,mcprev.cn,ByteDance
 HOST-SUFFIX,mcs.snssdk.com,ByteDance
 HOST-SUFFIX,mediaainet.com,ByteDance
 HOST-SUFFIX,meegobeta.com,ByteDance
+HOST-SUFFIX,mirror-gold-cdn.xitu.io,ByteDance
 HOST-SUFFIX,modernjs.cn,ByteDance
 HOST-SUFFIX,multilingual-volc.com,ByteDance
 HOST-SUFFIX,muscdn.com,ByteDance

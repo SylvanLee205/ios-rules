@@ -1,11 +1,11 @@
 # NAME: ByteDance
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:11
-# DOMAIN-SUFFIX: 1086
+# UPDATED: 2026-12-21 07:08:27
+# DOMAIN-SUFFIX: 1088
 # IP-CIDR: 1
 # PROCESS-NAME: 1
-# TOTAL: 1127
+# TOTAL: 1129
 payload:
   - DOMAIN-SUFFIX,2333333333333.com
   - DOMAIN-SUFFIX,365yg.com
@@ -450,6 +450,7 @@ payload:
   - DOMAIN-SUFFIX,awemeuglang.com
   - DOMAIN-SUFFIX,awemeugsoul.com
   - DOMAIN-SUFFIX,awemeugwave.com
+  - DOMAIN-SUFFIX,b-gold-cdn.xitu.io
   - DOMAIN-SUFFIX,baikevod.com
   - DOMAIN-SUFFIX,baseopendev.com
   - DOMAIN-SUFFIX,bdcglb.com
@@ -802,6 +803,7 @@ payload:
   - DOMAIN-SUFFIX,mcs.snssdk.com
   - DOMAIN-SUFFIX,mediaainet.com
   - DOMAIN-SUFFIX,meegobeta.com
+  - DOMAIN-SUFFIX,mirror-gold-cdn.xitu.io
   - DOMAIN-SUFFIX,modernjs.cn
   - DOMAIN-SUFFIX,multilingual-volc.com
   - DOMAIN-SUFFIX,muscdn.com

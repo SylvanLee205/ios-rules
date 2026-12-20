@@ -3,5 +3,7 @@
 # REPO: https://github.com/mingforge/ios-rules
 # NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
 HOST-SUFFIX,miaibox.com,Proxy
+HOST-SUFFIX,mimo.mi.com,Proxy
+HOST-SUFFIX,mimo.xiaomi.com,Proxy
 HOST-SUFFIX,xiaoaiassist.com,Proxy
 HOST-SUFFIX,xiaomimimo.com,Proxy

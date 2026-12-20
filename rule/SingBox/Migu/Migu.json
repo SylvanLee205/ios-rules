@@ -3,9 +3,19 @@
  "rules": [
   {
    "domain_suffix": [
+    "12530.com",
     "cmvideo.cn",
+    "lovev.cn",
+    "lovev.com",
     "migu.cn",
-    "miguvideo.com"
+    "migucc.cn",
+    "migucdn.cn",
+    "migucloud.com",
+    "migufm.com",
+    "migugk.com",
+    "migutv.com",
+    "miguvideo.com",
+    "miguvideo.com.cn"
    ]
   }
  ]

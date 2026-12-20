@@ -1,12 +1,12 @@
 # NAME: Game
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:36
-# DOMAIN: 119
+# UPDATED: 2026-12-21 07:08:44
+# DOMAIN: 120
 # DOMAIN-KEYWORD: 16
-# DOMAIN-SUFFIX: 1198
+# DOMAIN-SUFFIX: 1219
 # IP-CIDR: 58
-# TOTAL: 1393
+# TOTAL: 1415
 DOMAIN,eaasserts-a.akamaihd.net
 DOMAIN,originasserts.akamaized.net
 DOMAIN,gog.salesmanago.com
@@ -679,6 +679,7 @@ DOMAIN,prd-priconne-redive.akamaized.net
 DOMAIN,prodforza.blob.core.windows.net
 DOMAIN,pubg1.battleye.com
 DOMAIN,publicfaas.vasdgame.com
+DOMAIN,riotgamespatcher-a.akamaihd.net
 DOMAIN,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
 DOMAIN,roblox-poc.global.ssl.fastly.net
 DOMAIN,robloxcorp.s.llnwi.net
@@ -819,6 +820,7 @@ DOMAIN-SUFFIX,anticheatexpert.com
 DOMAIN-SUFFIX,api.club.gpubgm.com
 DOMAIN-SUFFIX,appeeres.com
 DOMAIN-SUFFIX,arcaea.cn
+DOMAIN-SUFFIX,arcane.com
 DOMAIN-SUFFIX,arcraiders.com
 DOMAIN-SUFFIX,arknights.com
 DOMAIN-SUFFIX,arknights.com.cn
@@ -828,6 +830,7 @@ DOMAIN-SUFFIX,artstation.com
 DOMAIN-SUFFIX,artstationmedia.com
 DOMAIN-SUFFIX,artstorm.com
 DOMAIN-SUFFIX,astral-vector.com
+DOMAIN-SUFFIX,bandletale.com
 DOMAIN-SUFFIX,battlecare.net
 DOMAIN-SUFFIX,bcfmglobal.com
 DOMAIN-SUFFIX,benefitsforeveryworld.com
@@ -875,6 +878,7 @@ DOMAIN-SUFFIX,clashroyale.com
 DOMAIN-SUFFIX,clashroyaleapp.com
 DOMAIN-SUFFIX,client-update.queniuqe.com
 DOMAIN-SUFFIX,codm.com
+DOMAIN-SUFFIX,competetft.com
 DOMAIN-SUFFIX,cowlevel.net
 DOMAIN-SUFFIX,crashbandicoot.com
 DOMAIN-SUFFIX,crossout.net
@@ -907,6 +911,7 @@ DOMAIN-SUFFIX,egdownload.fastly-edge.com
 DOMAIN-SUFFIX,elderscrolls.com
 DOMAIN-SUFFIX,embark-studios.com
 DOMAIN-SUFFIX,embark.games
+DOMAIN-SUFFIX,emea-competitiveops.com
 DOMAIN-SUFFIX,enlisted.net
 DOMAIN-SUFFIX,epicgamescdn.com
 DOMAIN-SUFFIX,escapefromtarkov.com
@@ -976,6 +981,7 @@ DOMAIN-SUFFIX,heavenlywind.cc
 DOMAIN-SUFFIX,hero.com
 DOMAIN-SUFFIX,heroesports.com
 DOMAIN-SUFFIX,herogame.com
+DOMAIN-SUFFIX,hextechmayhem.com
 DOMAIN-SUFFIX,hg-cdn.com
 DOMAIN-SUFFIX,hgto.cc
 DOMAIN-SUFFIX,highmoonstudios.com
@@ -1133,6 +1139,8 @@ DOMAIN-SUFFIX,planetminecraft.com
 DOMAIN-SUFFIX,playbattlegrounds.com
 DOMAIN-SUFFIX,playcool.com
 DOMAIN-SUFFIX,playgwent.com
+DOMAIN-SUFFIX,playriftbound.com
+DOMAIN-SUFFIX,playruneterra.com
 DOMAIN-SUFFIX,playstation
 DOMAIN-SUFFIX,pokemon-unitepgame.com
 DOMAIN-SUFFIX,priconne-redive.jp
@@ -1165,11 +1173,19 @@ DOMAIN-SUFFIX,rbxcdn.com
 DOMAIN-SUFFIX,rbxinfra.net
 DOMAIN-SUFFIX,rbxlabs.com
 DOMAIN-SUFFIX,rbxtrk.com
+DOMAIN-SUFFIX,rdatasrv.net
 DOMAIN-SUFFIX,reachthefinals.com
 DOMAIN-SUFFIX,realcybertron.com
 DOMAIN-SUFFIX,realityscan.com
 DOMAIN-SUFFIX,resella.jp
 DOMAIN-SUFFIX,resellablue.com
+DOMAIN-SUFFIX,rgmerch.io
+DOMAIN-SUFFIX,riot-store.co.kr
+DOMAIN-SUFFIX,riotcdn.com
+DOMAIN-SUFFIX,riotesports.com
+DOMAIN-SUFFIX,riotesportsdata.com
+DOMAIN-SUFFIX,riotgames.io
+DOMAIN-SUFFIX,riotsports.com
 DOMAIN-SUFFIX,rmwxgame.com
 DOMAIN-SUFFIX,ro-blox.com
 DOMAIN-SUFFIX,ro.com
@@ -1244,6 +1260,7 @@ DOMAIN-SUFFIX,snk-corp.info
 DOMAIN-SUFFIX,snkesports.com
 DOMAIN-SUFFIX,snkplaymore.info
 DOMAIN-SUFFIX,solidstate.com
+DOMAIN-SUFFIX,songofnunu.com
 DOMAIN-SUFFIX,speedrun.com
 DOMAIN-SUFFIX,spigotmc.org
 DOMAIN-SUFFIX,spyrothedragon.com
@@ -1277,6 +1294,8 @@ DOMAIN-SUFFIX,taptap.io
 DOMAIN-SUFFIX,taptapdada.com
 DOMAIN-SUFFIX,tarkov.com
 DOMAIN-SUFFIX,tcfmglobal.com
+DOMAIN-SUFFIX,teamfighttactics.com
+DOMAIN-SUFFIX,tellstones.com
 DOMAIN-SUFFIX,tencent-gcloud.com
 DOMAIN-SUFFIX,tencentgames.com
 DOMAIN-SUFFIX,tencentstart.com
@@ -1287,6 +1306,7 @@ DOMAIN-SUFFIX,texasholdemcup.net
 DOMAIN-SUFFIX,tgk-wcaime.wahlap.com
 DOMAIN-SUFFIX,tgpro.top
 DOMAIN-SUFFIX,tgprocs.net
+DOMAIN-SUFFIX,themageseeker.com
 DOMAIN-SUFFIX,themisweeps.com
 DOMAIN-SUFFIX,thewitcher.com
 DOMAIN-SUFFIX,thunderstore.io
@@ -1304,6 +1324,7 @@ DOMAIN-SUFFIX,twyx.cn
 DOMAIN-SUFFIX,twyxh.com
 DOMAIN-SUFFIX,ubisoftconnect.com
 DOMAIN-SUFFIX,umamusume.akamaized.net
+DOMAIN-SUFFIX,valorantesports.com
 DOMAIN-SUFFIX,vasdgame.com
 DOMAIN-SUFFIX,videoxiaoyouxi.com
 DOMAIN-SUFFIX,vigorgame.com
@@ -1334,6 +1355,7 @@ DOMAIN-SUFFIX,wegameplus.com
 DOMAIN-SUFFIX,werepository.com.cn
 DOMAIN-SUFFIX,wgcdn.co
 DOMAIN-SUFFIX,wgcrowd.io
+DOMAIN-SUFFIX,wildriftesports.com
 DOMAIN-SUFFIX,winegame.net
 DOMAIN-SUFFIX,wmsj.cn
 DOMAIN-SUFFIX,wmupd.com

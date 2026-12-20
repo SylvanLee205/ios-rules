@@ -1,0 +1,12 @@
+# NAME: mrbeast
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,beastgames.com,Proxy
+HOST-SUFFIX,beastphilanthropy.org,Proxy
+HOST-SUFFIX,feastables.com,Proxy
+HOST-SUFFIX,lunchly.com,Proxy
+HOST-SUFFIX,mrbeast.store,Proxy
+HOST-SUFFIX,mrbeastburger.com,Proxy
+HOST-SUFFIX,mrbeastjobs.com,Proxy
+HOST-SUFFIX,themostdangerousgames.com,Proxy

@@ -1,10 +1,10 @@
 # NAME: XiaoMi
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:33:59
-# HOST-SUFFIX: 180
+# UPDATED: 2026-12-21 07:08:43
+# HOST-SUFFIX: 182
 # IP-CIDR: 19
-# TOTAL: 199
+# TOTAL: 201
 HOST-SUFFIX,408399.com,XiaoMi
 HOST-SUFFIX,408399.net,XiaoMi
 HOST-SUFFIX,816798.net,XiaoMi
@@ -185,6 +185,8 @@ HOST-SUFFIX,logupdate.avlyun.sec.miui.com,XiaoMi
 HOST-SUFFIX,mi-fds.com,XiaoMi
 HOST-SUFFIX,mi.中国,XiaoMi
 HOST-SUFFIX,miaibox.com,XiaoMi
+HOST-SUFFIX,mimo.mi.com,XiaoMi
+HOST-SUFFIX,mimo.xiaomi.com,XiaoMi
 HOST-SUFFIX,misc.in.duokanbox.com,XiaoMi
 HOST-SUFFIX,sentry.d.mi.com,XiaoMi
 HOST-SUFFIX,sentry.d.xiaomi.net,XiaoMi

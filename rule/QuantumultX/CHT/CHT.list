@@ -1,9 +1,9 @@
 # NAME: CHT
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:33:58
-# HOST-SUFFIX: 13
-# TOTAL: 14
+# UPDATED: 2026-12-21 07:08:43
+# HOST-SUFFIX: 14
+# TOTAL: 15
 HOST-SUFFIX,cht.com.tw,CHT
 HOST-SUFFIX,chtf.org.tw,CHT
 HOST-SUFFIX,emome.net,CHT
@@ -17,6 +17,7 @@ HOST,litvfreemobile-hichannel.cdn.hinet.net,CHT
 HOST-SUFFIX,apl-hamivideo.cdn.hinet.net,CHT
 HOST-SUFFIX,hamivideo.hinet.net,CHT
 HOST-SUFFIX,mobilelive-hamivideo.cdn.hinet.net,CHT
+HOST-SUFFIX,ofiii.com,CHT
 HOST-SUFFIX,scc.ott.hinet.net,CHT
 HOST-SUFFIX,static-hamivideo.cdn.hinet.net,CHT
 HOST-SUFFIX,weblive-hamivideo.cdn.hinet.net,CHT
