@@ -706,6 +706,9 @@ PLATFORMS = ["Surge", "QuantumultX", "Loon", "Clash", "Shadowrocket", "AdGuard"]
 # AdGuard is ad-blocking, not routing, so it gets no Extra layer.
 EXTRA_PLATFORMS = [p for p in PLATFORMS if p != "AdGuard"]
 AUTO_ADDED_MARKER = "v2fly/domain-list-community (auto-added)"
+# Extra-layer files are signed mingforge with no upstream name, so
+# their generated NOTE line is the marker the cleanup recognizes.
+EXTRA_ADDED_MARKER = "kept in the Extra layer (rule/Extra/)"
 
 # Canonical kinds we understand.
 KINDS = {
@@ -1351,7 +1354,8 @@ def is_auto_added_service_dir(svc_dir: Path) -> bool:
             head = [next(fh, "") for _ in range(10)]
     except OSError:
         return False
-    return any(AUTO_ADDED_MARKER in line for line in head)
+    return any(AUTO_ADDED_MARKER in line or EXTRA_ADDED_MARKER in line
+               for line in head)
 
 
 def main_service_names(qx_dir: Path) -> list:
