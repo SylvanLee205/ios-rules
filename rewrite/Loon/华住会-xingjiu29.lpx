@@ -2,6 +2,7 @@
 #!name = 华住会去广告
 #!desc = 移除华住会弹窗广告、搜索推荐词、酒店详情页附近推荐 精简首页/我的页/会员页 支持自定义部分底栏 支持自定义首页/我的页
 #!author = 杏九
+#!homepage = https://t.me/XinG9102
 #!tag = 去广告
 #!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/29/b7/f929b755-1557-1574-6109-6cc4b48e8b3e/AppIcon-0-1x_U007ephone-0-11-0-85-220-0.png/512x512bb.jpg
 #!loon_version = 3.5.3(1014)

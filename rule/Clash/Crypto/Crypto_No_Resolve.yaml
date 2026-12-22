@@ -1,12 +1,12 @@
 # NAME: Crypto
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:06
+# UPDATED: 2026-12-22 09:59:33
 # DOMAIN: 4
 # DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 291
+# DOMAIN-SUFFIX: 289
 # PROCESS-NAME: 3
-# TOTAL: 302
+# TOTAL: 300
 payload:
   - DOMAIN,token-api.metaswap.codefi.network
   - DOMAIN-SUFFIX,1inch.io
@@ -272,7 +272,6 @@ payload:
   - DOMAIN-SUFFIX,byd3c3.com
   - DOMAIN-SUFFIX,bymj.io
   - DOMAIN-SUFFIX,bytick.com
-  - DOMAIN-SUFFIX,cloudbet.com
   - DOMAIN-SUFFIX,coinex.com
   - DOMAIN-SUFFIX,coinglass.com
   - DOMAIN-SUFFIX,developers.eos.io
@@ -311,5 +310,4 @@ payload:
   - DOMAIN-SUFFIX,panpno.com
   - DOMAIN-SUFFIX,pionex.com
   - DOMAIN-SUFFIX,solscan.io
-  - DOMAIN-SUFFIX,wmtransfer.com
 # ===== END AUTO-MERGED =====
