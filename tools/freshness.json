@@ -640,8 +640,8 @@
   "sha256": "b82adb8d9d4a0c1c6e1b8f1910e32ae8eaabbef8eeb9f2216f1abfa2f817242e"
  },
  "rewrite/Youtube-ZenmoFeiShi.snippet": {
-  "date": "2026-12-18",
-  "sha256": "40c43b3bd773fdb1b2f01a04aa663825da5c0259200246c2fa351848d1ed0133"
+  "date": "2026-12-23",
+  "sha256": "9ac07e3482874bd4aea03d3f14d13cc54079a7f2384d190e2b4b4ab4c4f9821d"
  },
  "rewrite/YoutubeAds.conf": {
   "date": "2026-12-18",
@@ -692,8 +692,8 @@
   "sha256": "4d975dbaae68b710d28650855abbbb4cc2a9dde8b6842709240e9d33b4e1397b"
  },
  "rewrite/hlwxx_remove_ads-ZenmoFeiShi.snippet": {
-  "date": "2026-12-18",
-  "sha256": "f17f8e9d13b774b048560123895ef94e471b699e3cf6cc40325a78773bb934a5"
+  "date": "2026-12-23",
+  "sha256": "fdb3b92069a97fc1f7cd4909d9bb2163d02a98e2961afdda688da44cf081df73"
  },
  "rewrite/i3.snippet": {
   "date": "2026-12-12",
@@ -2371,6 +2371,10 @@
   "date": "2026-12-12",
   "sha256": "41d2c071f84305a695e250244b6636cf439127eb2af5c6d030fb1005311fe9ee"
  },
+ "rewrite/瑞幸咖啡-xingjiu29.snippet": {
+  "date": "2026-12-23",
+  "sha256": "7b5b2ffe431610708c9149b33075df5a6aac52c8e5a06302888d4755fc6a1897"
+ },
  "rewrite/瑞幸咖啡.snippet": {
   "date": "2026-12-12",
   "sha256": "27017e779ca4b37c17a32436cbd6b3b5866fa9aca5368ff4739f6c4acc197311"
@@ -2428,8 +2432,8 @@
   "sha256": "315a2bca467f09e20cf5e4282e86578bed4181631ee27292e2cce991be764159"
  },
  "rewrite/百度贴吧-nekosayax.snippet": {
-  "date": "2026-12-22",
-  "sha256": "8e9d7298bc7568fe48b1705a2464eaad1b637a2f9c9593338c649fe50fe55503"
+  "date": "2026-12-23",
+  "sha256": "e4cf0ce5c52f922b22b11e55b3470cda2b8e2f521b5361a381a4cb0079e04ad7"
  },
  "rewrite/百度贴吧.snippet": {
   "date": "2026-12-12",
@@ -2462,6 +2466,10 @@
  "rewrite/盈立智投.snippet": {
   "date": "2026-12-12",
   "sha256": "4c054e8dbd779be7f682dff72ed9fd6078df8e2c0f26e96021b42fa4b6fd2560"
+ },
+ "rewrite/盒马-xingjiu29.snippet": {
+  "date": "2026-12-23",
+  "sha256": "ddb2821c57640fb061d6eff397009d1d9bb5a3528e0577e8290fcf7976363efd"
  },
  "rewrite/盒马.snippet": {
   "date": "2026-12-12",
@@ -2674,6 +2682,10 @@
  "rewrite/联想至像打印.snippet": {
   "date": "2026-12-12",
   "sha256": "2ebf3e6c5d2bb08d732d1ff54dda72a1e7b5b06da51fde525963e862901db4ba"
+ },
+ "rewrite/肯德基-xingjiu29.snippet": {
+  "date": "2026-12-23",
+  "sha256": "2774e85137e153bbee45ebe19d5e8a9d0a1f27da8335d26f382d551ad1949a06"
  },
  "rewrite/肯德基.snippet": {
   "date": "2026-12-12",
