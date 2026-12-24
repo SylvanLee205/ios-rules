@@ -1,0 +1,2695 @@
+{
+  "generatedAt": "2026-12-23T18:53:38Z",
+  "owner": "xingjiu29",
+  "telegram": "https://t.me/XinG9102",
+  "count": 27,
+  "plugins": [
+    {
+      "id": "PizzaHut",
+      "repo": "PizzaHut",
+      "repoUrl": "https://github.com/xingjiu29/PizzaHut",
+      "branch": "main",
+      "name": "必胜客去广告",
+      "desc": "移除必胜客开屏广告、弹窗广告（含福利群/券提醒/互联互通/集团卡升级/点餐领券弹窗）、底部福利群推广横条、右下角悬浮广告球 精简首页 精简我的页 精简搜索页 支持自定义首页/我的页",
+      "author": "杏九",
+      "icon": "https://raw.githubusercontent.com/xingjiu29/PizzaHut/main/PizzaHut.png",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V6.63.0",
+      "original": "",
+      "updatedAt": "2026-12-23T14:53:55+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/72",
+      "clients": [
+        "loon",
+        "surge",
+        "qx"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/PizzaHut/main/PizzaHut.plugin",
+        "surge": "https://raw.githubusercontent.com/xingjiu29/PizzaHut/main/PizzaHut.sgmodule",
+        "qx": "https://raw.githubusercontent.com/xingjiu29/PizzaHut/main/PizzaHut.snippet",
+        "list": null
+      },
+      "files": [
+        "PizzaHut.js",
+        "PizzaHut.plugin",
+        "PizzaHut.png",
+        "PizzaHut.sgmodule",
+        "PizzaHut.snippet",
+        "README.md"
+      ],
+      "arguments": [
+        {
+          "key": "homeAssetsGuide",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-资产卡优惠条",
+          "desc": "隐藏首页会员资产卡下方的优惠滚动条"
+        },
+        {
+          "key": "homeMarketingBanner",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-活动横幅",
+          "desc": "隐藏首页金刚位下方的促销横幅"
+        },
+        {
+          "key": "homePromoZone",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-今日热卖与领券区",
+          "desc": "隐藏首页「今日热卖 / 尊享卡专享 / 免费领券」三栏推荐卡片"
+        },
+        {
+          "key": "homeFeeds",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-底部活动与商品瀑布流",
+          "desc": "隐藏首页下方全部双列活动海报与商品瀑布流"
+        },
+        {
+          "key": "mineBenefits",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的-套餐立即领取与权益卡",
+          "desc": "隐藏「我的」页下方的各种套餐立即领取与会员权益横滑卡片"
+        },
+        {
+          "key": "mineFeeds",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的-底部推荐活动",
+          "desc": "隐藏「我的」页底部的活动推荐卡片"
+        }
+      ],
+      "mitm": [
+        "dynamicad.pizzahut.com.cn",
+        "res.pizzahut.com.cn",
+        "appcommon.phdapp.cn",
+        "appcommon.pizzahut.com.cn",
+        "mkt.pizzahut.com.cn",
+        "appcoupon.pizzahut.com.cn"
+      ]
+    },
+    {
+      "id": "Damai",
+      "repo": "Damai",
+      "repoUrl": "https://github.com/xingjiu29/Damai",
+      "branch": "main",
+      "name": "大麦去广告",
+      "desc": "移除开屏广告、弹窗广告、更新提示、精简首页、精简影院·场馆页、精简我的页、精简搜索页，支持自定义首页",
+      "author": "杏九",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/1e/f7/e81ef7e2-43ad-7771-933d-46b6c4e50d32/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V9.0.40",
+      "original": "",
+      "updatedAt": "2026-12-12T10:03:59+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/46",
+      "clients": [
+        "loon"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/Damai/main/Damai.plugin",
+        "surge": null,
+        "qx": null,
+        "list": null
+      },
+      "files": [
+        "Damai.js",
+        "Damai.plugin",
+        "IMG_2671.png",
+        "README.md"
+      ],
+      "arguments": [
+        {
+          "key": "hide_home_hotitem",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页隐藏「必看演出」",
+          "desc": "关闭后恢复首页必看演出模块"
+        },
+        {
+          "key": "hide_home_hotshow",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页隐藏「热映电影」",
+          "desc": "关闭后恢复首页热映电影模块"
+        },
+        {
+          "key": "hide_home_movie_coming",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页隐藏「待映电影」",
+          "desc": "关闭后恢复首页待映电影模块"
+        }
+      ],
+      "mitm": [
+        "acs.m.taobao.com",
+        "guide-acs.m.taobao.com",
+        "*.gds.alibabadns.com"
+      ]
+    },
+    {
+      "id": "Dianping",
+      "repo": "Dianping",
+      "repoUrl": "https://github.com/xingjiu29/Dianping",
+      "branch": "main",
+      "name": "大众点评去广告",
+      "desc": "此插件需搭配 @Zenmofishi 的美团去广告才可使用；移除开屏广告、精简首页、支持自定义首页、精简我的页、支持自定义我的页、精简搜索页、移除搜索框填充词",
+      "author": "SummerSun",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/f3/c5/dcf3c59c-ad17-7bea-5972-ccd8a164deb9/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.jpeg/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V11.77.3",
+      "original": "",
+      "updatedAt": "2026-12-13T14:21:14+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/53",
+      "clients": [
+        "loon"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/Dianping/main/Dianping.plugin",
+        "surge": null,
+        "qx": null,
+        "list": null
+      },
+      "files": [
+        "5D30B22E-E4B6-468B-8F00-E40E47EFF421.png",
+        "Dianping-Feed.js",
+        "Dianping-Halo.js",
+        "Dianping-Home.js",
+        "Dianping-Search.js",
+        "Dianping.plugin",
+        "README.md"
+      ],
+      "arguments": [
+        {
+          "key": "home_hide_feed",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏首页信息流",
+          "desc": "开启后隐藏首页信息流瀑布；关闭则恢复原信息流"
+        },
+        {
+          "key": "hide_tab_city",
+          "type": "switch",
+          "default": "false",
+          "tag": "隐藏城市频道",
+          "desc": "默认保留城市频道；四个频道全开时会自动保留"
+        },
+        {
+          "key": "hide_tab_hottopic",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏热点频道",
+          "desc": "默认隐藏首页顶部「热点」频道"
+        },
+        {
+          "key": "hide_tab_nearby",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏附近频道",
+          "desc": "默认隐藏首页顶部「附近」频道"
+        },
+        {
+          "key": "hide_tab_follow",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏关注频道",
+          "desc": "默认隐藏首页顶部「关注」频道"
+        },
+        {
+          "key": "my_hide_wallet_row",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的页隐藏「卡券/钱包」行",
+          "desc": "隐藏卡券、钱包、免费试、大众评审等"
+        }
+      ],
+      "mitm": [
+        "mapi.dianping.com"
+      ]
+    },
+    {
+      "id": "Poizon",
+      "repo": "Poizon",
+      "repoUrl": "https://github.com/xingjiu29/Poizon",
+      "branch": "main",
+      "name": "得物去广告",
+      "desc": "移除「我的」页创作中心/钱包/卖家入口/省钱神券/工具箱、「探索」页鉴别服务/玩一玩/买卖闲置/得物月付、「得物」页顶部玉龙出场tab/灵感tab/视频tab、「购买」页顶部11.11tab、搜索词联想、猜你想搜、热搜榜、评价页顶部去晒单、搜索页顶部视频tab、订单页热销/回购提示气泡及为你推荐",
+      "author": "杏九",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/9d/bc/6f9dbc7d-695e-f1ba-230d-b6f34b50492d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V6.3.7",
+      "original": "",
+      "updatedAt": "2026-11-27T08:46:54+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/17",
+      "clients": [
+        "loon"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/Poizon/main/Poizon.plugin",
+        "surge": null,
+        "qx": null,
+        "list": null
+      },
+      "files": [
+        "Poizon.js",
+        "Poizon.plugin",
+        "README.md"
+      ],
+      "arguments": [],
+      "mitm": [
+        "app.dewu.com"
+      ]
+    },
+    {
+      "id": "Fliggy",
+      "repo": "Fliggy",
+      "repoUrl": "https://github.com/xingjiu29/Fliggy",
+      "branch": "main",
+      "name": "飞猪去广告",
+      "desc": "移除开屏广告、「首页」猜你喜欢、推广位、「我的」页营销位、底部瀑布流、「搜索」页搜索发现与榜单、商品详情页底部为你推荐、精简酒店/机票/火车票/租车/汽车票页",
+      "author": "杏九",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/6a/b3/586ab382-a1d2-3a9f-5dfb-611199e05415/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V10.0.15.101",
+      "original": "",
+      "updatedAt": "2026-12-07T04:47:55+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/32",
+      "clients": [
+        "loon"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/Fliggy/main/Fliggy.plugin",
+        "surge": null,
+        "qx": null,
+        "list": null
+      },
+      "files": [
+        "Fliggy.js",
+        "Fliggy.plugin",
+        "IMG_2676.png",
+        "README.md"
+      ],
+      "arguments": [],
+      "mitm": [
+        "acs.m.taobao.com"
+      ]
+    },
+    {
+      "id": "foodpanda",
+      "repo": "foodpanda",
+      "repoUrl": "https://github.com/xingjiu29/foodpanda",
+      "branch": "main",
+      "name": "foodpanda去广告",
+      "desc": "移除「美食」页横幅/再次訂購/觀看精選/快閃優惠/人氣品牌/人氣餐廳/最低運費/一人餐/不如試新嘢、「生活百貨」页日常必需品/精選內容 以及搜索页人氣品牌与熱門搜尋",
+      "author": "杏九",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/55/cc/8d55cc68-daf8-569c-0684-05158e5fb87a/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V26.44.0",
+      "original": "",
+      "updatedAt": "2026-11-27T08:43:55+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/14",
+      "clients": [
+        "loon"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/foodpanda/main/foodpanda.plugin",
+        "surge": null,
+        "qx": null,
+        "list": null
+      },
+      "files": [
+        "README.md",
+        "foodpanda.js",
+        "foodpanda.plugin"
+      ],
+      "arguments": [],
+      "mitm": [
+        "hk.fd-api.com",
+        "sg.fd-api.com",
+        "static.fd-api.com",
+        "global.fd-api.com",
+        "localization.fd-api.com",
+        "*.fd-api.com"
+      ]
+    },
+    {
+      "id": "Haidilao",
+      "repo": "Haidilao",
+      "repoUrl": "https://github.com/xingjiu29/Haidilao",
+      "branch": "main",
+      "name": "海底捞去广告",
+      "desc": "移除开屏广告与首页顶部轮播/广告位",
+      "author": "杏九",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/13/e0/a913e089-473d-275f-7b8c-fb7a886485a3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V9.11.3",
+      "original": "",
+      "updatedAt": "2026-12-08T05:19:56+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/37",
+      "clients": [
+        "loon"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/Haidilao/main/Haidilao.plugin",
+        "surge": null,
+        "qx": null,
+        "list": null
+      },
+      "files": [
+        "Haidilao.js",
+        "Haidilao.plugin",
+        "README.md"
+      ],
+      "arguments": [],
+      "mitm": [
+        "superapp.kiwa-tech.com",
+        "superapp-public.kiwa-tech.com"
+      ]
+    },
+    {
+      "id": "Umetrip",
+      "repo": "Umetrip",
+      "repoUrl": "https://github.com/xingjiu29/Umetrip",
+      "branch": "main",
+      "name": "航旅纵横去广告",
+      "desc": "精简首页、精简我的页面",
+      "author": "杏九",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/75/f6/da75f662-e6f4-20db-777b-a047ca7dd497/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V8.6.7",
+      "original": "规则参考 zirawell/Ad-Cleaner",
+      "updatedAt": "2026-11-27T08:35:24+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/6",
+      "clients": [
+        "loon"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/Umetrip/main/umetrip.plugin",
+        "surge": null,
+        "qx": null,
+        "list": null
+      },
+      "files": [
+        "README.md",
+        "umetrip.js",
+        "umetrip.plugin"
+      ],
+      "arguments": [],
+      "mitm": [
+        "umerp.umetrip.com",
+        "umerp.umetrip.com.cn",
+        "home.umetrip.com",
+        "bkclient.umetrip.com.cn",
+        "discardrp.umetrip.com",
+        "startup.umetrip.com",
+        "oss.umetrip.com",
+        "umehome.umetrip.com",
+        "sns.umetrip.com",
+        "appmsg.umetrip.com"
+      ]
+    },
+    {
+      "id": "Freshippo",
+      "repo": "Freshippo",
+      "repoUrl": "https://github.com/xingjiu29/Freshippo",
+      "branch": "main",
+      "name": "盒马去广告",
+      "desc": "移除开屏广告、移除弹窗广告、精简首页、精简购物车页、精简我的页 支持自定义我的页",
+      "author": "杏九",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/87/c5/6287c516-8cb9-0605-796c-f33f1fb8acaf/AppIcon-0-1x_U007emarketing-0-8-0-sRGB-85-220-0.png/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V8.14.0",
+      "original": "",
+      "updatedAt": "2026-12-12T05:43:15+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/45",
+      "clients": [
+        "loon",
+        "surge",
+        "qx"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/Freshippo/main/Freshippo.plugin",
+        "surge": "https://raw.githubusercontent.com/xingjiu29/Freshippo/main/Freshippo.sgmodule",
+        "qx": "https://raw.githubusercontent.com/xingjiu29/Freshippo/main/Freshippo.snippet",
+        "list": null
+      },
+      "files": [
+        "Freeshippo.js",
+        "Freshippo.plugin",
+        "Freshippo.sgmodule",
+        "Freshippo.snippet",
+        "README.md"
+      ],
+      "arguments": [
+        {
+          "key": "mine_hide_member_card",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的页隐藏「会员卡」",
+          "desc": "默认移除我的页会员相关卡片，关闭后恢复显示"
+        },
+        {
+          "key": "mine_hide_toolbar",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的页隐藏「工具栏」",
+          "desc": "默认移除客服小蜜/发票中心等，关闭后恢复显示"
+        }
+      ],
+      "mitm": [
+        "acs-m.freshippo.com"
+      ]
+    },
+    {
+      "id": "H-Would-Group",
+      "repo": "H-Would-Group",
+      "repoUrl": "https://github.com/xingjiu29/H-Would-Group",
+      "branch": "main",
+      "name": "华住会去广告",
+      "desc": "移除华住会弹窗广告、搜索推荐词、酒店详情页附近推荐 精简首页/我的页/会员页 支持自定义部分底栏 支持自定义首页/我的页",
+      "author": "杏九",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/29/b7/f929b755-1557-1574-6109-6cc4b48e8b3e/AppIcon-0-1x_U007ephone-0-11-0-85-220-0.png/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V9.50.0",
+      "original": "",
+      "updatedAt": "2026-12-17T12:17:18+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/58",
+      "clients": [
+        "loon",
+        "surge",
+        "qx"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/H-Would-Group/main/H%20Would%20Group.plugin",
+        "surge": "https://raw.githubusercontent.com/xingjiu29/H-Would-Group/main/H%20Would%20Group.sgmodule",
+        "qx": "https://raw.githubusercontent.com/xingjiu29/H-Would-Group/main/H%20Would%20Group.snippet",
+        "list": null
+      },
+      "files": [
+        "H Would Group-QX.js",
+        "H Would Group-Surge.js",
+        "H Would Group.js",
+        "H Would Group.plugin",
+        "H Would Group.sgmodule",
+        "H Would Group.snippet",
+        "README.md"
+      ],
+      "arguments": [
+        {
+          "key": "removeTabMall",
+          "type": "switch",
+          "default": "true",
+          "tag": "去除底栏商城",
+          "desc": "隐藏底部导航栏「商城」标签"
+        },
+        {
+          "key": "removeTabService",
+          "type": "switch",
+          "default": "true",
+          "tag": "去除底栏服务",
+          "desc": "隐藏底部导航栏「服务」标签"
+        },
+        {
+          "key": "removeTabMember",
+          "type": "switch",
+          "default": "true",
+          "tag": "去除底栏会员",
+          "desc": "隐藏底部导航栏「会员」标签"
+        },
+        {
+          "key": "removeSearchWord",
+          "type": "switch",
+          "default": "true",
+          "tag": "去除搜索框推荐词",
+          "desc": "去除首页搜索框默认推荐词"
+        },
+        {
+          "key": "removeHomeNewGuest",
+          "type": "switch",
+          "default": "true",
+          "tag": "去除首页新客专享",
+          "desc": "去除首页「新客专享 超值惊喜好礼」卡片"
+        },
+        {
+          "key": "removeHomeQuickEntry",
+          "type": "switch",
+          "default": "true",
+          "tag": "去除首页快捷入口",
+          "desc": "去除首页「礼遇卡/企业预订/华住商城/逛逛」入口行"
+        },
+        {
+          "key": "removeHomeMember",
+          "type": "switch",
+          "default": "true",
+          "tag": "去除首页星会员特权",
+          "desc": "去除首页「星会员」月月领券/积分乐园/新年卡模块"
+        },
+        {
+          "key": "removeHomeActivity",
+          "type": "switch",
+          "default": "true",
+          "tag": "去除首页活动优惠",
+          "desc": "去除首页「活动优惠」模块"
+        },
+        {
+          "key": "removeHomeBrand",
+          "type": "switch",
+          "default": "true",
+          "tag": "去除首页华住品牌",
+          "desc": "去除首页「华住品牌」模块"
+        },
+        {
+          "key": "removeHomeAbout",
+          "type": "switch",
+          "default": "true",
+          "tag": "去除首页了解华住会",
+          "desc": "去除首页底部「了解华住会」模块"
+        },
+        {
+          "key": "removeMeTools",
+          "type": "switch",
+          "default": "true",
+          "tag": "去除我的常用工具",
+          "desc": "去除「我的」页面「常用工具」模块"
+        },
+        {
+          "key": "removeDetailRecommend",
+          "type": "switch",
+          "default": "true",
+          "tag": "去除附近推荐酒店",
+          "desc": "去除酒店详情页底部「附近推荐酒店」"
+        }
+      ],
+      "mitm": [
+        "hweb-manager.huazhu.com",
+        "hweb-hotel.huazhu.com",
+        "hweb-personalcenter.huazhu.com",
+        "res-pub.huazhu.com",
+        "callback.huazhu.com"
+      ]
+    },
+    {
+      "id": "Jin-Jiang-Hotels",
+      "repo": "Jin-Jiang-Hotels",
+      "repoUrl": "https://github.com/xingjiu29/Jin-Jiang-Hotels",
+      "branch": "main",
+      "name": "锦江荟去广告",
+      "desc": "移除锦江荟开屏广告、弹窗广告、精简首页 精简我的页 支持自定义隐藏底部「问AI或按住说话」、首页活动模块、我的页Plus卡与详情页附近酒店",
+      "author": "杏九",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/ec/59/89ec59ea-6cfc-c6ba-8853-900e04130f1f/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V6.4.1",
+      "original": "",
+      "updatedAt": "2026-12-18T11:24:04+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/60",
+      "clients": [
+        "loon",
+        "surge",
+        "qx"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/Jin-Jiang-Hotels/main/Jin%20Jiang%20Hotels.plugin",
+        "surge": "https://raw.githubusercontent.com/xingjiu29/Jin-Jiang-Hotels/main/Jin%20Jiang%20Hotels.sgmodule",
+        "qx": "https://raw.githubusercontent.com/xingjiu29/Jin-Jiang-Hotels/main/Jin%20Jiang%20Hotels.snippet",
+        "list": null
+      },
+      "files": [
+        "IMG_2677.png",
+        "Jin Jiang Hotels.js",
+        "Jin Jiang Hotels.plugin",
+        "Jin Jiang Hotels.sgmodule",
+        "Jin Jiang Hotels.snippet",
+        "README.md"
+      ],
+      "arguments": [
+        {
+          "key": "homeTopBanner",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-顶部轮播图",
+          "desc": "隐藏首页顶部轮播焦点图"
+        },
+        {
+          "key": "aiAssistant",
+          "type": "switch",
+          "default": "true",
+          "tag": "问AI或按住说话",
+          "desc": "隐藏底部悬浮的「问AI或按住说话」按钮"
+        },
+        {
+          "key": "homeMemberDay",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-疯狂星期五",
+          "desc": "隐藏首页「会员权益 / 疯狂星期五」倒计时模块"
+        },
+        {
+          "key": "homeMemberCards",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-会员四格卡片",
+          "desc": "隐藏首页「会员权益/积分攻略/疯狂星期五/积分商城」四格卡片"
+        },
+        {
+          "key": "homeHighlights",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-精彩活动",
+          "desc": "隐藏首页「精彩活动」模块"
+        },
+        {
+          "key": "listBanner",
+          "type": "switch",
+          "default": "true",
+          "tag": "列表页-活动横幅",
+          "desc": "隐藏酒店列表页顶部/腰部活动横幅"
+        },
+        {
+          "key": "minePlusCard",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的-Plus卡横幅",
+          "desc": "隐藏我的页面「Plus卡」推广横幅"
+        },
+        {
+          "key": "detailNearby",
+          "type": "switch",
+          "default": "true",
+          "tag": "详情页-附近酒店",
+          "desc": "隐藏酒店详情页底部「附近酒店」推荐"
+        }
+      ],
+      "mitm": [
+        "hwy-gapi.bestwehotel.com",
+        "booking.bestwehotel.com",
+        "sensors-ma.bestwehotel.com",
+        "agents.bestwehotel.com"
+      ]
+    },
+    {
+      "id": "KFC",
+      "repo": "KFC",
+      "repoUrl": "https://github.com/xingjiu29/KFC",
+      "branch": "main",
+      "name": "肯德基去广告",
+      "desc": "移除启动广告 移除弹窗广告 精简首页 精简会员中心页 精简外送到家/到店自取页 支持自定义首页/会员中心页/外送到家/到店自取页",
+      "author": "杏九",
+      "icon": "https://raw.githubusercontent.com/xingjiu29/KFC/refs/heads/main/KFC.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V6.41.0",
+      "original": "",
+      "updatedAt": "2026-12-22T16:20:56+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/69",
+      "clients": [
+        "loon",
+        "surge",
+        "qx"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/KFC/main/KFC.plugin",
+        "surge": "https://raw.githubusercontent.com/xingjiu29/KFC/main/KFC.sgmodule",
+        "qx": "https://raw.githubusercontent.com/xingjiu29/KFC/main/KFC.snippet",
+        "list": null
+      },
+      "files": [
+        "KFC.jpg",
+        "KFC.js",
+        "KFC.plugin",
+        "KFC.sgmodule",
+        "KFC.snippet",
+        "README.md"
+      ],
+      "arguments": [
+        {
+          "key": "homePromoZone",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-热卖与推荐优惠",
+          "desc": "隐藏首页「工作日晚餐热卖 / 随心拼 / 超值OK / 优惠券红包」推荐区"
+        },
+        {
+          "key": "homeRetailFeeds",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-百胜出品与零售好物",
+          "desc": "隐藏首页下方「百胜出品 D197猫山王 / 咖啡精品 / 零售好物」推广卡片"
+        },
+        {
+          "key": "orderRecommend",
+          "type": "switch",
+          "default": "true",
+          "tag": "点餐-为你推荐",
+          "desc": "隐藏「到店自取」和「外送到家」点餐页顶部的「为你推荐」横幅卡片"
+        },
+        {
+          "key": "aiOrderBubble",
+          "type": "switch",
+          "default": "true",
+          "tag": "底栏-AI点餐引导气泡",
+          "desc": "隐藏底栏「AI点餐」上方悬浮的「有什么新品」黑色引导气泡"
+        },
+        {
+          "key": "memberCampus",
+          "type": "switch",
+          "default": "true",
+          "tag": "会员-校园专区",
+          "desc": "隐藏会员中心「校园专区（连续打卡赢充能好礼）」模块"
+        },
+        {
+          "key": "memberCalendar",
+          "type": "switch",
+          "default": "true",
+          "tag": "会员-陪伴日历",
+          "desc": "隐藏会员中心底部「陪伴日历 / 明星海报」卡片"
+        }
+      ],
+      "mitm": [
+        "dynamicad.kfc.com.cn",
+        "res.kfc.com.cn",
+        "delivery.4008823823.com.cn",
+        "rnorder.kfc.com.cn",
+        "map.kfc.com.cn",
+        "aiagent.kfc.com.cn"
+      ]
+    },
+    {
+      "id": "McDonalds",
+      "repo": "McDonalds",
+      "repoUrl": "https://github.com/xingjiu29/McDonalds",
+      "branch": "main",
+      "name": "麦当劳去广告",
+      "desc": "移除开屏广告",
+      "author": "杏九",
+      "icon": "https://raw.githubusercontent.com/xingjiu29/McDonalds/main/McDonalds.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V7.0.48.0",
+      "original": "",
+      "updatedAt": "2026-12-17T06:11:52+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/56",
+      "clients": [
+        "loon"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/McDonalds/main/McDonalds.plugin",
+        "surge": null,
+        "qx": null,
+        "list": null
+      },
+      "files": [
+        "McDonalds.jpg",
+        "McDonalds.js",
+        "McDonalds.plugin",
+        "README.md"
+      ],
+      "arguments": [],
+      "mitm": [
+        "api.mcd.cn"
+      ]
+    },
+    {
+      "id": "Maoyan",
+      "repo": "Maoyan",
+      "repoUrl": "https://github.com/xingjiu29/Maoyan",
+      "branch": "main",
+      "name": "猫眼去广告",
+      "desc": "精简首页及各分页/演出页及各分页/搜索页/我的页 支持自定义首页/搜索页/演出页/我的页",
+      "author": "杏九",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/4b/ba/ab4bbaed-c38d-7e93-325b-45f092f4eccd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V9.85.0",
+      "original": "",
+      "updatedAt": "2026-12-21T07:47:10+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/65",
+      "clients": [
+        "loon",
+        "surge",
+        "qx"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/Maoyan/main/Maoyan.plugin",
+        "surge": "https://raw.githubusercontent.com/xingjiu29/Maoyan/main/Maoyan.sgmodule",
+        "qx": "https://raw.githubusercontent.com/xingjiu29/Maoyan/main/Maoyan.snippet",
+        "list": "https://raw.githubusercontent.com/xingjiu29/Maoyan/main/Maoyan.list"
+      },
+      "files": [
+        "Maoyan.js",
+        "Maoyan.list",
+        "Maoyan.plugin",
+        "Maoyan.sgmodule",
+        "Maoyan.snippet",
+        "README.md"
+      ],
+      "arguments": [
+        {
+          "key": "homeBroadcast",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏首页抢票播报站",
+          "desc": "隐藏首页顶部金刚位下方的「抢票播报站」卡片"
+        },
+        {
+          "key": "homeDiscountCard",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏首页金刚位爆款周边",
+          "desc": "隐藏首页顶部金刚位下方的「爆款周边」卡片"
+        },
+        {
+          "key": "homeGoodsFloor",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏首页中部爆款周边楼层",
+          "desc": "隐藏首页中部「爆款周边」横滑楼层"
+        },
+        {
+          "key": "homeSightsFloor",
+          "type": "switch",
+          "default": "false",
+          "tag": "隐藏首页景点门票楼层",
+          "desc": "隐藏首页中部「景点门票」横滑楼层（默认保留）"
+        },
+        {
+          "key": "homeMustSeeFloor",
+          "type": "switch",
+          "default": "false",
+          "tag": "隐藏首页必看演出楼层",
+          "desc": "隐藏首页中部「必看演出 / 密室玩乐」楼层（默认保留）"
+        },
+        {
+          "key": "homeWaterfall",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏首页底部瀑布流",
+          "desc": "隐藏国内首页底部推荐瀑布流与分类栏（保留香港瀑布流 信息流广告仍屏蔽）"
+        },
+        {
+          "key": "showFeatured",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏演出页精选专区",
+          "desc": "隐藏演出页底部的「精选专区」双列瀑布流、品牌卡、榜单卡与限时团购卡"
+        },
+        {
+          "key": "mineWaterfall",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏我的页底部瀑布流",
+          "desc": "隐藏我的页底部的推荐瀑布流（关闭恢复 广告卡仍屏蔽）"
+        },
+        {
+          "key": "searchHotWords",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏搜索框热词",
+          "desc": "隐藏搜索框预设热词与大家都在搜"
+        },
+        {
+          "key": "searchRanking",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏搜索页热搜榜单",
+          "desc": "隐藏搜索页同城/全国猫眼热搜榜"
+        },
+        {
+          "key": "searchBoardSights",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏搜索页景点玩乐榜",
+          "desc": "隐藏搜索页热门景点与休闲玩乐推荐榜"
+        },
+        {
+          "key": "searchResultVideo",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏搜索结果视频区块",
+          "desc": "隐藏搜索结果「全部」中的视频列表及「视频」分类标签"
+        },
+        {
+          "key": "searchResultNews",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏搜索结果资讯区块",
+          "desc": "隐藏搜索结果「全部」中的资讯列表及「资讯」分类标签"
+        },
+        {
+          "key": "searchExtraTabs",
+          "type": "switch",
+          "default": "true",
+          "tag": "精简搜索页非核心标签",
+          "desc": "隐藏搜索页「景点门票」「休闲玩乐」标签及对应综合结果"
+        },
+        {
+          "key": "movieHotTopic",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏电影详情页热议话题",
+          "desc": "隐藏电影详情页中的「热议话题」模块"
+        },
+        {
+          "key": "movieRelatedNews",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏电影详情页相关快讯",
+          "desc": "隐藏电影详情页底部的「相关快讯」模块"
+        },
+        {
+          "key": "movieRelatedMovies",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏喜欢这部电影的人也喜欢",
+          "desc": "隐藏电影详情页底部的「喜欢这部电影的人也喜欢 / 相关影片」模块"
+        }
+      ],
+      "mitm": [
+        "api.maoyan.com",
+        "config.maoyan.com",
+        "yanchu.maoyan.com",
+        "ad.maoyan.com",
+        "portal-portm.meituan.com",
+        "mapi.dianping.com"
+      ]
+    },
+    {
+      "id": "Paijitang",
+      "repo": "Paijitang",
+      "repoUrl": "https://github.com/xingjiu29/Paijitang",
+      "branch": "main",
+      "name": "拍机堂去广告",
+      "desc": "移除开屏/弹窗/浮窗/横幅广告",
+      "author": "杏九",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/39/3d/72393d27-57da-5f9e-81c3-a52b48348502/OPTAppStore-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V3.51.2",
+      "original": "",
+      "updatedAt": "2026-12-04T08:14:08+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/30",
+      "clients": [
+        "loon"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/Paijitang/main/Paijitang.plugin",
+        "surge": null,
+        "qx": null,
+        "list": null
+      },
+      "files": [
+        "Paijitang.plugin",
+        "README.md"
+      ],
+      "arguments": [],
+      "mitm": [
+        "sjapi-app.aihuishou.com",
+        "sjapi-h5.aihuishou.com"
+      ]
+    },
+    {
+      "id": "LuckinCoffee",
+      "repo": "LuckinCoffee",
+      "repoUrl": "https://github.com/xingjiu29/LuckinCoffee",
+      "branch": "main",
+      "name": "瑞幸咖啡去广告",
+      "desc": "移除开屏广告、首页/菜单页弹窗、我的页促销双卡与横幅广告、菜单页分类间横幅广告、新人/AR营销弹窗、任务推送条、跑马灯及底栏「特惠」角标；支持自定义隐藏首页中部促销三卡片、AI Lucky 悬浮球、首页底部即享商品瀑布流、我的页小幸运、礼品卡及咖啡日历",
+      "author": "杏九",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/44/61/af4461db-e234-3033-ecf7-ddd1c94e57ad/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V5.6.27",
+      "original": "",
+      "updatedAt": "2026-12-22T04:04:48+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/66",
+      "clients": [
+        "loon",
+        "surge",
+        "qx"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/LuckinCoffee/main/LuckinCoffee.plugin",
+        "surge": "https://raw.githubusercontent.com/xingjiu29/LuckinCoffee/main/LuckinCoffee.sgmodule",
+        "qx": "https://raw.githubusercontent.com/xingjiu29/LuckinCoffee/main/LuckinCoffee.snippet",
+        "list": "https://raw.githubusercontent.com/xingjiu29/LuckinCoffee/main/LuckinCoffee.list"
+      },
+      "files": [
+        "LuckinCoffee.js",
+        "LuckinCoffee.list",
+        "LuckinCoffee.plugin",
+        "LuckinCoffee.sgmodule",
+        "LuckinCoffee.snippet",
+        "README.md"
+      ],
+      "arguments": [
+        {
+          "key": "homePromoCards",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-中部促销三卡片",
+          "desc": "隐藏首页中部领券、联名抽奖与周边促销卡片组"
+        },
+        {
+          "key": "homeRecommend",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-人气推荐",
+          "desc": "隐藏首页「人气推荐」饮品推荐模块"
+        },
+        {
+          "key": "homeMallFeed",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-底部商品瀑布流",
+          "desc": "隐藏首页底部的年终大促/热销联名/秒杀即享商品瀑布流"
+        },
+        {
+          "key": "aiLuckyFloat",
+          "type": "switch",
+          "default": "true",
+          "tag": "全局-AI Lucky 悬浮球",
+          "desc": "隐藏首页与菜单页右下角的 AI Lucky 悬浮图标与气泡"
+        },
+        {
+          "key": "mineLittleLuck",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的-我的小幸运",
+          "desc": "隐藏我的页「我的小幸运」模块"
+        },
+        {
+          "key": "mineGiftCard",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的-礼品卡",
+          "desc": "隐藏我的页「礼品卡」推荐模块"
+        },
+        {
+          "key": "mineCalendar",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的-咖啡日历",
+          "desc": "隐藏我的页「咖啡日历」打卡模块"
+        }
+      ],
+      "mitm": [
+        "capi.lkcoffee.com",
+        "capisk.lkcoffee.com",
+        "ecapi.lkcoffee.com"
+      ]
+    },
+    {
+      "id": "SamsClub",
+      "repo": "SamsClub",
+      "repoUrl": "https://github.com/xingjiu29/SamsClub",
+      "branch": "main",
+      "name": "山姆去广告",
+      "desc": "移除弹窗广告、精简首页、精简购物车页、精简我的页、精简搜索页",
+      "author": "杏九",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/42/39/894239bb-47a9-0cef-91f8-d2e343c95599/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.4(1028)",
+      "appVersion": "V5.0.157",
+      "original": "",
+      "updatedAt": "2026-12-13T06:55:15+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/49",
+      "clients": [
+        "loon"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/SamsClub/main/SamsClub.plugin",
+        "surge": null,
+        "qx": null,
+        "list": null
+      },
+      "files": [
+        "README.md",
+        "SamsClub.js",
+        "SamsClub.plugin"
+      ],
+      "arguments": [],
+      "mitm": [
+        "api-sams.walmartmobile.cn"
+      ]
+    },
+    {
+      "id": "Taobao",
+      "repo": "Taobao",
+      "repoUrl": "https://github.com/xingjiu29/Taobao",
+      "branch": "main",
+      "name": "淘宝去广告",
+      "desc": "移除开屏广告与弹窗广告 移除「首页」金刚区图标栏、信息流广告与营销卡片、支持自定义顶栏频道 移除底栏视频角标 移除「消息页」AI购物助手、移除购物车底部瀑布流 精简「我的」页面 移除「搜索页」搜索发现、热搜榜与搜索框滚动热词 移除商详页底部促销词条、SKU顶部保障等浮条、顶部搜索框滚动词及底部看了又看瀑布流 移除下单确认页顶部轮播与顺手买 精简闪购页 移除菜鸟驿站底部瀑布流、服务调研悬浮球与身份码页面横幅广告及底部引流条 移除订单列表(全部/待付款/待发货/待收货)、待付款详情页、支付成功页、收藏底部你可能还喜欢商品瀑布流",
+      "author": "杏九",
+      "icon": "https://raw.githubusercontent.com/xingjiu29/Taobao/main/Taobao.png",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.4(1028)",
+      "appVersion": "V10.70.0",
+      "original": "",
+      "updatedAt": "2026-12-09T16:35:02+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/39",
+      "clients": [
+        "loon",
+        "surge"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/Taobao/main/Taobao.plugin",
+        "surge": "https://raw.githubusercontent.com/xingjiu29/Taobao/main/Taobao.sgmodule",
+        "qx": null,
+        "list": null
+      },
+      "files": [
+        "README.md",
+        "Taobao.js",
+        "Taobao.plugin",
+        "Taobao.png",
+        "Taobao.sgmodule",
+        "TaobaoBadge.js",
+        "TaobaoGlobal.js"
+      ],
+      "arguments": [
+        {
+          "key": "hide_home_icon_bar",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页隐藏金刚区图标栏",
+          "desc": "开启后移除首页「新人特惠 / 淘宝秒杀 / 领淘金币 / 阿里拍卖」图标栏"
+        },
+        {
+          "key": "tab_hide_shangou",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏顶栏「闪购」",
+          "desc": "开启后移除首页顶栏「闪购」频道"
+        },
+        {
+          "key": "tab_hide_guobu",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏顶栏「国补」",
+          "desc": "开启后移除首页顶栏「国补」频道"
+        },
+        {
+          "key": "tab_hide_double12",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏顶栏「双12」",
+          "desc": "开启后移除首页顶栏「双12 / 大促」频道"
+        },
+        {
+          "key": "tab_hide_fliggy",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏顶栏「飞猪」",
+          "desc": "开启后移除首页顶栏「飞猪」频道"
+        },
+        {
+          "key": "tab_hide_chuanda",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏顶栏「穿搭」",
+          "desc": "开启后移除首页顶栏「穿搭」频道"
+        },
+        {
+          "key": "tab_hide_jujia",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏顶栏「居家」",
+          "desc": "开启后移除首页顶栏「居家」频道"
+        },
+        {
+          "key": "tab_hide_meishi",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏顶栏「美食」",
+          "desc": "开启后移除首页顶栏「美食」频道"
+        },
+        {
+          "key": "tab_hide_shuma",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏顶栏「数码」",
+          "desc": "开启后移除首页顶栏「数码」频道"
+        },
+        {
+          "key": "tab_hide_xinpin",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏顶栏「新品」",
+          "desc": "开启后移除首页顶栏「新品」频道"
+        },
+        {
+          "key": "tab_hide_yundong",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏顶栏「运动」",
+          "desc": "开启后移除首页顶栏「运动」频道"
+        },
+        {
+          "key": "tab_hide_meizhuang",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏顶栏「美妆」",
+          "desc": "开启后移除首页顶栏「美妆」频道"
+        },
+        {
+          "key": "tab_hide_huwai",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏顶栏「户外」",
+          "desc": "开启后移除首页顶栏「户外」频道"
+        },
+        {
+          "key": "tab_hide_muying",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏顶栏「母婴」",
+          "desc": "开启后移除首页顶栏「母婴」频道"
+        },
+        {
+          "key": "tab_hide_qiche",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏顶栏「汽车」",
+          "desc": "开启后移除首页顶栏「汽车」频道"
+        },
+        {
+          "key": "tab_hide_yuanchandi",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏顶栏「原产地」",
+          "desc": "开启后移除首页顶栏「原产地」频道"
+        },
+        {
+          "key": "tab_hide_shepin",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏顶栏「奢品」",
+          "desc": "开启后移除首页顶栏「奢品」频道"
+        },
+        {
+          "key": "tab_hide_chaowan",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏顶栏「潮玩」",
+          "desc": "开启后移除首页顶栏「潮玩」频道"
+        },
+        {
+          "key": "tab_hide_shuangdan",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏顶栏「双旦礼遇」",
+          "desc": "开启后移除首页顶栏「双旦礼遇」频道"
+        },
+        {
+          "key": "tab_hide_chongwu",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏顶栏「宠物」",
+          "desc": "开启后移除首页顶栏「宠物」频道"
+        },
+        {
+          "key": "mine_hide_coupon_card",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的淘宝隐藏「领券中心」",
+          "desc": "开启后移除我的淘宝「领券中心」卡片 关闭即可恢复显示"
+        }
+      ],
+      "mitm": [
+        "*.gds.alibabadns.com",
+        "acs.m.taobao.com",
+        "guide-acs.m.taobao.com",
+        "trade-acs.m.taobao.com",
+        "waimai-guide.ele.me",
+        "poplayer.template.alibaba.com"
+      ]
+    },
+    {
+      "id": "Tmall",
+      "repo": "Tmall",
+      "repoUrl": "https://github.com/xingjiu29/Tmall",
+      "branch": "main",
+      "name": "天猫去广告",
+      "desc": "移除开屏广告与弹窗广告 移除浮标 精简首页 移除信息流广告 移除底部浮条 支持自定义首页 移除我的页与首页下拉二楼 移除搜索框填充词 精简搜索页 精简消息页 精简我的页 精简购物车页",
+      "author": "杏九",
+      "icon": "https://raw.githubusercontent.com/xingjiu29/Tmall/main/Tmall.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.4(1028)",
+      "appVersion": "V15.95.0",
+      "original": "",
+      "updatedAt": "2026-12-14T09:41:49+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/54",
+      "clients": [
+        "loon"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/Tmall/main/Tmall.plugin",
+        "surge": null,
+        "qx": null,
+        "list": null
+      },
+      "files": [
+        "README.md",
+        "Tmall.dylib",
+        "Tmall.jpg",
+        "Tmall.js",
+        "Tmall.plugin"
+      ],
+      "arguments": [
+        {
+          "key": "home_hide_cash_icon",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页隐藏「领现金」",
+          "desc": "开启后移除首页右上角「领现金」图标"
+        },
+        {
+          "key": "home_hide_hot_words",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页隐藏搜索框下方热词",
+          "desc": "开启后移除首页搜索框下方热门搜索词条"
+        },
+        {
+          "key": "home_hide_icon_bar",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页隐藏金刚区图标栏",
+          "desc": "开启后移除首页「免单 / 淘宝秒杀 / 天猫超市 / 猫猫币 / 福气红包」图标栏"
+        },
+        {
+          "key": "home_hide_promo_cards",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页隐藏促销/直播红包卡片",
+          "desc": "开启后移除首页信息流中的消费券宫格、直播抢红包、活动 Banner 与推广广告卡"
+        },
+        {
+          "key": "tab_hide_alihealth",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏顶栏「阿里健康」",
+          "desc": "开启后移除首页顶栏「阿里健康」频道"
+        },
+        {
+          "key": "tab_hide_guobu",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏顶栏「国补」",
+          "desc": "开启后移除首页顶栏「国补」频道"
+        },
+        {
+          "key": "tab_hide_baibu",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏顶栏「百补」",
+          "desc": "开启后移除首页顶栏「百补」频道"
+        },
+        {
+          "key": "mine_hide_coupon_card",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的天猫隐藏领券与资产卡",
+          "desc": "开启后移除我的天猫「双12领券中心 / 红包优惠券借钱 / 无门槛金刚券」卡片"
+        },
+        {
+          "key": "mine_hide_icon_bar",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的天猫隐藏功能图标栏",
+          "desc": "开启后移除我的天猫「猫猫币 / 免单 / 免费兑鸡蛋 / 多买多返」图标栏"
+        }
+      ],
+      "mitm": [
+        "acs.m.taobao.com",
+        "guide-acs.m.taobao.com",
+        "trade-acs.m.taobao.com",
+        "waimai-guide.ele.me",
+        "poplayer.template.alibaba.com"
+      ]
+    },
+    {
+      "id": "Meruki",
+      "repo": "Meruki",
+      "repoUrl": "https://github.com/xingjiu29/Meruki",
+      "branch": "main",
+      "name": "挖煤姬去广告",
+      "desc": "移除广告 支持自定义界面",
+      "author": "杏九",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/00/d2/a500d2d7-8be6-c418-e1ed-cba7a66de0ac/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V2.1.14",
+      "original": "",
+      "updatedAt": "2026-12-04T15:33:15+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/31",
+      "clients": [
+        "loon"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/Meruki/main/Meruki.plugin",
+        "surge": null,
+        "qx": null,
+        "list": null
+      },
+      "files": [
+        "Meruki.js",
+        "Meruki.plugin",
+        "README.md"
+      ],
+      "arguments": [
+        {
+          "key": "guides",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏首页「日淘攻略」",
+          "desc": ""
+        },
+        {
+          "key": "experiences",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏首页「购物体验」",
+          "desc": ""
+        },
+        {
+          "key": "zones",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏相机专区 / 明星专区 / 分类专区",
+          "desc": ""
+        },
+        {
+          "key": "goods",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏首页商品瀑布流",
+          "desc": ""
+        },
+        {
+          "key": "coupon",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏卡券中心与购物车优惠券",
+          "desc": ""
+        },
+        {
+          "key": "hotsearch",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏搜索页热搜词",
+          "desc": ""
+        }
+      ],
+      "mitm": [
+        "app.meruki.cn",
+        "h5.meruki.cn",
+        "web.doorzo.cn"
+      ]
+    },
+    {
+      "id": "Walmart",
+      "repo": "Walmart",
+      "repoUrl": "https://github.com/xingjiu29/Walmart",
+      "branch": "main",
+      "name": "沃尔玛去广告",
+      "desc": "移除开屏广告、首页新人三单、搜索框填充词、搜索发现、购物车/我的页推荐瀑布流 我的页领购物卡营销行与体验调研横幅",
+      "author": "杏九",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/60/15/d06015f7-a134-6d33-9b58-96d5cb40778d/AppIconHolidays-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.4(1028)",
+      "appVersion": "V1.32.0",
+      "original": "",
+      "updatedAt": "2026-12-16T11:14:42+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/55",
+      "clients": [
+        "loon"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/Walmart/main/Walmart.plugin",
+        "surge": null,
+        "qx": null,
+        "list": null
+      },
+      "files": [
+        "README.md",
+        "Walmart.js",
+        "Walmart.plugin"
+      ],
+      "arguments": [
+        {
+          "key": "walmart_hide_newcomer",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页隐藏「新人三单」",
+          "desc": "开启后移除首页新人3单活动模块，关闭即可恢复"
+        },
+        {
+          "key": "walmart_hide_card_row",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的页隐藏「领购物卡」营销行",
+          "desc": "开启后移除我的页领购物卡/简单报/免费领卡等营销图标行，关闭即可恢复"
+        }
+      ],
+      "mitm": [
+        "api-hyper.walmartmobile.cn"
+      ]
+    },
+    {
+      "id": "Hilton",
+      "repo": "Hilton",
+      "repoUrl": "https://github.com/xingjiu29/Hilton",
+      "branch": "main",
+      "name": "希尔顿荣誉客会去广告",
+      "desc": "移除开屏广告、弹窗广告、悬浮广告 精简首页/我的页/搜索页 支持自定义首页/我的页/搜索页",
+      "author": "杏九",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/73/cb/7c73cb68-9028-2963-5f06-25ac115dce24/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V2.22.2",
+      "original": "",
+      "updatedAt": "2026-12-18T16:01:35+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/61",
+      "clients": [
+        "loon",
+        "surge",
+        "qx"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/Hilton/main/Hilton.plugin",
+        "surge": "https://raw.githubusercontent.com/xingjiu29/Hilton/main/Hilton.sgmodule",
+        "qx": "https://raw.githubusercontent.com/xingjiu29/Hilton/main/Hilton.snippet",
+        "list": null
+      },
+      "files": [
+        "Hilton.js",
+        "Hilton.plugin",
+        "Hilton.sgmodule",
+        "Hilton.snippet",
+        "README.md"
+      ],
+      "arguments": [
+        {
+          "key": "homeTopBanner",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-顶部轮播图",
+          "desc": "隐藏首页顶部大轮播焦点图"
+        },
+        {
+          "key": "homeSelected",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-为您甄选",
+          "desc": "隐藏首页「为您甄选」模块"
+        },
+        {
+          "key": "homePopularDest",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-热门目的地",
+          "desc": "隐藏首页「热门目的地」模块"
+        },
+        {
+          "key": "homeNewHotels",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-新店开幕",
+          "desc": "隐藏首页「新店开幕」模块"
+        },
+        {
+          "key": "searchHotCities",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索页-热门城市",
+          "desc": "隐藏搜索页「热门城市」模块"
+        },
+        {
+          "key": "accountBenefits",
+          "type": "switch",
+          "default": "true",
+          "tag": "账户页-会员专属入口",
+          "desc": "隐藏账户页「联名卡/当季活动/滴滴/积分竞拍」快捷入口"
+        },
+        {
+          "key": "accountPoints",
+          "type": "switch",
+          "default": "true",
+          "tag": "账户页-赚取与使用积分",
+          "desc": "隐藏账户页「赚取积分 / 使用积分」活动卡片"
+        }
+      ],
+      "mitm": [
+        "digital.hilton.com.cn",
+        "sdk.iad-05.braze.com"
+      ]
+    },
+    {
+      "id": "Starbucks",
+      "repo": "Starbucks",
+      "repoUrl": "https://github.com/xingjiu29/Starbucks",
+      "branch": "main",
+      "name": "星巴克中国去广告",
+      "desc": "移除开屏广告、弹窗广告 精简首页 精简我的页 移除咖快/专星送顶部横幅",
+      "author": "杏九",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/51/8f/de518f37-1ede-e760-37f8-8d9108d487ba/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V10.33.3",
+      "original": "",
+      "updatedAt": "2026-12-17T08:32:23+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/57",
+      "clients": [
+        "loon"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/Starbucks/main/Starbucks.plugin",
+        "surge": null,
+        "qx": null,
+        "list": null
+      },
+      "files": [
+        "README.md",
+        "Starbucks.js",
+        "Starbucks.plugin"
+      ],
+      "arguments": [],
+      "mitm": [
+        "bff.starbucks.com.cn"
+      ]
+    },
+    {
+      "id": "Atour",
+      "repo": "Atour",
+      "repoUrl": "https://github.com/xingjiu29/Atour",
+      "branch": "main",
+      "name": "亚朵去广告",
+      "desc": "精简首页 精简搜索页 精简我的页 支持自定义首页/我的页/搜索页",
+      "author": "杏九",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/78/a0/5878a08c-7029-db0b-12f6-b578c6562680/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V4.17.0",
+      "original": "",
+      "updatedAt": "2026-12-18T08:19:37+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/59",
+      "clients": [
+        "loon",
+        "surge",
+        "qx"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/Atour/main/Atour.plugin",
+        "surge": "https://raw.githubusercontent.com/xingjiu29/Atour/main/Atour.sgmodule",
+        "qx": "https://raw.githubusercontent.com/xingjiu29/Atour/main/Atour.snippet",
+        "list": null
+      },
+      "files": [
+        "Atour.js",
+        "Atour.plugin",
+        "Atour.sgmodule",
+        "Atour.snippet",
+        "README.md"
+      ],
+      "arguments": [
+        {
+          "key": "newUserGift",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-新人礼包",
+          "desc": "隐藏首页「新人礼包」模块"
+        },
+        {
+          "key": "homeQuickEntry",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-快捷入口",
+          "desc": "隐藏首页「签到/任务中心/企业专享/亚朵锦囊」"
+        },
+        {
+          "key": "homeBrand",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-亚朵品牌",
+          "desc": "隐藏首页「亚朵品牌」模块"
+        },
+        {
+          "key": "homeRecommend",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-推荐更多",
+          "desc": "隐藏首页「推荐更多」模块"
+        },
+        {
+          "key": "homeBottom",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-底部入口",
+          "desc": "隐藏首页底部「中国体验，亚朵见 / 企业服务」"
+        },
+        {
+          "key": "searchHotArea",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索页-热门商圈",
+          "desc": "隐藏搜索页「热门商圈」模块"
+        },
+        {
+          "key": "memberTask",
+          "type": "switch",
+          "default": "true",
+          "tag": "会员页-任务中心",
+          "desc": "隐藏会员页「任务中心」模块"
+        },
+        {
+          "key": "memberRights",
+          "type": "switch",
+          "default": "true",
+          "tag": "会员页-权益精选",
+          "desc": "隐藏会员页「权益精选」模块"
+        },
+        {
+          "key": "memberPointHotel",
+          "type": "switch",
+          "default": "true",
+          "tag": "会员页-积分换房",
+          "desc": "隐藏会员页「积分换房」模块"
+        },
+        {
+          "key": "memberPointMall",
+          "type": "switch",
+          "default": "true",
+          "tag": "会员页-积分商城",
+          "desc": "隐藏会员页「积分商城」模块"
+        }
+      ],
+      "mitm": [
+        "api2.yaduo.com",
+        "user-gateway.yaduo.com"
+      ]
+    },
+    {
+      "id": "Youku",
+      "repo": "Youku",
+      "repoUrl": "https://github.com/xingjiu29/Youku",
+      "branch": "main",
+      "name": "优酷去广告",
+      "desc": "移除优酷全场景广告（开屏、前贴片、暂停、悬浮弹窗、搜索、我的页、播放页与讨论区广告） 内置 46 项精细独立开关 并在 App「我的 → 资产 · 服务 → Youku」内置开关面板 卸载重装后冷启动至少2次后生效",
+      "author": "杏九",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/f1/87/14f187ba-ac46-bfea-5b8a-19c36a8ac072/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V11.2.31",
+      "original": "",
+      "updatedAt": "2026-12-20T11:48:52+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/64",
+      "clients": [
+        "loon",
+        "surge"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/Youku/main/Youku.plugin",
+        "surge": "https://raw.githubusercontent.com/xingjiu29/Youku/main/Youku.sgmodule",
+        "qx": null,
+        "list": null
+      },
+      "files": [
+        "README.md",
+        "Youku.js",
+        "Youku.plugin",
+        "Youku.sgmodule"
+      ],
+      "arguments": [
+        {
+          "key": "tabShortDrama",
+          "type": "switch",
+          "default": "true",
+          "tag": "底栏-短剧Tab",
+          "desc": "隐藏底部导航栏中的短剧标签"
+        },
+        {
+          "key": "tabVip",
+          "type": "switch",
+          "default": "true",
+          "tag": "底栏-会员Tab",
+          "desc": "隐藏底部导航栏中的会员标签"
+        },
+        {
+          "key": "tabFindMovie",
+          "type": "switch",
+          "default": "true",
+          "tag": "底栏-淘好片Tab",
+          "desc": "隐藏底部导航栏中的淘好片标签"
+        },
+        {
+          "key": "homeStudyIcon",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-学习时刻图标",
+          "desc": "隐藏首页搜索栏右侧学习时刻运营图标"
+        },
+        {
+          "key": "homeFloatBall",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-活动悬浮球",
+          "desc": "隐藏首页边缘浮动活动入口球"
+        },
+        {
+          "key": "homePromo",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-老朋友限时特惠横幅",
+          "desc": "隐藏首页顶部会员特惠横幅卡片"
+        },
+        {
+          "key": "sbCoin",
+          "type": "switch",
+          "default": "true",
+          "tag": "侧边栏-酷金币兑好礼",
+          "desc": "隐藏首页左侧边栏酷金币签到与任务模块"
+        },
+        {
+          "key": "sbBuy",
+          "type": "switch",
+          "default": "true",
+          "tag": "侧边栏-周边好物",
+          "desc": "隐藏首页左侧边栏优酷购/小卡/周边模块"
+        },
+        {
+          "key": "sbGame",
+          "type": "switch",
+          "default": "true",
+          "tag": "侧边栏-即点即玩",
+          "desc": "隐藏首页左侧边栏小游戏与抽奖模块"
+        },
+        {
+          "key": "sPreset",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-搜索框预设热词",
+          "desc": "隐藏首页与搜索框默认填充推荐词"
+        },
+        {
+          "key": "sHomeAIIcon",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-主页左上角AI图标",
+          "desc": "隐藏搜索主页顶部左侧AI入口图标"
+        },
+        {
+          "key": "sHomeAIBubble",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-欢迎使用AI搜索气泡",
+          "desc": "隐藏搜索主页AI提示气泡与提问推荐词"
+        },
+        {
+          "key": "sResultAI",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-结果页问AI入口",
+          "desc": "隐藏搜索结果页右上角问AI按钮"
+        },
+        {
+          "key": "sDiscover",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-搜索发现",
+          "desc": "隐藏搜索主页搜索发现热词区"
+        },
+        {
+          "key": "sRankList",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-榜单",
+          "desc": "隐藏搜索主页热搜/电视剧/动漫等榜单区"
+        },
+        {
+          "key": "sFilterMovie",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-筛选找片",
+          "desc": "隐藏搜索主页筛选找片入口块"
+        },
+        {
+          "key": "sShortVideoTab",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-短视频Tab",
+          "desc": "隐藏搜索结果顶部短视频分类标签"
+        },
+        {
+          "key": "sRelSearch",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-相关搜索",
+          "desc": "隐藏搜索结果信息流中的相关搜索词卡"
+        },
+        {
+          "key": "sRelWorks",
+          "type": "switch",
+          "default": "false",
+          "tag": "搜索-相关作品",
+          "desc": "隐藏搜索结果中的相关作品推荐块（默认保留）"
+        },
+        {
+          "key": "sRelShortVideo",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-短视频",
+          "desc": "隐藏搜索结果中的相关短视频与底部短视频块"
+        },
+        {
+          "key": "sMoreWorks",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-更多影视作品",
+          "desc": "隐藏搜索结果底部更多影视作品推荐流"
+        },
+        {
+          "key": "mineHot",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的-畅享热播好内容",
+          "desc": "隐藏我的页热播剧集横滑卡片"
+        },
+        {
+          "key": "minePromo",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的-会员特惠横条",
+          "desc": "隐藏我的页会员特惠与现金红包引导条"
+        },
+        {
+          "key": "mineVipBenefit",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的-会员权益",
+          "desc": "隐藏我的页九宫格中的会员权益列"
+        },
+        {
+          "key": "mineActivity",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的-兴趣活动",
+          "desc": "隐藏我的页九宫格中的兴趣活动列"
+        },
+        {
+          "key": "mineWelfare",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的-福利中心",
+          "desc": "隐藏我的页九宫格中的福利中心列"
+        },
+        {
+          "key": "mineExclusiveRec",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的-今日给您的专属推荐",
+          "desc": "隐藏我的页今日专属推荐剧集区"
+        },
+        {
+          "key": "mineGuessLike",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的-猜你喜欢",
+          "desc": "隐藏我的页底部猜你喜欢分页信息流"
+        },
+        {
+          "key": "vipCoin",
+          "type": "switch",
+          "default": "true",
+          "tag": "会员-酷金币兑好物",
+          "desc": "隐藏会员页中的酷金币兑好物与任务模块"
+        },
+        {
+          "key": "playFreeFlow",
+          "type": "switch",
+          "default": "true",
+          "tag": "播放页-我要免流量提示",
+          "desc": "隐藏移动网络播放时的免流量推广条"
+        },
+        {
+          "key": "playVipBanner",
+          "type": "switch",
+          "default": "true",
+          "tag": "播放页-88VIP开通横幅与按钮",
+          "desc": "隐藏播放器下方88VIP大黑卡及折叠开通按钮"
+        },
+        {
+          "key": "playHighlightsTab",
+          "type": "switch",
+          "default": "true",
+          "tag": "播放页-看点Tab",
+          "desc": "隐藏播放页顶部看点标签"
+        },
+        {
+          "key": "playDirectCard",
+          "type": "switch",
+          "default": "true",
+          "tag": "播放页-直通卡Tab",
+          "desc": "隐藏播放页顶部直通卡标签"
+        },
+        {
+          "key": "playBookmark",
+          "type": "switch",
+          "default": "true",
+          "tag": "播放页-抽书签Tab",
+          "desc": "隐藏播放页顶部抽书签标签"
+        },
+        {
+          "key": "playRoleWall",
+          "type": "switch",
+          "default": "true",
+          "tag": "播放页-角色墙Tab",
+          "desc": "隐藏播放页顶部角色墙标签"
+        },
+        {
+          "key": "playCloudMerch",
+          "type": "switch",
+          "default": "true",
+          "tag": "播放页-云周边Tab",
+          "desc": "隐藏播放页顶部云周边标签"
+        },
+        {
+          "key": "playMatchGame",
+          "type": "switch",
+          "default": "true",
+          "tag": "播放页-对对碰Tab",
+          "desc": "隐藏播放页顶部对对碰标签"
+        },
+        {
+          "key": "playClub",
+          "type": "switch",
+          "default": "true",
+          "tag": "播放页-剧乐部Tab",
+          "desc": "隐藏播放页顶部剧乐部标签"
+        },
+        {
+          "key": "playStarCard",
+          "type": "switch",
+          "default": "true",
+          "tag": "播放页-星星卡Tab",
+          "desc": "隐藏播放页顶部星星卡标签"
+        },
+        {
+          "key": "playOtherTabs",
+          "type": "switch",
+          "default": "true",
+          "tag": "播放页-其他运营活动Tab",
+          "desc": "隐藏其余非核心跳转类运营活动标签"
+        },
+        {
+          "key": "playBehindScenes",
+          "type": "switch",
+          "default": "true",
+          "tag": "播放页-花絮与精彩片段",
+          "desc": "隐藏选集下方花絮、专访与精彩片段卡"
+        },
+        {
+          "key": "playExtraClips",
+          "type": "switch",
+          "default": "true",
+          "tag": "播放页-周边与专题视频",
+          "desc": "隐藏选集下方衍生周边与专题视频卡"
+        },
+        {
+          "key": "playRank",
+          "type": "switch",
+          "default": "true",
+          "tag": "播放页-播放页榜单",
+          "desc": "隐藏播放页下方热度与分类排行榜单"
+        },
+        {
+          "key": "playRec",
+          "type": "switch",
+          "default": "true",
+          "tag": "播放页-为你推荐",
+          "desc": "隐藏播放页底部为你推荐剧集流"
+        },
+        {
+          "key": "cmtNotice",
+          "type": "switch",
+          "default": "true",
+          "tag": "讨论区-顶部滚动公告",
+          "desc": "隐藏讨论区顶部新剧与活动横幅公告"
+        },
+        {
+          "key": "cmtTopic",
+          "type": "switch",
+          "default": "true",
+          "tag": "讨论区-主创团建与热聊",
+          "desc": "隐藏讨论区主创团建及话题互动横卡"
+        }
+      ],
+      "mitm": [
+        "yk-ssp.ad.youku.com",
+        "ups.youku.com",
+        "un-acs.youku.com",
+        "youku-acs.m.taobao.com",
+        "acs.youkuplay.com",
+        "acs.youku.com",
+        "acs.m.taobao.com",
+        "dorangesource.alicdn.com",
+        "activity.youku.com"
+      ]
+    },
+    {
+      "id": "Zhihu",
+      "repo": "Zhihu",
+      "repoUrl": "https://github.com/xingjiu29/Zhihu",
+      "branch": "main",
+      "name": "知乎去广告",
+      "desc": "移除开屏/首页Banner/信息流/搜索/回答等全场景广告 支持插件开关及App内「首页/我的页-侧边栏-Zhihu」控制隐藏/恢复60项细分开关",
+      "author": "杏九",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/14/06/0714065f-9380-dc39-6978-f8f12e9b6c63/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V11.20.0",
+      "original": "",
+      "updatedAt": "2026-12-19T10:38:02+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/63",
+      "clients": [
+        "loon",
+        "surge",
+        "qx"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/Zhihu/main/Zhihu.plugin",
+        "surge": "https://raw.githubusercontent.com/xingjiu29/Zhihu/main/Zhihu.sgmodule",
+        "qx": "https://raw.githubusercontent.com/xingjiu29/Zhihu/main/Zhihu.snippet",
+        "list": null
+      },
+      "files": [
+        "README.md",
+        "Zhihu.js",
+        "Zhihu.plugin",
+        "Zhihu.sgmodule",
+        "Zhihu.snippet"
+      ],
+      "arguments": [
+        {
+          "key": "homeClub",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-活动Tab(CLUB)",
+          "desc": "隐藏首页顶部 CLUB 等活动标签"
+        },
+        {
+          "key": "homeFollow",
+          "type": "switch",
+          "default": "false",
+          "tag": "首页-关注Tab",
+          "desc": "隐藏首页顶部关注标签（默认保留）"
+        },
+        {
+          "key": "homeHot",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-热榜Tab",
+          "desc": "隐藏首页顶部热榜标签"
+        },
+        {
+          "key": "hotWatching",
+          "type": "switch",
+          "default": "true",
+          "tag": "热榜-底部大家都在看",
+          "desc": "隐藏热榜页底部的大家都在看推荐流"
+        },
+        {
+          "key": "homeAudio",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-右上角听",
+          "desc": "关闭顶栏右上角听书入口"
+        },
+        {
+          "key": "homeBubble",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-底部悬浮气泡",
+          "desc": "隐藏首页底部的活动与话题推广悬浮气泡"
+        },
+        {
+          "key": "homeSbRing",
+          "type": "switch",
+          "default": "false",
+          "tag": "首页侧边栏-常逛圈子",
+          "desc": "隐藏首页左侧边栏中的常逛圈子（默认保留）"
+        },
+        {
+          "key": "sPreset",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-搜索框预设热词",
+          "desc": "隐藏首页与搜索框默认推荐热词"
+        },
+        {
+          "key": "sGuess",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-猜你想搜",
+          "desc": "隐藏搜索页猜你想搜并关闭缓存骨架屏"
+        },
+        {
+          "key": "sHot",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-大家都在搜",
+          "desc": "隐藏搜索页热搜榜并关闭缓存骨架屏"
+        },
+        {
+          "key": "sAI",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-AI搜索Tab与卡片",
+          "desc": "隐藏搜索结果页 AI 标签与 AI 卡片"
+        },
+        {
+          "key": "sVoiceHold",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-按住提问",
+          "desc": "关闭搜索主页语音按住提问按钮"
+        },
+        {
+          "key": "sVoiceBar",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-继续提问或按住说话",
+          "desc": "关闭搜索结果底部继续提问栏"
+        },
+        {
+          "key": "sRelSearch",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-搜索结果相关搜索",
+          "desc": "隐藏搜索结果页中的相关搜索模块"
+        },
+        {
+          "key": "sAlsoSearch",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-大家还搜了",
+          "desc": "隐藏搜索结果页点击返回后插入的大家还搜了"
+        },
+        {
+          "key": "sRelAnswer",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-回答流相关搜索",
+          "desc": "隐藏回答流插页中的相关搜索模块"
+        },
+        {
+          "key": "flContact",
+          "type": "switch",
+          "default": "true",
+          "tag": "关注-通讯录朋友横幅",
+          "desc": "隐藏关注页通讯录朋友引导横幅"
+        },
+        {
+          "key": "flRecFollow",
+          "type": "switch",
+          "default": "true",
+          "tag": "关注-推荐关注列表",
+          "desc": "隐藏关注页推荐关注答主列表"
+        },
+        {
+          "key": "flRecFeed",
+          "type": "switch",
+          "default": "true",
+          "tag": "关注-为你推荐",
+          "desc": "隐藏关注页非关注答主推荐卡片"
+        },
+        {
+          "key": "ansClub",
+          "type": "switch",
+          "default": "true",
+          "tag": "回答-相关圈子",
+          "desc": "隐藏回答底部相关圈子推荐"
+        },
+        {
+          "key": "ansSearch",
+          "type": "switch",
+          "default": "true",
+          "tag": "回答-底部搜索词",
+          "desc": "隐藏回答下方热门搜索词胶囊"
+        },
+        {
+          "key": "ansFloatSearch",
+          "type": "switch",
+          "default": "true",
+          "tag": "回答-右下角悬浮搜索词",
+          "desc": "隐藏回答与文章右下角悬浮搜索胶囊"
+        },
+        {
+          "key": "ansGift",
+          "type": "switch",
+          "default": "true",
+          "tag": "回答-送礼物",
+          "desc": "隐藏回答底部礼物打赏按钮"
+        },
+        {
+          "key": "ansCol",
+          "type": "switch",
+          "default": "true",
+          "tag": "回答-内容所属专栏",
+          "desc": "隐藏回答底部所属专栏推荐卡片"
+        },
+        {
+          "key": "ansHotCmt",
+          "type": "switch",
+          "default": "true",
+          "tag": "回答-底部悬浮热评",
+          "desc": "隐藏回答底部悬浮热评条"
+        },
+        {
+          "key": "ansAudio",
+          "type": "switch",
+          "default": "true",
+          "tag": "回答-语音听过条",
+          "desc": "隐藏回答与文章内的播客听过朗读入口"
+        },
+        {
+          "key": "ansAISummary",
+          "type": "switch",
+          "default": "true",
+          "tag": "回答-AI总结与划重点",
+          "desc": "关闭正文划词/段评/AI 助手总结提示"
+        },
+        {
+          "key": "ansNext",
+          "type": "switch",
+          "default": "true",
+          "tag": "回答-其他问题与推荐文章",
+          "desc": "保留原问题全部回答，仅隐藏下翻出现的其他问题与推荐文章"
+        },
+        {
+          "key": "ansNextAll",
+          "type": "switch",
+          "default": "false",
+          "tag": "回答-隐藏下方全部回答与推荐",
+          "desc": "开启后只看当前回答或文章，隐藏下方所有其他回答与推荐（默认保留）"
+        },
+        {
+          "key": "pinSearch",
+          "type": "switch",
+          "default": "true",
+          "tag": "想法-底部搜索词",
+          "desc": "隐藏想法详情页底部的热门搜索词胶囊"
+        },
+        {
+          "key": "pinRelRec",
+          "type": "switch",
+          "default": "true",
+          "tag": "内容-底部相关推荐",
+          "desc": "隐藏想法等内容底部的双列相关推荐瀑布流"
+        },
+        {
+          "key": "cmtDiscuss",
+          "type": "switch",
+          "default": "true",
+          "tag": "评论-大家在讨论",
+          "desc": "隐藏评论区顶部大家在讨论引导条"
+        },
+        {
+          "key": "cmtAuthor",
+          "type": "switch",
+          "default": "true",
+          "tag": "评论-作者关注卡",
+          "desc": "隐藏评论区顶部作者信息卡片"
+        },
+        {
+          "key": "cmtSurvey",
+          "type": "switch",
+          "default": "true",
+          "tag": "评论-评论氛围调查",
+          "desc": "隐藏评论区底部满意度表情调查"
+        },
+        {
+          "key": "mcSvip",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的-开通盐选会员卡",
+          "desc": "隐藏我的页横滑盐选会员卡片"
+        },
+        {
+          "key": "mcKvip",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的-开通知识会员卡",
+          "desc": "隐藏我的页横滑知识会员卡片"
+        },
+        {
+          "key": "mcRecent",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的-横滑卡最近浏览",
+          "desc": "隐藏我的页横滑区最近浏览"
+        },
+        {
+          "key": "mcBookshelf",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的-横滑卡我的书架",
+          "desc": "隐藏我的页横滑区我的书架"
+        },
+        {
+          "key": "mcGalaxy",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的-横滑卡社交星系",
+          "desc": "隐藏我的页横滑区知乎社交星系"
+        },
+        {
+          "key": "mcRing",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的-横滑卡圈子广场",
+          "desc": "隐藏我的页横滑区圈子广场"
+        },
+        {
+          "key": "mineInsp",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的-灵感Tab",
+          "desc": "隐藏个人主页中的灵感标签"
+        },
+        {
+          "key": "mineCreate",
+          "type": "switch",
+          "default": "false",
+          "tag": "我的-创作Tab",
+          "desc": "隐藏创作标签（默认保留）"
+        },
+        {
+          "key": "mineComment",
+          "type": "switch",
+          "default": "false",
+          "tag": "我的-评论Tab",
+          "desc": "隐藏评论标签（默认保留）"
+        },
+        {
+          "key": "mineVote",
+          "type": "switch",
+          "default": "false",
+          "tag": "我的-赞同Tab",
+          "desc": "隐藏赞同标签（默认保留）"
+        },
+        {
+          "key": "mineFav",
+          "type": "switch",
+          "default": "false",
+          "tag": "我的-收藏Tab",
+          "desc": "隐藏收藏标签（默认保留）"
+        },
+        {
+          "key": "mineFollow",
+          "type": "switch",
+          "default": "false",
+          "tag": "我的-关注Tab",
+          "desc": "隐藏关注标签（默认保留）"
+        },
+        {
+          "key": "sbChallenge",
+          "type": "switch",
+          "default": "true",
+          "tag": "侧边栏-打卡挑战",
+          "desc": "隐藏我的侧边栏顶部「打卡挑战」"
+        },
+        {
+          "key": "sbCreator",
+          "type": "switch",
+          "default": "true",
+          "tag": "侧边栏-创作中心",
+          "desc": "隐藏我的侧边栏顶部「创作中心」"
+        },
+        {
+          "key": "sbShelf",
+          "type": "switch",
+          "default": "true",
+          "tag": "侧边栏-我的书架",
+          "desc": "隐藏我的侧边栏「我的书架」"
+        },
+        {
+          "key": "sbWallet",
+          "type": "switch",
+          "default": "true",
+          "tag": "侧边栏-我的钱包",
+          "desc": "隐藏我的侧边栏「我的钱包」"
+        },
+        {
+          "key": "sbCourse",
+          "type": "switch",
+          "default": "true",
+          "tag": "侧边栏-我的课程",
+          "desc": "隐藏我的侧边栏「我的课程」"
+        },
+        {
+          "key": "sbYanxuan",
+          "type": "switch",
+          "default": "true",
+          "tag": "侧边栏-盐言作者助手",
+          "desc": "隐藏我的侧边栏「盐言作者助手」"
+        },
+        {
+          "key": "sbCoupon",
+          "type": "switch",
+          "default": "true",
+          "tag": "侧边栏-超赞包",
+          "desc": "隐藏我的侧边栏「超赞包」"
+        },
+        {
+          "key": "sbMall",
+          "type": "switch",
+          "default": "true",
+          "tag": "侧边栏-商城",
+          "desc": "隐藏我的侧边栏「商城」"
+        },
+        {
+          "key": "sbVipGift",
+          "type": "switch",
+          "default": "true",
+          "tag": "侧边栏-会员好礼",
+          "desc": "隐藏我的侧边栏「会员好礼」"
+        },
+        {
+          "key": "sbConsult",
+          "type": "switch",
+          "default": "true",
+          "tag": "侧边栏-付费咨询",
+          "desc": "隐藏我的侧边栏「付费咨询」"
+        },
+        {
+          "key": "sbAIWorks",
+          "type": "switch",
+          "default": "true",
+          "tag": "侧边栏-AI Works",
+          "desc": "隐藏我的侧边栏「AI Works」"
+        },
+        {
+          "key": "sbYearly",
+          "type": "switch",
+          "default": "true",
+          "tag": "侧边栏-年度盘点",
+          "desc": "隐藏我的侧边栏「年度盘点」"
+        },
+        {
+          "key": "sbCoin",
+          "type": "switch",
+          "default": "true",
+          "tag": "侧边栏-金币中心",
+          "desc": "隐藏我的侧边栏「金币中心」"
+        },
+        {
+          "key": "sbCloud",
+          "type": "switch",
+          "default": "true",
+          "tag": "侧边栏-云空间",
+          "desc": "隐藏我的侧边栏「云空间」"
+        }
+      ],
+      "mitm": [
+        "api.zhihu.com",
+        "page-info.zhihu.com",
+        "m-cloud.zhihu.com",
+        "www.zhihu.com",
+        "billboard-er.zhihu.com"
+      ]
+    },
+    {
+      "id": "3HK",
+      "repo": "3HK",
+      "repoUrl": "https://github.com/xingjiu29/3HK",
+      "branch": "main",
+      "name": "3HK去广告",
+      "desc": "移除 My3 App 的 Christmas Crush 全屏活动弹窗，并移除首页 Travel AI 头像入口",
+      "author": "杏九",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/1c/c2/7d1cc281-fd2e-7e9f-cec0-0d7701db434b/AppIcon-0-0-1x_U007emarketing-0-11-0-0-0-85-220.png/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V3.8.6",
+      "original": "",
+      "updatedAt": "2026-12-11T05:23:03+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/43",
+      "clients": [
+        "loon"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/3HK/main/3HK.plugin",
+        "surge": null,
+        "qx": null,
+        "list": null
+      },
+      "files": [
+        "3HK.js",
+        "3HK.plugin",
+        "README.md"
+      ],
+      "arguments": [],
+      "mitm": [
+        "capps.three.com.hk"
+      ]
+    }
+  ]
+}

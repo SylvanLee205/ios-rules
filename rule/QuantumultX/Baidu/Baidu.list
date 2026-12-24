@@ -1,9 +1,9 @@
 # NAME: Baidu
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:33:58
-# HOST-SUFFIX: 372
-# TOTAL: 431
+# UPDATED: 2026-12-24 07:59:23
+# HOST-SUFFIX: 376
+# TOTAL: 435
 HOST-SUFFIX,17swan.com,Baidu
 HOST-SUFFIX,37swan.com,Baidu
 HOST-SUFFIX,91.com,Baidu
@@ -293,6 +293,7 @@ HOST-SUFFIX,71.am,Baidu
 HOST-SUFFIX,71.am.com,Baidu
 HOST-SUFFIX,71edge.com,Baidu
 HOST-SUFFIX,71edge.net,Baidu
+HOST-SUFFIX,91q.com,Baidu
 HOST-SUFFIX,adscdn.baidu.com,Baidu
 HOST-SUFFIX,adx.xiaodutv.com,Baidu
 HOST-SUFFIX,afd.baidu.com,Baidu
@@ -383,9 +384,12 @@ HOST-SUFFIX,quyaoya.com,Baidu
 HOST-SUFFIX,qy.com,Baidu
 HOST-SUFFIX,qy.net,Baidu
 HOST-SUFFIX,sclick.baidu.com,Baidu
+HOST-SUFFIX,showstart.com,Baidu
 HOST-SUFFIX,spcode.baidu.com,Baidu
 HOST-SUFFIX,suike.cn,Baidu
+HOST-SUFFIX,taihemusic.cn,Baidu
 HOST-SUFFIX,tcbox.baidu.com,Baidu
+HOST-SUFFIX,th-music.com,Baidu
 HOST-SUFFIX,tieba.baidu.com,Baidu
 HOST-SUFFIX,ubmcvideo.baidustatic.com,Baidu
 HOST-SUFFIX,union.baidu.com,Baidu

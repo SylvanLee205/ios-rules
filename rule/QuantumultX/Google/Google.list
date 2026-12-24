@@ -1,14 +1,14 @@
 # NAME: Google
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-21 07:08:39
+# UPDATED: 2026-12-24 07:59:23
 # HOST: 252
 # HOST-KEYWORD: 11
-# HOST-SUFFIX: 1172
+# HOST-SUFFIX: 1177
 # IP-CIDR: 4
 # IP6-CIDR: 1
 # USER-AGENT: 3
-# TOTAL: 1443
+# TOTAL: 1448
 HOST,clientservices.googleapis.com,Google
 HOST,crl.pki.goog,Google
 HOST,fonts.googleapis.com,Google
@@ -1014,6 +1014,7 @@ HOST-SUFFIX,bloggergreetbox.googlecode.com,Google
 HOST-SUFFIX,bo,Google
 HOST-SUFFIX,br,Google
 HOST-SUFFIX,c.admob.com,Google
+HOST-SUFFIX,calicolabs.com,Google
 HOST-SUFFIX,caspionlog.appspot.com,Google
 HOST-SUFFIX,chrome,Google
 HOST-SUFFIX,clientservices.googleapis.com,Google
@@ -1073,6 +1074,7 @@ HOST-SUFFIX,generativelanguage.googleapis.com,Google
 HOST-SUFFIX,geotargetly-1a441.appspot.com,Google
 HOST-SUFFIX,get.new,Google
 HOST-SUFFIX,get.rsvp,Google
+HOST-SUFFIX,gfiber.com,Google
 HOST-SUFFIX,ggpht.cn,Google
 HOST-SUFFIX,ggpht.com,Google
 HOST-SUFFIX,githubbadge.appspot.com,Google
@@ -1110,6 +1112,7 @@ HOST-SUFFIX,idx.dev,Google
 HOST-SUFFIX,ima3vpaid.appspot.com,Google
 HOST-SUFFIX,imasdk.googleapis.com,Google
 HOST-SUFFIX,imgpop.googlecode.com,Google
+HOST-SUFFIX,isomorphiclabs.com,Google
 HOST-SUFFIX,javascriptcounter.appspot.com,Google
 HOST-SUFFIX,jules.google,Google
 HOST-SUFFIX,jules.google.com,Google
@@ -1270,8 +1273,10 @@ HOST-SUFFIX,uy,Google
 HOST-SUFFIX,video-stats.video.google.com,Google
 HOST-SUFFIX,vkcdnservice.appspot.com,Google
 HOST-SUFFIX,vn,Google
+HOST-SUFFIX,webpass.net,Google
 HOST-SUFFIX,whats.new,Google
 HOST-SUFFIX,wide-youtube.l.google.com,Google
+HOST-SUFFIX,wing.com,Google
 HOST-SUFFIX,withyoutube.com,Google
 HOST-SUFFIX,www-google-analytics.l.google.com,Google
 HOST-SUFFIX,xn--flw351e,Google

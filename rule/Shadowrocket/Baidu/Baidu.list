@@ -1,9 +1,9 @@
 # NAME: Baidu
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:51
-# DOMAIN-SUFFIX: 372
-# TOTAL: 431
+# UPDATED: 2026-12-24 08:00:22
+# DOMAIN-SUFFIX: 376
+# TOTAL: 435
 DOMAIN-SUFFIX,17swan.com
 DOMAIN-SUFFIX,37swan.com
 DOMAIN-SUFFIX,91.com
@@ -293,6 +293,7 @@ DOMAIN-SUFFIX,71.am
 DOMAIN-SUFFIX,71.am.com
 DOMAIN-SUFFIX,71edge.com
 DOMAIN-SUFFIX,71edge.net
+DOMAIN-SUFFIX,91q.com
 DOMAIN-SUFFIX,adscdn.baidu.com
 DOMAIN-SUFFIX,adx.xiaodutv.com
 DOMAIN-SUFFIX,afd.baidu.com
@@ -383,9 +384,12 @@ DOMAIN-SUFFIX,quyaoya.com
 DOMAIN-SUFFIX,qy.com
 DOMAIN-SUFFIX,qy.net
 DOMAIN-SUFFIX,sclick.baidu.com
+DOMAIN-SUFFIX,showstart.com
 DOMAIN-SUFFIX,spcode.baidu.com
 DOMAIN-SUFFIX,suike.cn
+DOMAIN-SUFFIX,taihemusic.cn
 DOMAIN-SUFFIX,tcbox.baidu.com
+DOMAIN-SUFFIX,th-music.com
 DOMAIN-SUFFIX,tieba.baidu.com
 DOMAIN-SUFFIX,ubmcvideo.baidustatic.com
 DOMAIN-SUFFIX,union.baidu.com

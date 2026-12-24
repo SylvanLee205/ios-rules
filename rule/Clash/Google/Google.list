@@ -1,14 +1,14 @@
 # NAME: Google
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-21 07:08:19
+# UPDATED: 2026-12-24 07:59:30
 # DOMAIN: 252
 # DOMAIN-KEYWORD: 11
-# DOMAIN-SUFFIX: 1172
+# DOMAIN-SUFFIX: 1177
 # IP-CIDR: 4
 # IP-CIDR6: 1
 # PROCESS-NAME: 6
-# TOTAL: 1446
+# TOTAL: 1451
 DOMAIN,voice.telephony.goog
 DOMAIN-SUFFIX,0emm.com
 DOMAIN-SUFFIX,1e100.net
@@ -1017,6 +1017,7 @@ DOMAIN-SUFFIX,bloggergreetbox.googlecode.com
 DOMAIN-SUFFIX,bo
 DOMAIN-SUFFIX,br
 DOMAIN-SUFFIX,c.admob.com
+DOMAIN-SUFFIX,calicolabs.com
 DOMAIN-SUFFIX,caspionlog.appspot.com
 DOMAIN-SUFFIX,chrome
 DOMAIN-SUFFIX,clientservices.googleapis.com
@@ -1076,6 +1077,7 @@ DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,geotargetly-1a441.appspot.com
 DOMAIN-SUFFIX,get.new
 DOMAIN-SUFFIX,get.rsvp
+DOMAIN-SUFFIX,gfiber.com
 DOMAIN-SUFFIX,ggpht.cn
 DOMAIN-SUFFIX,ggpht.com
 DOMAIN-SUFFIX,githubbadge.appspot.com
@@ -1113,6 +1115,7 @@ DOMAIN-SUFFIX,idx.dev
 DOMAIN-SUFFIX,ima3vpaid.appspot.com
 DOMAIN-SUFFIX,imasdk.googleapis.com
 DOMAIN-SUFFIX,imgpop.googlecode.com
+DOMAIN-SUFFIX,isomorphiclabs.com
 DOMAIN-SUFFIX,javascriptcounter.appspot.com
 DOMAIN-SUFFIX,jules.google
 DOMAIN-SUFFIX,jules.google.com
@@ -1273,8 +1276,10 @@ DOMAIN-SUFFIX,uy
 DOMAIN-SUFFIX,video-stats.video.google.com
 DOMAIN-SUFFIX,vkcdnservice.appspot.com
 DOMAIN-SUFFIX,vn
+DOMAIN-SUFFIX,webpass.net
 DOMAIN-SUFFIX,whats.new
 DOMAIN-SUFFIX,wide-youtube.l.google.com
+DOMAIN-SUFFIX,wing.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,www-google-analytics.l.google.com
 DOMAIN-SUFFIX,xn--flw351e

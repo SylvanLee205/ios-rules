@@ -13,6 +13,7 @@
 %APPEND% capi.lkcoffee.com
 %APPEND% digital.hilton.com.cn
 %APPEND% dynamicad.kfc.com.cn
+%APPEND% dynamicad.pizzahut.com.cn
 %APPEND% hweb-manager.huazhu.com
 %APPEND% hwy-gapi.bestwehotel.com
 %APPEND% yk-ssp.ad.youku.com
@@ -88,6 +89,7 @@
 *.pangolin-sdk-toutiao.com
 *.pglstatp-toutiao.com
 *.pipiapps.com
+*.pizzahut.com
 *.plusmedia.site
 *.pstatp.com
 *.pushplus.plus
@@ -482,7 +484,10 @@ appapi.51jobapp.com
 appapi.caiyicloud.com
 appapi.huazhu.com
 appcloud2.zhihu.com
+appcommon.phdapp.cn
+appcommon.pizzahut.com.cn
 appconf.mail.163.com
+appcoupon.pizzahut.com.cn
 appdmkj.5idream.net
 apph5.manmanbuy.com
 apphw.ddpai.com
@@ -703,6 +708,7 @@ duckduckgo.com
 dudian-oss.oss-cn-shenzhen.aliyuncs.com
 dxy.com
 dynamicad.kfc.com.cn
+dynamicad.pizzahut.com.cn
 dyncdn.me
 e-static.aia.com.cn
 e.189.cn
@@ -1055,6 +1061,7 @@ minipro.95504.net
 miniprogram.ishansong.com
 misc-api-prd-mx.wandafilm.com
 mkt-gateway.tuhu.cn
+mkt.pizzahut.com.cn
 mlife.jf365.boc.cn
 mlol.qt.qq.com
 mmg.aty.sohu.com

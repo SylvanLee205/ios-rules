@@ -1,0 +1,19 @@
+{
+  "default": {
+    "github": "xingjiu29",
+    "avatar": "https://avatars.githubusercontent.com/u/135184236?v=4",
+    "url": "https://github.com/xingjiu29"
+  },
+  "authors": {
+    "杏九": {
+      "github": "xingjiu29",
+      "avatar": "https://avatars.githubusercontent.com/u/135184236?v=4",
+      "url": "https://github.com/xingjiu29"
+    },
+    "SummerSun": {
+      "github": "",
+      "avatar": "./assets/summersun.jpg",
+      "url": ""
+    }
+  }
+}

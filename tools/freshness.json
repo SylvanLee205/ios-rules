@@ -641,7 +641,7 @@
  },
  "rewrite/Youtube-ZenmoFeiShi.snippet": {
   "date": "2026-12-23",
-  "sha256": "9ac07e3482874bd4aea03d3f14d13cc54079a7f2384d190e2b4b4ab4c4f9821d"
+  "sha256": "40c43b3bd773fdb1b2f01a04aa663825da5c0259200246c2fa351848d1ed0133"
  },
  "rewrite/YoutubeAds.conf": {
   "date": "2026-12-18",
@@ -1766,6 +1766,10 @@
  "rewrite/心悦俱乐部.snippet": {
   "date": "2026-12-12",
   "sha256": "9cf235de13b842dc7c7c98de07d5e794213bfc7ba00a953845a03ca96a680e37"
+ },
+ "rewrite/必胜客-xingjiu29.snippet": {
+  "date": "2026-12-23",
+  "sha256": "b7e51e0dbf904a17155f27bc265f0437db68a4d47d74a34a1d6956f5e0e124f8"
  },
  "rewrite/必胜客.snippet": {
   "date": "2026-12-12",
