@@ -1,9 +1,9 @@
 # NAME: Developer
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-19 19:09:00
-# HOST-SUFFIX: 672
-# TOTAL: 768
+# UPDATED: 2026-12-25 07:57:15
+# HOST-SUFFIX: 674
+# TOTAL: 770
 HOST-SUFFIX,apple-cloudkit.com,Developer
 HOST-SUFFIX,apple-mapkit.com,Developer
 HOST-SUFFIX,apple.com.akadns.net,Developer
@@ -700,6 +700,7 @@ HOST-SUFFIX,v8project.org,Developer
 HOST-SUFFIX,vagrantcloud.com,Developer
 HOST-SUFFIX,vagrantup.com,Developer
 HOST-SUFFIX,vaultproject.io,Developer
+HOST-SUFFIX,vercel-analytics.com,Developer
 HOST-SUFFIX,vercel-dns.com,Developer
 HOST-SUFFIX,vercel-insights.com,Developer
 HOST-SUFFIX,vercel-status.com,Developer
@@ -709,6 +710,7 @@ HOST-SUFFIX,vercel.blog,Developer
 HOST-SUFFIX,vercel.com,Developer
 HOST-SUFFIX,vercel.dev,Developer
 HOST-SUFFIX,vercel.events,Developer
+HOST-SUFFIX,vercel.link,Developer
 HOST-SUFFIX,vercel.live,Developer
 HOST-SUFFIX,vercel.pub,Developer
 HOST-SUFFIX,vercel.sh,Developer

@@ -1,9 +1,9 @@
 # NAME: Cryptocurrency
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:26
-# DOMAIN-SUFFIX: 255
-# TOTAL: 263
+# UPDATED: 2026-12-25 07:57:44
+# DOMAIN-SUFFIX: 256
+# TOTAL: 264
 payload:
   - DOMAIN-SUFFIX,aex.com
   - DOMAIN-SUFFIX,aicoin.com
@@ -74,6 +74,7 @@ payload:
   - DOMAIN-SUFFIX,binance.vision
   - DOMAIN-SUFFIX,binanceapi.com
   - DOMAIN-SUFFIX,binancecnt.com
+  - DOMAIN-SUFFIX,binancefuture.com
   - DOMAIN-SUFFIX,binanceru.net
   - DOMAIN-SUFFIX,binancezh.be
   - DOMAIN-SUFFIX,binancezh.biz

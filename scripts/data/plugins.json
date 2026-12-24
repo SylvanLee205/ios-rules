@@ -1,9 +1,238 @@
 {
-  "generatedAt": "2026-12-23T18:53:38Z",
+  "generatedAt": "2026-12-24T16:09:38Z",
   "owner": "xingjiu29",
   "telegram": "https://t.me/XinG9102",
-  "count": 27,
+  "count": 28,
   "plugins": [
+    {
+      "id": "1688",
+      "repo": "1688",
+      "repoUrl": "https://github.com/xingjiu29/1688",
+      "branch": "main",
+      "name": "阿里巴巴去广告",
+      "desc": "移除开屏广告、弹窗广告、首页与搜索P4P推广广告、大促横幅广告、埋点上报以及消息/采购车/商详看了又看/订单/我的页全部底部推荐瀑布流 支持自定义首页顶栏与分类频道、新人专享卡片、信息流你可能喜欢的、搜索框热词/发现/热搜榜、我的页限时福利及找工厂/工业品顶部卡片",
+      "author": "杏九",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/68/a0/1968a03a-9968-6dc9-28e0-b647a836e81b/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.4(1028)",
+      "appVersion": "V12.32.2",
+      "original": "",
+      "updatedAt": "2026-12-24T15:59:14+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/73",
+      "clients": [
+        "loon",
+        "surge"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/1688/main/1688.plugin",
+        "surge": "https://raw.githubusercontent.com/xingjiu29/1688/main/1688.sgmodule",
+        "qx": null,
+        "list": null
+      },
+      "files": [
+        "1688.js",
+        "1688.plugin",
+        "1688.sgmodule",
+        "README.md"
+      ],
+      "arguments": [
+        {
+          "key": "home_hide_zgc",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-隐藏顶栏「找工厂」",
+          "desc": "开启后移除首页顶栏「找工厂」标签"
+        },
+        {
+          "key": "home_hide_gyp",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-隐藏顶栏「工业品」",
+          "desc": "开启后移除首页顶栏「工业品」标签"
+        },
+        {
+          "key": "tab_hide_maozi",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-隐藏频道「帽子/头巾」",
+          "desc": "开启后移除首页频道栏「帽子/头巾」"
+        },
+        {
+          "key": "tab_hide_shoushi",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-隐藏频道「手饰」",
+          "desc": "开启后移除首页频道栏「手饰」"
+        },
+        {
+          "key": "tab_hide_gongzai",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-隐藏频道「公仔玩偶」",
+          "desc": "开启后移除首页频道栏「公仔玩偶」"
+        },
+        {
+          "key": "tab_hide_chufang",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-隐藏频道「厨房工具」",
+          "desc": "开启后移除首页频道栏「厨房工具」"
+        },
+        {
+          "key": "tab_hide_jujia",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-隐藏频道「居家日用」",
+          "desc": "开启后移除首页频道栏「居家日用」"
+        },
+        {
+          "key": "tab_hide_jiajufu",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-隐藏频道「家居服」",
+          "desc": "开启后移除首页频道栏「家居服」"
+        },
+        {
+          "key": "tab_hide_gaodian",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-隐藏频道「糕点点心」",
+          "desc": "开启后移除首页频道栏「糕点点心」"
+        },
+        {
+          "key": "tab_hide_shipin",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-隐藏频道「饰品配件」",
+          "desc": "开启后移除首页频道栏「饰品配件」"
+        },
+        {
+          "key": "tab_hide_zhuomian",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-隐藏频道「桌面用品」",
+          "desc": "开启后移除首页频道栏「桌面用品」"
+        },
+        {
+          "key": "tab_hide_qingjie",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-隐藏频道「身体清洁」",
+          "desc": "开启后移除首页频道栏「身体清洁」"
+        },
+        {
+          "key": "tab_hide_zhipin",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-隐藏频道「纸品湿巾」",
+          "desc": "开启后移除首页频道栏「纸品湿巾」"
+        },
+        {
+          "key": "tab_hide_nvxie",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-隐藏频道「女鞋」",
+          "desc": "开启后移除首页频道栏「女鞋」"
+        },
+        {
+          "key": "tab_hide_fashi",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-隐藏频道「发饰/头饰」",
+          "desc": "开启后移除首页频道栏「发饰/头饰」"
+        },
+        {
+          "key": "tab_hide_shouna",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-隐藏频道「收纳防尘」",
+          "desc": "开启后移除首页频道栏「收纳防尘」"
+        },
+        {
+          "key": "tab_hide_baodai",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-隐藏频道「女士包袋」",
+          "desc": "开启后移除首页频道栏「女士包袋」"
+        },
+        {
+          "key": "tab_hide_other",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-隐藏其余动态频道",
+          "desc": "开启后移除上述未列出的其他个性化推荐分类频道，保留「推荐」"
+        },
+        {
+          "key": "home_hide_newuser_card",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-隐藏新人专享与0元拿样",
+          "desc": "开启后移除首页「新人专享 / 0元拿样」卡片"
+        },
+        {
+          "key": "home_hide_doorway",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-隐藏常逛频道",
+          "desc": "开启后移除首页「常逛频道」（珠峰榜 / 哇噢定制 / 会员店）卡片"
+        },
+        {
+          "key": "home_hide_maybe_like",
+          "type": "switch",
+          "default": "true",
+          "tag": "首页-隐藏信息流「你可能喜欢的」",
+          "desc": "开启后移除首页商品流中穿插的「你可能喜欢的」四宫格卡片"
+        },
+        {
+          "key": "search_hide_hotword",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-隐藏搜索框滚动热词",
+          "desc": "开启后移除首页、搜索页、找工厂与工业品搜索框内的默认滚动热词"
+        },
+        {
+          "key": "search_hide_discovery",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-隐藏搜索发现",
+          "desc": "开启后移除搜索页「搜索发现」词条，保留历史搜索"
+        },
+        {
+          "key": "search_hide_hotrank",
+          "type": "switch",
+          "default": "true",
+          "tag": "搜索-隐藏热搜榜单",
+          "desc": "开启后移除搜索页底部「热搜榜单」及商机榜单卡片"
+        },
+        {
+          "key": "mine_hide_newuser_card",
+          "type": "switch",
+          "default": "true",
+          "tag": "我的-隐藏新人专享限时福利",
+          "desc": "开启后移除「我的」页中间的「新人专享 限时福利」横条"
+        },
+        {
+          "key": "zgc_hide_modules",
+          "type": "switch",
+          "default": "true",
+          "tag": "找工厂-隐藏顶部金刚位与榜单",
+          "desc": "开启后移除「找工厂」页顶部金刚位、哇噢定制/闪电拿样及金牌制造榜等卡片"
+        },
+        {
+          "key": "gyp_hide_modules",
+          "type": "switch",
+          "default": "true",
+          "tag": "工业品-隐藏顶部商家与采购卡片",
+          "desc": "开启后移除「工业品」页珠峰头部商家、行家AI采/超工制造/企业采购卡片"
+        }
+      ],
+      "mitm": [
+        "*.gds.alibabadns.com",
+        "acs.m.taobao.com",
+        "amdc.m.taobao.com"
+      ]
+    },
     {
       "id": "PizzaHut",
       "repo": "PizzaHut",
@@ -100,7 +329,7 @@
       "name": "大麦去广告",
       "desc": "移除开屏广告、弹窗广告、更新提示、精简首页、精简影院·场馆页、精简我的页、精简搜索页，支持自定义首页",
       "author": "杏九",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/1e/f7/e81ef7e2-43ad-7771-933d-46b6c4e50d32/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "icon": "https://raw.githubusercontent.com/xingjiu29/Damai/main/Damai.png",
       "tag": "去广告",
       "homepage": "https://t.me/XinG9102",
       "loonVersion": "3.5.3(1014)",
@@ -120,7 +349,7 @@
       "files": [
         "Damai.js",
         "Damai.plugin",
-        "IMG_2671.png",
+        "Damai.png",
         "README.md"
       ],
       "arguments": [
@@ -160,7 +389,7 @@
       "name": "大众点评去广告",
       "desc": "此插件需搭配 @Zenmofishi 的美团去广告才可使用；移除开屏广告、精简首页、支持自定义首页、精简我的页、支持自定义我的页、精简搜索页、移除搜索框填充词",
       "author": "SummerSun",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/f3/c5/dcf3c59c-ad17-7bea-5972-ccd8a164deb9/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.jpeg/512x512bb.jpg",
+      "icon": "https://raw.githubusercontent.com/xingjiu29/Dianping/main/Dianping.png",
       "tag": "去广告",
       "homepage": "https://t.me/XinG9102",
       "loonVersion": "3.5.3(1014)",
@@ -178,12 +407,12 @@
         "list": null
       },
       "files": [
-        "5D30B22E-E4B6-468B-8F00-E40E47EFF421.png",
         "Dianping-Feed.js",
         "Dianping-Halo.js",
         "Dianping-Home.js",
         "Dianping-Search.js",
         "Dianping.plugin",
+        "Dianping.png",
         "README.md"
       ],
       "arguments": [
@@ -277,7 +506,7 @@
       "name": "飞猪去广告",
       "desc": "移除开屏广告、「首页」猜你喜欢、推广位、「我的」页营销位、底部瀑布流、「搜索」页搜索发现与榜单、商品详情页底部为你推荐、精简酒店/机票/火车票/租车/汽车票页",
       "author": "杏九",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/6a/b3/586ab382-a1d2-3a9f-5dfb-611199e05415/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "icon": "https://raw.githubusercontent.com/xingjiu29/Fliggy/main/Fliggy.png",
       "tag": "去广告",
       "homepage": "https://t.me/XinG9102",
       "loonVersion": "3.5.3(1014)",
@@ -297,7 +526,7 @@
       "files": [
         "Fliggy.js",
         "Fliggy.plugin",
-        "IMG_2676.png",
+        "Fliggy.png",
         "README.md"
       ],
       "arguments": [],
@@ -617,7 +846,7 @@
       "name": "锦江荟去广告",
       "desc": "移除锦江荟开屏广告、弹窗广告、精简首页 精简我的页 支持自定义隐藏底部「问AI或按住说话」、首页活动模块、我的页Plus卡与详情页附近酒店",
       "author": "杏九",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/ec/59/89ec59ea-6cfc-c6ba-8853-900e04130f1f/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/512x512bb.jpg",
+      "icon": "https://raw.githubusercontent.com/xingjiu29/Jin-Jiang-Hotels/main/Jin%20Jiang%20Hotels.png",
       "tag": "去广告",
       "homepage": "https://t.me/XinG9102",
       "loonVersion": "3.5.3(1014)",
@@ -637,9 +866,9 @@
         "list": null
       },
       "files": [
-        "IMG_2677.png",
         "Jin Jiang Hotels.js",
         "Jin Jiang Hotels.plugin",
+        "Jin Jiang Hotels.png",
         "Jin Jiang Hotels.sgmodule",
         "Jin Jiang Hotels.snippet",
         "README.md"
@@ -717,7 +946,7 @@
       "name": "肯德基去广告",
       "desc": "移除启动广告 移除弹窗广告 精简首页 精简会员中心页 精简外送到家/到店自取页 支持自定义首页/会员中心页/外送到家/到店自取页",
       "author": "杏九",
-      "icon": "https://raw.githubusercontent.com/xingjiu29/KFC/refs/heads/main/KFC.jpg",
+      "icon": "https://raw.githubusercontent.com/xingjiu29/KFC/main/KFC.png",
       "tag": "去广告",
       "homepage": "https://t.me/XinG9102",
       "loonVersion": "3.5.3(1014)",
@@ -737,9 +966,9 @@
         "list": null
       },
       "files": [
-        "KFC.jpg",
         "KFC.js",
         "KFC.plugin",
+        "KFC.png",
         "KFC.sgmodule",
         "KFC.snippet",
         "README.md"
@@ -841,7 +1070,7 @@
       "name": "猫眼去广告",
       "desc": "精简首页及各分页/演出页及各分页/搜索页/我的页 支持自定义首页/搜索页/演出页/我的页",
       "author": "杏九",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/4b/ba/ab4bbaed-c38d-7e93-325b-45f092f4eccd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "icon": "https://raw.githubusercontent.com/xingjiu29/Maoyan/main/Maoyan.png",
       "tag": "去广告",
       "homepage": "https://t.me/XinG9102",
       "loonVersion": "3.5.3(1014)",
@@ -864,6 +1093,7 @@
         "Maoyan.js",
         "Maoyan.list",
         "Maoyan.plugin",
+        "Maoyan.png",
         "Maoyan.sgmodule",
         "Maoyan.snippet",
         "README.md"
@@ -1686,7 +1916,7 @@
       "name": "星巴克中国去广告",
       "desc": "移除开屏广告、弹窗广告 精简首页 精简我的页 移除咖快/专星送顶部横幅",
       "author": "杏九",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/51/8f/de518f37-1ede-e760-37f8-8d9108d487ba/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "icon": "https://raw.githubusercontent.com/xingjiu29/Starbucks/main/Starbucks.png",
       "tag": "去广告",
       "homepage": "https://t.me/XinG9102",
       "loonVersion": "3.5.3(1014)",
@@ -1706,7 +1936,8 @@
       "files": [
         "README.md",
         "Starbucks.js",
-        "Starbucks.plugin"
+        "Starbucks.plugin",
+        "Starbucks.png"
       ],
       "arguments": [],
       "mitm": [
@@ -1832,7 +2063,7 @@
       "name": "优酷去广告",
       "desc": "移除优酷全场景广告（开屏、前贴片、暂停、悬浮弹窗、搜索、我的页、播放页与讨论区广告） 内置 46 项精细独立开关 并在 App「我的 → 资产 · 服务 → Youku」内置开关面板 卸载重装后冷启动至少2次后生效",
       "author": "杏九",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/f1/87/14f187ba-ac46-bfea-5b8a-19c36a8ac072/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/512x512bb.jpg",
+      "icon": "https://raw.githubusercontent.com/xingjiu29/Youku/main/Youku.png",
       "tag": "去广告",
       "homepage": "https://t.me/XinG9102",
       "loonVersion": "3.5.3(1014)",
@@ -1854,6 +2085,7 @@
         "README.md",
         "Youku.js",
         "Youku.plugin",
+        "Youku.png",
         "Youku.sgmodule"
       ],
       "arguments": [
@@ -2200,7 +2432,7 @@
       "name": "知乎去广告",
       "desc": "移除开屏/首页Banner/信息流/搜索/回答等全场景广告 支持插件开关及App内「首页/我的页-侧边栏-Zhihu」控制隐藏/恢复60项细分开关",
       "author": "杏九",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/14/06/0714065f-9380-dc39-6978-f8f12e9b6c63/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg",
+      "icon": "https://raw.githubusercontent.com/xingjiu29/Zhihu/main/Zhihu.png",
       "tag": "去广告",
       "homepage": "https://t.me/XinG9102",
       "loonVersion": "3.5.3(1014)",
@@ -2223,6 +2455,7 @@
         "README.md",
         "Zhihu.js",
         "Zhihu.plugin",
+        "Zhihu.png",
         "Zhihu.sgmodule",
         "Zhihu.snippet"
       ],

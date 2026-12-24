@@ -14,6 +14,7 @@ name = GlobalAI
 2, ai-indeed.com
 2, ai.cloudflare.com
 2, ai.com
+2, ai.dev
 2, ai.developer.meta.com
 2, ai.google.dev
 2, ai.meta.com
@@ -37,6 +38,8 @@ name = GlobalAI
 2, alkalicore-pa.clients6.google.com
 2, alkalimakersuite-pa.clients.google.com
 2, alkalimakersuite-pa.clients6.google.com
+2, alkalimakersuiteapplets.pa.clients.google.com
+2, alkalimakersuiteapplets.pa.clients6.google.com
 2, ampcode.com
 2, ampworkers.com
 2, ant.dev

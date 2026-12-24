@@ -9,6 +9,7 @@ name = Ai
 2, agentclientprotocol.com
 2, ai.azure.com
 2, ai.com
+2, ai.dev
 2, ai.developer.meta.com
 2, ai.google.dev
 2, ai.meta.com
@@ -25,6 +26,8 @@ name = Ai
 2, alkalicore-pa.clients6.google.com
 2, alkalimakersuite-pa.clients.google.com
 2, alkalimakersuite-pa.clients6.google.com
+2, alkalimakersuiteapplets.pa.clients.google.com
+2, alkalimakersuiteapplets.pa.clients6.google.com
 2, amazonaws.com
 2, ampcode.com
 2, ampworkers.com

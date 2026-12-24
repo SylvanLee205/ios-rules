@@ -1,14 +1,14 @@
 # NAME: Google
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-24 07:59:23
-# HOST: 252
+# UPDATED: 2026-12-25 07:57:13
+# HOST: 261
 # HOST-KEYWORD: 11
-# HOST-SUFFIX: 1177
+# HOST-SUFFIX: 1172
 # IP-CIDR: 4
 # IP6-CIDR: 1
 # USER-AGENT: 3
-# TOTAL: 1448
+# TOTAL: 1452
 HOST,clientservices.googleapis.com,Google
 HOST,crl.pki.goog,Google
 HOST,fonts.googleapis.com,Google
@@ -729,11 +729,15 @@ HOST,adservice.google.com,Google
 HOST,ai.google.dev,Google
 HOST,aicode.clients.google.com,Google
 HOST,aicode.clients6.google.com,Google
+HOST,aicode.googleapis.com,Google
 HOST,aida.googleapis.com,Google
+HOST,aisandbox-pa.googleapis.com,Google
 HOST,alkalicore-pa.clients.google.com,Google
 HOST,alkalicore-pa.clients6.google.com,Google
 HOST,alkalimakersuite-pa.clients.google.com,Google
 HOST,alkalimakersuite-pa.clients6.google.com,Google
+HOST,alkalimakersuiteapplets.pa.clients.google.com,Google
+HOST,alkalimakersuiteapplets.pa.clients6.google.com,Google
 HOST,alt1-mtalk.google.com,Google
 HOST,alt2-mtalk.google.com,Google
 HOST,alt3-mtalk.google.com,Google
@@ -804,8 +808,10 @@ HOST,g0.gstatic.com,Google
 HOST,g1.gstatic.com,Google
 HOST,g2.gstatic.com,Google
 HOST,g3.gstatic.com,Google
+HOST,geller-pa.googleapis.com,Google
 HOST,geminiweb-pa.clients.google.com,Google
 HOST,geminiweb-pa.clients6.google.com,Google
+HOST,generativelanguage.googleapis.com,Google
 HOST,gonglchuangl.net,Google
 HOST,gongyichuangyi.net,Google
 HOST,google-analytics-cn.com,Google
@@ -833,6 +839,7 @@ HOST,gstaticadssl.l.google.com,Google
 HOST,gtm.oasisfeng.com,Google
 HOST,i.pki.goog,Google
 HOST,imasdk.googleapis.com,Google
+HOST,labstailwind.pa.googleapis.com,Google
 HOST,makersuite.google.com,Google
 HOST,mtalk-dev.google.com,Google
 HOST,mtalk-staging.google.com,Google
@@ -845,6 +852,7 @@ HOST,performanceparameters.googleapis.com,Google
 HOST,pki-goog.l.google.com,Google
 HOST,pki.google.com,Google
 HOST,preprod-publicca.googleapis.com,Google
+HOST,proactivebackend-pa.googleapis.com,Google
 HOST,prod-controlbe.floonet.goog,Google
 HOST,prod-databe.floonet.goog,Google
 HOST,prod.databe.floonet.goog,Google
@@ -863,6 +871,7 @@ HOST,redirector.gcpcdn.gvt1.com,Google
 HOST,redirector.offline-maps.gvt1.com,Google
 HOST,redirector.snap.gvt1.com,Google
 HOST,redirector.xn--ngstr-lra8j.com,Google
+HOST,robinfrontend-pa.googleapis.com,Google
 HOST,scholar.google.ae,Google
 HOST,scholar.google.at,Google
 HOST,scholar.google.be,Google
@@ -982,10 +991,9 @@ HOST-SUFFIX,adtrafficquality.google,Google
 HOST-SUFFIX,advancedtracker.appspot.com,Google
 HOST-SUFFIX,afd.l.google.com,Google
 HOST-SUFFIX,afs.googlesyndication.com,Google
+HOST-SUFFIX,ai.dev,Google
+HOST-SUFFIX,ai.google.dev,Google
 HOST-SUFFIX,ai.studio,Google
-HOST-SUFFIX,aicode.googleapis.com,Google
-HOST-SUFFIX,aida.googleapis.com,Google
-HOST-SUFFIX,aisandbox-pa.googleapis.com,Google
 HOST-SUFFIX,aistudio.google.com,Google
 HOST-SUFFIX,amp-error-reporting.appspot.com,Google
 HOST-SUFFIX,analytics-alv.google.com,Google
@@ -1064,13 +1072,11 @@ HOST-SUFFIX,fourmtagservices.appspot.com,Google
 HOST-SUFFIX,g.ai,Google
 HOST-SUFFIX,ga-beacon.appspot.com,Google
 HOST-SUFFIX,gbiz,Google
-HOST-SUFFIX,geller-pa.googleapis.com,Google
 HOST-SUFFIX,gemini.google,Google
 HOST-SUFFIX,gemini.google.com,Google
 HOST-SUFFIX,gemini.gstatic.com,Google
 HOST-SUFFIX,gemma.ai,Google
 HOST-SUFFIX,generativeai.google,Google
-HOST-SUFFIX,generativelanguage.googleapis.com,Google
 HOST-SUFFIX,geotargetly-1a441.appspot.com,Google
 HOST-SUFFIX,get.new,Google
 HOST-SUFFIX,get.rsvp,Google
@@ -1120,7 +1126,6 @@ HOST-SUFFIX,kaggle.net,Google
 HOST-SUFFIX,kaggleusercontent.com,Google
 HOST-SUFFIX,labs.google,Google
 HOST-SUFFIX,labs.google.com,Google
-HOST-SUFFIX,labstailwind.pa.googleapis.com,Google
 HOST-SUFFIX,literally-analytics.appspot.com,Google
 HOST-SUFFIX,ly,Google
 HOST-SUFFIX,m-78.jp,Google
@@ -1176,7 +1181,6 @@ HOST-SUFFIX,py,Google
 HOST-SUFFIX,qubitanalytics.appspot.com,Google
 HOST-SUFFIX,r.admob.com,Google
 HOST-SUFFIX,revealads.appspot.com,Google
-HOST-SUFFIX,robinfrontend-pa.googleapis.com,Google
 HOST-SUFFIX,salefile.googlecode.com,Google
 HOST-SUFFIX,sales-pop-dot-autoketing-production-sdk.appspot.com,Google
 HOST-SUFFIX,scholar.google.ae,Google

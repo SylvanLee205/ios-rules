@@ -22,6 +22,8 @@ HOST,alkalicore-pa.clients.google.com,GlobalAI
 HOST,alkalicore-pa.clients6.google.com,GlobalAI
 HOST,alkalimakersuite-pa.clients.google.com,GlobalAI
 HOST,alkalimakersuite-pa.clients6.google.com,GlobalAI
+HOST,alkalimakersuiteapplets.pa.clients.google.com,GlobalAI
+HOST,alkalimakersuiteapplets.pa.clients6.google.com,GlobalAI
 HOST,anthropic-com.ghost.io,GlobalAI
 HOST,anthropic.auth0.com,GlobalAI
 HOST,anthropic.com.cdn.cloudflare.net,GlobalAI
@@ -155,6 +157,7 @@ HOST,js.stripe.com,GlobalAI
 HOST,jules.google.com,GlobalAI
 HOST,kieai.redpandaai.co,GlobalAI
 HOST,labs.google,GlobalAI
+HOST,labstailwind.pa.googleapis.com,GlobalAI
 HOST,lf3-lv-buz.vlabstatic.com,GlobalAI
 HOST,liblibai-online.liblib.cloud,GlobalAI
 HOST,liblibai-web-static.liblib.cloud,GlobalAI
@@ -342,6 +345,7 @@ HOST-SUFFIX,agentclientprotocol.com,GlobalAI
 HOST-SUFFIX,ai-indeed.com,GlobalAI
 HOST-SUFFIX,ai.cloudflare.com,GlobalAI
 HOST-SUFFIX,ai.com,GlobalAI
+HOST-SUFFIX,ai.dev,GlobalAI
 HOST-SUFFIX,ai.google.dev,GlobalAI
 HOST-SUFFIX,ai.meta.com,GlobalAI
 HOST-SUFFIX,ai.studio,GlobalAI
