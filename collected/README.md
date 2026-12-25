@@ -1,6 +1,6 @@
 # 当前 Loon 远程订阅规则镜像（collected/rules/）
 
-这里完整保存了你 Loon 里正在订阅的 **26 个外部远程规则**（kelee / adrules / Moli-X / yuumimi / blackmatrix7 Cloudflare 等）的原文快照。
+这里完整保存了你 Loon 里正在订阅的 **20 个当前外部远程规则**（以 Mac 生效配置为准）（kelee / adrules / Moli-X / yuumimi / blackmatrix7 Cloudflare 等）的原文快照。
 另外本仓库本身就是 `mingforge/ios-rules` 的完整镜像，其自带的所有 Loon 规则已在 `rule/Loon/` 下，同样通过 Pages 自托管。
 
 ## 怎么用镜像地址替换失效的上游地址？

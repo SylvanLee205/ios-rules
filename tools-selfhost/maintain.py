@@ -177,7 +177,12 @@ def cmd_sync_rules():
         base = url.split('?')[0]
         name = base.split('/')[-1] or 'rule.list'
         host = urllib.request.urlparse(url).hostname.replace('www.', '')
-        sub = 'kelee' if 'kelee' in host else ('github' if 'github' in host else host.split('.')[0])
+        if 'github' in host:
+            parts = [p for p in url.split('/') if p]
+            gi = next((i for i, p in enumerate(parts) if p == 'github.com'), -1)
+            sub = f'{parts[gi+1]}-{parts[gi+2]}' if gi >= 0 and len(parts) > gi + 2 else 'github'
+        else:
+            sub = 'kelee' if 'kelee' in host else host.split('.')[0]
         rel = f'collected/rules/{safe_name(sub)}/{safe_name(name)}'
         tasks.append((url, rel, pol.group(1).strip() if pol else '', tag.group(1).strip() if tag else ''))
 
