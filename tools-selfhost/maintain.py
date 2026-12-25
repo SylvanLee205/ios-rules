@@ -107,12 +107,34 @@ def parse_section(text, name):
 
 
 def curl_get(url, max_bytes=16 * 1024 * 1024):
+    last_err = ''
     for ua in (LOON_UA, 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)'):
         r = subprocess.run(['curl', '--noproxy', '*', '-fL', '-sS', '-A', ua, '--max-time', '30', url],
                            capture_output=True)
         if r.returncode == 0 and 0 < len(r.stdout) <= max_bytes:
             return r.stdout
-    raise RuntimeError(f'下载失败: {url}')
+        last_err = r.stderr.decode('utf-8', 'ignore').strip()[:120]
+    # GitHub raw 偶发 Fastly 503 时走 api.github.com（Contents API）兜底
+    try:
+        owner = repo = branch = path = None
+        if url.startswith('https://raw.githubusercontent.com/'):
+            parts = url.split('raw.githubusercontent.com/')[1].split('/')
+            owner, repo, branch, path = parts[0], parts[1], parts[2], '/'.join(parts[3:])
+        elif 'github.com/' in url and '/raw/' in url:
+            tail = url.split('github.com/')[1]
+            owner, repo = tail.split('/')[:2]
+            rest = tail.split('/raw/')[1].split('/')
+            branch, path = rest[0], '/'.join(rest[1:])
+        if owner:
+            import base64
+            enc = urllib.parse.quote(path, safe='/')
+            obj = gh_api('GET', f'repos/{owner}/{repo}/contents/{enc}?ref={branch}')
+            data = base64.b64decode(obj['content'])
+            if 0 < len(data) <= max_bytes:
+                return data
+    except Exception as e:
+        last_err += f' | api fallback: {e}'
+    raise RuntimeError(f'下载失败: {url} ({last_err})')
 
 
 def safe_name(s):
