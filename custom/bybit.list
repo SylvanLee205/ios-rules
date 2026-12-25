@@ -1,0 +1,33 @@
+# Custom Bybit (upstream mingforge + local extras merged)
+# Policy in client subscription: 台湾家宽优选
+DOMAIN,bybit-exchange.github.io
+DOMAIN,bybit.ada.support
+DOMAIN-SUFFIX,byabcde.com
+DOMAIN-SUFFIX,byapis.com
+DOMAIN-SUFFIX,byapps.net
+DOMAIN-SUFFIX,bybdc6.com
+DOMAIN-SUFFIX,bybit-global.com
+DOMAIN-SUFFIX,bybit.biz
+DOMAIN-SUFFIX,bybit.cloud
+DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bybit.eu
+DOMAIN-SUFFIX,bybit.kz
+DOMAIN-SUFFIX,bybit.org
+DOMAIN-SUFFIX,bybitglobal.com
+DOMAIN-SUFFIX,bycbe.com
+DOMAIN-SUFFIX,bycsi.com
+DOMAIN-SUFFIX,byd3c3.com
+DOMAIN-SUFFIX,bymj.io
+DOMAIN-SUFFIX,bytick.com
+DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
+DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
+DOMAIN-SUFFIX,wsot2022.com
+DOMAIN-SUFFIX,bybit-internal.com
+DOMAIN-SUFFIX,bybit-apps.com
+DOMAIN-SUFFIX,bybit.me
+DOMAIN-SUFFIX,bybit.edgekey.net
+DOMAIN-SUFFIX,bybit.map.fastly.net
+DOMAIN-KEYWORD,bybit
+IP-CIDR,43.135.121.179/32,no-resolve
+IP-CIDR,43.154.61.67/32,no-resolve
+IP-CIDR,43.160.158.108/32,no-resolve
