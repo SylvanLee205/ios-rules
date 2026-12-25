@@ -1,0 +1,104 @@
+[
+  {
+    "orig_url": "https://github.com/shindgewongxj/WHATSiNStash/raw/main/icon/fallback.png",
+    "file": "icons-used/e8f8a1-fallback.png",
+    "pages_url": "https://sylvanlee205.github.io/ios-rules/icons-used/e8f8a1-fallback.png",
+    "size": 31738,
+    "context": "loon-config"
+  },
+  {
+    "orig_url": "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/US.png",
+    "file": "icons-used/603945-US.png",
+    "pages_url": "https://sylvanlee205.github.io/ios-rules/icons-used/603945-US.png",
+    "size": 1812,
+    "context": "loon-config"
+  },
+  {
+    "orig_url": "https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png",
+    "file": "icons-used/a6f8c1-JP.png",
+    "pages_url": "https://sylvanlee205.github.io/ios-rules/icons-used/a6f8c1-JP.png",
+    "size": 8477,
+    "context": "loon-config"
+  },
+  {
+    "orig_url": "https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png",
+    "file": "icons-used/795621-TW.png",
+    "pages_url": "https://sylvanlee205.github.io/ios-rules/icons-used/795621-TW.png",
+    "size": 10244,
+    "context": "loon-config"
+  },
+  {
+    "orig_url": "https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png",
+    "file": "icons-used/96926c-US.png",
+    "pages_url": "https://sylvanlee205.github.io/ios-rules/icons-used/96926c-US.png",
+    "size": 11359,
+    "context": "loon-config"
+  },
+  {
+    "orig_url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/Japan(1).png",
+    "file": "icons-used/b0fc0c-Japan(1).png",
+    "pages_url": "https://sylvanlee205.github.io/ios-rules/icons-used/b0fc0c-Japan(1).png",
+    "size": 4704
+  },
+  {
+    "orig_url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/taiwan(2).png",
+    "file": "icons-used/4ffcfe-taiwan(2).png",
+    "pages_url": "https://sylvanlee205.github.io/ios-rules/icons-used/4ffcfe-taiwan(2).png",
+    "size": 4807,
+    "context": "loon-config"
+  },
+  {
+    "orig_url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/tailscale.png",
+    "file": "icons-used/0f451d-tailscale.png",
+    "pages_url": "https://sylvanlee205.github.io/ios-rules/icons-used/0f451d-tailscale.png",
+    "size": 21190,
+    "context": "loon-config"
+  },
+  {
+    "orig_url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/05icon/lightning(2).png",
+    "file": "icons-used/f67c2d-lightning(2).png",
+    "pages_url": "https://sylvanlee205.github.io/ios-rules/icons-used/f67c2d-lightning(2).png",
+    "size": 2993
+  },
+  {
+    "orig_url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/05icon/rocket(4).png",
+    "file": "icons-used/147278-rocket(4).png",
+    "pages_url": "https://sylvanlee205.github.io/ios-rules/icons-used/147278-rocket(4).png",
+    "size": 7960,
+    "context": "loon-config"
+  },
+  {
+    "orig_url": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/123NetWorkDisk.png",
+    "file": "icons-used/b3bf9e-123NetWorkDisk.png",
+    "pages_url": "https://sylvanlee205.github.io/ios-rules/icons-used/b3bf9e-123NetWorkDisk.png",
+    "size": 4651,
+    "context": "loon-config"
+  },
+  {
+    "orig_url": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/BaiduMap.png",
+    "file": "icons-used/e220a4-BaiduMap.png",
+    "pages_url": "https://sylvanlee205.github.io/ios-rules/icons-used/e220a4-BaiduMap.png",
+    "size": 7878,
+    "context": "loon-config"
+  },
+  {
+    "orig_url": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/BaiduNetDisk.png",
+    "file": "icons-used/86cd5c-BaiduNetDisk.png",
+    "pages_url": "https://sylvanlee205.github.io/ios-rules/icons-used/86cd5c-BaiduNetDisk.png",
+    "size": 8006
+  },
+  {
+    "orig_url": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/ChinaUnicom.png",
+    "file": "icons-used/dbb656-ChinaUnicom.png",
+    "pages_url": "https://sylvanlee205.github.io/ios-rules/icons-used/dbb656-ChinaUnicom.png",
+    "size": 8964,
+    "context": "loon-config"
+  },
+  {
+    "orig_url": "https://raw.githubusercontent.com/luestr/IconResource/main/Other_icon/120px/Node_detection_tool.png",
+    "file": "icons-used/827d6b-Node_detection_tool.png",
+    "pages_url": "https://sylvanlee205.github.io/ios-rules/icons-used/827d6b-Node_detection_tool.png",
+    "size": 4221,
+    "context": "loon-config"
+  }
+]
