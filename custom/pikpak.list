@@ -1,4 +1,4 @@
-# Custom PikPak (upstream mingforge + pikpak.com patch)
+# Custom PikPak (upstream mingforge + kelee CDN + pikpak.com)
 # Policy in client subscription: 下载专用
 DOMAIN-SUFFIX,dlandroid.rcv.sandai.net
 DOMAIN-SUFFIX,hub5idx.v6.shub.sandai.net
