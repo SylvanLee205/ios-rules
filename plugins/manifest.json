@@ -1,0 +1,434 @@
+[
+  {
+    "idx": 1,
+    "orig_url": "https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/plugin/HTTPDNS.Block.plugin",
+    "file": "plugins/01-HTTPDNS.Block.plugin",
+    "line_config": "https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/plugin/HTTPDNS.Block.plugin, pin=true, enabled=true",
+    "size": 8167,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/01-HTTPDNS.Block.plugin"
+  },
+  {
+    "idx": 2,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx",
+    "file": "plugins/02-BlockAdvertisers.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx, pin=true, enabled=true",
+    "size": 15254,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/02-BlockAdvertisers.lpx"
+  },
+  {
+    "idx": 3,
+    "orig_url": "https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/plugin/General.plugin",
+    "file": "plugins/03-General.plugin",
+    "line_config": "https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/plugin/General.plugin, enabled=true",
+    "size": 2428,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/03-General.plugin"
+  },
+  {
+    "idx": 4,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/Remove_ads_by_keli.lpx",
+    "file": "plugins/04-Remove_ads_by_keli.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/Remove_ads_by_keli.lpx, enabled=true",
+    "size": 12056,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/04-Remove_ads_by_keli.lpx"
+  },
+  {
+    "idx": 5,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/Prevent_DNS_Leaks.lpx",
+    "file": "plugins/05-Prevent_DNS_Leaks.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/Prevent_DNS_Leaks.lpx, policy=兜底后备策略, enabled=true",
+    "size": 1131,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/05-Prevent_DNS_Leaks.lpx"
+  },
+  {
+    "idx": 6,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/Sub-Store.lpx",
+    "file": "plugins/06-Sub-Store.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/Sub-Store.lpx, policy=兜底后备策略, enabled=true",
+    "size": 1323,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/06-Sub-Store.lpx"
+  },
+  {
+    "idx": 7,
+    "orig_url": "https://raw.githubusercontent.com/Tartarus2014/Loon-Script/refs/heads/master/Plugin/skip-proxy.lpx",
+    "file": "plugins/07-skip-proxy.lpx",
+    "line_config": "https://raw.githubusercontent.com/Tartarus2014/Loon-Script/refs/heads/master/Plugin/skip-proxy.lpx, enabled=true",
+    "size": 800,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/07-skip-proxy.lpx"
+  },
+  {
+    "idx": 8,
+    "orig_url": "https://rucu6.pages.dev/Plugins/nodecheck.lpx",
+    "file": "plugins/08-nodecheck.lpx",
+    "line_config": "https://rucu6.pages.dev/Plugins/nodecheck.lpx, img-url=https://raw.githubusercontent.com/luestr/IconResource/main/Other_icon/120px/Node_detection_tool.png, enabled=true",
+    "size": 1037,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/08-nodecheck.lpx"
+  },
+  {
+    "idx": 9,
+    "orig_url": "https://raw.githubusercontent.com/githubdulong/Script/master/BabyBackup/siri-llm/Siri.LLM.lpx",
+    "file": "plugins/09-Siri.LLM.lpx",
+    "line_config": "https://raw.githubusercontent.com/githubdulong/Script/master/BabyBackup/siri-llm/Siri.LLM.lpx, enabled=false",
+    "size": 7175,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/09-Siri.LLM.lpx"
+  },
+  {
+    "idx": 11,
+    "orig_url": "https://raw.githubusercontent.com/JosssphZhou/poki/main/deploy/proxy-modules/poki-loopback.lpx",
+    "file": "plugins/11-poki-loopback.lpx",
+    "line_config": "https://raw.githubusercontent.com/JosssphZhou/poki/main/deploy/proxy-modules/poki-loopback.lpx, enabled=false",
+    "size": 277,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/11-poki-loopback.lpx"
+  },
+  {
+    "idx": 12,
+    "orig_url": "http://script.hub/file/_start_/https://ddgksf2013.top/scripts/bdpan.ads.js/_end_/bdpan.ads.sgmodule?type=qx-rewrite&n=%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98%E5%8E%BB%E5%B9%BF%E5%91%8A%40ddgksf2013+%E5%BA%94%E7%94%A8%E5%87%80%E5%8C%96&headers=User-Agent:surge&del=true&jqEnabled=true&target=loon-plugin&category=ddgksf2013",
+    "file": "plugins/12-bdpan.ads.sgmodule.lpx",
+    "line_config": "http://script.hub/file/_start_/https://ddgksf2013.top/scripts/bdpan.ads.js/_end_/bdpan.ads.sgmodule?type=qx-rewrite&n=%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98%E5%8E%BB%E5%B9%BF%E5%91%8A%40ddgksf2013+%E5%BA%94%E7%94%A8%E5%87%80%E5%8C%96&headers=User-Agent:surge&del=true&jqEnabled=true&target=loon-plugin&category=ddgksf2013, img-url=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/BaiduNetDisk.png, enabled=true",
+    "size": 1991,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/12-bdpan.ads.sgmodule.lpx"
+  },
+  {
+    "idx": 13,
+    "orig_url": "http://script.hub/file/_start_/https://ddgksf2013.top/scripts/123pan.ads.js/_end_/123pan.ads.sgmodule?type=qx-rewrite&n=123%E4%BA%91%E7%9B%98%E5%8E%BB%E5%B9%BF%E5%91%8A%40ddgksf2013+%E5%8E%BB%E9%99%A4%E7%BD%91%E9%A1%B5%E5%B9%BF%E5%91%8A&headers=User-Agent:surge&del=true&jqEnabled=true&target=loon-plugin&category=ddgksf2013",
+    "file": "plugins/13-123pan.ads.sgmodule.lpx",
+    "line_config": "http://script.hub/file/_start_/https://ddgksf2013.top/scripts/123pan.ads.js/_end_/123pan.ads.sgmodule?type=qx-rewrite&n=123%E4%BA%91%E7%9B%98%E5%8E%BB%E5%B9%BF%E5%91%8A%40ddgksf2013+%E5%8E%BB%E9%99%A4%E7%BD%91%E9%A1%B5%E5%B9%BF%E5%91%8A&headers=User-Agent:surge&del=true&jqEnabled=true&target=loon-plugin&category=ddgksf2013, img-url=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/123NetWorkDisk.png, enabled=true",
+    "size": 419,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/13-123pan.ads.sgmodule.lpx"
+  },
+  {
+    "idx": 14,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/Reddit_remove_ads.lpx",
+    "file": "plugins/14-Reddit_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/Reddit_remove_ads.lpx, enabled=true",
+    "size": 602,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/14-Reddit_remove_ads.lpx"
+  },
+  {
+    "idx": 15,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/YouTube_remove_ads.lpx",
+    "file": "plugins/15-YouTube_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/YouTube_remove_ads.lpx, enabled=true",
+    "size": 2625,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/15-YouTube_remove_ads.lpx"
+  },
+  {
+    "idx": 16,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/YouTubeSubtitlesTranslation.lpx",
+    "file": "plugins/16-YouTubeSubtitlesTranslation.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/YouTubeSubtitlesTranslation.lpx, enabled=true",
+    "size": 4984,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/16-YouTubeSubtitlesTranslation.lpx"
+  },
+  {
+    "idx": 17,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/BaiduPhoto_remove_ads.lpx",
+    "file": "plugins/17-BaiduPhoto_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/BaiduPhoto_remove_ads.lpx, enabled=true",
+    "size": 930,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/17-BaiduPhoto_remove_ads.lpx"
+  },
+  {
+    "idx": 18,
+    "orig_url": "http://script.hub/file/_start_/https://raw.githubusercontent.com/ddgksf2013/Rewrite/refs/heads/master/AdBlock/ChinaUnicomAds.conf/_end_/ChinaUnicomAds.sgmodule?type=qx-rewrite&n=%E4%B8%AD%E5%9B%BD%E8%81%94%E9%80%9A%E5%8E%BB%E5%B9%BF%E5%91%8A%40ddgksf2013+%E5%BA%94%E7%94%A8%E5%87%80%E5%8C%96&headers=User-Agent:surge&del=true&jqEnabled=true&target=loon-plugin&category=ddgksf2013",
+    "file": "plugins/18-ChinaUnicomAds.sgmodule.lpx",
+    "line_config": "http://script.hub/file/_start_/https://raw.githubusercontent.com/ddgksf2013/Rewrite/refs/heads/master/AdBlock/ChinaUnicomAds.conf/_end_/ChinaUnicomAds.sgmodule?type=qx-rewrite&n=%E4%B8%AD%E5%9B%BD%E8%81%94%E9%80%9A%E5%8E%BB%E5%B9%BF%E5%91%8A%40ddgksf2013+%E5%BA%94%E7%94%A8%E5%87%80%E5%8C%96&headers=User-Agent:surge&del=true&jqEnabled=true&target=loon-plugin&category=ddgksf2013, img-url=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/ChinaUnicom.png, enabled=true",
+    "size": 1664,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/18-ChinaUnicomAds.sgmodule.lpx"
+  },
+  {
+    "idx": 19,
+    "orig_url": "http://script.hub/file/_start_/https://ddgksf2013.top/scripts/bdmap.ads.js/_end_/bdmap.ads.sgmodule?type=qx-rewrite&n=%E7%99%BE%E5%BA%A6%E5%9C%B0%E5%9B%BE%E5%8E%BB%E5%B9%BF%E5%91%8A%40ddgksf2013+%E5%BA%94%E7%94%A8%E5%87%80%E5%8C%96&headers=User-Agent:surge&del=true&jqEnabled=true&target=loon-plugin&category=ddgksf2013",
+    "file": "plugins/19-bdmap.ads.sgmodule.lpx",
+    "line_config": "http://script.hub/file/_start_/https://ddgksf2013.top/scripts/bdmap.ads.js/_end_/bdmap.ads.sgmodule?type=qx-rewrite&n=%E7%99%BE%E5%BA%A6%E5%9C%B0%E5%9B%BE%E5%8E%BB%E5%B9%BF%E5%91%8A%40ddgksf2013+%E5%BA%94%E7%94%A8%E5%87%80%E5%8C%96&headers=User-Agent:surge&del=true&jqEnabled=true&target=loon-plugin&category=ddgksf2013, img-url=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/BaiduMap.png, enabled=true",
+    "size": 1403,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/19-bdmap.ads.sgmodule.lpx"
+  },
+  {
+    "idx": 20,
+    "orig_url": "https://ddgksf2013.top/module/ScriptHub.Loon.plugin",
+    "file": "plugins/20-ScriptHub.Loon.plugin",
+    "line_config": "https://ddgksf2013.top/module/ScriptHub.Loon.plugin, enabled=true",
+    "size": 957,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/20-ScriptHub.Loon.plugin"
+  },
+  {
+    "idx": 21,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/iWallBiZhi_remove_ads.lpx",
+    "file": "plugins/21-iWallBiZhi_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/iWallBiZhi_remove_ads.lpx, enabled=true",
+    "size": 1351,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/21-iWallBiZhi_remove_ads.lpx"
+  },
+  {
+    "idx": 22,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/QuickSearch.lpx",
+    "file": "plugins/22-QuickSearch.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/QuickSearch.lpx, enabled=true",
+    "size": 1867,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/22-QuickSearch.lpx"
+  },
+  {
+    "idx": 23,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/Google.lpx",
+    "file": "plugins/23-Google.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/Google.lpx, enabled=true",
+    "size": 679,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/23-Google.lpx"
+  },
+  {
+    "idx": 24,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/YueDanBa_remove_ads.lpx",
+    "file": "plugins/24-YueDanBa_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/YueDanBa_remove_ads.lpx, enabled=true",
+    "size": 1287,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/24-YueDanBa_remove_ads.lpx"
+  },
+  {
+    "idx": 25,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/PuPuMall_remove_ads.lpx",
+    "file": "plugins/25-PuPuMall_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/PuPuMall_remove_ads.lpx, enabled=true",
+    "size": 2353,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/25-PuPuMall_remove_ads.lpx"
+  },
+  {
+    "idx": 26,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/Spotify_remove_ads.lpx",
+    "file": "plugins/26-Spotify_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/Spotify_remove_ads.lpx, enabled=true",
+    "size": 1560,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/26-Spotify_remove_ads.lpx"
+  },
+  {
+    "idx": 27,
+    "orig_url": "https://he2o.vercel.app/Resource/Plugin/net-lsp-x.lpx",
+    "file": "plugins/27-net-lsp-x.lpx",
+    "line_config": "https://he2o.vercel.app/Resource/Plugin/net-lsp-x.lpx, enabled=true",
+    "size": 1676,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/27-net-lsp-x.lpx"
+  },
+  {
+    "idx": 28,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/MojiWeather_remove_ads.lpx",
+    "file": "plugins/28-MojiWeather_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/MojiWeather_remove_ads.lpx, enabled=true",
+    "size": 1627,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/28-MojiWeather_remove_ads.lpx"
+  },
+  {
+    "idx": 29,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/ZhuanZhuan_remove_ads.lpx",
+    "file": "plugins/29-ZhuanZhuan_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/ZhuanZhuan_remove_ads.lpx, enabled=true",
+    "size": 3398,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/29-ZhuanZhuan_remove_ads.lpx"
+  },
+  {
+    "idx": 30,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/Beike_remove_ads.lpx",
+    "file": "plugins/30-Beike_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/Beike_remove_ads.lpx, enabled=true",
+    "size": 1923,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/30-Beike_remove_ads.lpx"
+  },
+  {
+    "idx": 31,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/Himalaya_remove_ads.lpx",
+    "file": "plugins/31-Himalaya_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/Himalaya_remove_ads.lpx, enabled=true",
+    "size": 4517,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/31-Himalaya_remove_ads.lpx"
+  },
+  {
+    "idx": 32,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/RedPaper_remove_ads.lpx",
+    "file": "plugins/32-RedPaper_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/RedPaper_remove_ads.lpx, enabled=true",
+    "size": 4982,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/32-RedPaper_remove_ads.lpx"
+  },
+  {
+    "idx": 33,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/XiaoCan_remove_ads.lpx",
+    "file": "plugins/33-XiaoCan_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/XiaoCan_remove_ads.lpx, enabled=true",
+    "size": 1104,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/33-XiaoCan_remove_ads.lpx"
+  },
+  {
+    "idx": 34,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/FleaMarket_remove_ads.lpx",
+    "file": "plugins/34-FleaMarket_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/FleaMarket_remove_ads.lpx, enabled=true",
+    "size": 6349,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/34-FleaMarket_remove_ads.lpx"
+  },
+  {
+    "idx": 35,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/WexinMiniPrograms_Remove_ads.lpx",
+    "file": "plugins/35-WexinMiniPrograms_Remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/WexinMiniPrograms_Remove_ads.lpx, enabled=true",
+    "size": 19553,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/35-WexinMiniPrograms_Remove_ads.lpx"
+  },
+  {
+    "idx": 36,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/Weixin_external_links_unlock.lpx",
+    "file": "plugins/36-Weixin_external_links_unlock.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/Weixin_external_links_unlock.lpx, enabled=true",
+    "size": 1023,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/36-Weixin_external_links_unlock.lpx"
+  },
+  {
+    "idx": 37,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/Weixin_Official_Accounts_remove_ads.lpx",
+    "file": "plugins/37-Weixin_Official_Accounts_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/Weixin_Official_Accounts_remove_ads.lpx, enabled=true",
+    "size": 719,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/37-Weixin_Official_Accounts_remove_ads.lpx"
+  },
+  {
+    "idx": 38,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/Weibo_remove_ads.lpx",
+    "file": "plugins/38-Weibo_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/Weibo_remove_ads.lpx, enabled=true",
+    "size": 7417,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/38-Weibo_remove_ads.lpx"
+  },
+  {
+    "idx": 39,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/NeteaseCloudMusic_remove_ads.lpx",
+    "file": "plugins/39-NeteaseCloudMusic_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/NeteaseCloudMusic_remove_ads.lpx, enabled=true",
+    "size": 4928,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/39-NeteaseCloudMusic_remove_ads.lpx"
+  },
+  {
+    "idx": 40,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/YoudaoDict_remove_ads.lpx",
+    "file": "plugins/40-YoudaoDict_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/YoudaoDict_remove_ads.lpx, enabled=true",
+    "size": 1076,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/40-YoudaoDict_remove_ads.lpx"
+  },
+  {
+    "idx": 41,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/Taobao_remove_ads.lpx",
+    "file": "plugins/41-Taobao_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/Taobao_remove_ads.lpx, enabled=true",
+    "size": 2702,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/41-Taobao_remove_ads.lpx"
+  },
+  {
+    "idx": 42,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/smzdm_remove_ads.lpx",
+    "file": "plugins/42-smzdm_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/smzdm_remove_ads.lpx, enabled=true",
+    "size": 4483,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/42-smzdm_remove_ads.lpx"
+  },
+  {
+    "idx": 43,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/SodaMusic_remove_ads.lpx",
+    "file": "plugins/43-SodaMusic_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/SodaMusic_remove_ads.lpx, enabled=true",
+    "size": 3430,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/43-SodaMusic_remove_ads.lpx"
+  },
+  {
+    "idx": 44,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/CoolApk_remove_ads.lpx",
+    "file": "plugins/44-CoolApk_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/CoolApk_remove_ads.lpx, enabled=true",
+    "size": 2197,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/44-CoolApk_remove_ads.lpx"
+  },
+  {
+    "idx": 45,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/QuarkBrowser_remove_ads.lpx",
+    "file": "plugins/45-QuarkBrowser_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/QuarkBrowser_remove_ads.lpx, enabled=true",
+    "size": 28659,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/45-QuarkBrowser_remove_ads.lpx"
+  },
+  {
+    "idx": 46,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/JD_remove_ads.lpx",
+    "file": "plugins/46-JD_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/JD_remove_ads.lpx, enabled=true",
+    "size": 1289,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/46-JD_remove_ads.lpx"
+  },
+  {
+    "idx": 47,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/Umetrip_remove_ads.lpx",
+    "file": "plugins/47-Umetrip_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/Umetrip_remove_ads.lpx, enabled=true",
+    "size": 737,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/47-Umetrip_remove_ads.lpx"
+  },
+  {
+    "idx": 48,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/Amap_remove_ads.lpx",
+    "file": "plugins/48-Amap_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/Amap_remove_ads.lpx, enabled=true",
+    "size": 7795,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/48-Amap_remove_ads.lpx"
+  },
+  {
+    "idx": 49,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/GuideRank_remove_ads.lpx",
+    "file": "plugins/49-GuideRank_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/GuideRank_remove_ads.lpx, enabled=true",
+    "size": 2405,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/49-GuideRank_remove_ads.lpx"
+  },
+  {
+    "idx": 50,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/TaobaoTravel_remove_ads.lpx",
+    "file": "plugins/50-TaobaoTravel_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/TaobaoTravel_remove_ads.lpx, enabled=true",
+    "size": 1100,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/50-TaobaoTravel_remove_ads.lpx"
+  },
+  {
+    "idx": 51,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/DiDi_remove_ads.lpx",
+    "file": "plugins/51-DiDi_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/DiDi_remove_ads.lpx, enabled=true",
+    "size": 6530,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/51-DiDi_remove_ads.lpx"
+  },
+  {
+    "idx": 52,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/Cainiao_remove_ads.lpx",
+    "file": "plugins/52-Cainiao_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/Cainiao_remove_ads.lpx, enabled=true",
+    "size": 1839,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/52-Cainiao_remove_ads.lpx"
+  },
+  {
+    "idx": 53,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/Bilibili_remove_ads.lpx",
+    "file": "plugins/53-Bilibili_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/Bilibili_remove_ads.lpx, policy=DIRECT, enabled=true",
+    "size": 7927,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/53-Bilibili_remove_ads.lpx"
+  },
+  {
+    "idx": 54,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/Tieba_remove_ads.lpx",
+    "file": "plugins/54-Tieba_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/Tieba_remove_ads.lpx, enabled=true",
+    "size": 5212,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/54-Tieba_remove_ads.lpx"
+  },
+  {
+    "idx": 55,
+    "orig_url": "https://kelee.one/Tool/Loon/Lpx/12306_remove_ads.lpx",
+    "file": "plugins/55-12306_remove_ads.lpx",
+    "line_config": "https://kelee.one/Tool/Loon/Lpx/12306_remove_ads.lpx, enabled=true",
+    "size": 891,
+    "self_pages_url": "https://sylvanlee205.github.io/ios-rules/plugins/55-12306_remove_ads.lpx"
+  }
+]

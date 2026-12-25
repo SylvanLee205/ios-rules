@@ -1,0 +1,11 @@
+#!name=123云盘去广告@ddgksf2013
+#!desc=去除网页广告
+#!icon=https://github.com/Toperlock/Quantumult/raw/main/icon/Doraemon/Doraemon-1096.png
+#!tag=ddgksf2013
+
+[Script]
+response if ${url} ~= /^https?:\/\/www\.123pan\.com\/s\/[0-9a-zA-Z=_\/-]+\.html/i then script("https://github.com/ddgksf2013/Scripts/raw/master/123pan.js") with tag="123pan", timeout=60, requires_body=true
+
+[MITM]
+hostname = www.123pan.com
+

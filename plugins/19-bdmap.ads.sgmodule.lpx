@@ -1,0 +1,19 @@
+#!name=百度地图去广告@ddgksf2013
+#!desc=应用净化
+#!icon=https://github.com/Toperlock/Quantumult/raw/main/icon/Doraemon/Doraemon-1063.png
+#!tag=ddgksf2013
+
+[Rewrite]
+response if ${url} ~= /^https?:\/\/.*map\.baidu\.com\/.*govui\/rich_content/i then response.json.jq(".data.posts.content=[]")
+response if ${url} ~= /^https?:\/\/httpdns\.baidubce\.com/i then response.json.jq(".data[\"newclient.map.baidu.com\"]={}")
+response if ${url} ~= /^https?:\/\/newclient\.map\.baidu\.com\/usercenter\/mine\/page/i then response.json.jq("del(.data.sport_card, .data.gold, .data.gold_coin_card, .data.shop)")
+response if ${url} ~= /^https?:\/\/newclient\.map\.baidu\.com\/living\/nearby\/hot-words\?/i then response.json.jq(".Result.data=[]")
+request if ${url} ~= /^https?:\/\/newclient\.map\.baidu\.com\/client\/phpui.*qt=hw/i then reject(200, " ")
+request if ${url} ~= /^https?:\/\/newclient\.map\.baidu\.com\/client\/phpui2\/\?qt=ads/i then reject(200, " ")
+request if ${url} ~= /^https?:\/\/newclient\.map\.baidu\.com\/client\/crossmarketing/i then reject(200, " ")
+request if ${url} ~= /^https?:\/\/newclient\.map\.baidu\.com\/client\/usersystem\/home\/dynamic/i then reject(200, " ")
+request if ${url} ~= /^https?:\/\/newclient\.map\.baidu\.com\/contributor-bus\/bounty\/tips/i then reject(200, " ")
+
+[MITM]
+hostname = 180.76.76.200, newclient.map.baidu.com, httpdns.baidubce.com, ugc.map.baidu.com
+
