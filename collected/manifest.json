@@ -8,6 +8,14 @@
     "tag": "CN REGION"
   },
   {
+    "orig_url": "https://github.com/Moli-X/Tool/raw/X/Loon/Rules/Reject.list",
+    "file": "collected/rules/Moli-X-Tool/Reject.list",
+    "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/Moli-X-Tool/Reject.list",
+    "size": 192705,
+    "policy": "DIRECT",
+    "tag": "CN REGION"
+  },
+  {
     "orig_url": "https://kelee.one/Tool/Loon/Lsr/AI.lsr",
     "file": "collected/rules/kelee/AI.lsr",
     "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/kelee/AI.lsr",
@@ -44,6 +52,14 @@
     "file": "collected/rules/github/Cloudflare.list",
     "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/github/Cloudflare.list",
     "size": 2276,
+    "policy": "DIRECT",
+    "tag": "CN REGION"
+  },
+  {
+    "orig_url": "https://raw.githubusercontent.com/yuumimi/rules/release/loon/google.txt",
+    "file": "collected/rules/github/google.txt",
+    "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/github/google.txt",
+    "size": 23366,
     "policy": "DIRECT",
     "tag": "CN REGION"
   },
