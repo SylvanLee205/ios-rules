@@ -4,24 +4,16 @@
     "file": "collected/rules/adrules/adrules.list",
     "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/adrules/adrules.list",
     "size": 8066799,
-    "policy": "REJECT",
-    "tag": "adrules.list"
-  },
-  {
-    "orig_url": "https://github.com/Moli-X/Tool/raw/X/Loon/Rules/Reject.list",
-    "file": "collected/rules/github/Reject.list",
-    "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/github/Reject.list",
-    "size": 192705,
-    "policy": "REJECT",
-    "tag": "广告列表"
+    "policy": "DIRECT",
+    "tag": "CN REGION"
   },
   {
     "orig_url": "https://kelee.one/Tool/Loon/Lsr/AI.lsr",
     "file": "collected/rules/kelee/AI.lsr",
     "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/kelee/AI.lsr",
     "size": 9589,
-    "policy": "台湾家宽优选",
-    "tag": "AI"
+    "policy": "DIRECT",
+    "tag": "CN REGION"
   },
   {
     "orig_url": "https://kelee.one/Tool/Loon/Lsr/LAN_SPLITTER.lsr",
@@ -29,7 +21,7 @@
     "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/kelee/LAN_SPLITTER.lsr",
     "size": 299,
     "policy": "DIRECT",
-    "tag": "LAN"
+    "tag": "CN REGION"
   },
   {
     "orig_url": "https://kelee.one/Tool/Loon/Lsr/REGION_SPLITTER.lsr",
@@ -44,48 +36,16 @@
     "file": "collected/rules/kelee/TikTok.lsr",
     "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/kelee/TikTok.lsr",
     "size": 2497,
-    "policy": "下载专用",
-    "tag": "TikTok"
+    "policy": "DIRECT",
+    "tag": "CN REGION"
   },
   {
     "orig_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Cloudflare/Cloudflare.list",
     "file": "collected/rules/github/Cloudflare.list",
     "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/github/Cloudflare.list",
     "size": 2276,
-    "policy": "兜底后备策略",
-    "tag": "Cloudflare"
-  },
-  {
-    "orig_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/OKX/OKX.list",
-    "file": "collected/rules/github/OKX.list",
-    "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/github/OKX.list",
-    "size": 222,
-    "policy": "台湾家宽优选",
-    "tag": "OKX.list"
-  },
-  {
-    "orig_url": "https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Extra/Loon/B/bybit/bybit.list",
-    "file": "collected/rules/github/bybit.list",
-    "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/github/bybit.list",
-    "size": 878,
-    "policy": "台湾家宽优选",
-    "tag": "bybit.list"
-  },
-  {
-    "orig_url": "https://raw.githubusercontent.com/mingforge/ios-rules/main/rule/Loon/OKX/OKX.list",
-    "file": "collected/rules/github/OKX.list",
-    "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/github/OKX.list",
-    "size": 492,
-    "policy": "台湾家宽优选",
-    "tag": "OKX.list"
-  },
-  {
-    "orig_url": "https://raw.githubusercontent.com/yuumimi/rules/release/loon/google.txt",
-    "file": "collected/rules/github/google.txt",
-    "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/github/google.txt",
-    "size": 23366,
-    "policy": "台湾家宽优选",
-    "tag": "Google"
+    "policy": "DIRECT",
+    "tag": "CN REGION"
   },
   {
     "orig_url": "https://rule.kelee.one/Loon/Apple.lsr",
@@ -93,7 +53,7 @@
     "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/kelee/Apple.lsr",
     "size": 61030,
     "policy": "DIRECT",
-    "tag": "Apple.lsr"
+    "tag": "CN REGION"
   },
   {
     "orig_url": "https://rule.kelee.one/Loon/ChinaASN.lsr",
@@ -101,7 +61,7 @@
     "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/kelee/ChinaASN.lsr",
     "size": 26895,
     "policy": "DIRECT",
-    "tag": "国内ASN"
+    "tag": "CN REGION"
   },
   {
     "orig_url": "https://rule.kelee.one/Loon/ChinaMax.lsr",
@@ -109,7 +69,7 @@
     "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/kelee/ChinaMax.lsr",
     "size": 3535633,
     "policy": "DIRECT",
-    "tag": "国内域名"
+    "tag": "CN REGION"
   },
   {
     "orig_url": "https://rule.kelee.one/Loon/DouYin.lsr",
@@ -117,31 +77,31 @@
     "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/kelee/DouYin.lsr",
     "size": 428,
     "policy": "DIRECT",
-    "tag": "DouYin.lsr"
+    "tag": "CN REGION"
   },
   {
     "orig_url": "https://rule.kelee.one/Loon/Facebook.lsr",
     "file": "collected/rules/kelee/Facebook.lsr",
     "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/kelee/Facebook.lsr",
     "size": 17838,
-    "policy": "兜底后备策略",
-    "tag": "Facebook.lsr"
+    "policy": "DIRECT",
+    "tag": "CN REGION"
   },
   {
     "orig_url": "https://rule.kelee.one/Loon/GitHub.lsr",
     "file": "collected/rules/kelee/GitHub.lsr",
     "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/kelee/GitHub.lsr",
     "size": 1022,
-    "policy": "下载专用",
-    "tag": "GitHub.lsr"
+    "policy": "DIRECT",
+    "tag": "CN REGION"
   },
   {
     "orig_url": "https://rule.kelee.one/Loon/Instagram.lsr",
     "file": "collected/rules/kelee/Instagram.lsr",
     "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/kelee/Instagram.lsr",
     "size": 163,
-    "policy": "台湾家宽优选",
-    "tag": "Instagram.lsr"
+    "policy": "DIRECT",
+    "tag": "CN REGION"
   },
   {
     "orig_url": "https://rule.kelee.one/Loon/Lan.lsr",
@@ -149,62 +109,54 @@
     "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/kelee/Lan.lsr",
     "size": 4877,
     "policy": "DIRECT",
-    "tag": "国内局域网"
-  },
-  {
-    "orig_url": "https://rule.kelee.one/Loon/PikPak.lsr",
-    "file": "collected/rules/kelee/PikPak.lsr",
-    "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/kelee/PikPak.lsr",
-    "size": 334,
-    "policy": "下载专用",
-    "tag": "PikPak.lsr"
+    "tag": "CN REGION"
   },
   {
     "orig_url": "https://rule.kelee.one/Loon/Proxy.lsr",
     "file": "collected/rules/kelee/Proxy.lsr",
     "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/kelee/Proxy.lsr",
     "size": 212430,
-    "policy": "兜底后备策略",
-    "tag": "Proxy"
+    "policy": "DIRECT",
+    "tag": "CN REGION"
   },
   {
     "orig_url": "https://rule.kelee.one/Loon/Reddit.lsr",
     "file": "collected/rules/kelee/Reddit.lsr",
     "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/kelee/Reddit.lsr",
     "size": 329,
-    "policy": "台湾家宽优选",
-    "tag": "Reddit.lsr"
+    "policy": "DIRECT",
+    "tag": "CN REGION"
   },
   {
     "orig_url": "https://rule.kelee.one/Loon/Telegram.lsr",
     "file": "collected/rules/kelee/Telegram.lsr",
     "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/kelee/Telegram.lsr",
     "size": 1231,
-    "policy": "下载专用",
-    "tag": "Telegram"
+    "policy": "DIRECT",
+    "tag": "CN REGION"
   },
   {
     "orig_url": "https://rule.kelee.one/Loon/Twitter.lsr",
     "file": "collected/rules/kelee/Twitter.lsr",
     "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/kelee/Twitter.lsr",
     "size": 1015,
-    "policy": "下载专用",
-    "tag": "Twitter.lsr"
+    "policy": "DIRECT",
+    "tag": "CN REGION"
   },
   {
     "orig_url": "https://rule.kelee.one/Loon/Whatsapp.lsr",
     "file": "collected/rules/kelee/Whatsapp.lsr",
     "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/kelee/Whatsapp.lsr",
     "size": 627,
-    "policy": "台湾家宽优选",
-    "tag": "Whatsapp.lsr"
+    "policy": "DIRECT",
+    "tag": "CN REGION"
   },
   {
     "orig_url": "https://rule.kelee.one/Loon/YouTube.lsr",
     "file": "collected/rules/kelee/YouTube.lsr",
     "pages_url": "https://sylvanlee205.github.io/ios-rules/collected/rules/kelee/YouTube.lsr",
     "size": 5553,
-    "policy": "下载专用",
-    "tag": "YouTube.lsr"
+    "policy": "DIRECT",
+    "tag": "CN REGION"
   }
 ]
