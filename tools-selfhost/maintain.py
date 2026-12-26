@@ -347,6 +347,62 @@ def cmd_sync_ai():
     commit_push('Sync per-service AI rules from VPSDance upstream')
 
 
+
+def cmd_sync_icons_lige():
+    """下载离歌 lige_icon 最新仓库压缩包，将全套 PNG 与清单同步到 icons-lige/ 并改写为 Pages 自托管地址。"""
+    import zipfile, urllib.parse, shutil
+    ensure_work()
+    zip_path = '/tmp/lige_icon_sync.zip'
+    r = subprocess.run(['curl', '-sL', '--max-time', '120', '-A', 'Mozilla/5.0',
+                        'https://codeload.github.com/lige47/lige_icon/zip/refs/heads/main', '-o', zip_path], check=True)
+    ex_dir = '/tmp/lige_icon_sync_ex'
+    shutil.rmtree(ex_dir, ignore_errors=True)
+    os.makedirs(ex_dir, exist_ok=True)
+    with zipfile.ZipFile(zip_path) as z:
+        z.extractall(ex_dir)
+    src_root = os.path.join(ex_dir, 'lige_icon-main')
+    dst_dir = os.path.join(WORK, 'icons-lige')
+    if os.path.exists(os.path.join(dst_dir, 'icon')):
+        shutil.rmtree(os.path.join(dst_dir, 'icon'))
+    os.makedirs(dst_dir, exist_ok=True)
+    shutil.copytree(os.path.join(src_root, 'icon'), os.path.join(dst_dir, 'icon'))
+
+    raw_j = json.load(open(os.path.join(src_root, 'ligeicon.json')))
+    local_files = set()
+    for dp, _, fn in os.walk(os.path.join(dst_dir, 'icon')):
+        for f in fn:
+            local_files.add(os.path.relpath(os.path.join(dp, f), os.path.join(dst_dir, 'icon')).replace(os.sep, '/'))
+
+    base_url = f'{PAGES}/icons-lige'
+    out_icons = []
+    for item in raw_j['icons']:
+        it = {'name': item.get('name', '')}
+        u = item.get('url') or item.get('img') or ''
+        rel_p = urllib.parse.unquote(u.split('/icon/', 1)[1].split('?')[0]) if '/icon/' in u else ''
+        target = rel_p if rel_p in local_files else None
+        if not target and rel_p:
+            bn = os.path.basename(rel_p)
+            cands = [x for x in local_files if os.path.basename(x) == bn]
+            if cands:
+                target = cands[0]
+        if target:
+            u_final = f'{base_url}/icon/{urllib.parse.quote(target)}'
+        else:
+            u_final = u
+        it['url'] = u_final
+        it['img'] = u_final
+        out_icons.append(it)
+
+    out = {
+        'name': (raw_j.get('name', '离歌图标包') + '（自托管）'),
+        'description': raw_j.get('description', '') + ' — 自托管镜像（源 lige47/lige_icon）',
+        'icons': out_icons
+    }
+    json.dump(out, open(os.path.join(dst_dir, 'ligeicon.json'), 'w'), ensure_ascii=False, indent=2)
+    print(f'离歌图标同步完成：{len(out_icons)} 个清单图标')
+    commit_push(f'Sync lige icon pack ({len(out_icons)} catalog items) self-hosted')
+
+
 if __name__ == '__main__':
     if len(sys.argv) < 2:
         print(__doc__)
@@ -358,6 +414,8 @@ if __name__ == '__main__':
         cmd_sync_rules()
     elif cmd == 'sync-ai':
         cmd_sync_ai()
+    elif cmd == 'sync-icons-lige':
+        cmd_sync_icons_lige()
     elif cmd == 'sync-icons':
         cmd_sync_icons()
     elif cmd == 'push-custom':
