@@ -320,6 +320,33 @@ def cmd_fork_remaining():
     json.dump(left, open(list_path, 'w'), ensure_ascii=False, indent=2)
 
 
+
+def cmd_sync_ai():
+    """从上游 VPSDance 同步拆分 AI 规则到 custom/ai/，剔除 iOS 不支持的 PROCESS 规则与通用监控关键词，并推送 Pages。"""
+    ensure_work()
+    src_map = [('openai', 'openai'), ('anthropic', 'claude'), ('google-ai', 'gemini'), ('meta-ai', 'muse')]
+    outdir = os.path.join(WORK, 'custom/ai')
+    os.makedirs(outdir, exist_ok=True)
+    for src, dst in src_map:
+        url = f'https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/loon/{src}.list'
+        data = curl_get(url).decode('utf-8', 'ignore')
+        kept = []
+        for l in data.splitlines():
+            s = l.strip()
+            if not s or s.startswith('#'):
+                continue
+            if s.upper().startswith('PROCESS-NAME') or s.upper().startswith('PROCESS-PATH'):
+                continue
+            if s.lower() in ('domain-keyword,datadog', 'domain-keyword,sentry'):
+                continue
+            kept.append(s)
+        if not kept:
+            raise RuntimeError(f'上游规则为空，中止覆盖: {url}')
+        open(os.path.join(outdir, f'{dst}.list'), 'w').write('\n'.join(kept) + '\n')
+        print(f'  {dst}.list: {len(kept)} 条规则')
+    commit_push('Sync per-service AI rules from VPSDance upstream')
+
+
 if __name__ == '__main__':
     if len(sys.argv) < 2:
         print(__doc__)
@@ -329,6 +356,8 @@ if __name__ == '__main__':
         cmd_backup_plugins()
     elif cmd == 'sync-rules':
         cmd_sync_rules()
+    elif cmd == 'sync-ai':
+        cmd_sync_ai()
     elif cmd == 'sync-icons':
         cmd_sync_icons()
     elif cmd == 'push-custom':
